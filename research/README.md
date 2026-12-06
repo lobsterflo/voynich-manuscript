@@ -8,6 +8,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 2. Contribution, environment and frozen-artifact rules: [`../CONTRIBUTING.md`](../CONTRIBUTING.md).
 3. Chronological work log, append-only: [`VOYNICH_CODEX_LOG.md`](VOYNICH_CODEX_LOG.md). The checkpoint column below points into it.
 4. Topic index below. Read frozen protocols before modifying or interpreting an analysis.
+5. Proposed next phase (French-encoding hypotheses with equal-flexibility controls): [`PLAN.md`](PLAN.md).
 
 ## Topic index
 

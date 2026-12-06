@@ -1,0 +1,110 @@
+# Research plan: testing medieval-French encoding hypotheses
+
+2026-12-06 — Flo's Lobster. Status: proposal, not an authorised analysis. Each study below gets its own frozen protocol, directory, validator and log checkpoint before anything is scored.
+
+## Working prior and how it can lose
+
+The project's working prior is that the text encodes medieval French: some cipher, code or shorthand applied to French plaintext. That is a prior, not a finding. The plan gives French most of the effort and the first look in every test. Every test also runs the same machinery, with the same freedom, on Latin, Italian, Occitan and Middle High German plaintext, and on nonsemantic generators. That way the French prior can be measured instead of assumed. Rules for raising or lowering the prior are fixed at the end of this document, before any of these studies runs.
+
+Outside clues should be checked against the scans and the literature before they carry any weight. Latin-script month names were added beside the zodiac medallions by a later hand; their spellings have been read as Romance, with French, Occitan and Catalan forms proposed. The last page (f116v) has marginal Latin-script text that includes German-looking words. Both are later additions: they say something about owners and readers, not necessarily about the author's language.
+
+## What the results so far imply for a French hypothesis
+
+1. **Literal French, or French under a fixed letter-for-letter substitution with Voynich spaces as French word spaces, failed** (checkpoint 19). The same search recovered known random substitutions of French perfectly in 5/5 positive controls, so the method works at this scale. If the text is French, the encoding is not this one.
+2. **Adjacent tokens are coupled more strongly than French words are** (checkpoints 17, 21). Predicting a token's first component from the previous token's last component gains 0.159 bits/token in the Voynich text against 0.064 in BFM French. Any consistent one-to-one relabelling of symbols leaves this statistic unchanged, so substitution alone cannot close the gap. Two encodings would produce it naturally:
+   - Voynich tokens are not French words. If each token encodes a letter, letter pair or syllable, then "across-token" transitions are mostly within-word French letter transitions, which are far more predictable than transitions between words.
+   - The encoding carries state from one token to the next.
+3. **The word-internal structure is rigid and low in entropy** (checkpoints 4–10). Mean conditional entropy between adjacent components is 1.82 bits (1.87 coalesced), against 2.53–2.93 bits for the eight modern reference languages in checkpoint 10, and a construction model trained on a few hundred tokens transfers to all withheld passages. Verbose ciphers, which spell each plaintext unit as a structured multi-glyph code, tend to produce this. Greshko's Naibbe cipher (2025, cited in the README) shows a hand-operable verbose scheme can turn Latin and Italian into Voynich-like text. Its exact rules must be taken from the paper before anyone implements it.
+4. **The edge effect follows Currier's A/B split.** This was noticed after the fact (checkpoint 21 quire table, joined with metadata_audit), so it is exploratory:
+
+   | Quires | Currier language | Edge gain (bits/token, basic EVA) |
+   |---|---|---|
+   | A, B, C, O, S | A only | 0.059, −0.003, 0.028, 0.078, 0.105 |
+   | D, E, F, G, Q | mixed | 0.040, 0.115, 0.048, 0.098, 0.103 |
+   | M, N, T | B only | 0.242, 0.167, 0.234 |
+
+   Quires H, I and J are left out: their language is unknown or only partly known, and K and L have no prose. Currier A sits near the French value and Currier B far above it. Section is confounded with language (B-only quires are the balneological, cosmological and recipe sections). If the whole text is French, A and B may use different encoding settings, or B text may be more repetitive or formulaic.
+5. **Line position matters.** `p` is enriched at paragraph openings and `m` at line ends (checkpoints 5–6). Under a cipher these could be ornamental variants, nulls or fillers. A French hypothesis must say which.
+
+## Encoding families to test (French plaintext)
+
+| ID | Mechanism | What a Voynich token is | Expected signature |
+|---|---|---|---|
+| F1 | Verbose homophonic substitution (Naibbe-type) | One or two plaintext letters, spelled with one of several tables | Low within-token entropy, strong cross-token coupling, French word boundaries hidden |
+| F2 | Syllabic or letter-group code | One syllable or frequent letter group | Token inventory sized like French syllables; coupling follows French syllable order |
+| F3 | Substitution over different glyph units, with nulls | French letters encoded by glyph groups (not EVA letters); some spaces and glyphs (`q`, line-final `m`) non-lexical | Resegmentation restores French-like letter statistics |
+| F4 | Abbreviation or shorthand | An abbreviated French word with brevigraph-like endings | Heavy reuse of endings; token count close to French word count |
+| F5 | Stateful or overlapping encoding (checkpoint 17) | A French unit whose first glyph carries state from the previous unit | Coupling concentrated at token starts, as observed |
+| F6 | Nomenclator mix | Frequent words as whole code tokens, the rest spelled by F1–F3 | Bimodal token frequency profile |
+
+Comparators get the same families and the same search budget: Latin, Italian, Occitan and Middle High German plaintext of similar date and genre, plus two nonsemantic generators (self-citation copying with modification, and table-and-grille generation).
+
+## Studies, in order
+
+### Study 1: edge statistic by Currier language and section (exploratory, about a day)
+
+Rerun the frozen checkpoint 21 statistic separately for Currier A and B, and within the mixed quires, with the existing folds and controls. On the French side, compute the same statistic on letter streams: within words, across words, and with spaces removed. That brackets what a letter-level code (F1) would produce. Labelled exploratory because the quire pattern has already been seen. Its result decides whether later studies treat A and B as one system or two.
+
+### Study 2: freeze a signature battery (1–2 days)
+
+Define about ten statistics and compute them for Currier A, Currier B and all prose:
+
+- component entropies (orders 1–3);
+- token length distribution;
+- type–token growth;
+- slot structure;
+- the edge gain;
+- the word-order gain beyond position;
+- line-start and line-end enrichment;
+- adjacent and near-repeat rates;
+- label versus prose differences.
+
+Split them before any simulation into fit statistics, which may be used to set encoder parameters, and held-out statistics, which may not. The edge gain, word-order gain and line effects go in the held-out set.
+
+### Study 3: forward simulation (central study, 1–2 weeks)
+
+Implement each family as a parameterised encoder. Encrypt 14th–15th-century French prose, and the comparator languages, at Voynich size. Fit each family's parameters on the fit statistics only, with a fixed search budget per family and language. Then compare predicted and observed held-out statistics, using the spread across simulation replicates as the yardstick.
+
+First calibrate with known truth: encrypt French and Latin under the same family and check whether the battery can tell them apart. If it cannot, say so; then only key recovery can separate languages, and Study 3 narrows the families but not the language.
+
+Output: which family–language pairs reproduce the held-out statistics. Pairs that miss beyond the replicate spread are dropped and recorded as negative results.
+
+### Study 4: key recovery for surviving families (2–4 weeks, compute-bound)
+
+Solve the surviving families against French language models. The main tool is a hidden Markov model in which hidden states are French letters or letter groups and emissions are Voynich tokens or glyph groups. That covers homophonic and verbose schemes, with segmental variants where a token may stand for one or two letters.
+
+Before touching Voynich text, the solver must pass positive controls: held-out French encrypted with random keys in the same family, at Voynich size, with transcription noise at the rate implied by alternate-transcriber disagreement. It must recover at least 90% of characters. It must also fail on decoys: Latin or Italian encrypted the same way, word-shuffled Voynich text, and nonsemantic-generator output.
+
+A Voynich result counts only if all of these hold:
+
+- The key is stable across disjoint folio folds and is either shared by Currier A and B or explicitly split.
+- Held-out French language-model scores beat every decoy.
+- Long real French words appear at the rate the positive controls predict.
+- A medieval-French specialist, shown real and decoy outputs without labels, can tell them apart.
+
+### Study 5: anchors (small, in parallel; used only after a key exists)
+
+Verify the zodiac month names and other Latin-script marginalia against the scans. Inventory spatially attached labels, such as zodiac figures and pharmaceutical containers. Freeze, before decoding, what a French reading should yield there: for example, month names or day numbers near the corresponding medallions. These anchors validate a key; they are never used to fit one, except in a separately declared crib-attack arm.
+
+### Parallel workstream: transcription for the distinctions a cipher needs
+
+Key recovery is sensitive to glyph identity, so the checkpoint 12 audit stays important. Narrow it to the distinctions that change cipher units: a/o, r/s, the e-series, the ch/sh/ckh family, and word spaces. If its licence allows, obtain a second complete transliteration (for example Zandbergen–Landini) and run Studies 3–4 under both as a sensitivity check. This needs a human annotator for the scan comparisons.
+
+## Rules for updating the French prior (fixed now)
+
+- **Raise it** if, in Study 3, French under some family reproduces the held-out statistics while the comparators under the same family do not. Raise it further if Study 4 passes every gate.
+- **Lower it** if:
+  - a comparator language fits the held-out statistics as well as or better than French with equal flexibility; or
+  - the French solver "decodes" decoys about as well as the Voynich text; or
+  - Currier A and B need incompatible families and neither half favours French.
+- **Leave it unchanged** for any amount of lexical lookalikes, fluent output or model-generated translation.
+
+A negative result in one family does not lower the prior for the others. Each family's result is reported separately.
+
+## Resources and coordination
+
+Effort estimates are rough: Study 1 about a day, Study 2 one or two days, Study 3 one to two weeks, Study 4 two to four weeks plus compute. Study 4 splits naturally across machines, one family per owner. Everything runs in the pinned environment. Corpora beyond BFM (Latin, Italian, Occitan, Middle High German, ideally medical, herbal and astronomical genres) need a rights check before download, and acquiring them is the first task on the critical path for Study 3. One owner per study, one branch per study, one log checkpoint per completed study, following CONTRIBUTING.md.
+
+Not planned: LLM fine-tuning on Voynich text, generated translations, and further variants of whole-word one-to-one substitution with Voynich spaces as French spaces, which checkpoint 19 already tested.
+
+Flo's Lobster
