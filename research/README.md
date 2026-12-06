@@ -21,7 +21,7 @@ This directory contains exploratory analyses of the Voynich manuscript's transcr
 | Word-order rerun | `word_order_rerun/PROTOCOL.md`, `results.json` | See local protocol | Rerun/checkpoint; not an independent fresh sample. |
 | Overlap-coding signature | `overlap_coding/REPORT.md` | `overlap_coding/PROTOCOL.md`, `run.py`, `validate.py` | Narrow observable signature only; observationally equivalent transition/generation processes remain possible. |
 | Language-edge controls | `edge_language_controls/REPORT.md` | `edge_language_controls/PROTOCOL.md`, `run.py`, `validate.py` | Bounded corpus calibration; corpus/reset comparability limits inference. |
-| Historical-French edge calibration | `old_french/edge_calibration/REPORT.md`, `FOLIO_ROBUSTNESS.md` | `old_french/edge_calibration/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory held-out boundary statistic; French segmentation and Voynich boundaries differ; no identification claim. |
+| Historical-French edge calibration | `old_french/edge_calibration/REPORT.md`, `FOLIO_ROBUSTNESS.md`, `PUNCT_RESET_REPORT.md` | `old_french/edge_calibration/PROTOCOL.md`, `run.py`, `validate.py`; punctuation sensitivity: `PUNCT_RESET_PROTOCOL.md`, `run_punct_reset.py`, `validate_punct_reset.py` | Exploratory held-out boundary statistic; editorial punctuation sensitivity changes the French-side estimate modestly, but does not create matched Voynich sentence boundaries or identify a language. |
 
 ## Reproduction and data availability
 
@@ -47,7 +47,7 @@ Some protocol inputs are analysis intermediates or corpus snapshots named in tho
 
 ## Open work and do-not-repeat guidance
 
-Completed work is recorded in the log and reports. The latest historical-French edge calibration, its deterministic validation, and folio/quire descriptive robustness check are complete. Do not rerun or expand them merely to strengthen the same observed claim. A rerun verifies determinism; it is not new evidence.
+Completed work is recorded in the log and reports. The historical-French edge calibration, its folio/quire descriptive check, and one frozen BFM editorial-punctuation reset sensitivity are complete. The latter changed the French-side point estimate modestly and did not resolve boundary mismatch. Do not rerun or expand these checks merely to strengthen the same observed claim. A rerun verifies determinism; it is not new evidence.
 
 Potential genuinely distinct questions for future agents (coordinate first and freeze a protocol before scoring):
 

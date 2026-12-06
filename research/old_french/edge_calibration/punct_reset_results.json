@@ -1,0 +1,116 @@
+{
+  "authorship": "Flo's Lobster",
+  "delta_bits_per_token": 0.0020526804705686547,
+  "input_sha256": "74655832b87714a7d73282ab75db234d6e720ddfcec46ba28ab6c03381e3bcf9",
+  "protocol_sha256": "2608fe57cce1c8e7d7f2e69dec8885d789b916e18a64ebd554aa7b23c74508bc",
+  "punctuation_resets": {
+    "adjacencies": 5988547,
+    "folds": [
+      {
+        "fold": 0,
+        "gain_bits_per_adjacency": 0.0677661127999353,
+        "gain_bits_per_token": 0.06445550784783237,
+        "test_adjacencies": 1611249,
+        "test_resets": 82758,
+        "test_tokens": 1694007,
+        "train_tokens": 4565596
+      },
+      {
+        "fold": 1,
+        "gain_bits_per_adjacency": 0.06503191840458483,
+        "gain_bits_per_token": 0.06269654106031347,
+        "test_adjacencies": 1473332,
+        "test_resets": 54880,
+        "test_tokens": 1528212,
+        "train_tokens": 4731391
+      },
+      {
+        "fold": 2,
+        "gain_bits_per_adjacency": 0.07729908268559801,
+        "gain_bits_per_token": 0.07363133530061891,
+        "test_adjacencies": 1079211,
+        "test_resets": 53758,
+        "test_tokens": 1132969,
+        "train_tokens": 5126634
+      },
+      {
+        "fold": 3,
+        "gain_bits_per_adjacency": 0.06782849313012984,
+        "gain_bits_per_token": 0.06528966819732664,
+        "test_adjacencies": 999600,
+        "test_resets": 38870,
+        "test_tokens": 1038470,
+        "train_tokens": 5221133
+      },
+      {
+        "fold": 4,
+        "gain_bits_per_adjacency": 0.06580210734041565,
+        "gain_bits_per_token": 0.06270252485144054,
+        "test_adjacencies": 825155,
+        "test_resets": 40790,
+        "test_tokens": 865945,
+        "train_tokens": 5393658
+      }
+    ],
+    "gain_bits_per_adjacency": 0.06855118742980754,
+    "gain_bits_per_token": 0.06558275466179112,
+    "resets": 271056,
+    "tokens": 6259603
+  },
+  "punctuation_rule": "reset before a token if .?! occurs in the source-text gap since the prior alphabetic run; no line resets",
+  "source_text_only": {
+    "adjacencies": 6259386,
+    "folds": [
+      {
+        "fold": 0,
+        "gain_bits_per_adjacency": 0.06204885723367204,
+        "gain_bits_per_token": 0.06204695255407145,
+        "test_adjacencies": 1693955,
+        "test_resets": 52,
+        "test_tokens": 1694007,
+        "train_tokens": 4565596
+      },
+      {
+        "fold": 1,
+        "gain_bits_per_adjacency": 0.06264023220110532,
+        "gain_bits_per_token": 0.0626384696642422,
+        "test_adjacencies": 1528169,
+        "test_resets": 43,
+        "test_tokens": 1528212,
+        "train_tokens": 4731391
+      },
+      {
+        "fold": 2,
+        "gain_bits_per_adjacency": 0.06960637668283527,
+        "gain_bits_per_token": 0.06960367344861258,
+        "test_adjacencies": 1132925,
+        "test_resets": 44,
+        "test_tokens": 1132969,
+        "train_tokens": 5126634
+      },
+      {
+        "fold": 3,
+        "gain_bits_per_adjacency": 0.06372349274369953,
+        "gain_bits_per_token": 0.06372103822916396,
+        "test_adjacencies": 1038430,
+        "test_resets": 40,
+        "test_tokens": 1038470,
+        "train_tokens": 5221133
+      },
+      {
+        "fold": 4,
+        "gain_bits_per_adjacency": 0.059832082621531765,
+        "gain_bits_per_token": 0.059829457028521105,
+        "test_adjacencies": 865907,
+        "test_resets": 38,
+        "test_tokens": 865945,
+        "train_tokens": 5393658
+      }
+    ],
+    "gain_bits_per_adjacency": 0.06353227664783713,
+    "gain_bits_per_token": 0.06353007419122246,
+    "resets": 217,
+    "tokens": 6259603
+  },
+  "tokens": 6259603
+}

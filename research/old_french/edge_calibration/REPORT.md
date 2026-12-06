@@ -24,6 +24,10 @@ Ordinary medieval French has a measurable edge association, but it is appreciabl
 
 This comparison is exploratory and not a language-identification test. BFM resets only at source-text boundaries: punctuation, sentence, line and excluded annotation positions are unavailable in the saved tokens. The Voynich retains its saved segment and uncertainty resets. These are not matched sentence boundaries; the corpus sizes, alphabet sizes and effective training data also differ. Bootstrap intervals condition on fitted folds and do not account for every dependency or model choice. A stronger edge effect cannot identify plaintext or distinguish a cipher from other constrained-generation rules. Syllabaries, non-bijective mappings, overlaps/state, expansions and alternative segmentation remain outside this test.
 
+## Boundary-reset sensitivity follow-up
+
+A separately frozen BFM-only punctuation-reset sensitivity is documented in [`PUNCT_RESET_REPORT.md`](PUNCT_RESET_REPORT.md). Resetting at editorial `.?!` marks changed the French-side estimate modestly; it does not supply sentence boundaries that can be matched to Voynich. The primary cross-corpus result above is unchanged.
+
 ## Reproducibility
 
 `PROTOCOL.md` records the frozen analysis, `run.py` reproduces it, and `validate.py` passed a deterministic rerun, predictor/OOV/reset fixtures, totals, pushed-state and preservation checks. No Voynich or BFM text passages are reproduced. The BFM source and licence attribution are in `research/old_french/analysis/SOURCES.md`.
