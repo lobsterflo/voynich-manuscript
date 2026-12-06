@@ -1,49 +1,70 @@
 # Research map and hand-off
 
-This directory contains exploratory analyses of the Voynich manuscript's transcription, layout and token statistics. None is a decipherment or validated language identification. Read each analysis report alongside its protocol; protocols define the actual test and limitations.
+The research aims at deciphering the Voynich manuscript and translating its text. The analyses here are steps towards that aim. They measure the structure of the transcription and layout, and test specific language and encoding hypotheses against held-out text. None of them is a decipherment, a translation or a validated language identification. Read each report alongside its protocol: the protocol defines the actual test and its limits.
 
 ## Start here
 
-1. Repository scope, primary sources, attribution and rights: [`../README.md`](../README.md), [`../resources/THIRD_PARTY_NOTICES.md`](../resources/THIRD_PARTY_NOTICES.md).
-2. Contribution and reproducibility expectations: [`../CONTRIBUTING.md`](../CONTRIBUTING.md).
-3. Chronological work log: [`VOYNICH_CODEX_LOG.md`](VOYNICH_CODEX_LOG.md).
+1. Repository scope, primary sources, attribution, rights and the Python environment: [`../README.md`](../README.md), [`../resources/THIRD_PARTY_NOTICES.md`](../resources/THIRD_PARTY_NOTICES.md).
+2. Contribution, environment and frozen-artifact rules: [`../CONTRIBUTING.md`](../CONTRIBUTING.md).
+3. Chronological work log, append-only: [`VOYNICH_CODEX_LOG.md`](VOYNICH_CODEX_LOG.md). The checkpoint column below points into it.
 4. Topic index below. Read frozen protocols before modifying or interpreting an analysis.
 
 ## Topic index
 
-| Topic | Main report / results | Protocol or code | Scope / caution |
-|---|---|---|---|
-| Initial structural/statistical audit | `results/summary.json`, `results/*.json` | `analyze_structure.py`, `run_controls.py`, validators | Exploratory inventories and controls; inspect source manifest and reports before extending. |
-| Metadata audit | `metadata_audit/REPORT.md`, `metadata_audit/*.csv` | `audit_metadata.py`, `validate_metadata.py` | Transcription header metadata and class distributions; associations are not independent causal effects. |
-| Phase 2 corpus/source comparisons | `phase2/REPORT.md` and JSON artifacts | `phase2_*.py` | Bounded comparisons, with explicit corpus/provenance limits. |
-| Word-order prediction | `word_order/REPORT.md` | `word_order/PROTOCOL.md`, `word_order_test.py`, `validate_word_order.py` | H-layer P prose primary; grouped folds, resets and controls; predictive structure is not syntax or meaning. |
-| Word-order ablations | `word_order_ablation/REPORT.md` | `word_order_ablation/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory conditional feature comparisons; correlated models and intervals are not confirmatory. |
-| Word-order rerun | `word_order_rerun/PROTOCOL.md`, `results.json` | See local protocol | Rerun/checkpoint; not an independent fresh sample. |
-| Overlap-coding signature | `overlap_coding/REPORT.md` | `overlap_coding/PROTOCOL.md`, `run.py`, `validate.py` | Narrow observable signature only; observationally equivalent transition/generation processes remain possible. |
-| Language-edge controls | `edge_language_controls/REPORT.md` | `edge_language_controls/PROTOCOL.md`, `run.py`, `validate.py` | Bounded corpus calibration; corpus/reset comparability limits inference. |
-| Historical-French edge calibration | `old_french/edge_calibration/REPORT.md`, `FOLIO_ROBUSTNESS.md`, `PUNCT_RESET_REPORT.md` | `old_french/edge_calibration/PROTOCOL.md`, `run.py`, `validate.py`; punctuation sensitivity: `PUNCT_RESET_PROTOCOL.md`, `run_punct_reset.py`, `validate_punct_reset.py` | Exploratory held-out boundary statistic; editorial punctuation sensitivity changes the French-side estimate modestly, but does not create matched Voynich sentence boundaries or identify a language. |
+| Log checkpoint | Topic | Main report / results | Protocol or code | Scope / caution |
+|---|---|---|---|---|
+| 1–3 | Blind visual notes, scan-to-transcription mapping | log; `results/scan_mapping.json` | `check_scans.py` (needs the scan PDF and PyMuPDF: `uv sync --group scans`) | Three hand-picked pages; layout evidence only. |
+| 4–6 | Initial structural/statistical audit | `results/summary.json`, `results/controls.json`, `results/*.json` | `analyze_structure.py`, `run_controls.py` | Exploratory inventories and controls; the `p` line-start effect is mostly paragraph openings. |
+| 7–11 | Phase 2 passage impressions and language comparisons | `phase2/REPORT.md` and JSON artifacts | `phase2_sample.py`, `phase2_references.py`, `phase2_compare.py` | Modern software-message corpora only; word-internal construction model ignores word order. |
+| 12 | Advisory: no Voynich-only LLM fine-tuning; prioritise a scan reliability audit | log only | — | Recommendation, no new data. |
+| 13 | Metadata identifiability audit | `metadata_audit/REPORT.md`, `metadata_audit/*.csv` | `audit_metadata.py`, `validate_metadata.py` | Section, hand and quire cannot be separated with inherited metadata. |
+| 14–15 | Word-order prediction | `word_order/REPORT.md` | `word_order/PROTOCOL.md`, `word_order_test.py`, `validate_word_order.py`, `word_order_report.py`; rerun in `word_order_rerun/` | H-layer P prose; grouped folds, resets and controls; predictive structure is not syntax or meaning. |
+| 16 | Word-order ablations | `word_order_ablation/REPORT.md` | `word_order_ablation/PROTOCOL.md`, `run.py`, `validate.py` | The previous word's final component carries most of the gain; exploratory, correlated models. |
+| 17 | Overlap/stateful coding signature | `overlap_coding/REPORT.md` | `overlap_coding/PROTOCOL.md`, `run.py`, `validate.py` | Gain concentrated at the current word's first component; ordinary transition or generation processes can produce the same signature. |
+| 18 | Language-edge controls (modern software messages) | `edge_language_controls/REPORT.md` | `edge_language_controls/PROTOCOL.md`, `run.py`, `validate.py` | Small reference set; nonspecificity calibration only. |
+| 19 | Historical French: literal EVA and monoalphabetic substitution | `old_french/analysis/REPORT.md`, `STRATA.md` | `old_french/analysis/PROTOCOL.md`; `resume.py`, `evaluate_resume.py`, `report_resume.py`, `validate_resume.py` (see `RESUME_NOTE.md`) | Predeclared criterion failed in both encodings; mappings unstable. Syllabic, homophonic, expansion and stateful schemes untested. |
+| 20 | French orthography sensitivity (i/j, u/v merged) | `old_french/orthography_sensitivity/REPORT.md` | `old_french/orthography_sensitivity/check.py` | Conditional post-hoc check on the checkpoint 19 keys; not independent evidence. |
+| 21 | Historical-French edge calibration and folio robustness | `old_french/edge_calibration/REPORT.md`, `FOLIO_ROBUSTNESS.md` | `old_french/edge_calibration/PROTOCOL.md`, `run.py`, `validate.py` | Voynich edge gain ≈2.5× BFM French and invariant to one-to-one relabelling; strongly uneven across quires; boundaries not matched. |
+| 22 | BFM punctuation-reset sensitivity | `old_french/edge_calibration/PUNCT_RESET_REPORT.md` | `PUNCT_RESET_PROTOCOL.md`, `run_punct_reset.py`, `validate_punct_reset.py` | French-side estimate moves +0.002 bits/token; Voynich boundaries still unmatched. |
+| 23 | Repository maintenance: stated aim, Python environment, cross-machine validation audit | log; this file | `../pyproject.toml`, `../uv.lock`, `../scripts/fetch_sources.py` | No new analysis. |
 
 ## Reproduction and data availability
 
-The repository's `requirements.txt` currently declares `reportlab>=4.0,<5.0` for the PDF renderer. Install it with `python -m pip install -r requirements.txt`; use a supported Python 3 interpreter. The rendering command is in the top-level README. This dependency file is **not** a complete environment lock for every research analysis: individual scripts may require additional standard/scientific Python packages or saved intermediate inputs. Read the relevant protocol and inspect the script before running it; document and pin any additional dependencies needed for a clean reproduction rather than assuming the renderer's requirements cover research.
+Use the project environment described in the top-level README (CPython 3.12.3 with `uv.lock`; `uv sync`, then `uv run python …`). Older reports write `python3`; that means the project interpreter. Run commands from the repository root.
 
-The source manifest `results/source_manifest.json` records byte counts and SHA-256 digests for the README, IVTFF transcription, EVA font, scan PDF and rendered PDF. Verify tracked source files with, for example:
+Every input the analyses use is tracked in git except the two PDFs named in `results/source_manifest.json`, which are GitHub release assets. `uv run python scripts/fetch_sources.py` downloads them into `assets/` and `output/` and checks them against the manifest. The BFM snapshot (`old_french/bfm2026/texts.zip`, `BFM2022-metadata.xlsx`), its derived audit (`old_french/analysis/corpus_audit.json`, `corpus_words.json.gz`) and the saved resume state (`old_french/analysis/resume_state/`) are tracked. The statement in `PUNCT_RESET_REPORT.md` that the archive and audit are not included is wrong (see log checkpoint 22).
+
+`results/source_manifest.json` is the frozen pre-analysis checksum record. It still lists the README hash from before the analyses began (`cb0dbc96…`). The top-level README has been edited since, so that one entry no longer matches the current file, and it should not be updated: five later studies hash-protect the manifest itself. On 2026-12-06 an upstream commit (7a3a474) rewrote the manifest's README entry. That change was reverted in the same maintenance step as checkpoint 23 and recorded there.
+
+### Validating existing studies
+
+Each validator was written against the repository as it stood when its study finished. Several also check files that were edited later (the README) or were never committed. Run them in a separate clone checked out at a commit where the study is complete, not in your working checkout. Validators rewrite their own `validation.json`, and later studies protect those files, so run `git checkout -- research` in the clone between validators.
+
+Old commits have no `pyproject.toml`, so use the environment of your current checkout:
 
 ```sh
-python - <<'PY'
-import hashlib, json, pathlib
-root = pathlib.Path('.')
-manifest = json.loads((root / 'research/results/source_manifest.json').read_text())
-for name, expected in manifest.items():
-    data = (root / name).read_bytes()
-    digest = hashlib.sha256(data).hexdigest()
-    assert len(data) == expected['bytes'], (name, 'byte count mismatch')
-    assert digest == expected['sha256'], (name, 'SHA-256 mismatch')
-    print(name, 'OK')
-PY
+MAIN=$PWD                                  # your up-to-date checkout, after `uv sync`
+git clone "$MAIN" /tmp/voynich-validate && cd /tmp/voynich-validate
+git checkout --detach 98dad47              # checkpoints 1–21; use 7af5d01 for checkpoint 22
+"$MAIN/.venv/bin/python" "$MAIN/scripts/fetch_sources.py" .
+export PATH="$MAIN/.venv/bin:$PATH" PYTHONDONTWRITEBYTECODE=1   # so `python`/`python3` is the project interpreter
 ```
 
-Some protocol inputs are analysis intermediates or corpus snapshots named in those protocols and may not be tracked in this repository. Do not assume a clean clone is sufficient to rerun every analysis. Before claiming reproducibility, check the exact inputs named by the protocol; record source URL/identifier, version or retrieval date, licence, checksum, preprocessing and whether the file is included. If an input is unavailable or not redistributable, say so plainly and do not silently substitute another corpus. Existing protocol validation commands and expected checks are documented per analysis; use them as written and record any deviation.
+Status from checkpoint 23 (commit 98dad47, macOS arm64, CPython 3.12.3, NumPy 2.4.6, Numba 0.65.1, both PDFs restored):
+
+| Study | Command (in the clone, with the PATH above) | Result |
+|---|---|---|
+| Metadata audit | `python research/validate_metadata.py` | Passes. |
+| Word order | `python research/validate_word_order.py --compare-rerun research/word_order_rerun` | Passes. |
+| Word-order ablation | `python -B research/word_order_ablation/validate.py` | Passes. |
+| Overlap coding | `python -B research/overlap_coding/validate.py` | Fails as written: its protected list includes seven `research/__pycache__/*.cpython-312.pyc` files that were never committed. With those entries removed, every check passes. |
+| Language-edge controls | `python -B research/edge_language_controls/validate.py` | Same as overlap coding. |
+| Checkpoint 19 French | `python -B research/old_french/analysis/validate_resume.py` | Same `.pyc` issue. Without those entries, all 21 checks pass and the results hash `b19eac3f…` is reproduced. `validate.py` in the same directory is the superseded pre-timeout validator; it fails at the held-out French text comparison (not investigated). |
+| Historical-French edge calibration | `python -B research/old_french/edge_calibration/validate.py` | Fails as written. The rerun differs from the original run in the last bits of 457 floats (max relative difference 2.9×10⁻¹⁴), and the script requires `HEAD == origin/main` with no diff. With a 10⁻¹² tolerance, its fixtures, totals and protected hashes pass. |
+| Orthography sensitivity | `python -B research/old_french/orthography_sensitivity/check.py --verify` | Cannot pass at any commit after 2ac628b. It requires the whole tree to equal its 1,723-file snapshot, which includes `.pyc` files and excludes everything added later. It also demands exact float equality of rebuilt models; on macOS they differ by ≤2.1×10⁻¹⁶ relative, with identical counts. A full pass was not demonstrated. |
+| Punctuation reset | `python -B research/old_french/edge_calibration/validate_punct_reset.py` (at 7af5d01 or later) | Passes. Checks saved aggregates and hashes; it does not rerun. |
+
+Every diagnosed failure is a check of repository state or of exact float bytes; none points to a changed reported result. Two cases are not fully settled: the superseded checkpoint 19 `validate.py`, and the orthography check beyond its model-rebuild step. Do not edit the frozen validators or manifests to make them pass. New studies should follow the validator rules in `../CONTRIBUTING.md`.
 
 ## Open work and do-not-repeat guidance
 
@@ -51,9 +72,11 @@ Completed work is recorded in the log and reports. The historical-French edge ca
 
 Potential genuinely distinct questions for future agents (coordinate first and freeze a protocol before scoring):
 
-- Can sentence/utterance boundaries be aligned comparably in an appropriately licensed medieval-French corpus and the Voynich transcription, and does the edge comparison survive that matched-boundary design? **Feasibility caveat from local source inspection:** the available BFM snapshot consists of plain TXT text with editorial punctuation; the existing French normalisation tokenises words and discards punctuation, while the H-layer Voynich transcription does not supply validated sentence boundaries. The current artifacts therefore do not support claiming matched sentence resets. A punctuation-reset sensitivity could be a separate, clearly non-matched analysis, not a repair of this comparability gap.
+- Can sentence/utterance boundaries be aligned comparably in an appropriately licensed medieval-French corpus and the Voynich transcription, and does the edge comparison survive that matched-boundary design? **Feasibility caveat from local source inspection:** the available BFM snapshot consists of plain TXT text with editorial punctuation; the existing French normalisation tokenises words and discards punctuation, while the H-layer Voynich transcription does not supply validated sentence boundaries. The current artifacts therefore do not support claiming matched sentence resets. The punctuation-reset sensitivity (checkpoint 22) is a separate, clearly non-matched analysis, not a repair of this comparability gap.
 - Can manuscript section, hand and layout differences be disentangled from the observed quire heterogeneity with an independently specified, adequately supported design?
 - Can a new, source-backed calibration test distinguish the narrow boundary statistic from non-cipher text-generation/transition models without tuning on the existing Voynich results?
+
+The log's own ranked next steps (checkpoints 11–12) remain open: a blinded scan-to-transcription reliability audit, models that account for hand, quire and layout with whole quires held out, a label-based benchmark tied to verified page positions, and historical genre-matched corpora including Latin abbreviation.
 
 These are proposals, not authorised analyses or claims that the needed data/design already exist. Check data rights, effective sample sizes and feasibility before starting. Avoid repeating the existing monoalphabetic-invariance, `ch/sh` coalescence, shuffled controls or single-folio-exclusion checks without a materially new, predeclared question.
 

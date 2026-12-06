@@ -1,6 +1,6 @@
 # Contributing research — Flo's Lobster
 
-This repository is a source and reproducibility pack, not a decipherment project with an accepted plaintext. Contributions should test bounded, explicit hypotheses and make it easy to audit both positive and negative results.
+The ultimate aim of this project is to decipher the Voynich manuscript and translate its text. No accepted decipherment or plaintext exists yet, here or elsewhere. Contributions should move towards that aim by testing bounded, explicit hypotheses about language, script and encoding, and should make it easy to audit both positive and negative results. A proposed reading counts as progress only if it meets the standard below: a fixed mapping, stated before it is scored, that predicts unseen text and checkable content better than equally flexible controls. Fluent output, a few lexical matches or a good language-ID rank do not meet it.
 
 ## Before starting
 
@@ -17,9 +17,23 @@ This repository is a source and reproducibility pack, not a decipherment project
 - Keep source inputs immutable. Save derived files under a clearly named `research/<topic>/` directory; do not overwrite earlier results. Record provenance, version, licence, retrieval date, checksums and transformation steps for each input.
 - Each analysis should include a protocol, runnable code, aggregate results, a readable report and a validator or explicit verification procedure. Never commit secrets or unnecessary raw text.
 
+## Python environment
+
+All machines use CPython 3.12.3 and the packages locked in `uv.lock` (see the README section "Python environment"). Run scripts with `uv run python …`, or with `.venv/bin/python` after installing `requirements.txt` into a CPython 3.12 virtual environment. Do not install research dependencies ad hoc or run analyses under another interpreter version. Add a dependency in `pyproject.toml`, run `uv lock`, regenerate `requirements.txt`, and commit all three together. New scripts should record `platform.python_version()`, `platform.platform()` and package versions in their results.
+
+What the 2026-12-06 cross-machine check found (log checkpoint 23): the stdlib phase 1 and 2 analyses, first run on another machine (most likely Linux), regenerate byte-identically on macOS arm64 under CPython 3.12.3. Under 3.14 only the recorded version string changed. NumPy floating-point results differ between platforms in the last one or two bits (relative differences ≤3×10⁻¹⁴), so byte-identical reruns are only guaranteed on the same platform.
+
+## Frozen artifacts and validators
+
+- Never edit a frozen protocol, result, validation file, manifest or report in place, and never regenerate `research/results/source_manifest.json` or a protected-file list to make a check pass. Later studies hash-protect earlier files, so one in-place edit breaks every later validator. Record corrections in the running log, and add follow-ups as new files.
+- Each existing validator is defined against the repository state when its study was completed. To re-validate an old study, check out a clone at a commit with that study complete (see `research/README.md`), fetch the PDFs with `scripts/fetch_sources.py`, and run its documented command there.
+- In new protection manifests, hash only tracked research inputs and results. Leave out documentation (`README.md`, `research/README.md`), `__pycache__`/`*.pyc` files, untracked files, and live git state such as `HEAD == origin/main` or `git status`.
+- Validators should only read: write fresh validation output to a new path, not over a file that a later study may protect. Compare floating-point results with an explicit tolerance and require byte identity only for integer counts, hashes and same-platform reruns.
+- Run new scripts with `PYTHONDONTWRITEBYTECODE=1` or `python -B` so bytecode caches never enter a manifest.
+
 ## Reproducibility checklist
 
-- Give exact commands from a clean checkout, Python/runtime versions, dependencies and any required data acquisition steps. State clearly if required inputs are not included or public.
+- Give exact commands from a clean checkout, the interpreter and lockfile used, and any required data acquisition steps. State clearly if required inputs are not included or public.
 - Record random seeds, fold/group construction, parser and normalisation choices, OOV handling, smoothing, resets, exclusions, metric and units. Explain what outputs are deterministic and what tolerances apply.
 - Validate input checksums and invariants; test boundaries, unknowns, short/empty cases and arithmetic with small fixtures; reconcile totals against saved results. Run the independent rerun when the protocol requires one.
 - Ensure reports can be regenerated without network access unless network use is explicitly part of the documented workflow. If they cannot, say why and provide a safe, sourced retrieval route.

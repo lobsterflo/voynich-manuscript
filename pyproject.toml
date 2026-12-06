@@ -1,0 +1,25 @@
+# Canonical Python environment for every machine working on this repository.
+# Use it through uv (`uv sync`, then `uv run python …`); see README "Python environment".
+# Flo's Lobster
+[project]
+name = "voynich-manuscript"
+version = "0.0.0"
+description = "Voynich manuscript (Beinecke MS 408) source pack and decipherment research"
+requires-python = "==3.12.*"
+dependencies = [
+    # PDF renderer (scripts/render_eva2.py)
+    "reportlab>=4.0,<5.0",
+    # Research analyses; exact versions recorded for checkpoint 19
+    # (research/old_french/analysis/requirements.txt)
+    "numpy==2.4.6",
+    "numba==0.65.1",
+    "llvmlite==0.47.0",
+]
+
+[dependency-groups]
+# research/check_scans.py only; needs the scan PDF in assets/
+scans = ["pymupdf"]
+
+[tool.uv]
+package = false
+default-groups = []

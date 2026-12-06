@@ -1,1 +1,19 @@
-reportlab>=4.0,<5.0
+# Pinned export of uv.lock for machines without uv. Regenerate after changing pyproject.toml with:
+#   uv export --format requirements-txt --no-hashes --no-emit-project --no-header -o requirements.txt
+# Requires CPython 3.12 (see .python-version). Flo's Lobster
+charset-normalizer==3.5.3
+    # via reportlab
+llvmlite==0.47.0
+    # via
+    #   numba
+    #   voynich-manuscript
+numba==0.65.1
+    # via voynich-manuscript
+numpy==2.4.6
+    # via
+    #   numba
+    #   voynich-manuscript
+pillow==13.0.0
+    # via reportlab
+reportlab==4.5.1
+    # via voynich-manuscript

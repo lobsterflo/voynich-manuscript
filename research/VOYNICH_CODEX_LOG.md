@@ -341,3 +341,79 @@ Evaluation correction: before numerical Voynich score/key inspection, a separate
 Validation: 21 categories passed; all195 fits/585 keys and all180 decoy shuffles reconstructed from saved derived inputs, positive recovery, source/fold separation, proper probabilities/OOV, folio/bootstrap/proxy arithmetic, original/prospective freezes, prior artifacts, source hashes and old log prefix checked. Full separately searched result bytes match: SHA256b19eac3fcabd153152567a2646b07f6ea3e5a93252c684f0142f4f79f2d3264e. All 95 protected pre-existing research/resource files unchanged. No original TXT member reread or transcription reparse during continuation. Reproduce/resume with resume.py, evaluate_resume.py, report_resume.py and validate_resume.py; REPORT.md, validation.json, RESUME_NOTE.md and integrity.json give bounds, dependencies, hashes and git status.
 
 Flo's Lobster
+
+## 2026-12-06 checkpoint 20 — conditional post-hoc French orthography sensitivity
+
+Authorship: Flo's Lobster. Written retrospectively in checkpoint 23 from the committed artifacts in `research/old_french/orthography_sensitivity/` (commit 4079e60); the study's own scripts anticipated this append, but it was never made. The numbers below are copied from REPORT.md and results.json, not recomputed.
+
+**Question:** do the checkpoint 19 French readings change if the i/j and u/v distinctions, which medieval spelling treats loosely, are merged? Rule frozen before evaluation: i,j→i and u,v→u, applied to the French scorer and lexicon training inputs and to the decoded held-out output. The ten existing `selected_start` keys (five folds × two representations) were reused without selection, fitting or retuning. The 27-outcome scorer, .1/10/10/10 smoothing, word resets, fifteen suffix strings, 173 French source families with their split/caps, and 34,355 held-out H/P tokens in 99 whole-folio groups were all unchanged. No source text was reread.
+
+**Result:** lexical coverage (token membership in the discovery-French lexicon, not translation accuracy) rose from 28.005% to 31.451% for ch_sh (+3.446 points) and from 27.623% to 28.342% for basic EVA (+0.719 points). Four-gram loss fell by 0.236210 and 0.139079 bits/event. The two losses are computed over different collapsed events, so the drop is not evidence of a better model. Every fixed earlier/later reference-proxy range stayed unsatisfied (False→False) in both representations. Mean length and length histograms are unchanged by construction. The checkpoint 19 mapping instability is untouched: this check cannot validate a stable one-to-one substitution.
+
+**Assessment:** conditional, post-hoc sensitivity on already-selected keys; not independent evidence, and no change to the checkpoint 19 conclusion that the predeclared criterion failed. Script SHA256 `84a3c0e121ae463e98a05c9f9f5e78e6d3f706dbc4569729a9bbc3971bd1bd24`; results `8c055d94cd765d776a01fe66a7fd33a6fff02a22476947a774645d5fc6d7169f`; report `b8d7b1995293d2f00e83040eb9668d6649e6804a43bcf014cca2f247848bf2bb`. Reproduce with `check.py --verify`; see checkpoint 23 for why that verification cannot pass after commit 2ac628b.
+
+Flo's Lobster
+
+## 2026-12-06 checkpoint 21 — historical-French cross-word edge calibration and folio robustness
+
+Authorship: Flo's Lobster. Written retrospectively in checkpoint 23 from `research/old_french/edge_calibration/` (commits 2ac628b and 98dad47); the protocol called for this append but it was never made. Numbers copied from REPORT.md, FOLIO_ROBUSTNESS.md and results.json.
+
+**Question:** checkpoints 17–18 found that the previous word's final component predicts the next word's first component. Is that edge association present in medieval French, and how large is it there? Frozen protocol SHA256 `3906c86cae1d517781eb8f04ce8162cd6a5420422042b5c379840cc7695ea4c0`. One statistic: pooled out-of-fold unigram minus previous-final-conditioned first-component log loss, in bits per target word, using the checkpoint 18 Model (train-only initials plus UNK, additive .1, strength-20 shrinkage) with no tuning. Data: all saved normalised BFM words in 217 retained texts (two excluded whole for unsupported runs), 6,259,603 tokens, 217 resets (source-text boundaries only); public H/P prose, 34,355 certain tokens in 99 physical-folio groups, 29,394 adjacencies, 4,961 segment/uncertainty resets. Existing five-fold groupings, 19 within-unit word-order shuffles (seed 21061408), 2,000-draw cluster bootstrap by source family or physical folio.
+
+**Result:**
+
+| Corpus / encoding | Held-out gain (bits/target token) | 95% cluster bootstrap | Shuffled-order refit mean |
+|---|---:|---:|---:|
+| BFM medieval French | 0.0635 | 0.0584–0.0682 | 0.00017 |
+| Voynich H/P, basic EVA | 0.1586 | 0.1335–0.1790 | −0.00463 |
+| Voynich H/P, ch/sh coalesced | 0.1660 | 0.1389–0.1878 | −0.00473 |
+
+Voynich minus BFM: 0.0695–0.1159 (EVA) and 0.0753–0.1248 (coalesced). Shuffling word order removes the effect in both corpora. Because the statistic is unchanged under any consistent one-to-one relabelling of symbols, monoalphabetic substitution of French cannot produce a 2.5× larger edge gain with fixed word boundaries.
+
+**Folio robustness (98dad47, descriptive, no refit):** every fold is positive (EVA 0.1039–0.1844). 82/99 folio groups are positive in EVA and 81/99 coalesced. Dropping any single group leaves 0.1551–0.1602 (EVA). The five largest contributors supply about 23.6% of the total gain. The effect is very uneven across quires: B −0.0028, C 0.0276, I 0.0111, but M 0.2417 (6,771 tokens) and T 0.2340 (10,662 tokens). Quires M and T hold half the prose tokens. Hand, section and layout are confounded with quire, so this is not a test of a quire effect.
+
+**Assessment:** the Voynich boundary coupling is stronger than in ordinary medieval French under this statistic, and simple substitution cannot explain the difference. That fits extra local coupling between adjacent words, such as an overlapping or stateful encoding, but constrained generation or copying would also fit; it identifies no language or cipher. Limits: BFM resets only at text boundaries while the Voynich keeps segment resets, so boundaries are not matched; corpus and alphabet sizes differ; intervals condition on fitted folds. Results SHA256 `43267258fdd624f3778f7931f228a5e362be54709a54518bf1221f058fe9de4a`; run.py `94aa78c8b2943c45fa509c4ad5c8d973e4bf08626694d2c52135cfd8fd105e06`. The validator passed on the original machine with HEAD 4079e60 (validation.json).
+
+Flo's Lobster
+
+## 2026-12-06 checkpoint 22 — BFM editorial-punctuation reset sensitivity
+
+Authorship: Flo's Lobster. Written retrospectively in checkpoint 23 from commit 7af5d01, which added the study without a log entry. Numbers copied from PUNCT_RESET_REPORT.md and punct_reset_results.json.
+
+**Question:** how much does checkpoint 21's French edge gain change if editorial sentence punctuation resets the context? Frozen protocol SHA256 `2608fe57cce1c8e7d7f2e69dec8885d789b916e18a64ebd554aa7b23c74508bc`: same BFM ZIP (`74655832…`), same normalisation, exclusions, families and folds, same predictor. Two arms only: source-text resets alone, and additional resets wherever `.`, `?` or `!` falls between alphabetic runs. No Voynich rescore.
+
+**Result:** the source-text-only arm reproduces checkpoint 21 exactly (0.06353 bits/token, tolerance 10⁻¹²). Punctuation resets (271,056 instead of 217) give 0.06558, a change of +0.00205 bits/token (3.2%); per adjacency 0.06353 → 0.06855. All five folds stay positive (0.06270–0.07363). The French-side estimate is stable under this rule. Voynich boundaries remain unmatched, so the cross-corpus comparison is unchanged.
+
+**Corrections recorded here rather than in the frozen files:** (1) PUNCT_RESET_REPORT.md says the BFM archive and prior audit are not included and a clean checkout cannot rerun the study. That is wrong: `research/old_french/bfm2026/texts.zip` (matching the hash above) and `research/old_french/analysis/corpus_audit.json` have been tracked since 4079e60. (2) The commit also appended a pointer section to the checkpoint 21 REPORT.md in place. No hash manifest covers that file, so no validator breaks, but it departs from the no-in-place-edit rule. `validate_punct_reset.py` passes at 7af5d01 on macOS arm64 / CPython 3.12.3 (checked in checkpoint 23). Results SHA256 `7ef05b4a6d6176548a1d53535f9619c828c7d3277d4109863f836d572b6c29d9`; run script `60edb7e7bc7b45f0d0bfeb21a43359c5d5c4f1bf1495c4b8d31427ce8483e24f`.
+
+Flo's Lobster
+
+## 2026-12-06 checkpoint 23 — project aim, Python environment and cross-machine validation audit
+
+Authorship: Flo's Lobster. Maintenance step before the next phase of work; no new analysis, model fit or Voynich scoring.
+
+**Aim.** The ultimate aim of the project is to decipher the manuscript and translate its text. Checkpoints 1–22 are groundwork towards that aim: structural constraints, held-out tests of specific language and encoding hypotheses, and an evidence standard for any reading. None of them is a decipherment, and the scope lines of earlier checkpoints ("no decipherment attempted or claimed") describe what those steps did, not the goal. README.md, CONTRIBUTING.md and research/README.md now state the aim.
+
+**Python environment.** Machines had been running different interpreters: the original runs record CPython 3.12.3 (the platform is not recorded; the Ubuntu message catalogues used in checkpoint 9 indicate Linux), this machine had Homebrew 3.14.7 without NumPy and the system 3.9.6, the README said `python` while the log notes `python` is absent and uses `python3`, and the root requirements.txt listed only reportlab. New canonical environment: `.python-version` = 3.12.3, `pyproject.toml` (`requires-python ==3.12.*`; reportlab, numpy 2.4.6, numba 0.65.1, llvmlite 0.47.0; optional `scans` group with PyMuPDF), `uv.lock` (uv 0.13.13), and a pinned `requirements.txt` exported from the lock for machines without uv. Run everything as `uv run python …`; `python3` in older documents means the project interpreter. `analysis/requirements.txt` under old_french stays as the historical record. SHA256: pyproject.toml `fd88a734…`, uv.lock `e48b27a2…`.
+
+**Source manifest restored.** Upstream commit 7a3a474 (another machine) edited README.md and rewrote the README entry of `research/results/source_manifest.json` to the new hash. The manifest is the frozen pre-analysis record (checkpoint 6) and is itself hash-protected by edge_language_controls, old_french/analysis, overlap_coding, word_order_ablation and the edge-calibration results, so the rewrite broke all of their validators. Restored the original bytes (SHA256 `6064361da1d556138e600f1c4a8f83668abe342c1e30805cbb5e4d2934b5117a`). Its README entry (`cb0dbc96…`) now intentionally differs from the edited README; the historical validators must be run at a commit where the README still matches (below).
+
+**Release PDFs.** The two manifest PDFs are gitignored, so no clone can pass any validator that calls `integrity()`. The v1.0 release assets match the manifest exactly (GitHub digests b048d098… and c78fe727…, confirmed by download). New `scripts/fetch_sources.py` downloads them into `assets/` and `output/` (optionally into another checkout) and verifies them.
+
+**Reruns performed, and why.** To find out whether interpreter or platform differences matter, and which validator failures were substantive, I ran the following in scratch clones at 98dad47 with the PDFs restored, on macOS arm64. Nothing in the main checkout was rerun or overwritten.
+1. Phase 1–2 stdlib analyses (`analyze_structure.py`, `run_controls.py`, `phase2_sample.py`, `phase2_compare.py`) under CPython 3.12.3 and 3.14.7. Under 3.12.3 every output was byte-identical to the committed results. Under 3.14.7 the only difference was the recorded `"python"` version string in inventory.json and summary.json.
+2. Every documented validator under 3.12.3 with the locked packages. Passed as written: validate_metadata, validate_word_order (`--compare-rerun`), word_order_ablation. Failed as written:
+   - overlap_coding, edge_language_controls and old_french/analysis `validate_resume.py`: their protected lists include seven `research/__pycache__/*.cpython-312.pyc` files that were never committed (bytecode embeds source mtimes, so they cannot be reproduced). With only those entries removed, and the hashes chained through later manifests in the scratch clone, all checks pass. `validate_resume.py` passes 21 checks and reproduces results hash `b19eac3f…`, so checkpoint 19 reconstructs on a second platform.
+   - edge_calibration `validate.py`: its rerun differs from the original run in the last bits of 457 floats (max relative difference 2.85×10⁻¹⁴). It also requires `HEAD == origin/main` with no diff, a live-state check that fails in any later or local checkout. With a 10⁻¹² tolerance, its fixtures, totals and protected hashes pass.
+   - orthography `check.py --verify`: its rebuilt model tables differ from the originals by at most 2.1×10⁻¹⁶ relative, and exact equality is required; integer counts are identical. Its whole-tree snapshot must equal a 1,723-file list that includes `.pyc` files and the root files and excludes everything added later, so it cannot pass at any commit after 2ac628b. A full pass was not demonstrated.
+   - old_french/analysis `validate.py`, the original validator that `validate_resume.py` superseded after the timeout: fails at `refs == results['french_heldout_texts']`. Not investigated.
+   - `validate_punct_reset.py` passes at 7af5d01.
+3. Validators also rewrite their own validation.json (recording live `git status`). Later studies protect those files, so running one validator can break the next. Scratch clones were reset between runs.
+
+None of the diagnosed failures points to a changed reported result: they are checks of repository state, uncommitted caches or exact float bytes. Nothing that would need a full experiment rerun (word_order_test, ablation/overlap run.py, the checkpoint 19 key searches, run_punct_reset) was rerun. Frozen validators and manifests were not edited. research/README.md records the per-study status and the clone-based validation procedure, and CONTRIBUTING.md now has rules for new protection manifests and validators: no README, caches or live git state in manifests; no overwriting files a later study may protect; float tolerance across platforms.
+
+**Other inconsistencies, recorded rather than changed.** Statements in checkpoints 6–19 that nothing was committed or pushed and that `git status` shows only `?? research/` were true when written; everything was committed from 4079e60 onwards. research/README.md had no entries for checkpoints 19 and 20 and said inputs might not be tracked; it now lists every checkpoint and the tracked inputs. The 1,560 fit-checkpoint files under old_french/analysis (780 in `fit_checkpoints/`, 780 in `rerun/fit_checkpoints/`) are the resume caches of the original run and the independent rerun, about 3 MB each. PUNCT_RESET_REPORT.md's data-availability error is corrected in checkpoint 22.
+
+**Next.** Start the substantive work from the open questions in research/README.md and the ranked steps in checkpoints 11–12, in the canonical environment, with new studies following the CONTRIBUTING.md validator rules.
+
+Flo's Lobster
