@@ -30,6 +30,7 @@ p.add_argument("transcription", type=Path, help="IVTFF/EVA text file")
 p.add_argument("--font", required=True, type=Path, help="EVA-compatible .ttf")
 p.add_argument("--output", type=Path, default=Path("voynich-eva2.pdf"))
 p.add_argument("--transcriber", default="H", help="one code (default H = Takahashi); use 'all' for interlinear variants")
+p.add_argument("--show-locators", action="store_true", help="include line locators and transcriber codes (debug/interlinear view)")
 p.add_argument("--keep-comments", action="store_true", help="include # documentation/comment lines")
 a = p.parse_args()
 selected = a.transcriber.upper()
@@ -40,7 +41,10 @@ s = getSampleStyleSheet()
 s.add(ParagraphStyle(name="PageHead", parent=s["Heading2"], fontName="Helvetica-Bold", fontSize=11, leading=14, spaceBefore=9, spaceAfter=3, keepWithNext=True))
 s.add(ParagraphStyle(name="UnitHead", parent=s["Heading3"], fontName="Helvetica-Bold", fontSize=8, leading=10, spaceBefore=5, spaceAfter=2, keepWithNext=True))
 s.add(ParagraphStyle(name="Locator", fontName="Courier", fontSize=6, leading=8, textColor="#555555", spaceBefore=2))
-s.add(ParagraphStyle(name="Glyph", fontName="VoynichEVA", fontSize=11, leading=15, splitLongWords=1, spaceAfter=1))
+s.add(ParagraphStyle(name="Glyph", fontName="VoynichEVA", fontSize=11, leading=15, splitLongWords=1, spaceAfter=0))
+s.add(ParagraphStyle(name="GlyphParagraphEnd", parent=s["Glyph"], spaceAfter=10))
+s.add(ParagraphStyle(name="GlyphUnitEnd", parent=s["Glyph"], spaceAfter=5))
+s.add(ParagraphStyle(name="GlyphTitle", parent=s["Glyph"], alignment=1, fontSize=13, leading=18, spaceBefore=7, spaceAfter=6))
 s.add(ParagraphStyle(name="Comment", parent=s["BodyText"], fontName="Helvetica", fontSize=7, leading=9, textColor="#555555"))
 story=[]
 kept_data=0
@@ -66,13 +70,21 @@ for raw in a.transcription.read_text(encoding="utf-8", errors="replace").splitli
         if selected != "ALL" and code != selected:
             continue
         kept_data += 1
-        # Curly-brace spans are editorial comments in this archive; set those
-        # in a readable Latin face while retaining the EVA glyphs around them.
-        chunks=re.split(r"(\{[^}]*\})", body)
-        markup="".join('<font name="Helvetica" size="7" color="#555555">%s</font>' % escape(c) if c.startswith("{") and c.endswith("}") else escape(c) for c in chunks)
-        story.append(KeepTogether([Paragraph("&lt;%s&gt; [%s]" % (escape(locator), code), s["Locator"]), Paragraph(markup or "&nbsp;", s["Glyph"])]))
-    else:
-        # Passivated ## page/unit headers are shared metadata, not text rows.
+        # Only Voynich/EVA text is shown by default: locators, editorial
+        # braces, and alignment fillers are metadata rather than glyphs.
+        text=re.sub(r"\{[^}]*\}", "", body).strip()
+        text=text.replace("!", "").replace("%", "")
+        ending=text[-1:]
+        if ending in ("-", "="):
+            text=text[:-1].rstrip()
+        unit_match=re.search(r"@([A-Za-z]+)", locator)
+        unit=unit_match.group(1).upper() if unit_match else ""
+        style=s["GlyphTitle"] if unit.startswith("T") else (s["GlyphParagraphEnd"] if ending == "=" else s["GlyphUnitEnd"] if ending == "." else s["Glyph"])
+        if a.show_locators:
+            story.append(Paragraph("&lt;%s&gt; [%s]" % (escape(locator), code), s["Locator"]))
+        story.append(Paragraph(escape(text) or "&nbsp;", style))
+    elif a.show_locators or selected == "ALL":
+        # Shared page/unit metadata is only included in diagnostic views.
         page=re.match(r"^(f[^.]+)$", locator)
         head=page.group(1) if page else locator
         style=s["PageHead"] if page else s["UnitHead"]
@@ -81,10 +93,11 @@ if selected != "ALL" and selected not in seen_codes:
     p.error("transcriber code %s has no data rows in %s" % (selected, a.transcription))
 if not kept_data:
     p.error("no transcription rows selected")
-intro="Interlinear archive — %s" % ("all transcriber layers" if selected == "ALL" else "%s: %s" % (selected, CODES[selected]))
-story.insert(0, Paragraph(escape(intro), s["Title"]))
-story.insert(1, Paragraph("EVA transliteration, not a decipherment. Page/unit headings are shared; data lines are filtered by the final transcriber code in each IVTFF locator.", s["BodyText"]))
-story.insert(2, Spacer(1, 6))
+intro="EVA transliteration — %s" % ("all transcriber layers" if selected == "ALL" else "%s: %s" % (selected, CODES[selected]))
+if a.show_locators or selected == "ALL":
+    story.insert(0, Paragraph(escape(intro), s["Title"]))
+    story.insert(1, Paragraph("Interlinear archive data. Not a decipherment.", s["BodyText"]))
+    story.insert(2, Spacer(1, 6))
 doc=SimpleDocTemplate(str(a.output), pagesize=A4, rightMargin=18*mm, leftMargin=18*mm, topMargin=16*mm, bottomMargin=16*mm, title="Voynich Manuscript — %s" % intro)
 row_count=kept_data
 doc.build(story)
