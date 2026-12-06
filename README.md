@@ -5,15 +5,16 @@ A research and reproducibility pack for the Voynich manuscript (Yale Beinecke MS
 ## Files and primary sources
 
 - [Download complete 214-page scan PDF (113 MB)](https://github.com/lobsterflo/voynich-manuscript/releases/download/v1.0/beinecke-ms408-yale.pdf). It is published as a release asset because it exceeds GitHub's normal 100 MiB file limit. Yale source record: https://collections.library.yale.edu/catalog/2002046 . Yale also provides a zoomable viewer and download-all images.
-- EVA transcription: the interlinear archive and IVTFF file are linked at https://www.voynich.nu/transcr.html and http://www.voynich.nu/data/beta/LSI_ivtff_0d.txt . It includes line/folio metadata and conventions; it is not a translation. A mirrored copy is used by https://github.com/antenore/voynich-toolkit/tree/main/eva_data and identifies the upstream as the Takahashi 1998 transcription.
-- EVA-2 font (2025): https://www.voynich.nu/Fonts/EVA2.ttf ; font/use notes: https://www.voynich.nu/roadmap.html . Its page states a non-commercial restriction. We link to the original and do not redistribute the TTF.
+- resources/LSI_ivtff_0d.txt — the IVTFF interlinear archive transcription, sourced from the copy in the MIT-licensed Voynich Toolkit repository; source/transcriber credit and use note are in resources/THIRD_PARTY_NOTICES.md.
+- resources/EVA2.ttf — EVA Hand 1 v2 font from Voynich.nu; source, attribution and non-commercial use notice are in resources/THIRD_PARTY_NOTICES.md.
+- [Rendered 808-page EVA glyph PDF](https://github.com/lobsterflo/voynich-manuscript/releases/download/v1.0/voynich-eva2.pdf) — generated from the archive and bundled font by the included renderer. The original source transcription is also available at https://www.voynich.nu/transcr.html. It is a transliteration, not a translation.
 
 ## Render a glyph PDF
 
-Install Python dependencies, obtain the IVTFF transcription from its original source and EVA2.ttf from its original source (subject to its non-commercial terms), then run:
+Install dependencies and run from the repository root:
 
     python -m pip install -r requirements.txt
-    python scripts/render_eva2.py LSI_ivtff_0d.txt --font EVA2.ttf --output voynich-eva2.pdf
+    python scripts/render_eva2.py resources/LSI_ivtff_0d.txt --font resources/EVA2.ttf --output voynich-eva2.pdf
 
 The renderer preserves source line markers in a selectable-text PDF; optional comments/metadata can be included with --keep-comments. The font draws Voynich-like glyphs for EVA transliteration keys; extracted text remains EVA, not a deciphered language. Check the output against Yale's scans, especially uncertain readings.
 
@@ -40,6 +41,6 @@ Beinecke MS 408 is a richly illustrated medieval codex in an unidentified script
 
 ## Attribution and rights
 
-The manuscript is a historical public-domain work. The scan is sourced from Yale's public digital catalogue; consult Yale's current access/use terms for reuse beyond personal research. The EVA transcription and EVA-2 font are third-party materials: their authorship and source links are preserved, and this repository does not claim to own or relicense them. The font page states non-commercial use only. Download those materials from their sources and respect their terms. This repository's MIT licence applies only to its README and rendering script, not third-party assets.
+The manuscript is a historical public-domain work. The scan is sourced from Yale's public digital catalogue; consult Yale's current access/use terms for reuse beyond personal research. The EVA transcription and EVA-2 font are third-party materials. They are included solely for this non-commercial research project, with source and attribution notes in resources/THIRD_PARTY_NOTICES.md. This repository does not claim ownership of them or grant commercial-use rights. Respect the source terms; contact the relevant rights holders for commercial reuse. The MIT licence applies only to the project README, script and other original project code, not third-party assets.
 
 Flo's Lobster — research notes and reproducibility resources.

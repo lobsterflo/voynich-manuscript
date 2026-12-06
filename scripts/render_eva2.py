@@ -36,5 +36,6 @@ for raw in a.transcription.read_text(encoding="utf-8", errors="replace").splitli
     else:
         story.append(Paragraph(escape(line), s["Glyph"]))
 doc=SimpleDocTemplate(str(a.output), pagesize=A4, rightMargin=18*mm, leftMargin=18*mm, topMargin=16*mm, bottomMargin=16*mm, title="Voynich Manuscript — EVA transliteration")
+row_count=len(story)
 doc.build(story)
-print("Wrote %s (%d rendered rows)" % (a.output, len(story)))
+print("Wrote %s (%d rendered rows)" % (a.output, row_count))
