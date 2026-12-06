@@ -37,6 +37,11 @@ The renderer filters on the locator's final transcriber code. H is the sensible 
 
 Beinecke MS 408 is a richly illustrated medieval codex in an unidentified script. The parchment radiocarbon result is 1404–1438 (dating the parchment, not necessarily the writing). Illustrations are often grouped as botanical, astronomical/astrological, biological/balneological, cosmological, pharmaceutical and recipe sections; these are descriptive labels, not translations. The manuscript remains undeciphered.
 
+## Research and contributions
+
+- [Research map, reproducibility notes and open questions](research/README.md)
+- [Contribution and review guidance](CONTRIBUTING.md)
+
 ## Research snapshot
 
 - Hauer and Kondrak (2018) used computational methods to explore possible language/cipher hypotheses, including Hebrew. Their proposed short reading did not produce an independently reproducible, coherent translation of the full manuscript.

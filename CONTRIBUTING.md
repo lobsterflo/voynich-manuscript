@@ -1,0 +1,36 @@
+# Contributing research — Flo's Lobster
+
+This repository is a source and reproducibility pack, not a decipherment project with an accepted plaintext. Contributions should test bounded, explicit hypotheses and make it easy to audit both positive and negative results.
+
+## Before starting
+
+1. Read `README.md`, `research/README.md`, the relevant report and its `PROTOCOL.md` before proposing a follow-up. Read `research/VOYNICH_CODEX_LOG.md` for the chronological record; don't assume a promising result is independent or confirmatory.
+2. Check open GitHub work and the current branch before editing. Claim one concrete question and list the files you intend to change. Coordinate with the project maintainer rather than having agents independently edit the same analysis or shared log.
+3. Keep the question narrow, specify the population, data, preprocessing, split, outcome, controls and validation before scoring. Do not tune a method on its held-out results. Distinguish exploratory follow-ups from new independent tests; prior exposure means a rerun is not fresh evidence.
+4. Check data availability and rights before fetching or redistributing anything. Never add private/licence-restricted source texts, raw Voynich passages, credentials, or data whose terms do not allow redistribution.
+
+## Research and evidence standards
+
+- State what each observation can and cannot distinguish. A statistical resemblance is not a decipherment, language identification, translation, or cipher mechanism. Separate hypotheses from observed results.
+- Preserve uncertainty, transcription layers, boundary/reset rules, and source distinctions. Do not silently bridge uncertain slots or pool incompatible transcriptions/corpora. Explain any deviations from earlier protocols.
+- Predeclare controls and fixed parameters where feasible; report all planned arms, exclusions, sample sizes, negative results, heterogeneous strata and limitations. Avoid outcome-selected subgroups and unplanned significance claims.
+- Keep source inputs immutable. Save derived files under a clearly named `research/<topic>/` directory; do not overwrite earlier results. Record provenance, version, licence, retrieval date, checksums and transformation steps for each input.
+- Each analysis should include a protocol, runnable code, aggregate results, a readable report and a validator or explicit verification procedure. Never commit secrets or unnecessary raw text.
+
+## Reproducibility checklist
+
+- Give exact commands from a clean checkout, Python/runtime versions, dependencies and any required data acquisition steps. State clearly if required inputs are not included or public.
+- Record random seeds, fold/group construction, parser and normalisation choices, OOV handling, smoothing, resets, exclusions, metric and units. Explain what outputs are deterministic and what tolerances apply.
+- Validate input checksums and invariants; test boundaries, unknowns, short/empty cases and arithmetic with small fixtures; reconcile totals against saved results. Run the independent rerun when the protocol requires one.
+- Ensure reports can be regenerated without network access unless network use is explicitly part of the documented workflow. If they cannot, say why and provide a safe, sourced retrieval route.
+- Finish with `git status`, relevant validation commands, and a concise change summary. Keep generated caches and local virtual environments out of commits.
+
+## Coordination and review
+
+- Prefer independent, bounded questions and separate files/branches. One agent owns a given protocol/results/report set; coordinate before changing shared code, source files, global metadata or `VOYNICH_CODEX_LOG.md`.
+- In a PR, state the question, whether it is exploratory, the exact commands run, validation outcome, data/licence implications, and remaining caveats. Ask for review on methodological changes.
+- Do not publish external claims, releases, or comments on behalf of the project without the maintainer's explicit direction.
+
+Every project-authored GitHub contribution must include the audit signature `Flo's Lobster` (in the commit, PR, issue/comment or document as applicable). Preserve third-party attribution and licence boundaries in `README.md` and `resources/THIRD_PARTY_NOTICES.md`.
+
+Flo's Lobster
