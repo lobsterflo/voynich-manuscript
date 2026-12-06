@@ -1,0 +1,43 @@
+{
+  "authorship": "Flo's Lobster",
+  "byte_identical_rerun": true,
+  "fixture_with_oov_and_resets": true,
+  "head": "4079e60bba5a9576809fde78a28cb32fcd26be97",
+  "passed": true,
+  "protected_files": 1711,
+  "protocol_sha256": "3906c86cae1d517781eb8f04ce8162cd6a5420422042b5c379840cc7695ea4c0",
+  "results_sha256": "43267258fdd624f3778f7931f228a5e362be54709a54518bf1221f058fe9de4a",
+  "script_sha256": "94aa78c8b2943c45fa509c4ad5c8d973e4bf08626694d2c52135cfd8fd105e06",
+  "source_manifest": {
+    "README.md": {
+      "actual": "cb0dbc9615cbfc7bf561f5d8dd1e168a79bddb7cef9a172e1e8f37fdcbe3d733",
+      "bytes": 8291,
+      "expected": "cb0dbc9615cbfc7bf561f5d8dd1e168a79bddb7cef9a172e1e8f37fdcbe3d733",
+      "expected_bytes": 8291
+    },
+    "assets/beinecke-ms408-yale.pdf": {
+      "actual": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761",
+      "bytes": 118428581,
+      "expected": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761",
+      "expected_bytes": 118428581
+    },
+    "output/voynich-eva2.pdf": {
+      "actual": "c78fe727ed61c113211a02fdddce0bcced96eee2d03bc0a11f0e58a0a9dcdc39",
+      "bytes": 241636,
+      "expected": "c78fe727ed61c113211a02fdddce0bcced96eee2d03bc0a11f0e58a0a9dcdc39",
+      "expected_bytes": 241636
+    },
+    "resources/EVA2.ttf": {
+      "actual": "80862a77e038d8d4359a4a677d340e9d97bb79772c64feb992a5ad4aaf9347e4",
+      "bytes": 55416,
+      "expected": "80862a77e038d8d4359a4a677d340e9d97bb79772c64feb992a5ad4aaf9347e4",
+      "expected_bytes": 55416
+    },
+    "resources/LSI_ivtff_0d.txt": {
+      "actual": "6e24208f592fe9d8d5445fea8c628a7803eabb30864c93c1e4e842d4b5c9248c",
+      "bytes": 1754312,
+      "expected": "6e24208f592fe9d8d5445fea8c628a7803eabb30864c93c1e4e842d4b5c9248c",
+      "expected_bytes": 1754312
+    }
+  }
+}
