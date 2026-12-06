@@ -53,12 +53,14 @@ for raw in a.transcription.read_text(encoding="utf-8", errors="replace").splitli
         if a.keep_comments:
             story.append(Paragraph(escape(line), s["Comment"]))
         continue
-    m=re.match(r"^<([^>]+)>(.*)$", line)
+    header = line.startswith("## ")
+    candidate = line[3:] if header else line
+    m=re.match(r"^<([^>]+)>(.*)$", candidate)
     if not m:
         continue
     locator, body=m.groups()
     code_match=re.search(r";([A-Z])$", locator)
-    if code_match:
+    if code_match and not header:
         code=code_match.group(1)
         seen_codes.add(code)
         if selected != "ALL" and code != selected:
@@ -70,7 +72,7 @@ for raw in a.transcription.read_text(encoding="utf-8", errors="replace").splitli
         markup="".join('<font name="Helvetica" size="7" color="#555555">%s</font>' % escape(c) if c.startswith("{") and c.endswith("}") else escape(c) for c in chunks)
         story.append(KeepTogether([Paragraph("&lt;%s&gt; [%s]" % (escape(locator), code), s["Locator"]), Paragraph(markup or "&nbsp;", s["Glyph"])]))
     else:
-        # Page/unit headers are shared metadata, not alternative transcriptions.
+        # Passivated ## page/unit headers are shared metadata, not text rows.
         page=re.match(r"^(f[^.]+)$", locator)
         head=page.group(1) if page else locator
         style=s["PageHead"] if page else s["UnitHead"]
