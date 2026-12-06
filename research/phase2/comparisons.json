@@ -1,0 +1,2453 @@
+{
+  "authorship": "Flo's Lobster",
+  "seed": 2408,
+  "direct": [
+    {
+      "id": "D01",
+      "split": "discovery",
+      "section": "H",
+      "layout": "prose",
+      "tokens": 38,
+      "identity": {
+        "en": {
+          "loss": 5.232735092237782,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.454790465026629,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.678888089746522,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.371936232139364,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.516435585282556,
+          "lexical_coverage": 0.02631578947368421
+        },
+        "ar": {
+          "loss": 5.460545331026028,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.54565253441149,
+          "lexical_coverage": 0.02631578947368421
+        },
+        "ru": {
+          "loss": 5.2758210741459175,
+          "lexical_coverage": 0.05263157894736842
+        }
+      },
+      "identity_best": "en",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.192489789193723,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.417344488158772,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.6263702542983145,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.3125108710093665,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.5277920557143245,
+          "lexical_coverage": 0.02631578947368421
+        },
+        "ar": {
+          "loss": 5.469295936732508,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.550685507308481,
+          "lexical_coverage": 0.02631578947368421
+        },
+        "ru": {
+          "loss": 5.186116348494737,
+          "lexical_coverage": 0.05263157894736842
+        }
+      },
+      "drop_initial_q_best": "ru"
+    },
+    {
+      "id": "D02",
+      "split": "discovery",
+      "section": "H",
+      "layout": "prose",
+      "tokens": 64,
+      "identity": {
+        "en": {
+          "loss": 5.130206096500887,
+          "lexical_coverage": 0.03125
+        },
+        "de": {
+          "loss": 5.694187948156968,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.046712301002368,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.494412603525496,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.107605866535818,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.248410537752177,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.555743066756244,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.521324805467382,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "he",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.069976910415491,
+          "lexical_coverage": 0.03125
+        },
+        "de": {
+          "loss": 5.642721800045897,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.944587148887528,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.391219536635369,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.118621066227792,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.258303707387687,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.5632378568153005,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.38792246243793,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "en"
+    },
+    {
+      "id": "D03",
+      "split": "discovery",
+      "section": "H",
+      "layout": "prose",
+      "tokens": 33,
+      "identity": {
+        "en": {
+          "loss": 5.19204216863717,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.710229274561893,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.925954050439869,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.244444347304769,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.20520359854556,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.35163090970879,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.637808381053829,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.399878639772324,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "en",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.1716339979831085,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.692617628011069,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.89261105400051,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.20368301285813,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.209447309106414,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.355515418578631,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.640769338549701,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.346759353641194,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "en"
+    },
+    {
+      "id": "D04",
+      "split": "discovery",
+      "section": "T",
+      "layout": "prose",
+      "tokens": 45,
+      "identity": {
+        "en": {
+          "loss": 5.352095120237895,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.550298212157376,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.8023142706951685,
+          "lexical_coverage": 0.022222222222222223
+        },
+        "tr": {
+          "loss": 5.297534242337261,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.544675223988971,
+          "lexical_coverage": 0.044444444444444446
+        },
+        "ar": {
+          "loss": 5.519704949144088,
+          "lexical_coverage": 0.022222222222222223
+        },
+        "es": {
+          "loss": 5.706070395067128,
+          "lexical_coverage": 0.06666666666666667
+        },
+        "ru": {
+          "loss": 5.334321888985037,
+          "lexical_coverage": 0.06666666666666667
+        }
+      },
+      "identity_best": "tr",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.352095120237895,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.550298212157376,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.8023142706951685,
+          "lexical_coverage": 0.022222222222222223
+        },
+        "tr": {
+          "loss": 5.297534242337261,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.544675223988971,
+          "lexical_coverage": 0.044444444444444446
+        },
+        "ar": {
+          "loss": 5.519704949144088,
+          "lexical_coverage": 0.022222222222222223
+        },
+        "es": {
+          "loss": 5.706070395067128,
+          "lexical_coverage": 0.06666666666666667
+        },
+        "ru": {
+          "loss": 5.334321888985037,
+          "lexical_coverage": 0.06666666666666667
+        }
+      },
+      "drop_initial_q_best": "tr"
+    },
+    {
+      "id": "D05",
+      "split": "discovery",
+      "section": "C",
+      "layout": "prose",
+      "tokens": 54,
+      "identity": {
+        "en": {
+          "loss": 5.452343270417,
+          "lexical_coverage": 0.018518518518518517
+        },
+        "de": {
+          "loss": 5.868007824767672,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.7577969441730925,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.360866343403644,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.356294249858988,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.528729628574362,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.742603365631847,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.5843432287744195,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "he",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.352795897874757,
+          "lexical_coverage": 0.018518518518518517
+        },
+        "de": {
+          "loss": 5.781173744137556,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.661720926068086,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.251752847419466,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.360732345646946,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.532190268375852,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.738540295455135,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.43872929984135,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "tr"
+    },
+    {
+      "id": "D06",
+      "split": "discovery",
+      "section": "A",
+      "layout": "labels",
+      "tokens": 6,
+      "identity": {
+        "en": {
+          "loss": 4.936733394474319,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.496554743492263,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.873082113869379,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.3022843588968405,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.333778537258885,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.237002405103134,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.248744948787233,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.341306604256613,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "en",
+      "drop_initial_q": {
+        "en": {
+          "loss": 4.936733394474319,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.496554743492263,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.873082113869379,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.3022843588968405,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.333778537258885,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.237002405103134,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.248744948787233,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.341306604256613,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "en"
+    },
+    {
+      "id": "D07",
+      "split": "discovery",
+      "section": "Z",
+      "layout": "labels",
+      "tokens": 12,
+      "identity": {
+        "en": {
+          "loss": 5.039311757089256,
+          "lexical_coverage": 0.08333333333333333
+        },
+        "de": {
+          "loss": 5.477888824900716,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.344368953431835,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.417562670809683,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.251091877677186,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.167782201624911,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.3537775339695495,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.075714191018606,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "en",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.039311757089256,
+          "lexical_coverage": 0.08333333333333333
+        },
+        "de": {
+          "loss": 5.477888824900716,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.344368953431835,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.417562670809683,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.251091877677186,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.167782201624911,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.3537775339695495,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.075714191018606,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "en"
+    },
+    {
+      "id": "D08",
+      "split": "discovery",
+      "section": "B",
+      "layout": "prose",
+      "tokens": 32,
+      "identity": {
+        "en": {
+          "loss": 5.317031662285044,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 6.070067765029344,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.652354536949342,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.661753685164328,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.5100964868315545,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.603989278719797,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.8625608202902,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.799520302872412,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "en",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.158141038684676,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.94243284258845,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.430573303456838,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.4215545882472105,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.5555890818005755,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.644625361020918,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.894754662768683,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.448106298686769,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "en"
+    },
+    {
+      "id": "D09",
+      "split": "discovery",
+      "section": "P",
+      "layout": "prose",
+      "tokens": 48,
+      "identity": {
+        "en": {
+          "loss": 5.129439152658766,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.56634487582687,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.894952133891182,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.4269127683018485,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.313743496036808,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.2596370452797,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.534329839935192,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.439651935164155,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "en",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.071418845220699,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.515092703273441,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.835235206994417,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.358419903182733,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.3270652098125115,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.269313446922421,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.541266753165479,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.327618450292867,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "en"
+    },
+    {
+      "id": "D10",
+      "split": "discovery",
+      "section": "S",
+      "layout": "prose",
+      "tokens": 54,
+      "identity": {
+        "en": {
+          "loss": 5.447464826847673,
+          "lexical_coverage": 0.018518518518518517
+        },
+        "de": {
+          "loss": 5.874770105895327,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.1058821376661285,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.744433015407274,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.234950422794542,
+          "lexical_coverage": 0.018518518518518517
+        },
+        "ar": {
+          "loss": 5.427451504713438,
+          "lexical_coverage": 0.018518518518518517
+        },
+        "es": {
+          "loss": 5.441904077518753,
+          "lexical_coverage": 0.018518518518518517
+        },
+        "ru": {
+          "loss": 5.796135381642119,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "he",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.295494169749517,
+          "lexical_coverage": 0.018518518518518517
+        },
+        "de": {
+          "loss": 5.74154833877562,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.940554476125565,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.5785678989877265,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.269629117818103,
+          "lexical_coverage": 0.018518518518518517
+        },
+        "ar": {
+          "loss": 5.4609997127010015,
+          "lexical_coverage": 0.018518518518518517
+        },
+        "es": {
+          "loss": 5.458053035690499,
+          "lexical_coverage": 0.018518518518518517
+        },
+        "ru": {
+          "loss": 5.545801318479643,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "he"
+    },
+    {
+      "id": "D11",
+      "split": "discovery",
+      "section": "B",
+      "layout": "labels",
+      "tokens": 8,
+      "identity": {
+        "en": {
+          "loss": 5.30072932258241,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.3342644977738125,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.54749543053209,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 4.850402107045642,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.380203984753607,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.519906906476331,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.3321072865819445,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.408568545237816,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "tr",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.186181938923774,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.222717322311283,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.465844478022524,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 4.723810510974984,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.409363734366317,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.5468170790721,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.340890606910285,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.2024712937052815,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "tr"
+    },
+    {
+      "id": "D12",
+      "split": "discovery",
+      "section": "P",
+      "layout": "labels",
+      "tokens": 7,
+      "identity": {
+        "en": {
+          "loss": 4.946149059376716,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.450647294070738,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.724996592833021,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.369673442559234,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.428940068740816,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.15146259260374,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.07389059762862,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.201535407765449,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "en",
+      "drop_initial_q": {
+        "en": {
+          "loss": 4.946149059376716,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.450647294070738,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.724996592833021,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.369673442559234,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.428940068740816,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.15146259260374,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.07389059762862,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.201535407765449,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "en"
+    },
+    {
+      "id": "V01",
+      "split": "validation",
+      "section": "H",
+      "layout": "prose",
+      "tokens": 35,
+      "identity": {
+        "en": {
+          "loss": 5.270510267782075,
+          "lexical_coverage": 0.02857142857142857
+        },
+        "de": {
+          "loss": 6.1043807527185905,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.9565748739297195,
+          "lexical_coverage": 0.02857142857142857
+        },
+        "tr": {
+          "loss": 5.310143865127552,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.599680633946233,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.212648602244165,
+          "lexical_coverage": 0.02857142857142857
+        },
+        "es": {
+          "loss": 5.719689129059053,
+          "lexical_coverage": 0.02857142857142857
+        },
+        "ru": {
+          "loss": 5.053474421012368,
+          "lexical_coverage": 0.02857142857142857
+        }
+      },
+      "identity_best": "ru",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.2486206664991535,
+          "lexical_coverage": 0.02857142857142857
+        },
+        "de": {
+          "loss": 6.087164705348495,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.920311092298472,
+          "lexical_coverage": 0.02857142857142857
+        },
+        "tr": {
+          "loss": 5.2659568665669845,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.606339030791682,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.216178951381657,
+          "lexical_coverage": 0.02857142857142857
+        },
+        "es": {
+          "loss": 5.723343306980212,
+          "lexical_coverage": 0.02857142857142857
+        },
+        "ru": {
+          "loss": 4.993675384270364,
+          "lexical_coverage": 0.02857142857142857
+        }
+      },
+      "drop_initial_q_best": "ru"
+    },
+    {
+      "id": "V02",
+      "split": "validation",
+      "section": "B",
+      "layout": "prose",
+      "tokens": 50,
+      "identity": {
+        "en": {
+          "loss": 5.185969948931944,
+          "lexical_coverage": 0.04
+        },
+        "de": {
+          "loss": 5.5772943491373566,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.106495955330745,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.675382055362147,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.140149746890856,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.651671326478736,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.623455386148379,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.903643636487058,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "he",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.002385817771874,
+          "lexical_coverage": 0.04
+        },
+        "de": {
+          "loss": 5.457476637823914,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.9229844454348,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.475455633284402,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.162821544128898,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.6821426996151105,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.628425710456091,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.745243031815274,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "en"
+    },
+    {
+      "id": "V03",
+      "split": "validation",
+      "section": "P",
+      "layout": "prose",
+      "tokens": 57,
+      "identity": {
+        "en": {
+          "loss": 5.250572828277061,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.735315457171296,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.249044206431062,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.5839403032527315,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.543574558710872,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.399016168301589,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.6509263384069115,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.382032982368876,
+          "lexical_coverage": 0.017543859649122806
+        }
+      },
+      "identity_best": "en",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.126634611229673,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.604096228541607,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.097271032431303,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.408749416032901,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.578780375403966,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.424087941313673,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.683873979228635,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.112214751193846,
+          "lexical_coverage": 0.017543859649122806
+        }
+      },
+      "drop_initial_q_best": "ru"
+    },
+    {
+      "id": "V04",
+      "split": "validation",
+      "section": "S",
+      "layout": "prose",
+      "tokens": 59,
+      "identity": {
+        "en": {
+          "loss": 5.388609594966254,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.865646234219052,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.169593612339771,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.653736127247196,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.270280796156326,
+          "lexical_coverage": 0.03389830508474576
+        },
+        "ar": {
+          "loss": 5.3909777424347505,
+          "lexical_coverage": 0.01694915254237288
+        },
+        "es": {
+          "loss": 5.545725295452846,
+          "lexical_coverage": 0.03389830508474576
+        },
+        "ru": {
+          "loss": 5.639019463336482,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "he",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.28359310429482,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.77459937470296,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.078906747535508,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.547856564351354,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.277497342620105,
+          "lexical_coverage": 0.03389830508474576
+        },
+        "ar": {
+          "loss": 5.396412617493508,
+          "lexical_coverage": 0.01694915254237288
+        },
+        "es": {
+          "loss": 5.541804862674089,
+          "lexical_coverage": 0.03389830508474576
+        },
+        "ru": {
+          "loss": 5.471547119325679,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "he"
+    },
+    {
+      "id": "V05",
+      "split": "validation",
+      "section": "Z",
+      "layout": "labels",
+      "tokens": 6,
+      "identity": {
+        "en": {
+          "loss": 5.762531685090845,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.760752697671879,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.78976163021592,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 4.338850373408226,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.538629819027239,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.019583061139503,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 4.640639735013217,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 4.454522910335819,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "tr",
+      "drop_initial_q": {
+        "en": {
+          "loss": 5.762531685090845,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 5.760752697671879,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 5.78976163021592,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 4.338850373408226,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.538629819027239,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.019583061139503,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 4.640639735013217,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 4.454522910335819,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "tr"
+    },
+    {
+      "id": "V06",
+      "split": "validation",
+      "section": "A",
+      "layout": "labels",
+      "tokens": 7,
+      "identity": {
+        "en": {
+          "loss": 6.009203424208201,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 6.524085240975595,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.154087204955143,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.267450804138665,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.573852394790635,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.680234208145539,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.690565212685802,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.560810519639836,
+          "lexical_coverage": 0.0
+        }
+      },
+      "identity_best": "tr",
+      "drop_initial_q": {
+        "en": {
+          "loss": 6.009203424208201,
+          "lexical_coverage": 0.0
+        },
+        "de": {
+          "loss": 6.524085240975595,
+          "lexical_coverage": 0.0
+        },
+        "fi": {
+          "loss": 6.154087204955143,
+          "lexical_coverage": 0.0
+        },
+        "tr": {
+          "loss": 5.267450804138665,
+          "lexical_coverage": 0.0
+        },
+        "he": {
+          "loss": 5.573852394790635,
+          "lexical_coverage": 0.0
+        },
+        "ar": {
+          "loss": 5.680234208145539,
+          "lexical_coverage": 0.0
+        },
+        "es": {
+          "loss": 5.690565212685802,
+          "lexical_coverage": 0.0
+        },
+        "ru": {
+          "loss": 5.560810519639836,
+          "lexical_coverage": 0.0
+        }
+      },
+      "drop_initial_q_best": "tr"
+    }
+  ],
+  "direct_summary": {
+    "selftest": {
+      "en": {
+        "own_loss": 2.4954947949858326,
+        "own_lexical_coverage": 0.78,
+        "predicted": "en"
+      },
+      "de": {
+        "own_loss": 2.470838398522488,
+        "own_lexical_coverage": 0.73,
+        "predicted": "de"
+      },
+      "fi": {
+        "own_loss": 2.5910360700852597,
+        "own_lexical_coverage": 0.57,
+        "predicted": "fi"
+      },
+      "tr": {
+        "own_loss": 2.629746206051666,
+        "own_lexical_coverage": 0.63,
+        "predicted": "tr"
+      },
+      "he": {
+        "own_loss": 2.9136985981279233,
+        "own_lexical_coverage": 0.625,
+        "predicted": "he"
+      },
+      "ar": {
+        "own_loss": 2.7741710247490694,
+        "own_lexical_coverage": 0.665,
+        "predicted": "ar"
+      },
+      "es": {
+        "own_loss": 2.4566102640948193,
+        "own_lexical_coverage": 0.775,
+        "predicted": "es"
+      },
+      "ru": {
+        "own_loss": 2.7568150235079854,
+        "own_lexical_coverage": 0.625,
+        "predicted": "ru"
+      }
+    },
+    "heldout_best_loss": 5.322299466886753,
+    "full_shuffle_best_loss_mean": 5.495316972097939,
+    "endpoint_preserving_shuffle_best_loss_mean": 5.4224921430561555,
+    "p_lower": 0.01,
+    "languages": [
+      "en",
+      "de",
+      "fi",
+      "tr",
+      "he",
+      "ar",
+      "es",
+      "ru"
+    ],
+    "reference_train_tokens": 1000,
+    "reference_test_tokens": 200,
+    "permutations": 99,
+    "caveat": "Toy identity-spelling test; graphic romanisation not a manuscript mapping; software genre and small reference samples"
+  },
+  "structural": {
+    "en": {
+      "type_token_ratio": {
+        "mean": 0.7658333333333333,
+        "min": 0.69,
+        "max": 0.81
+      },
+      "mean_length": {
+        "mean": 5.261666666666667,
+        "min": 5.02,
+        "max": 5.89
+      },
+      "conditional_entropy": {
+        "mean": 2.7332193037928563,
+        "min": 2.5947782051902664,
+        "max": 2.9061334337426064
+      },
+      "adjacent_same_component": {
+        "mean": 0.025715860675687954,
+        "min": 0.009237875288683603,
+        "max": 0.04691358024691358
+      },
+      "largest_ending_share": {
+        "mean": 0.24333333333333332,
+        "min": 0.15,
+        "max": 0.31
+      },
+      "largest_token_share": {
+        "mean": 0.05833333333333334,
+        "min": 0.04,
+        "max": 0.07
+      }
+    },
+    "de": {
+      "type_token_ratio": {
+        "mean": 0.8058333333333333,
+        "min": 0.76,
+        "max": 0.84
+      },
+      "mean_length": {
+        "mean": 6.685,
+        "min": 6.11,
+        "max": 7.29
+      },
+      "conditional_entropy": {
+        "mean": 2.6510933448538254,
+        "min": 2.560223267230334,
+        "max": 2.76440630317724
+      },
+      "adjacent_same_component": {
+        "mean": 0.019256226515686474,
+        "min": 0.00980392156862745,
+        "max": 0.03298611111111111
+      },
+      "largest_ending_share": {
+        "mean": 0.2625,
+        "min": 0.2,
+        "max": 0.32
+      },
+      "largest_token_share": {
+        "mean": 0.045000000000000005,
+        "min": 0.03,
+        "max": 0.06
+      }
+    },
+    "fi": {
+      "type_token_ratio": {
+        "mean": 0.8866666666666667,
+        "min": 0.85,
+        "max": 0.92
+      },
+      "mean_length": {
+        "mean": 8.2925,
+        "min": 7.27,
+        "max": 8.92
+      },
+      "conditional_entropy": {
+        "mean": 2.9271285177969535,
+        "min": 2.838730037520711,
+        "max": 3.058741192568986
+      },
+      "adjacent_same_component": {
+        "mean": 0.08773066109432766,
+        "min": 0.07671601615074024,
+        "max": 0.10101010101010101
+      },
+      "largest_ending_share": {
+        "mean": 0.27666666666666667,
+        "min": 0.21,
+        "max": 0.35
+      },
+      "largest_token_share": {
+        "mean": 0.0375,
+        "min": 0.02,
+        "max": 0.05
+      }
+    },
+    "tr": {
+      "type_token_ratio": {
+        "mean": 0.8516666666666667,
+        "min": 0.8,
+        "max": 0.9
+      },
+      "mean_length": {
+        "mean": 6.964166666666666,
+        "min": 6.61,
+        "max": 7.45
+      },
+      "conditional_entropy": {
+        "mean": 2.786423963504235,
+        "min": 2.700779993947167,
+        "max": 2.884298703376622
+      },
+      "adjacent_same_component": {
+        "mean": 0.009936148592221366,
+        "min": 0.0034782608695652175,
+        "max": 0.018779342723004695
+      },
+      "largest_ending_share": {
+        "mean": 0.1825,
+        "min": 0.14,
+        "max": 0.21
+      },
+      "largest_token_share": {
+        "mean": 0.041666666666666664,
+        "min": 0.03,
+        "max": 0.06
+      }
+    },
+    "he": {
+      "type_token_ratio": {
+        "mean": 0.8758333333333334,
+        "min": 0.83,
+        "max": 0.9
+      },
+      "mean_length": {
+        "mean": 4.483333333333333,
+        "min": 4.28,
+        "max": 4.89
+      },
+      "conditional_entropy": {
+        "mean": 2.7579310593650352,
+        "min": 2.594453468652557,
+        "max": 2.9586878616314016
+      },
+      "adjacent_same_component": {
+        "mean": 0.019049962377767484,
+        "min": 0.011428571428571429,
+        "max": 0.030985915492957747
+      },
+      "largest_ending_share": {
+        "mean": 0.20583333333333334,
+        "min": 0.17,
+        "max": 0.3
+      },
+      "largest_token_share": {
+        "mean": 0.03833333333333334,
+        "min": 0.03,
+        "max": 0.05
+      }
+    },
+    "ar": {
+      "type_token_ratio": {
+        "mean": 0.8616666666666667,
+        "min": 0.82,
+        "max": 0.91
+      },
+      "mean_length": {
+        "mean": 4.408333333333333,
+        "min": 4.02,
+        "max": 4.95
+      },
+      "conditional_entropy": {
+        "mean": 2.529587831268398,
+        "min": 2.377814300310274,
+        "max": 2.6410973142457177
+      },
+      "adjacent_same_component": {
+        "mean": 0.010614074588969978,
+        "min": 0.0029154518950437317,
+        "max": 0.018018018018018018
+      },
+      "largest_ending_share": {
+        "mean": 0.14333333333333334,
+        "min": 0.11,
+        "max": 0.18
+      },
+      "largest_token_share": {
+        "mean": 0.04083333333333333,
+        "min": 0.03,
+        "max": 0.06
+      }
+    },
+    "es": {
+      "type_token_ratio": {
+        "mean": 0.7241666666666666,
+        "min": 0.65,
+        "max": 0.82
+      },
+      "mean_length": {
+        "mean": 5.644166666666667,
+        "min": 5.29,
+        "max": 6.18
+      },
+      "conditional_entropy": {
+        "mean": 2.5968383614295782,
+        "min": 2.514966246126373,
+        "max": 2.6863017521881547
+      },
+      "adjacent_same_component": {
+        "mean": 0.008377053048043544,
+        "min": 0.0,
+        "max": 0.015909090909090907
+      },
+      "largest_ending_share": {
+        "mean": 0.21583333333333332,
+        "min": 0.17,
+        "max": 0.28
+      },
+      "largest_token_share": {
+        "mean": 0.07333333333333333,
+        "min": 0.04,
+        "max": 0.15
+      }
+    },
+    "ru": {
+      "type_token_ratio": {
+        "mean": 0.8424999999999999,
+        "min": 0.78,
+        "max": 0.88
+      },
+      "mean_length": {
+        "mean": 6.974166666666666,
+        "min": 6.43,
+        "max": 7.37
+      },
+      "conditional_entropy": {
+        "mean": 2.7655479319476908,
+        "min": 2.595784300653442,
+        "max": 2.9215957601692266
+      },
+      "adjacent_same_component": {
+        "mean": 0.012090874030305655,
+        "min": 0.006980802792321117,
+        "max": 0.016778523489932886
+      },
+      "largest_ending_share": {
+        "mean": 0.14833333333333334,
+        "min": 0.11,
+        "max": 0.2
+      },
+      "largest_token_share": {
+        "mean": 0.049166666666666664,
+        "min": 0.04,
+        "max": 0.08
+      }
+    },
+    "Voynich_eva_components": {
+      "type_token_ratio": {
+        "mean": 0.85,
+        "min": 0.8,
+        "max": 0.89
+      },
+      "mean_length": {
+        "mean": 5.066,
+        "min": 4.76,
+        "max": 5.35
+      },
+      "conditional_entropy": {
+        "mean": 1.823112681354241,
+        "min": 1.646065617453179,
+        "max": 1.9873738751060546
+      },
+      "adjacent_same_component": {
+        "mean": 0.06706827077542062,
+        "min": 0.05053191489361702,
+        "max": 0.10804597701149425
+      },
+      "largest_ending_share": {
+        "mean": 0.45999999999999996,
+        "min": 0.35,
+        "max": 0.51
+      },
+      "largest_token_share": {
+        "mean": 0.041999999999999996,
+        "min": 0.03,
+        "max": 0.06
+      }
+    },
+    "Voynich_coalesced_clusters": {
+      "type_token_ratio": {
+        "mean": 0.85,
+        "min": 0.8,
+        "max": 0.89
+      },
+      "mean_length": {
+        "mean": 4.4799999999999995,
+        "min": 4.15,
+        "max": 4.77
+      },
+      "conditional_entropy": {
+        "mean": 1.8686433947070928,
+        "min": 1.7043523462521581,
+        "max": 2.0107158081275274
+      },
+      "adjacent_same_component": {
+        "mean": 0.07700260600635414,
+        "min": 0.05396825396825397,
+        "max": 0.1246684350132626
+      },
+      "largest_ending_share": {
+        "mean": 0.45999999999999996,
+        "min": 0.35,
+        "max": 0.51
+      },
+      "largest_token_share": {
+        "mean": 0.041999999999999996,
+        "min": 0.03,
+        "max": 0.06
+      }
+    },
+    "Chinese_character_only": {
+      "train": {
+        "alphabetic_characters": 2677,
+        "distinct_characters": 447
+      },
+      "test": {
+        "alphabetic_characters": 583,
+        "distinct_characters": 240
+      }
+    }
+  },
+  "heldout_construction": {
+    "eva_components": [
+      {
+        "id": "V01",
+        "layout": "prose",
+        "tokens": 35,
+        "loss": 2.115383498569059,
+        "fullshuffle_mean": 5.185673935774872,
+        "endpoint_shuffle_mean": 3.6845849779469773,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.115383498569059
+      },
+      {
+        "id": "V02",
+        "layout": "prose",
+        "tokens": 50,
+        "loss": 1.8950637844507932,
+        "fullshuffle_mean": 5.01557412572843,
+        "endpoint_shuffle_mean": 3.8447361711709434,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 1.8950637844507938
+      },
+      {
+        "id": "V03",
+        "layout": "prose",
+        "tokens": 57,
+        "loss": 2.2248438136863538,
+        "fullshuffle_mean": 5.097245305206202,
+        "endpoint_shuffle_mean": 3.7604031609487403,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.2248438136863538
+      },
+      {
+        "id": "V04",
+        "layout": "prose",
+        "tokens": 59,
+        "loss": 2.1195778317893157,
+        "fullshuffle_mean": 5.12835547371179,
+        "endpoint_shuffle_mean": 4.13076307724743,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.119577831789313
+      },
+      {
+        "id": "V05",
+        "layout": "labels",
+        "tokens": 6,
+        "loss": 2.6945574860378416,
+        "fullshuffle_mean": 5.0309358672247795,
+        "endpoint_shuffle_mean": 4.3179877721192526,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.6945574860378425
+      },
+      {
+        "id": "V06",
+        "layout": "labels",
+        "tokens": 7,
+        "loss": 2.3787739795505707,
+        "fullshuffle_mean": 5.0309864461978,
+        "endpoint_shuffle_mean": 4.24445312440777,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.3787739795505707
+      }
+    ],
+    "coalesced_clusters": [
+      {
+        "id": "V01",
+        "layout": "prose",
+        "tokens": 35,
+        "loss": 2.5616399574017996,
+        "fullshuffle_mean": 4.9055177603453926,
+        "endpoint_shuffle_mean": 3.5380858869994847,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.5616399574017987
+      },
+      {
+        "id": "V02",
+        "layout": "prose",
+        "tokens": 50,
+        "loss": 2.1459283412349093,
+        "fullshuffle_mean": 4.9647500668736235,
+        "endpoint_shuffle_mean": 3.6506341663228823,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.145928341234909
+      },
+      {
+        "id": "V03",
+        "layout": "prose",
+        "tokens": 57,
+        "loss": 2.5248365557038497,
+        "fullshuffle_mean": 5.077793626018258,
+        "endpoint_shuffle_mean": 3.543119813681998,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.5248365557038497
+      },
+      {
+        "id": "V04",
+        "layout": "prose",
+        "tokens": 59,
+        "loss": 2.2982834909703316,
+        "fullshuffle_mean": 5.167770928534218,
+        "endpoint_shuffle_mean": 3.994421834512017,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.2982834909703347
+      },
+      {
+        "id": "V05",
+        "layout": "labels",
+        "tokens": 6,
+        "loss": 2.74324176459935,
+        "fullshuffle_mean": 5.178175144444186,
+        "endpoint_shuffle_mean": 4.436972222578021,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.743241764599349
+      },
+      {
+        "id": "V06",
+        "layout": "labels",
+        "tokens": 7,
+        "loss": 2.5205451165931696,
+        "fullshuffle_mean": 5.096635011402804,
+        "endpoint_shuffle_mean": 4.253400716507614,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.5205451165931714
+      }
+    ]
+  },
+  "q_prefix_twins": {
+    "discovery": {
+      "q_tokens": 39,
+      "q_types": 29,
+      "bases_in_discovery": 12,
+      "predicted": [
+        "qokaiin",
+        "qoty",
+        "qoty",
+        "qotain",
+        "qotey",
+        "qotedy",
+        "qokeedy",
+        "qotain",
+        "qoky",
+        "qokeedy",
+        "qokeedy",
+        "qotedy"
+      ],
+      "not_predicted": [
+        "qotor",
+        "qotydy",
+        "qotaly",
+        "qotody",
+        "qotar",
+        "qoiiin",
+        "qokeey",
+        "qopcheey",
+        "qokchy",
+        "qoody",
+        "qokeey",
+        "qokeey",
+        "qoteesy",
+        "qoteo",
+        "qokeor",
+        "qokeody",
+        "qokeeey",
+        "qokeey",
+        "qoteosam",
+        "qoeey",
+        "qokeear",
+        "qoiin",
+        "qokeeey",
+        "qoeey",
+        "qokaim",
+        "qoeekain",
+        "qokal"
+      ]
+    },
+    "validation": {
+      "q_tokens": 27,
+      "q_types": 25,
+      "bases_in_discovery": 7,
+      "predicted": [
+        "qokain",
+        "qol",
+        "qol",
+        "qopchdy",
+        "qeeedy",
+        "qotey",
+        "qotedy"
+      ],
+      "not_predicted": [
+        "qotcheea",
+        "qofcheol",
+        "qokar",
+        "qoteedy",
+        "qokedydy",
+        "qolcheol",
+        "qokol",
+        "qokoly",
+        "qokal",
+        "qokold",
+        "qotol",
+        "qotol",
+        "qotocthey",
+        "qkory",
+        "qokeeey",
+        "qokey",
+        "qokeey",
+        "qokeeos",
+        "qokeshdy",
+        "qokeeol"
+      ]
+    }
+  },
+  "other_prefix_deletion_controls": {
+    "q": {
+      "tokens": 27,
+      "deleted_bases_in_discovery": 7
+    },
+    "y": {
+      "tokens": 6,
+      "deleted_bases_in_discovery": 1
+    },
+    "o": {
+      "tokens": 56,
+      "deleted_bases_in_discovery": 4
+    },
+    "d": {
+      "tokens": 20,
+      "deleted_bases_in_discovery": 15
+    },
+    "s": {
+      "tokens": 22,
+      "deleted_bases_in_discovery": 3
+    },
+    "p": {
+      "tokens": 3,
+      "deleted_bases_in_discovery": 1
+    }
+  },
+  "matched_transcriber_checks": [
+    {
+      "id": "D01",
+      "alternate": "C",
+      "matched": 6,
+      "exact_token_sequences": 2,
+      "first_token_agrees": 4,
+      "examples": [
+        {
+          "locator": "<f15r.8,+P0;H>",
+          "H": "shocthy.tol.kaiin.s<-><!plant>dain.ctholy<-><!plant>",
+          "alternate": "chocthy.tol.kaiin.s<-><!plant>dain.ctholy<-><!plant>"
+        },
+        {
+          "locator": "<f15r.10,+P0;H>",
+          "H": "ychain.chckhhy.okshy<-><!plant>saiiin.dol!chds<-><!plant>",
+          "alternate": "ychain.ch??!!y.okesy<-><!plant>saiiin.dol.chds<-><!plant>"
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "alternate": "C",
+      "matched": 6,
+      "exact_token_sequences": 2,
+      "first_token_agrees": 4,
+      "examples": [
+        {
+          "locator": "<f43r.3,+P0;H>",
+          "H": "yty.yty.oty.she.ody.sh!y.olor.ytch?y.kaiin.chky.qotydy.dar.aiin.ykam ",
+          "alternate": "yty.yty.oty.she!ody!sh.y!olor.yteedy.kaiin.chky.qotydy.dar!aiin.ykam "
+        },
+        {
+          "locator": "<f43r.4,+P0;H>",
+          "H": "das!ar.ytey.tedy.kar.or.ar.she!kalchdy.cholty.qotaly.chedy.oty.otam ",
+          "alternate": "dar!ar.ytey.tedy.kar.ar!ar.she!kalchdy.cholky.qotaly.chedy.oty.otam "
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "alternate": "F",
+      "matched": 6,
+      "exact_token_sequences": 3,
+      "first_token_agrees": 6,
+      "examples": [
+        {
+          "locator": "<f87r.7,+P0;H>",
+          "H": "yteeodal.cho!keeody.shy.kol.sals.chekol<-><!plant>",
+          "alternate": "yteeodal.cho.keeady.shy.kol.sals.chekal<-><!plant>"
+        },
+        {
+          "locator": "<f87r.9,+P0;H>",
+          "H": "sor.sho!cthey.oteody.dchol.soraiin<-><!plant>",
+          "alternate": "sor.sho.cthey.oteody.dchol.saraiin<-><!plant>"
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "alternate": "C",
+      "matched": 6,
+      "exact_token_sequences": 1,
+      "first_token_agrees": 2,
+      "examples": [
+        {
+          "locator": "<f1r.5,+P0;H>",
+          "H": "dair.y.chear.cthaiin.cphar.cfhaiin",
+          "alternate": "sair.y.chear.cthaiin.cphar.cfhaiin"
+        },
+        {
+          "locator": "<f1r.7,*P0;H>",
+          "H": "?<!@252>.odar.o.!!!!y.shol.cphoy.oydar.sh!.s.cfhoaiin.shodary ",
+          "alternate": "?!!!!!!.odar.?!!!!!y.shol.cphoy.oydar.sh?.s.cfhoaiin.shodasy "
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "alternate": "F",
+      "matched": 6,
+      "exact_token_sequences": 2,
+      "first_token_agrees": 6,
+      "examples": [
+        {
+          "locator": "<f86v5.33,+P0;H>",
+          "H": "qokeey.ol.kaiin.ol.kai!n.olkeedy.qopcheey.oty.daiin.otam ",
+          "alternate": "qokeey.ol.kaiin.ol.kaiin.olkeedy.qopcheey.oty.daiin.otam "
+        },
+        {
+          "locator": "<f86v5.34,+P0;H>",
+          "H": "oteey.ol.tey.choaiin.ysheedy.ychedy.ytaiin.otam.aii!n ",
+          "alternate": "oteey.ol.tey.choaiin.ysheedy.ychedy.ytaiin.otam.aiiin "
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "alternate": "V",
+      "matched": 6,
+      "exact_token_sequences": 5,
+      "first_token_agrees": 5,
+      "examples": [
+        {
+          "locator": "<f68r1.10,@Ls;H>",
+          "H": "otcheody ",
+          "alternate": "odcheody "
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "alternate": "V",
+      "matched": 6,
+      "exact_token_sequences": 3,
+      "first_token_agrees": 5,
+      "examples": [
+        {
+          "locator": "<f72r1.6,&Lz;H>",
+          "H": "ytal.shda ",
+          "alternate": "ytal!shdy <!Grove's #5, no barrel>"
+        },
+        {
+          "locator": "<f72r1.7,&Lz;H>",
+          "H": "char.al!f ",
+          "alternate": "char.alef <!Grove's #6, no barrel>"
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "alternate": "C",
+      "matched": 6,
+      "exact_token_sequences": 6,
+      "first_token_agrees": 6,
+      "examples": []
+    },
+    {
+      "id": "D09",
+      "alternate": "F",
+      "matched": 6,
+      "exact_token_sequences": 1,
+      "first_token_agrees": 5,
+      "examples": [
+        {
+          "locator": "<f88v.20,+P0;H>",
+          "H": "sqokeo.daiin.cheody.oteol.cheockhy.chody<$>",
+          "alternate": "!qokeo.daiin.cheody.oteol.cheockhy.chody<$>"
+        },
+        {
+          "locator": "<f88v.21,+P0;H>",
+          "H": "toairshy.oteeody.cpheody.ykchey.dam.cheor.chaly.korai!n ",
+          "alternate": "toairshy.oteeody.cpheody.ykchey.dam.cheor.chaly.koraiin "
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "alternate": "F",
+      "matched": 6,
+      "exact_token_sequences": 2,
+      "first_token_agrees": 4,
+      "examples": [
+        {
+          "locator": "<f112v.24,+P0;H>",
+          "H": "soiin.or.okai!n.otchedy.qokeedy.eeedee!d.ckhedy.cheed!aiin.che!dy<$>",
+          "alternate": "saiin.or.okaiin.otchedy.qoke!dy.eeeda!!d.ckhedy.cheed!aiin.cheedy<$>"
+        },
+        {
+          "locator": "<f112v.26,+P0;H>",
+          "H": "ychedal.checkhey.checkhy.cheeol.qokeedy.qoteo!s!am.chos<$>",
+          "alternate": "ychedal.checkhey.ch!ckhy.cheeol.qokeedy.qotea.s!am.chor<$>"
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "alternate": "V",
+      "matched": 6,
+      "exact_token_sequences": 6,
+      "first_token_agrees": 6,
+      "examples": []
+    },
+    {
+      "id": "D12",
+      "alternate": "V",
+      "matched": 6,
+      "exact_token_sequences": 6,
+      "first_token_agrees": 6,
+      "examples": []
+    },
+    {
+      "id": "V01",
+      "alternate": "C",
+      "matched": 6,
+      "exact_token_sequences": 4,
+      "first_token_agrees": 5,
+      "examples": [
+        {
+          "locator": "<f47v.9,+P0;H>",
+          "H": "qotcheea.chety.chol.chol.dai!n<-><!plant>",
+          "alternate": "qotcheeo.chety.chol.chol.dai!n<-><!plant>"
+        },
+        {
+          "locator": "<f47v.10,+P0;H>",
+          "H": "chotcho.l!tchey.o.tcho.tchy.dy<-><!plant>chol.chody.dar ",
+          "alternate": "chotcho.l!tchey.y!tcho!tchy.dy<-><!plant>chol.chody.dar "
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "alternate": "C",
+      "matched": 6,
+      "exact_token_sequences": 4,
+      "first_token_agrees": 4,
+      "examples": [
+        {
+          "locator": "<f78v.20,+P0;H>",
+          "H": "qofcheol.opchedy.qokai!n.opchedy.lchey.cphar.ol.okalor ",
+          "alternate": "qopcheol.opchedy.qokai!n.opchedy!lchey.cphar.ol.okalor "
+        },
+        {
+          "locator": "<f78v.22,+P0;H>",
+          "H": "o!kal.shey.ol.shedy.okal.okchey.okeol.olchedy.qol ",
+          "alternate": "o!kol.shey.ol.shedy.okal.okchey.okeol.olchedy.qol "
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "alternate": "F",
+      "matched": 6,
+      "exact_token_sequences": 1,
+      "first_token_agrees": 6,
+      "examples": [
+        {
+          "locator": "<f99r.31,+P0;H>",
+          "H": "chees.okeey.qotol.sheol.daiin.qotol.okeol<$>",
+          "alternate": "chees.okeey.qotol.cheol.daiin.qotol.okeol<$>"
+        },
+        {
+          "locator": "<f99r.41,@P0;H>",
+          "H": "tsheeor.cpheol.ckey.pchol.ckhey.ypchol.chor.choly.qotocthey.qkory ",
+          "alternate": "tsheeor.cpheol.ckhy.pchol.ckhey.ypchol.chor.choly.qotocthey.qkary "
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "alternate": "F",
+      "matched": 6,
+      "exact_token_sequences": 2,
+      "first_token_agrees": 5,
+      "examples": [
+        {
+          "locator": "<f108v.17,+P0;H>",
+          "H": "qokeey.lkeed.chedy.qokeeos.sheol.tedy.qopchdy.qokeshdy.kedar.otal.raram ",
+          "alternate": "qokeey.lkeod.chedy.qokeeos.sheol.tedy.qopchdy.qokeshdy.kedar.otal.raram "
+        },
+        {
+          "locator": "<f108v.18,+P0;H>",
+          "H": "okeey.lkeedy.okeal.okey.cheykedy.qeeedy.lo.rair.cheey.ol.lsaiin.am ",
+          "alternate": "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% "
+        }
+      ]
+    },
+    {
+      "id": "V05",
+      "alternate": "C",
+      "matched": 6,
+      "exact_token_sequences": 2,
+      "first_token_agrees": 2,
+      "examples": [
+        {
+          "locator": "<f70v2.23,&Lz;H>",
+          "H": "otar!al ",
+          "alternate": "otal!al "
+        },
+        {
+          "locator": "<f70v2.25,&Lz;H>",
+          "H": "otal!am ",
+          "alternate": "otal!aj "
+        }
+      ]
+    },
+    {
+      "id": "V06",
+      "alternate": "V",
+      "matched": 6,
+      "exact_token_sequences": 5,
+      "first_token_agrees": 5,
+      "examples": [
+        {
+          "locator": "<f67r2.56,&Ls;H>",
+          "H": "tol.daiin ",
+          "alternate": "tol!daiin <!Grove's L6>"
+        }
+      ]
+    }
+  ],
+  "exclude_discontinuous_prose_sensitivity": {
+    "eva_components": [
+      {
+        "id": "V01",
+        "layout": "prose",
+        "tokens": 35,
+        "loss": 2.115383498569059,
+        "fullshuffle_mean": 5.185673935774872,
+        "endpoint_shuffle_mean": 3.6845849779469773,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.115383498569059
+      },
+      {
+        "id": "V02",
+        "layout": "prose",
+        "tokens": 50,
+        "loss": 1.8950637844507932,
+        "fullshuffle_mean": 5.01557412572843,
+        "endpoint_shuffle_mean": 3.8447361711709434,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 1.8950637844507938
+      },
+      {
+        "id": "V04",
+        "layout": "prose",
+        "tokens": 59,
+        "loss": 2.1195778317893157,
+        "fullshuffle_mean": 5.12835547371179,
+        "endpoint_shuffle_mean": 4.13076307724743,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.119577831789313
+      },
+      {
+        "id": "V05",
+        "layout": "labels",
+        "tokens": 6,
+        "loss": 2.6945574860378416,
+        "fullshuffle_mean": 5.0309358672247795,
+        "endpoint_shuffle_mean": 4.3179877721192526,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.6945574860378425
+      },
+      {
+        "id": "V06",
+        "layout": "labels",
+        "tokens": 7,
+        "loss": 2.3787739795505707,
+        "fullshuffle_mean": 5.0309864461978,
+        "endpoint_shuffle_mean": 4.24445312440777,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.3787739795505707
+      }
+    ],
+    "coalesced_clusters": [
+      {
+        "id": "V01",
+        "layout": "prose",
+        "tokens": 35,
+        "loss": 2.5616399574017996,
+        "fullshuffle_mean": 4.9055177603453926,
+        "endpoint_shuffle_mean": 3.5380858869994847,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.5616399574017987
+      },
+      {
+        "id": "V02",
+        "layout": "prose",
+        "tokens": 50,
+        "loss": 2.1459283412349093,
+        "fullshuffle_mean": 4.9647500668736235,
+        "endpoint_shuffle_mean": 3.6506341663228823,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.145928341234909
+      },
+      {
+        "id": "V04",
+        "layout": "prose",
+        "tokens": 59,
+        "loss": 2.2982834909703316,
+        "fullshuffle_mean": 5.167770928534218,
+        "endpoint_shuffle_mean": 3.994421834512017,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.2982834909703347
+      },
+      {
+        "id": "V05",
+        "layout": "labels",
+        "tokens": 6,
+        "loss": 2.74324176459935,
+        "fullshuffle_mean": 5.178175144444186,
+        "endpoint_shuffle_mean": 4.436972222578021,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.743241764599349
+      },
+      {
+        "id": "V06",
+        "layout": "labels",
+        "tokens": 7,
+        "loss": 2.5205451165931696,
+        "fullshuffle_mean": 5.096635011402804,
+        "endpoint_shuffle_mean": 4.253400716507614,
+        "p_lower": 0.01,
+        "p_lower_endpoints": 0.01,
+        "wordshuffle_loss": 2.5205451165931714
+      }
+    ]
+  }
+}

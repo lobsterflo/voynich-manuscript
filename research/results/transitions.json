@@ -1,0 +1,46 @@
+{
+  "discovery_eva_components": {
+    "words": 16599,
+    "observed_MI_bits": 1.6704474873319048,
+    "null": {
+      "mean": 0.29014925206371345,
+      "p025": 0.2870173933487293,
+      "p975": 0.29423326125053095
+    },
+    "p_upper": 0.02,
+    "permutations": 49
+  },
+  "discovery_coalesced_clusters": {
+    "words": 16599,
+    "observed_MI_bits": 1.5089322983864473,
+    "null": {
+      "mean": 0.31369306991395046,
+      "p025": 0.30820269731316013,
+      "p975": 0.3185009029250829
+    },
+    "p_upper": 0.02,
+    "permutations": 49
+  },
+  "validation_eva_components": {
+    "words": 16730,
+    "observed_MI_bits": 1.6551251772586082,
+    "null": {
+      "mean": 0.29804682158225243,
+      "p025": 0.2934863012520953,
+      "p975": 0.3032250681006411
+    },
+    "p_upper": 0.02,
+    "permutations": 49
+  },
+  "validation_coalesced_clusters": {
+    "words": 16730,
+    "observed_MI_bits": 1.4878799763670072,
+    "null": {
+      "mean": 0.32393272346821317,
+      "p025": 0.319528061883169,
+      "p975": 0.3279452591017964
+    },
+    "p_upper": 0.02,
+    "permutations": 49
+  }
+}

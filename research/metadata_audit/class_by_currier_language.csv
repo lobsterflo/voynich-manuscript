@@ -1,0 +1,13 @@
+row,column,faces
+A,UNKNOWN,8
+B,B,20
+C,B,5
+C,UNKNOWN,7
+H,A,95
+H,B,32
+H,UNKNOWN,2
+P,A,16
+S,B,23
+T,A,3
+T,B,2
+Z,UNKNOWN,12

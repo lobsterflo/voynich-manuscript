@@ -1,0 +1,145 @@
+{
+  "adjacent_identical": 276,
+  "eligible_pairs": 28610,
+  "rate": 0.00964697658161482,
+  "null_counts": {
+    "mean": 263.08040201005025,
+    "p025": 236,
+    "p975": 289
+  },
+  "p_upper": 0.22,
+  "interior_only": {
+    "observed": 243,
+    "pairs": 21745,
+    "null_counts": {
+      "mean": 256.1959798994975,
+      "p025": 228,
+      "p975": 283
+    },
+    "p_upper": 0.815
+  },
+  "duplicate_clean_lines_ge4": [],
+  "eligible_clean_lines": 3634,
+  "examples": [
+    {
+      "locus": "f1r.2",
+      "token": "cthar"
+    },
+    {
+      "locus": "f1r.15",
+      "token": "chol"
+    },
+    {
+      "locus": "f1r.26",
+      "token": "keey"
+    },
+    {
+      "locus": "f2r.10",
+      "token": "saiin"
+    },
+    {
+      "locus": "f3r.4",
+      "token": "cham"
+    },
+    {
+      "locus": "f4r.8",
+      "token": "shol"
+    },
+    {
+      "locus": "f4r.12",
+      "token": "chaiin"
+    },
+    {
+      "locus": "f4v.3",
+      "token": "sho"
+    },
+    {
+      "locus": "f5v.3",
+      "token": "daiin"
+    },
+    {
+      "locus": "f6r.2",
+      "token": "chor"
+    },
+    {
+      "locus": "f6v.16",
+      "token": "cthar"
+    },
+    {
+      "locus": "f7v.7",
+      "token": "dol"
+    },
+    {
+      "locus": "f8r.4",
+      "token": "chor"
+    },
+    {
+      "locus": "f8v.5",
+      "token": "chol"
+    },
+    {
+      "locus": "f8v.8",
+      "token": "chol"
+    },
+    {
+      "locus": "f8v.8",
+      "token": "chol"
+    },
+    {
+      "locus": "f8v.16",
+      "token": "chear"
+    },
+    {
+      "locus": "f10r.3",
+      "token": "dy"
+    },
+    {
+      "locus": "f11r.5",
+      "token": "shor"
+    },
+    {
+      "locus": "f11v.3",
+      "token": "dy"
+    },
+    {
+      "locus": "f14r.10",
+      "token": "dy"
+    },
+    {
+      "locus": "f14r.13",
+      "token": "kchy"
+    },
+    {
+      "locus": "f15v.5",
+      "token": "chor"
+    },
+    {
+      "locus": "f15v.9",
+      "token": "chol"
+    },
+    {
+      "locus": "f16v.9",
+      "token": "okaiin"
+    },
+    {
+      "locus": "f17v.13",
+      "token": "chol"
+    },
+    {
+      "locus": "f18r.6",
+      "token": "dar"
+    },
+    {
+      "locus": "f18v.2",
+      "token": "qokchy"
+    },
+    {
+      "locus": "f18v.3",
+      "token": "qoky"
+    },
+    {
+      "locus": "f19v.4",
+      "token": "daiin"
+    }
+  ]
+}

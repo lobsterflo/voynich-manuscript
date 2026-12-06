@@ -1,0 +1,87 @@
+{
+  "authorship": "Flo's Lobster",
+  "experiments": {
+    "ch_sh": {
+      "between_fold_agreement_range": [
+        0.15130750180378696,
+        0.4945263062551207
+      ],
+      "heldout_bits_per_event": 5.087042460535365,
+      "interest_clauses": {
+        "all_folds_beat_all_controls": true,
+        "both_paired_intervals_negative": true,
+        "earlier_and_later_proxy_ranges": false,
+        "mapping_stability": false,
+        "positive_calibration": true
+      },
+      "lexical_token_coverage": 0.28004657255130255,
+      "native_trigram_bits_per_event": 2.0247477283187303,
+      "paired_folio_intervals": {
+        "full": {
+          "bootstrap_draws": 1000,
+          "ci95": [
+            -1.6560248534393243,
+            -1.5302922404077677
+          ],
+          "estimate": -1.5919683919511702,
+          "groups": 99
+        },
+        "interior": {
+          "bootstrap_draws": 1000,
+          "ci95": [
+            -0.6988646913223189,
+            -0.6011332052650241
+          ],
+          "estimate": -0.6523676441449074,
+          "groups": 99
+        }
+      },
+      "within_seed_agreement_range": [
+        0.0,
+        0.4146519606529256
+      ]
+    },
+    "eva": {
+      "between_fold_agreement_range": [
+        0.10480093032469652,
+        0.49836068085367163
+      ],
+      "heldout_bits_per_event": 4.877675221411438,
+      "interest_clauses": {
+        "all_folds_beat_all_controls": true,
+        "both_paired_intervals_negative": true,
+        "earlier_and_later_proxy_ranges": false,
+        "mapping_stability": false,
+        "positive_calibration": true
+      },
+      "lexical_token_coverage": 0.2762334449134042,
+      "native_trigram_bits_per_event": 1.8942474640127511,
+      "paired_folio_intervals": {
+        "full": {
+          "bootstrap_draws": 1000,
+          "ci95": [
+            -1.9085783821626405,
+            -1.7814422375633452
+          ],
+          "estimate": -1.842629524841498,
+          "groups": 99
+        },
+        "interior": {
+          "bootstrap_draws": 1000,
+          "ci95": [
+            -0.9067450864460908,
+            -0.7766460429558131
+          ],
+          "estimate": -0.8428895060494763,
+          "groups": 99
+        }
+      },
+      "within_seed_agreement_range": [
+        0.05412200397474679,
+        0.5227601400624003
+      ]
+    }
+  },
+  "positive_passes": 5,
+  "results_sha256": "b19eac3fcabd153152567a2646b07f6ea3e5a93252c684f0142f4f79f2d3264e"
+}

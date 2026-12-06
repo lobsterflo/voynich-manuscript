@@ -1,0 +1,22 @@
+{
+  "README.md": {
+    "bytes": 8291,
+    "sha256": "cb0dbc9615cbfc7bf561f5d8dd1e168a79bddb7cef9a172e1e8f37fdcbe3d733"
+  },
+  "resources/LSI_ivtff_0d.txt": {
+    "bytes": 1754312,
+    "sha256": "6e24208f592fe9d8d5445fea8c628a7803eabb30864c93c1e4e842d4b5c9248c"
+  },
+  "resources/EVA2.ttf": {
+    "bytes": 55416,
+    "sha256": "80862a77e038d8d4359a4a677d340e9d97bb79772c64feb992a5ad4aaf9347e4"
+  },
+  "assets/beinecke-ms408-yale.pdf": {
+    "bytes": 118428581,
+    "sha256": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761"
+  },
+  "output/voynich-eva2.pdf": {
+    "bytes": 241636,
+    "sha256": "c78fe727ed61c113211a02fdddce0bcced96eee2d03bc0a11f0e58a0a9dcdc39"
+  }
+}

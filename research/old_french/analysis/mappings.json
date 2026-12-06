@@ -1,0 +1,1166 @@
+{
+  "ch_sh": {
+    "0": {
+      "selected_start": 2,
+      "starts": [
+        {
+          "discovery": {
+            "bits_per_event": 5.108303609553057,
+            "events": 159981,
+            "unigram_bits_per_event": 4.075927276557781
+          },
+          "heldout": {
+            "bits_per_event": 5.146594050119266,
+            "events": 34037,
+            "unigram_bits_per_event": 4.083664348515991
+          },
+          "mapping": {
+            "a": "i",
+            "c": "y",
+            "ch": "o",
+            "d": "r",
+            "e": "u",
+            "f": "f",
+            "g": "g",
+            "h": "p",
+            "i": "l",
+            "k": "t",
+            "l": "n",
+            "m": "x",
+            "n": "a",
+            "o": "e",
+            "p": "b",
+            "q": "d",
+            "r": "z",
+            "s": "c",
+            "sh": "h",
+            "t": "m",
+            "x": "v",
+            "y": "s",
+            "z": "w"
+          },
+          "seed": 1901
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.36131686064563,
+            "events": 159981,
+            "unigram_bits_per_event": 4.390919220780267
+          },
+          "heldout": {
+            "bits_per_event": 5.472840886172058,
+            "events": 34037,
+            "unigram_bits_per_event": 4.383950916050192
+          },
+          "mapping": {
+            "a": "i",
+            "c": "g",
+            "ch": "o",
+            "d": "r",
+            "e": "u",
+            "f": "v",
+            "g": "j",
+            "h": "h",
+            "i": "e",
+            "k": "n",
+            "l": "s",
+            "m": "x",
+            "n": "z",
+            "o": "a",
+            "p": "p",
+            "q": "m",
+            "r": "t",
+            "s": "d",
+            "sh": "c",
+            "t": "l",
+            "x": "f",
+            "y": "y",
+            "z": "w"
+          },
+          "seed": 1902
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.038115127765537,
+            "events": 159981,
+            "unigram_bits_per_event": 4.089946660462628
+          },
+          "heldout": {
+            "bits_per_event": 5.073772799036112,
+            "events": 34037,
+            "unigram_bits_per_event": 4.081633757149175
+          },
+          "mapping": {
+            "a": "e",
+            "c": "b",
+            "ch": "o",
+            "d": "n",
+            "e": "i",
+            "f": "g",
+            "g": "j",
+            "h": "y",
+            "i": "t",
+            "k": "r",
+            "l": "u",
+            "m": "x",
+            "n": "z",
+            "o": "a",
+            "p": "v",
+            "q": "p",
+            "r": "d",
+            "s": "m",
+            "sh": "c",
+            "t": "l",
+            "x": "f",
+            "y": "s",
+            "z": "w"
+          },
+          "seed": 1903
+        }
+      ]
+    },
+    "1": {
+      "selected_start": 0,
+      "starts": [
+        {
+          "discovery": {
+            "bits_per_event": 5.120292844376531,
+            "events": 143631,
+            "unigram_bits_per_event": 4.160210075254505
+          },
+          "heldout": {
+            "bits_per_event": 5.026189425468276,
+            "events": 50387,
+            "unigram_bits_per_event": 4.17644480912007
+          },
+          "mapping": {
+            "a": "o",
+            "c": "b",
+            "ch": "u",
+            "d": "n",
+            "e": "e",
+            "f": "h",
+            "g": "x",
+            "h": "i",
+            "i": "m",
+            "k": "r",
+            "l": "d",
+            "m": "z",
+            "n": "y",
+            "o": "a",
+            "p": "g",
+            "q": "p",
+            "r": "s",
+            "s": "c",
+            "sh": "v",
+            "t": "l",
+            "x": "j",
+            "y": "t",
+            "z": "w"
+          },
+          "seed": 1901
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.2118671305094315,
+            "events": 143631,
+            "unigram_bits_per_event": 4.254918904456603
+          },
+          "heldout": {
+            "bits_per_event": 5.150864926198492,
+            "events": 50387,
+            "unigram_bits_per_event": 4.249047555313638
+          },
+          "mapping": {
+            "a": "a",
+            "c": "h",
+            "ch": "c",
+            "d": "i",
+            "e": "r",
+            "f": "v",
+            "g": "g",
+            "h": "m",
+            "i": "l",
+            "k": "u",
+            "l": "n",
+            "m": "x",
+            "n": "z",
+            "o": "o",
+            "p": "d",
+            "q": "p",
+            "r": "s",
+            "s": "t",
+            "sh": "b",
+            "t": "y",
+            "x": "w",
+            "y": "e",
+            "z": "k"
+          },
+          "seed": 1902
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.314751400263497,
+            "events": 143631,
+            "unigram_bits_per_event": 4.135329781946046
+          },
+          "heldout": {
+            "bits_per_event": 5.252848862842934,
+            "events": 50387,
+            "unigram_bits_per_event": 4.156475659810629
+          },
+          "mapping": {
+            "a": "u",
+            "c": "g",
+            "ch": "o",
+            "d": "a",
+            "e": "r",
+            "f": "h",
+            "g": "k",
+            "h": "p",
+            "i": "l",
+            "k": "i",
+            "l": "s",
+            "m": "m",
+            "n": "z",
+            "o": "e",
+            "p": "w",
+            "q": "v",
+            "r": "n",
+            "s": "d",
+            "sh": "c",
+            "t": "y",
+            "x": "b",
+            "y": "t",
+            "z": "x"
+          },
+          "seed": 1903
+        }
+      ]
+    },
+    "2": {
+      "selected_start": 0,
+      "starts": [
+        {
+          "discovery": {
+            "bits_per_event": 5.06307808333318,
+            "events": 151548,
+            "unigram_bits_per_event": 4.182452494621534
+          },
+          "heldout": {
+            "bits_per_event": 5.303956147161629,
+            "events": 42470,
+            "unigram_bits_per_event": 4.237593164728533
+          },
+          "mapping": {
+            "a": "a",
+            "c": "o",
+            "ch": "u",
+            "d": "n",
+            "e": "e",
+            "f": "p",
+            "g": "x",
+            "h": "h",
+            "i": "b",
+            "k": "r",
+            "l": "s",
+            "m": "z",
+            "n": "y",
+            "o": "i",
+            "p": "g",
+            "q": "d",
+            "r": "l",
+            "s": "m",
+            "sh": "v",
+            "t": "c",
+            "x": "f",
+            "y": "t",
+            "z": "j"
+          },
+          "seed": 1901
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.490527951122891,
+            "events": 151548,
+            "unigram_bits_per_event": 4.24746313056696
+          },
+          "heldout": {
+            "bits_per_event": 5.663867410318342,
+            "events": 42470,
+            "unigram_bits_per_event": 4.266541040196296
+          },
+          "mapping": {
+            "a": "n",
+            "c": "d",
+            "ch": "o",
+            "d": "y",
+            "e": "l",
+            "f": "j",
+            "g": "x",
+            "h": "g",
+            "i": "u",
+            "k": "i",
+            "l": "s",
+            "m": "z",
+            "n": "m",
+            "o": "a",
+            "p": "v",
+            "q": "p",
+            "r": "t",
+            "s": "c",
+            "sh": "b",
+            "t": "r",
+            "x": "f",
+            "y": "e",
+            "z": "w"
+          },
+          "seed": 1902
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.266855468482374,
+            "events": 151548,
+            "unigram_bits_per_event": 4.477447726159391
+          },
+          "heldout": {
+            "bits_per_event": 5.476607328559591,
+            "events": 42470,
+            "unigram_bits_per_event": 4.490979031236874
+          },
+          "mapping": {
+            "a": "i",
+            "c": "l",
+            "ch": "c",
+            "d": "o",
+            "e": "r",
+            "f": "b",
+            "g": "j",
+            "h": "v",
+            "i": "n",
+            "k": "e",
+            "l": "s",
+            "m": "x",
+            "n": "t",
+            "o": "u",
+            "p": "m",
+            "q": "g",
+            "r": "z",
+            "s": "d",
+            "sh": "p",
+            "t": "a",
+            "x": "f",
+            "y": "y",
+            "z": "w"
+          },
+          "seed": 1903
+        }
+      ]
+    },
+    "3": {
+      "selected_start": 1,
+      "starts": [
+        {
+          "discovery": {
+            "bits_per_event": 5.512230537252461,
+            "events": 139660,
+            "unigram_bits_per_event": 4.3897935610569006
+          },
+          "heldout": {
+            "bits_per_event": 5.531496461608765,
+            "events": 54358,
+            "unigram_bits_per_event": 4.381524288419051
+          },
+          "mapping": {
+            "a": "o",
+            "c": "x",
+            "ch": "a",
+            "d": "m",
+            "e": "r",
+            "f": "b",
+            "g": "q",
+            "h": "j",
+            "i": "i",
+            "k": "v",
+            "l": "s",
+            "m": "z",
+            "n": "t",
+            "o": "e",
+            "p": "p",
+            "q": "d",
+            "r": "n",
+            "s": "c",
+            "sh": "u",
+            "t": "l",
+            "x": "g",
+            "y": "y",
+            "z": "k"
+          },
+          "seed": 1901
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.000497340337396,
+            "events": 139660,
+            "unigram_bits_per_event": 4.163149591368237
+          },
+          "heldout": {
+            "bits_per_event": 5.018566264952308,
+            "events": 54358,
+            "unigram_bits_per_event": 4.171898353239349
+          },
+          "mapping": {
+            "a": "i",
+            "c": "y",
+            "ch": "o",
+            "d": "n",
+            "e": "u",
+            "f": "g",
+            "g": "j",
+            "h": "h",
+            "i": "e",
+            "k": "r",
+            "l": "s",
+            "m": "x",
+            "n": "z",
+            "o": "a",
+            "p": "c",
+            "q": "b",
+            "r": "l",
+            "s": "d",
+            "sh": "m",
+            "t": "p",
+            "x": "f",
+            "y": "t",
+            "z": "w"
+          },
+          "seed": 1902
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.296096955844089,
+            "events": 139660,
+            "unigram_bits_per_event": 4.090796486654519
+          },
+          "heldout": {
+            "bits_per_event": 5.2153195335759825,
+            "events": 54358,
+            "unigram_bits_per_event": 4.084568575408309
+          },
+          "mapping": {
+            "a": "i",
+            "c": "y",
+            "ch": "n",
+            "d": "a",
+            "e": "e",
+            "f": "v",
+            "g": "f",
+            "h": "b",
+            "i": "l",
+            "k": "u",
+            "l": "r",
+            "m": "x",
+            "n": "z",
+            "o": "o",
+            "p": "g",
+            "q": "c",
+            "r": "t",
+            "s": "d",
+            "sh": "p",
+            "t": "m",
+            "x": "h",
+            "y": "s",
+            "z": "w"
+          },
+          "seed": 1903
+        }
+      ]
+    },
+    "4": {
+      "selected_start": 1,
+      "starts": [
+        {
+          "discovery": {
+            "bits_per_event": 5.014599090987092,
+            "events": 181252,
+            "unigram_bits_per_event": 4.138318050680166
+          },
+          "heldout": {
+            "bits_per_event": 5.070431443022294,
+            "events": 12766,
+            "unigram_bits_per_event": 4.1094683957979505
+          },
+          "mapping": {
+            "a": "o",
+            "c": "g",
+            "ch": "a",
+            "d": "m",
+            "e": "u",
+            "f": "f",
+            "g": "j",
+            "h": "h",
+            "i": "r",
+            "k": "n",
+            "l": "s",
+            "m": "z",
+            "n": "y",
+            "o": "i",
+            "p": "p",
+            "q": "v",
+            "r": "t",
+            "s": "d",
+            "sh": "c",
+            "t": "l",
+            "x": "b",
+            "y": "e",
+            "z": "k"
+          },
+          "seed": 1901
+        },
+        {
+          "discovery": {
+            "bits_per_event": 4.984028211197251,
+            "events": 181252,
+            "unigram_bits_per_event": 4.183249325081579
+          },
+          "heldout": {
+            "bits_per_event": 4.9325513211700045,
+            "events": 12766,
+            "unigram_bits_per_event": 4.162690552659734
+          },
+          "mapping": {
+            "a": "o",
+            "c": "u",
+            "ch": "c",
+            "d": "m",
+            "e": "i",
+            "f": "x",
+            "g": "j",
+            "h": "g",
+            "i": "l",
+            "k": "r",
+            "l": "s",
+            "m": "z",
+            "n": "y",
+            "o": "a",
+            "p": "b",
+            "q": "p",
+            "r": "t",
+            "s": "d",
+            "sh": "v",
+            "t": "n",
+            "x": "h",
+            "y": "e",
+            "z": "f"
+          },
+          "seed": 1902
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.294932824684608,
+            "events": 181252,
+            "unigram_bits_per_event": 4.481468926229387
+          },
+          "heldout": {
+            "bits_per_event": 5.566321841854807,
+            "events": 12766,
+            "unigram_bits_per_event": 4.465005006076677
+          },
+          "mapping": {
+            "a": "i",
+            "c": "l",
+            "ch": "c",
+            "d": "o",
+            "e": "r",
+            "f": "b",
+            "g": "j",
+            "h": "v",
+            "i": "n",
+            "k": "e",
+            "l": "s",
+            "m": "x",
+            "n": "t",
+            "o": "u",
+            "p": "m",
+            "q": "g",
+            "r": "z",
+            "s": "d",
+            "sh": "p",
+            "t": "a",
+            "x": "f",
+            "y": "y",
+            "z": "k"
+          },
+          "seed": 1903
+        }
+      ]
+    }
+  },
+  "eva": {
+    "0": {
+      "selected_start": 0,
+      "starts": [
+        {
+          "discovery": {
+            "bits_per_event": 4.793156760975673,
+            "events": 172079,
+            "unigram_bits_per_event": 4.072634961905463
+          },
+          "heldout": {
+            "bits_per_event": 4.781619154266923,
+            "events": 36320,
+            "unigram_bits_per_event": 4.041144193184754
+          },
+          "mapping": {
+            "a": "u",
+            "c": "o",
+            "d": "n",
+            "e": "e",
+            "f": "b",
+            "g": "g",
+            "h": "i",
+            "i": "s",
+            "k": "r",
+            "l": "d",
+            "m": "z",
+            "n": "y",
+            "o": "a",
+            "p": "v",
+            "q": "p",
+            "r": "m",
+            "s": "c",
+            "t": "l",
+            "x": "j",
+            "y": "t",
+            "z": "f"
+          },
+          "seed": 1901
+        },
+        {
+          "discovery": {
+            "bits_per_event": 4.884990605453772,
+            "events": 172079,
+            "unigram_bits_per_event": 4.178304588196626
+          },
+          "heldout": {
+            "bits_per_event": 5.016981706563074,
+            "events": 36320,
+            "unigram_bits_per_event": 4.1566111093855165
+          },
+          "mapping": {
+            "a": "a",
+            "c": "c",
+            "d": "t",
+            "e": "n",
+            "f": "j",
+            "g": "g",
+            "h": "o",
+            "i": "l",
+            "k": "i",
+            "l": "s",
+            "m": "x",
+            "n": "y",
+            "o": "u",
+            "p": "z",
+            "q": "f",
+            "r": "m",
+            "s": "d",
+            "t": "r",
+            "x": "p",
+            "y": "e",
+            "z": "v"
+          },
+          "seed": 1902
+        },
+        {
+          "discovery": {
+            "bits_per_event": 4.927188086327438,
+            "events": 172079,
+            "unigram_bits_per_event": 4.117148155111471
+          },
+          "heldout": {
+            "bits_per_event": 5.127724921899936,
+            "events": 36320,
+            "unigram_bits_per_event": 4.107876542747272
+          },
+          "mapping": {
+            "a": "i",
+            "c": "o",
+            "d": "c",
+            "e": "t",
+            "f": "b",
+            "g": "g",
+            "h": "n",
+            "i": "l",
+            "k": "r",
+            "l": "d",
+            "m": "z",
+            "n": "y",
+            "o": "a",
+            "p": "v",
+            "q": "p",
+            "r": "s",
+            "s": "u",
+            "t": "m",
+            "x": "h",
+            "y": "e",
+            "z": "x"
+          },
+          "seed": 1903
+        }
+      ]
+    },
+    "1": {
+      "selected_start": 2,
+      "starts": [
+        {
+          "discovery": {
+            "bits_per_event": 4.986657739976063,
+            "events": 154464,
+            "unigram_bits_per_event": 4.07702091532596
+          },
+          "heldout": {
+            "bits_per_event": 4.936392833281311,
+            "events": 53935,
+            "unigram_bits_per_event": 4.089480684920195
+          },
+          "mapping": {
+            "a": "u",
+            "c": "o",
+            "d": "r",
+            "e": "t",
+            "f": "b",
+            "g": "j",
+            "h": "i",
+            "i": "s",
+            "k": "n",
+            "l": "d",
+            "m": "z",
+            "n": "y",
+            "o": "a",
+            "p": "v",
+            "q": "p",
+            "r": "m",
+            "s": "c",
+            "t": "l",
+            "x": "h",
+            "y": "e",
+            "z": "x"
+          },
+          "seed": 1901
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.186678324445267,
+            "events": 154464,
+            "unigram_bits_per_event": 4.159063843570906
+          },
+          "heldout": {
+            "bits_per_event": 5.006873341145955,
+            "events": 53935,
+            "unigram_bits_per_event": 4.161351349356165
+          },
+          "mapping": {
+            "a": "u",
+            "c": "p",
+            "d": "a",
+            "e": "r",
+            "f": "x",
+            "g": "g",
+            "h": "o",
+            "i": "l",
+            "k": "n",
+            "l": "s",
+            "m": "d",
+            "n": "y",
+            "o": "e",
+            "p": "m",
+            "q": "v",
+            "r": "z",
+            "s": "c",
+            "t": "t",
+            "x": "f",
+            "y": "i",
+            "z": "b"
+          },
+          "seed": 1902
+        },
+        {
+          "discovery": {
+            "bits_per_event": 4.93977735571532,
+            "events": 154464,
+            "unigram_bits_per_event": 4.11956492492291
+          },
+          "heldout": {
+            "bits_per_event": 4.865462855722477,
+            "events": 53935,
+            "unigram_bits_per_event": 4.132795530105613
+          },
+          "mapping": {
+            "a": "o",
+            "c": "a",
+            "d": "m",
+            "e": "u",
+            "f": "g",
+            "g": "j",
+            "h": "l",
+            "i": "n",
+            "k": "r",
+            "l": "s",
+            "m": "z",
+            "n": "y",
+            "o": "i",
+            "p": "v",
+            "q": "d",
+            "r": "t",
+            "s": "p",
+            "t": "c",
+            "x": "h",
+            "y": "e",
+            "z": "x"
+          },
+          "seed": 1903
+        }
+      ]
+    },
+    "2": {
+      "selected_start": 1,
+      "starts": [
+        {
+          "discovery": {
+            "bits_per_event": 5.503304309736155,
+            "events": 162525,
+            "unigram_bits_per_event": 4.2188406785395065
+          },
+          "heldout": {
+            "bits_per_event": 5.640729020996487,
+            "events": 45874,
+            "unigram_bits_per_event": 4.188668606375605
+          },
+          "mapping": {
+            "a": "l",
+            "c": "a",
+            "d": "n",
+            "e": "e",
+            "f": "g",
+            "g": "z",
+            "h": "i",
+            "i": "o",
+            "k": "m",
+            "l": "y",
+            "m": "x",
+            "n": "r",
+            "o": "u",
+            "p": "b",
+            "q": "h",
+            "r": "t",
+            "s": "d",
+            "t": "c",
+            "x": "j",
+            "y": "s",
+            "z": "f"
+          },
+          "seed": 1901
+        },
+        {
+          "discovery": {
+            "bits_per_event": 4.890768129988819,
+            "events": 162525,
+            "unigram_bits_per_event": 4.143278365266063
+          },
+          "heldout": {
+            "bits_per_event": 5.00744991135238,
+            "events": 45874,
+            "unigram_bits_per_event": 4.182566135246427
+          },
+          "mapping": {
+            "a": "u",
+            "c": "p",
+            "d": "n",
+            "e": "i",
+            "f": "x",
+            "g": "g",
+            "h": "o",
+            "i": "l",
+            "k": "r",
+            "l": "s",
+            "m": "d",
+            "n": "y",
+            "o": "e",
+            "p": "m",
+            "q": "v",
+            "r": "z",
+            "s": "c",
+            "t": "a",
+            "x": "f",
+            "y": "t",
+            "z": "b"
+          },
+          "seed": 1902
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.131840665097464,
+            "events": 162525,
+            "unigram_bits_per_event": 4.116922078162201
+          },
+          "heldout": {
+            "bits_per_event": 5.215630353627586,
+            "events": 45874,
+            "unigram_bits_per_event": 4.145097474684034
+          },
+          "mapping": {
+            "a": "i",
+            "c": "a",
+            "d": "m",
+            "e": "u",
+            "f": "b",
+            "g": "j",
+            "h": "n",
+            "i": "l",
+            "k": "r",
+            "l": "t",
+            "m": "x",
+            "n": "y",
+            "o": "e",
+            "p": "d",
+            "q": "p",
+            "r": "z",
+            "s": "o",
+            "t": "c",
+            "x": "v",
+            "y": "s",
+            "z": "f"
+          },
+          "seed": 1903
+        }
+      ]
+    },
+    "3": {
+      "selected_start": 0,
+      "starts": [
+        {
+          "discovery": {
+            "bits_per_event": 4.9010577274516045,
+            "events": 150013,
+            "unigram_bits_per_event": 4.078618382912258
+          },
+          "heldout": {
+            "bits_per_event": 4.909893046058285,
+            "events": 58386,
+            "unigram_bits_per_event": 4.065196258511895
+          },
+          "mapping": {
+            "a": "o",
+            "c": "a",
+            "d": "s",
+            "e": "i",
+            "f": "g",
+            "g": "x",
+            "h": "r",
+            "i": "l",
+            "k": "u",
+            "l": "n",
+            "m": "m",
+            "n": "y",
+            "o": "e",
+            "p": "v",
+            "q": "d",
+            "r": "z",
+            "s": "c",
+            "t": "p",
+            "x": "b",
+            "y": "t",
+            "z": "w"
+          },
+          "seed": 1901
+        },
+        {
+          "discovery": {
+            "bits_per_event": 5.06531491352257,
+            "events": 150013,
+            "unigram_bits_per_event": 4.189801559424304
+          },
+          "heldout": {
+            "bits_per_event": 5.085838475344771,
+            "events": 58386,
+            "unigram_bits_per_event": 4.1882723744505
+          },
+          "mapping": {
+            "a": "i",
+            "c": "c",
+            "d": "r",
+            "e": "u",
+            "f": "x",
+            "g": "g",
+            "h": "o",
+            "i": "e",
+            "k": "l",
+            "l": "n",
+            "m": "d",
+            "n": "z",
+            "o": "a",
+            "p": "y",
+            "q": "m",
+            "r": "t",
+            "s": "p",
+            "t": "h",
+            "x": "b",
+            "y": "s",
+            "z": "f"
+          },
+          "seed": 1902
+        },
+        {
+          "discovery": {
+            "bits_per_event": 4.98236617787063,
+            "events": 150013,
+            "unigram_bits_per_event": 4.15184956896489
+          },
+          "heldout": {
+            "bits_per_event": 4.92529158504262,
+            "events": 58386,
+            "unigram_bits_per_event": 4.1411735854736635
+          },
+          "mapping": {
+            "a": "o",
+            "c": "t",
+            "d": "c",
+            "e": "n",
+            "f": "g",
+            "g": "q",
+            "h": "u",
+            "i": "l",
+            "k": "i",
+            "l": "s",
+            "m": "z",
+            "n": "y",
+            "o": "a",
+            "p": "p",
+            "q": "b",
+            "r": "m",
+            "s": "d",
+            "t": "r",
+            "x": "h",
+            "y": "e",
+            "z": "k"
+          },
+          "seed": 1903
+        }
+      ]
+    },
+    "4": {
+      "selected_start": 2,
+      "starts": [
+        {
+          "discovery": {
+            "bits_per_event": 4.799999896877235,
+            "events": 194515,
+            "unigram_bits_per_event": 4.147124006030524
+          },
+          "heldout": {
+            "bits_per_event": 4.671535461896893,
+            "events": 13884,
+            "unigram_bits_per_event": 4.101512309013573
+          },
+          "mapping": {
+            "a": "o",
+            "c": "u",
+            "d": "c",
+            "e": "i",
+            "f": "g",
+            "g": "z",
+            "h": "r",
+            "i": "m",
+            "k": "l",
+            "l": "s",
+            "m": "p",
+            "n": "y",
+            "o": "a",
+            "p": "b",
+            "q": "v",
+            "r": "n",
+            "s": "t",
+            "t": "d",
+            "x": "h",
+            "y": "e",
+            "z": "x"
+          },
+          "seed": 1901
+        },
+        {
+          "discovery": {
+            "bits_per_event": 4.9007901526694875,
+            "events": 194515,
+            "unigram_bits_per_event": 4.1663079096787445
+          },
+          "heldout": {
+            "bits_per_event": 5.007196639155624,
+            "events": 13884,
+            "unigram_bits_per_event": 4.139787544562567
+          },
+          "mapping": {
+            "a": "u",
+            "c": "l",
+            "d": "c",
+            "e": "n",
+            "f": "p",
+            "g": "q",
+            "h": "o",
+            "i": "r",
+            "k": "i",
+            "l": "s",
+            "m": "z",
+            "n": "y",
+            "o": "a",
+            "p": "g",
+            "q": "m",
+            "r": "t",
+            "s": "d",
+            "t": "b",
+            "x": "h",
+            "y": "e",
+            "z": "k"
+          },
+          "seed": 1902
+        },
+        {
+          "discovery": {
+            "bits_per_event": 4.701239608815877,
+            "events": 194515,
+            "unigram_bits_per_event": 4.132953000023788
+          },
+          "heldout": {
+            "bits_per_event": 4.6121232382611295,
+            "events": 13884,
+            "unigram_bits_per_event": 4.094309931124894
+          },
+          "mapping": {
+            "a": "u",
+            "c": "o",
+            "d": "n",
+            "e": "i",
+            "f": "g",
+            "g": "d",
+            "h": "r",
+            "i": "l",
+            "k": "c",
+            "l": "s",
+            "m": "y",
+            "n": "z",
+            "o": "a",
+            "p": "b",
+            "q": "f",
+            "r": "m",
+            "s": "t",
+            "t": "v",
+            "x": "h",
+            "y": "e",
+            "z": "x"
+          },
+          "seed": 1903
+        }
+      ]
+    }
+  }
+}

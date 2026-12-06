@@ -1,0 +1,37 @@
+{
+  "authorship": "Flo's Lobster",
+  "checks": [
+    {
+      "alphabet_size": 26,
+      "identical_key_initial_best_and_accept_count": true,
+      "seed": 1901
+    },
+    {
+      "alphabet_size": 26,
+      "identical_key_initial_best_and_accept_count": true,
+      "seed": 1902
+    },
+    {
+      "alphabet_size": 26,
+      "identical_key_initial_best_and_accept_count": true,
+      "seed": 1903
+    },
+    {
+      "alphabet_size": 8,
+      "identical_key_initial_best_and_accept_count": true,
+      "seed": 1901
+    },
+    {
+      "alphabet_size": 8,
+      "identical_key_initial_best_and_accept_count": true,
+      "seed": 1902
+    },
+    {
+      "alphabet_size": 8,
+      "identical_key_initial_best_and_accept_count": true,
+      "seed": 1903
+    }
+  ],
+  "method": "Six complete30000-proposal trajectory comparisons, original versus lookup cache; synthetic input only.",
+  "passed": true
+}

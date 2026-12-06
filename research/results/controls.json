@@ -1,0 +1,2200 @@
+{
+  "continuation_only_position": {
+    "selected_initial": "p",
+    "discovery_enrichment_candidates": {
+      "s": 1.5017094277102794,
+      "d": 2.378176403270506,
+      "y": 4.704558766106989,
+      "o": 0.656158812938474,
+      "c": 0.16696453410965165,
+      "q": 0.8121224284527297,
+      "t": 4.144368131868132,
+      "l": 0.6851430943157563
+    },
+    "discovery": {
+      "lines": 1456,
+      "first_count": 23,
+      "first_total": 1456,
+      "interior_count": 17,
+      "interior_total": 10146,
+      "difference": 0.014121166139202803,
+      "null": {
+        "mean": 0.00031464251069075906,
+        "p025": -0.0028613831467172684,
+        "p975": 0.0033230494126413697
+      },
+      "p_upper": 0.005,
+      "initial_component_first": {
+        "s": 253,
+        "d": 272,
+        "y": 266,
+        "o": 200,
+        "c": 53,
+        "q": 205,
+        "t": 113,
+        "r": 13,
+        "h": 1,
+        "l": 41,
+        "p": 23,
+        "k": 6,
+        "x": 1,
+        "a": 4,
+        "f": 3,
+        "e": 2
+      },
+      "initial_component_interior": {
+        "c": 2212,
+        "o": 2124,
+        "y": 394,
+        "k": 336,
+        "s": 1174,
+        "a": 545,
+        "d": 797,
+        "t": 190,
+        "p": 17,
+        "r": 125,
+        "l": 417,
+        "q": 1759,
+        "e": 35,
+        "i": 4,
+        "g": 4,
+        "f": 9,
+        "x": 4
+      },
+      "final_component_last": {
+        "n": 199,
+        "a": 4,
+        "s": 49,
+        "y": 567,
+        "d": 35,
+        "l": 157,
+        "m": 265,
+        "r": 127,
+        "o": 17,
+        "g": 26,
+        "i": 1,
+        "f": 1,
+        "h": 2,
+        "t": 1
+      },
+      "final_component_interior": {
+        "r": 1561,
+        "y": 4163,
+        "n": 1799,
+        "e": 23,
+        "d": 138,
+        "s": 297,
+        "l": 1704,
+        "o": 274,
+        "m": 118,
+        "t": 14,
+        "h": 15,
+        "k": 15,
+        "g": 4,
+        "a": 14,
+        "i": 3,
+        "c": 1,
+        "p": 1,
+        "x": 2
+      },
+      "mean_component_length_first": 5.364010989010989,
+      "mean_component_length_interior": 4.979006505026612
+    },
+    "validation": {
+      "lines": 1629,
+      "first_count": 18,
+      "first_total": 1629,
+      "interior_count": 17,
+      "interior_total": 9823,
+      "difference": 0.009319091567147348,
+      "null": {
+        "mean": -1.7698846956156564e-05,
+        "p025": -0.002541985156921463,
+        "p975": 0.0030816164340877732
+      },
+      "p_upper": 0.005,
+      "initial_component_first": {
+        "d": 304,
+        "q": 265,
+        "c": 77,
+        "o": 270,
+        "s": 282,
+        "y": 271,
+        "k": 17,
+        "p": 18,
+        "t": 94,
+        "l": 24,
+        "a": 3,
+        "e": 2,
+        "r": 2
+      },
+      "initial_component_interior": {
+        "c": 2365,
+        "s": 1172,
+        "y": 303,
+        "d": 735,
+        "a": 465,
+        "k": 357,
+        "q": 1573,
+        "o": 2126,
+        "l": 378,
+        "p": 17,
+        "t": 173,
+        "r": 112,
+        "e": 34,
+        "f": 7,
+        "g": 1,
+        "i": 5
+      },
+      "final_component_last": {
+        "h": 4,
+        "n": 311,
+        "d": 49,
+        "y": 600,
+        "l": 191,
+        "r": 120,
+        "g": 18,
+        "o": 20,
+        "s": 66,
+        "m": 237,
+        "t": 2,
+        "a": 6,
+        "f": 3,
+        "p": 1
+      },
+      "final_component_interior": {
+        "r": 1397,
+        "s": 282,
+        "y": 4236,
+        "d": 142,
+        "n": 1624,
+        "l": 1710,
+        "o": 243,
+        "m": 97,
+        "e": 20,
+        "h": 11,
+        "t": 12,
+        "a": 16,
+        "k": 22,
+        "g": 5,
+        "f": 2,
+        "c": 1,
+        "i": 2,
+        "p": 1
+      },
+      "mean_component_length_first": 5.268876611418048,
+      "mean_component_length_interior": 4.945332383182327
+    }
+  },
+  "continuation_rows": 3137,
+  "grouped_folio_section_null": {
+    "support": {
+      "train": {
+        "T": 5,
+        "H": 53,
+        "A": 2,
+        "C": 5,
+        "B": 10,
+        "P": 8,
+        "S": 10
+      },
+      "test": {
+        "H": 75,
+        "A": 3,
+        "C": 1,
+        "B": 10,
+        "P": 8,
+        "S": 13
+      }
+    },
+    "classes": [
+      "B",
+      "H",
+      "P",
+      "S"
+    ],
+    "train_pages": [
+      "f1v",
+      "f3r",
+      "f3v",
+      "f4r",
+      "f4v",
+      "f10r",
+      "f10v",
+      "f11r",
+      "f11v",
+      "f13r",
+      "f13v",
+      "f18r",
+      "f18v",
+      "f23r",
+      "f23v",
+      "f26r",
+      "f26v",
+      "f28r",
+      "f28v",
+      "f29r",
+      "f29v",
+      "f30r",
+      "f30v",
+      "f33r",
+      "f33v",
+      "f38r",
+      "f38v",
+      "f43r",
+      "f43v",
+      "f44r",
+      "f44v",
+      "f45r",
+      "f45v",
+      "f46r",
+      "f46v",
+      "f51r",
+      "f51v",
+      "f54r",
+      "f54v",
+      "f55r",
+      "f55v",
+      "f56r",
+      "f56v",
+      "f57r",
+      "f66v",
+      "f75r",
+      "f75v",
+      "f76r",
+      "f76v",
+      "f79r",
+      "f79v",
+      "f80r",
+      "f80v",
+      "f82r",
+      "f82v",
+      "f87r",
+      "f87v",
+      "f89r1",
+      "f89r2",
+      "f89v2",
+      "f89v1",
+      "f95r1",
+      "f95r2",
+      "f95v2",
+      "f95v1",
+      "f96r",
+      "f96v",
+      "f100r",
+      "f100v",
+      "f101r",
+      "f101v",
+      "f105r",
+      "f105v",
+      "f106r",
+      "f106v",
+      "f111r",
+      "f111v",
+      "f114r",
+      "f114v",
+      "f115r",
+      "f115v"
+    ],
+    "test_pages": [
+      "f2r",
+      "f2v",
+      "f5r",
+      "f5v",
+      "f6r",
+      "f6v",
+      "f7r",
+      "f7v",
+      "f8r",
+      "f8v",
+      "f9r",
+      "f9v",
+      "f14r",
+      "f14v",
+      "f15r",
+      "f15v",
+      "f16r",
+      "f16v",
+      "f17r",
+      "f17v",
+      "f19r",
+      "f19v",
+      "f20r",
+      "f20v",
+      "f21r",
+      "f21v",
+      "f22r",
+      "f22v",
+      "f24r",
+      "f24v",
+      "f25r",
+      "f25v",
+      "f27r",
+      "f27v",
+      "f31r",
+      "f31v",
+      "f32r",
+      "f32v",
+      "f34r",
+      "f34v",
+      "f35r",
+      "f35v",
+      "f36r",
+      "f36v",
+      "f37r",
+      "f37v",
+      "f39r",
+      "f39v",
+      "f40r",
+      "f40v",
+      "f41r",
+      "f41v",
+      "f42r",
+      "f42v",
+      "f47r",
+      "f47v",
+      "f48r",
+      "f48v",
+      "f49r",
+      "f49v",
+      "f50r",
+      "f50v",
+      "f52r",
+      "f52v",
+      "f53r",
+      "f53v",
+      "f65v",
+      "f77r",
+      "f77v",
+      "f78r",
+      "f78v",
+      "f81r",
+      "f81v",
+      "f83r",
+      "f83v",
+      "f84r",
+      "f84v",
+      "f88r",
+      "f88v",
+      "f90r1",
+      "f90r2",
+      "f90v2",
+      "f90v1",
+      "f93r",
+      "f93v",
+      "f94r",
+      "f94v",
+      "f99r",
+      "f99v",
+      "f102r1",
+      "f102r2",
+      "f102v2",
+      "f102v1",
+      "f103r",
+      "f103v",
+      "f104r",
+      "f104v",
+      "f107r",
+      "f107v",
+      "f108r",
+      "f108v",
+      "f112r",
+      "f112v",
+      "f113r",
+      "f113v",
+      "f116r"
+    ],
+    "tokens": {
+      "balanced_accuracy": 0.7242628205128205,
+      "chance": 0.25,
+      "null": {
+        "mean": 0.25989466563587166,
+        "p025": 0.24333333333333335,
+        "p975": 0.375
+      },
+      "p_upper": 0.005,
+      "confusion": {
+        "B": {
+          "B": 10
+        },
+        "H": {
+          "H": 68,
+          "B": 4,
+          "S": 3
+        },
+        "P": {
+          "H": 5,
+          "P": 3
+        },
+        "S": {
+          "B": 5,
+          "S": 8
+        }
+      },
+      "predictions": [
+        {
+          "page": "f2r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f2v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f5r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f5v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f6r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f6v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f7r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f7v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f8r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f8v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f9r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f9v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f14r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f14v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f15r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f15v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f16r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f16v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f17r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f17v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f19r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f19v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f20r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f20v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f21r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f21v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f22r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f22v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f24r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f24v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f25r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f25v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f27r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f27v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f31r",
+          "actual": "H",
+          "predicted": "B",
+          "quire": "D",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f31v",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "D",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f32r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f32v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f34r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f34v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f35r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f35v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f36r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f36v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f37r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f37v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f39r",
+          "actual": "H",
+          "predicted": "B",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f39v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f40r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f40v",
+          "actual": "H",
+          "predicted": "B",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f41r",
+          "actual": "H",
+          "predicted": "B",
+          "quire": "F",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f41v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f42r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f42v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f47r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f47v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f48r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f48v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f49r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f49v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f50r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f50v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f52r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f52v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f53r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f53v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f65v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "H",
+          "hand": null,
+          "inherited_L": null
+        },
+        {
+          "page": "f77r",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f77v",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f78r",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f78v",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f81r",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f81v",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f83r",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f83v",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f84r",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f84v",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f88r",
+          "actual": "P",
+          "predicted": "H",
+          "quire": "O",
+          "hand": "4",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f88v",
+          "actual": "P",
+          "predicted": "H",
+          "quire": "O",
+          "hand": "4",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f90r1",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "O",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f90r2",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "O",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f90v2",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "O",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f90v1",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "O",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f93r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "Q",
+          "hand": "4",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f93v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "Q",
+          "hand": "4",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f94r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "Q",
+          "hand": "5",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f94v",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "Q",
+          "hand": "5",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f99r",
+          "actual": "P",
+          "predicted": "H",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f99v",
+          "actual": "P",
+          "predicted": "P",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f102r1",
+          "actual": "P",
+          "predicted": "P",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f102r2",
+          "actual": "P",
+          "predicted": "H",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f102v2",
+          "actual": "P",
+          "predicted": "P",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f102v1",
+          "actual": "P",
+          "predicted": "H",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f103r",
+          "actual": "S",
+          "predicted": "B",
+          "quire": "T",
+          "hand": "X",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f103v",
+          "actual": "S",
+          "predicted": "B",
+          "quire": "T",
+          "hand": "X",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f104r",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": "X",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f104v",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": "X",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f107r",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f107v",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f108r",
+          "actual": "S",
+          "predicted": "B",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f108v",
+          "actual": "S",
+          "predicted": "B",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f112r",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f112v",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f113r",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f113v",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f116r",
+          "actual": "S",
+          "predicted": "B",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        }
+      ]
+    },
+    "eva_components": {
+      "balanced_accuracy": 0.8318269230769231,
+      "chance": 0.25,
+      "null": {
+        "mean": 0.23893763690246103,
+        "p025": 0.03333333333333333,
+        "p975": 0.522724358974359
+      },
+      "p_upper": 0.005,
+      "confusion": {
+        "B": {
+          "B": 10
+        },
+        "H": {
+          "H": 57,
+          "P": 6,
+          "S": 8,
+          "B": 4
+        },
+        "P": {
+          "P": 7,
+          "B": 1
+        },
+        "S": {
+          "B": 4,
+          "S": 9
+        }
+      },
+      "predictions": [
+        {
+          "page": "f2r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f2v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f5r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f5v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f6r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f6v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f7r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f7v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f8r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f8v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "A",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f9r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f9v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f14r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f14v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f15r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f15v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f16r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f16v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "B",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f17r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f17v",
+          "actual": "H",
+          "predicted": "P",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f19r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f19v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f20r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f20v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f21r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f21v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f22r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f22v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f24r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f24v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "C",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f25r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f25v",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f27r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f27v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f31r",
+          "actual": "H",
+          "predicted": "B",
+          "quire": "D",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f31v",
+          "actual": "H",
+          "predicted": "P",
+          "quire": "D",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f32r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f32v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "D",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f34r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f34v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f35r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f35v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f36r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f36v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f37r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f37v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f39r",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f39v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f40r",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f40v",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "E",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f41r",
+          "actual": "H",
+          "predicted": "B",
+          "quire": "F",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f41v",
+          "actual": "H",
+          "predicted": "B",
+          "quire": "F",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f42r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f42v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f47r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f47v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f48r",
+          "actual": "H",
+          "predicted": "B",
+          "quire": "F",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f48v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "F",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f49r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f49v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f50r",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "G",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f50v",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "G",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f52r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f52v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f53r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f53v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "G",
+          "hand": "1",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f65v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "H",
+          "hand": null,
+          "inherited_L": null
+        },
+        {
+          "page": "f77r",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f77v",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f78r",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f78v",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f81r",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f81v",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f83r",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f83v",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f84r",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f84v",
+          "actual": "B",
+          "predicted": "B",
+          "quire": "M",
+          "hand": "2",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f88r",
+          "actual": "P",
+          "predicted": "P",
+          "quire": "O",
+          "hand": "4",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f88v",
+          "actual": "P",
+          "predicted": "P",
+          "quire": "O",
+          "hand": "4",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f90r1",
+          "actual": "H",
+          "predicted": "P",
+          "quire": "O",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f90r2",
+          "actual": "H",
+          "predicted": "P",
+          "quire": "O",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f90v2",
+          "actual": "H",
+          "predicted": "P",
+          "quire": "O",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f90v1",
+          "actual": "H",
+          "predicted": "P",
+          "quire": "O",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f93r",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "Q",
+          "hand": "4",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f93v",
+          "actual": "H",
+          "predicted": "H",
+          "quire": "Q",
+          "hand": "4",
+          "inherited_L": "A"
+        },
+        {
+          "page": "f94r",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "Q",
+          "hand": "5",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f94v",
+          "actual": "H",
+          "predicted": "S",
+          "quire": "Q",
+          "hand": "5",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f99r",
+          "actual": "P",
+          "predicted": "P",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f99v",
+          "actual": "P",
+          "predicted": "P",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f102r1",
+          "actual": "P",
+          "predicted": "P",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f102r2",
+          "actual": "P",
+          "predicted": "B",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f102v2",
+          "actual": "P",
+          "predicted": "P",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f102v1",
+          "actual": "P",
+          "predicted": "P",
+          "quire": "S",
+          "hand": null,
+          "inherited_L": "A"
+        },
+        {
+          "page": "f103r",
+          "actual": "S",
+          "predicted": "B",
+          "quire": "T",
+          "hand": "X",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f103v",
+          "actual": "S",
+          "predicted": "B",
+          "quire": "T",
+          "hand": "X",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f104r",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": "X",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f104v",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": "X",
+          "inherited_L": "B"
+        },
+        {
+          "page": "f107r",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f107v",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f108r",
+          "actual": "S",
+          "predicted": "B",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f108v",
+          "actual": "S",
+          "predicted": "B",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f112r",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f112v",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f113r",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f113v",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        },
+        {
+          "page": "f116r",
+          "actual": "S",
+          "predicted": "S",
+          "quire": "T",
+          "hand": null,
+          "inherited_L": "B"
+        }
+      ]
+    }
+  },
+  "continuation_initials": {
+    "discovery": {
+      "s": 254,
+      "d": 274,
+      "y": 269,
+      "o": 200,
+      "c": 53,
+      "q": 208,
+      "t": 113,
+      "r": 14,
+      "h": 1,
+      "l": 41,
+      "p": 23,
+      "k": 6,
+      "x": 1,
+      "a": 4,
+      "f": 3,
+      "e": 2
+    },
+    "validation": {
+      "d": 306,
+      "q": 267,
+      "c": 80,
+      "o": 275,
+      "s": 289,
+      "y": 274,
+      "k": 17,
+      "p": 18,
+      "t": 95,
+      "l": 24,
+      "a": 3,
+      "e": 2,
+      "r": 2
+    }
+  }
+}

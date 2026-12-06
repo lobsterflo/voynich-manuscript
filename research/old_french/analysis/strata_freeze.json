@@ -1,0 +1,10 @@
+{
+  "authorship": "Flo's Lobster",
+  "files": {
+    "STRATA_NOTE.md": "482693bb2ec73ef6030c457ebe99a9b7f6fe19fe3de01cce0f0319802ff7f72d",
+    "strata_diagnostics.py": "b6999371bb5b418b6582327b24c33dccd2c445e4dd593b18226aa88c6e4c4403"
+  },
+  "frozen_at_utc": "2026-12-06T20:00:44.295944+00:00",
+  "numerical_voynich_scores_or_keys_inspected": false,
+  "primary_statistical_design_changed": false
+}

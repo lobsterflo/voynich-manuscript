@@ -1,0 +1,41 @@
+[
+  {
+    "folio": "1r",
+    "image_id": "1006076",
+    "pdf_page_one_based": 4,
+    "crop_box_points": [
+      125,
+      155,
+      490,
+      325
+    ],
+    "scale": 3,
+    "crop": "/tmp/voynich-1r-verified.png"
+  },
+  {
+    "folio": "3r",
+    "image_id": "1006080",
+    "pdf_page_one_based": 8,
+    "crop_box_points": [
+      120,
+      345,
+      475,
+      540
+    ],
+    "scale": 3,
+    "crop": "/tmp/voynich-3r-verified.png"
+  },
+  {
+    "folio": "10r",
+    "image_id": "1006094",
+    "pdf_page_one_based": 22,
+    "crop_box_points": [
+      130,
+      150,
+      470,
+      350
+    ],
+    "scale": 3,
+    "crop": "/tmp/voynich-10r-verified.png"
+  }
+]

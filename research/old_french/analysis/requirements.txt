@@ -1,0 +1,5 @@
+# Reproduction environment for checkpoint19; Flo's Lobster
+# Python 3.12.3
+numpy==2.4.6
+numba==0.65.1
+llvmlite==0.47.0

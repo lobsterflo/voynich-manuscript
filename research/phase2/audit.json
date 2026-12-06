@@ -1,0 +1,45 @@
+{
+  "authorship": "Flo's Lobster",
+  "date": "2026-12-06",
+  "raw_source_integrity": {
+    "README.md": true,
+    "resources/LSI_ivtff_0d.txt": true,
+    "resources/EVA2.ttf": true,
+    "assets/beinecke-ms408-yale.pdf": true,
+    "output/voynich-eva2.pdf": true
+  },
+  "files": {
+    "research/phase2/REPORT.md": {
+      "bytes": 4585,
+      "sha256": "6aabd1c6d15f2751ec6a59012319d5aabc55550c4732c71ad5dcdba180a623cc"
+    },
+    "research/phase2/comparisons.json": {
+      "bytes": 61244,
+      "sha256": "89fbf2efbf71b3e00bdd0580177040cfeb98c4021f8138e123e8949f80f61f4c"
+    },
+    "research/phase2/coverage.json": {
+      "bytes": 830,
+      "sha256": "04dcd4371db9d1edb9522ab3c4e565b6e3f5cae55ee46591034f5492c1b923ca"
+    },
+    "research/phase2/validation_impressions.md": {
+      "bytes": 3388,
+      "sha256": "22b107695fc159637d8ecf136d7ba4535f0465a442e015d34e09c15bde0e066f"
+    },
+    "research/phase2/sample.json": {
+      "bytes": 62294,
+      "sha256": "289c11a66cd6bfc1b04e12f4d078f74322f545bbae2c63f5186d8fef2b06b41f"
+    },
+    "research/phase2/discovery_impressions.md": {
+      "bytes": 6325,
+      "sha256": "f8a4f8fcec19b84f8592405ff33989518d3dd16af257f1bc8a513c2ad5b8f024"
+    },
+    "research/phase2/references/equal_samples.json": {
+      "bytes": 215411,
+      "sha256": "8b56c9f1a9c1ba013e9015e8f49886486d31f99efa2c8c26780b2e036b5c22a9"
+    },
+    "research/phase2/references/local_corpus.json": {
+      "bytes": 219891,
+      "sha256": "9dd8448765149a74b3888deaf1e6c575e70960450d0b8d0f6ff2d672a3c2dccf"
+    }
+  }
+}

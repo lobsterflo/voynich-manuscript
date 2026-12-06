@@ -1,0 +1,13 @@
+row,column,faces
+A,multi_panel,1
+A,single_panel,7
+B,single_panel,20
+C,multi_panel,2
+C,single_panel,10
+H,single_panel,129
+P,multi_panel,6
+P,single_panel,10
+S,single_panel,23
+T,single_panel,5
+Z,multi_panel,2
+Z,single_panel,10

@@ -1,0 +1,52 @@
+{
+  "passages": 18,
+  "records": 108,
+  "usable_tokens": 615,
+  "sections": {
+    "H": 4,
+    "T": 1,
+    "C": 1,
+    "A": 2,
+    "Z": 2,
+    "B": 3,
+    "P": 3,
+    "S": 2
+  },
+  "layouts": {
+    "prose": 12,
+    "labels": 6
+  },
+  "min_folio": 1,
+  "max_folio": 112,
+  "pages": [
+    "f15r",
+    "f43r",
+    "f87r",
+    "f1r",
+    "f86v5",
+    "f68r1",
+    "f72r1",
+    "f81r",
+    "f88v",
+    "f112v",
+    "f75v",
+    "f89r2",
+    "f47v",
+    "f78v",
+    "f99r",
+    "f108v",
+    "f70v2",
+    "f67r2"
+  ],
+  "text_characters": 5817,
+  "split_tokens": {
+    "discovery": 401,
+    "validation": 214
+  },
+  "discontinuous_prose": [
+    "D04",
+    "V03"
+  ],
+  "token_counter_unavailable": "tiktoken encoding cache absent; earlier fetch failed ConnectionError; no repeated network request",
+  "approx_excerpt_model_tokens": 1939
+}

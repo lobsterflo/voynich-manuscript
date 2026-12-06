@@ -1,0 +1,56 @@
+{
+  "artifact_sha256": {
+    "PROTOCOL.md": "a7f0ae370190dd0fd144ff0b75756d69a75274a91e0f0fa4f37688f941fe7365",
+    "REPORT.md": "e39e8f467c57c5850f5c8d7e1268575f4fa775cc29d92a7b82ec2289a43b6675",
+    "freeze.json": "e85e49955ebd5bc01de36a94c91c894c01288d4599f2d39aeabff5025f71cd48",
+    "log_prefix.json": "19458c1a380a35cca62407ef3350c1cd2a62aea8af73b7237b96bb0198ad03f5",
+    "original_artifacts.json": "cfbc9443c5f5a83dc50de4f4f4ca64ca5ecc745eb76f5cf710e6e4e30c45f64b",
+    "report.py": "d989df9c716fb37408e223423c9a414588f3af1141985d9d5fcdc0303e229e37",
+    "rerun/results.json": "6bb7ff1eccaea998971e82efeb66c80baa07f7396e7cc4cb0e8cff743ee2fd4f",
+    "results.json": "6bb7ff1eccaea998971e82efeb66c80baa07f7396e7cc4cb0e8cff743ee2fd4f",
+    "run.py": "c29d866a2b696eea5ce8944463a2cbfa2ae9f0592b5932746c575b03fdc72521",
+    "validate.py": "80f1d403459ad89db8cb34daff0903669f9d093f4af7d02f289904acd32870ad"
+  },
+  "authorship": "Flo's Lobster",
+  "control_invariants": "checked every train/test perturbation during complete scoring and rerun: position inventories, masks, endpoints, eligible counts and baseline component losses",
+  "date": "2026-12-06",
+  "fixtures": "direct event probabilities, partition totals, normalization, finite OOV, singleton/two-component words, coalescence and uncertainty/record resets passed; three algebraic toy gain vectors verified by exhaustive fair-bit enumeration",
+  "git_status": "?? research/",
+  "log_prefix": "unchanged",
+  "original_scores": "per-folio whole-word position/context scores and folds match checkpoint15; all 49 frozen and 19 refit whole-word controls match for line/page in both encodings",
+  "parse_provenance": "all 5216 H records equal original source parse; no bodies printed",
+  "protected_artifacts": 68,
+  "rerun": "byte-identical complete independent scoring run",
+  "source_integrity": {
+    "README.md": {
+      "actual": "cb0dbc9615cbfc7bf561f5d8dd1e168a79bddb7cef9a172e1e8f37fdcbe3d733",
+      "bytes": 8291,
+      "expected": "cb0dbc9615cbfc7bf561f5d8dd1e168a79bddb7cef9a172e1e8f37fdcbe3d733",
+      "expected_bytes": 8291
+    },
+    "assets/beinecke-ms408-yale.pdf": {
+      "actual": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761",
+      "bytes": 118428581,
+      "expected": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761",
+      "expected_bytes": 118428581
+    },
+    "output/voynich-eva2.pdf": {
+      "actual": "c78fe727ed61c113211a02fdddce0bcced96eee2d03bc0a11f0e58a0a9dcdc39",
+      "bytes": 241636,
+      "expected": "c78fe727ed61c113211a02fdddce0bcced96eee2d03bc0a11f0e58a0a9dcdc39",
+      "expected_bytes": 241636
+    },
+    "resources/EVA2.ttf": {
+      "actual": "80862a77e038d8d4359a4a677d340e9d97bb79772c64feb992a5ad4aaf9347e4",
+      "bytes": 55416,
+      "expected": "80862a77e038d8d4359a4a677d340e9d97bb79772c64feb992a5ad4aaf9347e4",
+      "expected_bytes": 55416
+    },
+    "resources/LSI_ivtff_0d.txt": {
+      "actual": "6e24208f592fe9d8d5445fea8c628a7803eabb30864c93c1e4e842d4b5c9248c",
+      "bytes": 1754312,
+      "expected": "6e24208f592fe9d8d5445fea8c628a7803eabb30864c93c1e4e842d4b5c9248c",
+      "expected_bytes": 1754312
+    }
+  }
+}

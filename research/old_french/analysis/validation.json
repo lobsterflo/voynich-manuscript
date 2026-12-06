@@ -1,0 +1,72 @@
+{
+  "authorship": "Flo's Lobster",
+  "checks": [
+    "slow conditional probabilities and normalisation",
+    "direct event score reconstruction",
+    "unknown/unobserved histories finite",
+    "short-word/full/interior invariants",
+    "orthographic normalisation and fixed coalescence",
+    "original protocol/scripts plus prospective evaluation/continuation freezes intact",
+    "all protected pre-existing research and original source byte counts/hashes intact",
+    "pre-checkpoint19 log prefix intact",
+    "unchanged archive/metadata hashes bind prior member hashes and219 joins; ZIP directory sizes checked without TXT reread",
+    "saved native orthography summaries and source-audit binding reconstruct",
+    "complete independently searched rerun is byte-identical; no shared fit checkpoints",
+    "saved French sufficient-state/reference summaries match; all scorer histories normalise and remain finite",
+    "training/heldout source-family separation and unchanged per-family caps/counts",
+    "all positive seed scores, known-cipher roundtrip, held-out character/word recovery and calibration flags reconstruct",
+    "all195 fits/585 keys injective; unchanged discovery-only seed selection",
+    "derived saved-H segments retain34355 P tokens/99 groups and complete grouped fivefold holdouts",
+    "all180 matched decoy shuffles regenerated; every seed discovery/test score reconstructed",
+    "all actual seed scores, folio aggregates, conditional bootstrap intervals and proxy gates reconstruct",
+    "prospective discovery-frequency stability correction reconstructed without key/likelihood changes",
+    "incremental585-start/195-fit manifests complete and independently stored in both runs",
+    "six complete original/cached synthetic optimiser trajectories agree (pre-Voynich inspection)"
+  ],
+  "corpus_audit_sha256": "99e7300a41f2e066ce20a91b6203738f7f2f7df4f1dcf4ee7f15e560c8684fb0",
+  "date": "2026-12-06",
+  "derived_state_hashes": {
+    "french_state.pkl.gz": "eb671c6fc44076866970426657e7b7a37fd04425596d093114fa90475b646c59",
+    "voynich_segments.pkl.gz": "0147e74dfa274a50b56e7d651dbf70028ce694974272b5980734dd300c3497bd"
+  },
+  "freeze_sha256": "2ee7f951d525cba78d796fcaf3dbce240f618014d113fa2b754d74852b054564",
+  "passed": true,
+  "protected_artifact_count": 95,
+  "protocol_sha256": "6d0ae82dce5302b3852d6f1cd756388c128b0d31ed0fff0ef971e44166fe2642",
+  "rerun_sha256": "b19eac3fcabd153152567a2646b07f6ea3e5a93252c684f0142f4f79f2d3264e",
+  "results_sha256": "b19eac3fcabd153152567a2646b07f6ea3e5a93252c684f0142f4f79f2d3264e",
+  "resume_freeze_sha256": "e7c86fe2d74697c263740ceb57b63a1c4287d71a4f882da9be7474b57edd3c37",
+  "source_body_reread": false,
+  "sources_original": {
+    "README.md": {
+      "actual": "cb0dbc9615cbfc7bf561f5d8dd1e168a79bddb7cef9a172e1e8f37fdcbe3d733",
+      "bytes": 8291,
+      "expected": "cb0dbc9615cbfc7bf561f5d8dd1e168a79bddb7cef9a172e1e8f37fdcbe3d733",
+      "expected_bytes": 8291
+    },
+    "assets/beinecke-ms408-yale.pdf": {
+      "actual": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761",
+      "bytes": 118428581,
+      "expected": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761",
+      "expected_bytes": 118428581
+    },
+    "output/voynich-eva2.pdf": {
+      "actual": "c78fe727ed61c113211a02fdddce0bcced96eee2d03bc0a11f0e58a0a9dcdc39",
+      "bytes": 241636,
+      "expected": "c78fe727ed61c113211a02fdddce0bcced96eee2d03bc0a11f0e58a0a9dcdc39",
+      "expected_bytes": 241636
+    },
+    "resources/EVA2.ttf": {
+      "actual": "80862a77e038d8d4359a4a677d340e9d97bb79772c64feb992a5ad4aaf9347e4",
+      "bytes": 55416,
+      "expected": "80862a77e038d8d4359a4a677d340e9d97bb79772c64feb992a5ad4aaf9347e4",
+      "expected_bytes": 55416
+    },
+    "resources/LSI_ivtff_0d.txt": {
+      "actual": "6e24208f592fe9d8d5445fea8c628a7803eabb30864c93c1e4e842d4b5c9248c",
+      "bytes": 1754312,
+      "expected": "6e24208f592fe9d8d5445fea8c628a7803eabb30864c93c1e4e842d4b5c9248c",
+      "expected_bytes": 1754312
+    }
+  }
+}

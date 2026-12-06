@@ -1,0 +1,10 @@
+{
+  "authorship": "Flo's Lobster",
+  "files": {
+    "PREFILL_NOTE.md": "af8dd0d2f929b891bf096c02815a4c7a02c6add2aa6d88c9ebcbf05fd1abdccd",
+    "prefill.py": "d7e9cfb032efa263276fdaaffd4fff6c9e380519c795c8d8ded1cb339b65e08e"
+  },
+  "frozen_at_utc": "2026-12-06T19:52:28.897454+00:00",
+  "numerical_voynich_scores_or_keys_inspected": false,
+  "statistical_design_changed": false
+}

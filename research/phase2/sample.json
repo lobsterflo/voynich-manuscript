@@ -1,0 +1,2819 @@
+{
+  "authorship": "Flo's Lobster",
+  "seed": "flo-phase2-408",
+  "source_sha256": "6e24208f592fe9d8d5445fea8c628a7803eabb30864c93c1e4e842d4b5c9248c",
+  "algorithm": "Minimum SHA256(seed|spec-index|page|kind|window-first-line) among six-record windows; distinct folio numbers; herbal thirds by distinct numeric folios",
+  "samples": [
+    {
+      "id": "D01",
+      "split": "discovery",
+      "section": "H",
+      "layout": "prose",
+      "page": "f15r",
+      "kind": "P0",
+      "meta": {
+        "I": "H",
+        "Q": "B",
+        "P": "K",
+        "L": "A",
+        "H": "1"
+      },
+      "lines": [
+        {
+          "locator": "<f15r.8,+P0;H>",
+          "body": "shocthy.tol.kaiin.s<-><!plant>dain.ctholy<-><!plant>",
+          "source_line": 4941,
+          "tokens": [
+            "shocthy",
+            "tol",
+            "kaiin",
+            "s",
+            "dain",
+            "ctholy"
+          ],
+          "segments": [
+            [
+              "shocthy",
+              "tol",
+              "kaiin",
+              "s"
+            ],
+            [
+              "dain",
+              "ctholy"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f15r.9,+P0;H>",
+          "body": "octhain.qokaiin.chos<-><!plant>odaiin.cthl.s.y<-><!plant>",
+          "source_line": 4946,
+          "tokens": [
+            "octhain",
+            "qokaiin",
+            "chos",
+            "odaiin",
+            "cthl",
+            "s",
+            "y"
+          ],
+          "segments": [
+            [
+              "octhain",
+              "qokaiin",
+              "chos"
+            ],
+            [
+              "odaiin",
+              "cthl",
+              "s",
+              "y"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f15r.10,+P0;H>",
+          "body": "ychain.chckhhy.okshy<-><!plant>saiiin.dol!chds<-><!plant>",
+          "source_line": 4951,
+          "tokens": [
+            "ychain",
+            "chckhhy",
+            "okshy",
+            "saiiin",
+            "dolchds"
+          ],
+          "segments": [
+            [
+              "ychain",
+              "chckhhy",
+              "okshy"
+            ],
+            [
+              "saiiin",
+              "dolchds"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f15r.11,+P0;H>",
+          "body": "okaiin.otaiin.chl.s!y<-><!plant>chor.choross<-><!plant>",
+          "source_line": 4956,
+          "tokens": [
+            "okaiin",
+            "otaiin",
+            "chl",
+            "sy",
+            "chor",
+            "choross"
+          ],
+          "segments": [
+            [
+              "okaiin",
+              "otaiin",
+              "chl",
+              "sy"
+            ],
+            [
+              "chor",
+              "choross"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f15r.12,+P0;H>",
+          "body": "qotor.shor.tcheor.chy<-><!plant>cthaiin<-><!plant>shan ",
+          "source_line": 4961,
+          "tokens": [
+            "qotor",
+            "shor",
+            "tcheor",
+            "chy",
+            "cthaiin",
+            "shan"
+          ],
+          "segments": [
+            [
+              "qotor",
+              "shor",
+              "tcheor",
+              "chy"
+            ],
+            [
+              "cthaiin"
+            ],
+            [
+              "shan"
+            ]
+          ]
+        },
+        {
+          "locator": "<f15r.13,+P0;H>",
+          "body": "ykshol.dor.sheey.cthy.dain<-><!plant>sky<-><!plant>shor.shoty ",
+          "source_line": 4966,
+          "tokens": [
+            "ykshol",
+            "dor",
+            "sheey",
+            "cthy",
+            "dain",
+            "sky",
+            "shor",
+            "shoty"
+          ],
+          "segments": [
+            [
+              "ykshol",
+              "dor",
+              "sheey",
+              "cthy",
+              "dain"
+            ],
+            [
+              "sky"
+            ],
+            [
+              "shor",
+              "shoty"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 38,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "D02",
+      "split": "discovery",
+      "section": "H",
+      "layout": "prose",
+      "page": "f43r",
+      "kind": "P0",
+      "meta": {
+        "I": "H",
+        "Q": "F",
+        "P": "E",
+        "L": "B",
+        "H": "2"
+      },
+      "lines": [
+        {
+          "locator": "<f43r.3,+P0;H>",
+          "body": "yty.yty.oty.she.ody.sh!y.olor.ytch?y.kaiin.chky.qotydy.dar.aiin.ykam ",
+          "source_line": 10011,
+          "tokens": [
+            "yty",
+            "yty",
+            "oty",
+            "she",
+            "ody",
+            "shy",
+            "olor",
+            "kaiin",
+            "chky",
+            "qotydy",
+            "dar",
+            "aiin",
+            "ykam"
+          ],
+          "segments": [
+            [
+              "yty",
+              "yty",
+              "oty",
+              "she",
+              "ody",
+              "shy",
+              "olor",
+              null,
+              "kaiin",
+              "chky",
+              "qotydy",
+              "dar",
+              "aiin",
+              "ykam"
+            ]
+          ]
+        },
+        {
+          "locator": "<f43r.4,+P0;H>",
+          "body": "das!ar.ytey.tedy.kar.or.ar.she!kalchdy.cholty.qotaly.chedy.oty.otam ",
+          "source_line": 10016,
+          "tokens": [
+            "dasar",
+            "ytey",
+            "tedy",
+            "kar",
+            "or",
+            "ar",
+            "shekalchdy",
+            "cholty",
+            "qotaly",
+            "chedy",
+            "oty",
+            "otam"
+          ],
+          "segments": [
+            [
+              "dasar",
+              "ytey",
+              "tedy",
+              "kar",
+              "or",
+              "ar",
+              "shekalchdy",
+              "cholty",
+              "qotaly",
+              "chedy",
+              "oty",
+              "otam"
+            ]
+          ]
+        },
+        {
+          "locator": "<f43r.5,+P0;H>",
+          "body": "ykor.ch?dy.shekody.qotody.qotar.okedy.dar.choetchy.dam.otai!n.ytam ",
+          "source_line": 10022,
+          "tokens": [
+            "ykor",
+            "shekody",
+            "qotody",
+            "qotar",
+            "okedy",
+            "dar",
+            "choetchy",
+            "dam",
+            "otain",
+            "ytam"
+          ],
+          "segments": [
+            [
+              "ykor",
+              null,
+              "shekody",
+              "qotody",
+              "qotar",
+              "okedy",
+              "dar",
+              "choetchy",
+              "dam",
+              "otain",
+              "ytam"
+            ]
+          ]
+        },
+        {
+          "locator": "<f43r.6,+P0;H>",
+          "body": "kchedy.chedy.daly.cheody.cheol!keepchy<$>",
+          "source_line": 10028,
+          "tokens": [
+            "kchedy",
+            "chedy",
+            "daly",
+            "cheody",
+            "cheolkeepchy"
+          ],
+          "segments": [
+            [
+              "kchedy",
+              "chedy",
+              "daly",
+              "cheody",
+              "cheolkeepchy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f43r.7,+P0;H>",
+          "body": "pshesy.otey.kshdy.opchdy.kedar.okedy.chdy.shocphhy.dytydy.pchdy.kedy.dam ",
+          "source_line": 10034,
+          "tokens": [
+            "pshesy",
+            "otey",
+            "kshdy",
+            "opchdy",
+            "kedar",
+            "okedy",
+            "chdy",
+            "shocphhy",
+            "dytydy",
+            "pchdy",
+            "kedy",
+            "dam"
+          ],
+          "segments": [
+            [
+              "pshesy",
+              "otey",
+              "kshdy",
+              "opchdy",
+              "kedar",
+              "okedy",
+              "chdy",
+              "shocphhy",
+              "dytydy",
+              "pchdy",
+              "kedy",
+              "dam"
+            ]
+          ]
+        },
+        {
+          "locator": "<f43r.8,+P0;H>",
+          "body": "ytchedy.chedy.cheody.shy.qoiiin.sheeeky.chedy.dai!n.shy.ykol!or.otaiin.old ",
+          "source_line": 10040,
+          "tokens": [
+            "ytchedy",
+            "chedy",
+            "cheody",
+            "shy",
+            "qoiiin",
+            "sheeeky",
+            "chedy",
+            "dain",
+            "shy",
+            "ykolor",
+            "otaiin",
+            "old"
+          ],
+          "segments": [
+            [
+              "ytchedy",
+              "chedy",
+              "cheody",
+              "shy",
+              "qoiiin",
+              "sheeeky",
+              "chedy",
+              "dain",
+              "shy",
+              "ykolor",
+              "otaiin",
+              "old"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 64,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "D03",
+      "split": "discovery",
+      "section": "H",
+      "layout": "prose",
+      "page": "f87r",
+      "kind": "P0",
+      "meta": {
+        "I": "H",
+        "Q": "O",
+        "P": "A",
+        "L": "A",
+        "H": "4"
+      },
+      "lines": [
+        {
+          "locator": "<f87r.7,+P0;H>",
+          "body": "yteeodal.cho!keeody.shy.kol.sals.chekol<-><!plant>",
+          "source_line": 28591,
+          "tokens": [
+            "yteeodal",
+            "chokeeody",
+            "shy",
+            "kol",
+            "sals",
+            "chekol"
+          ],
+          "segments": [
+            [
+              "yteeodal",
+              "chokeeody",
+              "shy",
+              "kol",
+              "sals",
+              "chekol"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f87r.8,+P0;H>",
+          "body": "sol.sheor.ysaiin.chor.cheory.kchody<-><!plant>",
+          "source_line": 28594,
+          "tokens": [
+            "sol",
+            "sheor",
+            "ysaiin",
+            "chor",
+            "cheory",
+            "kchody"
+          ],
+          "segments": [
+            [
+              "sol",
+              "sheor",
+              "ysaiin",
+              "chor",
+              "cheory",
+              "kchody"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f87r.9,+P0;H>",
+          "body": "sor.sho!cthey.oteody.dchol.soraiin<-><!plant>",
+          "source_line": 28597,
+          "tokens": [
+            "sor",
+            "shocthey",
+            "oteody",
+            "dchol",
+            "soraiin"
+          ],
+          "segments": [
+            [
+              "sor",
+              "shocthey",
+              "oteody",
+              "dchol",
+              "soraiin"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f87r.10,+P0;H>",
+          "body": "sho.cthos.cheodal.ctheody.qoty<$><!plant>",
+          "source_line": 28600,
+          "tokens": [
+            "sho",
+            "cthos",
+            "cheodal",
+            "ctheody",
+            "qoty"
+          ],
+          "segments": [
+            [
+              "sho",
+              "cthos",
+              "cheodal",
+              "ctheody",
+              "qoty"
+            ]
+          ]
+        },
+        {
+          "locator": "<f87r.11,+P0;H>",
+          "body": "psheodshy.dal.shee.saldal.shol.aldy<-><!plant>",
+          "source_line": 28603,
+          "tokens": [
+            "psheodshy",
+            "dal",
+            "shee",
+            "saldal",
+            "shol",
+            "aldy"
+          ],
+          "segments": [
+            [
+              "psheodshy",
+              "dal",
+              "shee",
+              "saldal",
+              "shol",
+              "aldy"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f87r.12,+P0;H>",
+          "body": "ysheees.chetchy.teodar.otcheol.tockhy<-><!plant>",
+          "source_line": 28606,
+          "tokens": [
+            "ysheees",
+            "chetchy",
+            "teodar",
+            "otcheol",
+            "tockhy"
+          ],
+          "segments": [
+            [
+              "ysheees",
+              "chetchy",
+              "teodar",
+              "otcheol",
+              "tockhy"
+            ],
+            []
+          ]
+        }
+      ],
+      "usable_tokens": 33,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "D04",
+      "split": "discovery",
+      "section": "T",
+      "layout": "prose",
+      "page": "f1r",
+      "kind": "P0",
+      "meta": {
+        "I": "T",
+        "Q": "A",
+        "P": "A",
+        "L": "A",
+        "H": "1",
+        "X": "V"
+      },
+      "lines": [
+        {
+          "locator": "<f1r.5,+P0;H>",
+          "body": "dair.y.chear.cthaiin.cphar.cfhaiin",
+          "source_line": 1997,
+          "tokens": [
+            "dair",
+            "y",
+            "chear",
+            "cthaiin",
+            "cphar",
+            "cfhaiin"
+          ],
+          "segments": [
+            [
+              "dair",
+              "y",
+              "chear",
+              "cthaiin",
+              "cphar",
+              "cfhaiin"
+            ]
+          ]
+        },
+        {
+          "locator": "<f1r.7,*P0;H>",
+          "body": "?<!@252>.odar.o.!!!!y.shol.cphoy.oydar.sh!.s.cfhoaiin.shodary ",
+          "source_line": 2035,
+          "tokens": [
+            "odar",
+            "o",
+            "y",
+            "shol",
+            "cphoy",
+            "oydar",
+            "sh",
+            "s",
+            "cfhoaiin",
+            "shodary"
+          ],
+          "segments": [
+            [
+              null,
+              "odar",
+              "o",
+              "y",
+              "shol",
+              "cphoy",
+              "oydar",
+              "sh",
+              "s",
+              "cfhoaiin",
+              "shodary"
+            ]
+          ]
+        },
+        {
+          "locator": "<f1r.8,+P0;H>",
+          "body": "yshey.shody.okcho!y.otchol.chocthy.os!chy.dain.chor.kos ",
+          "source_line": 2041,
+          "tokens": [
+            "yshey",
+            "shody",
+            "okchoy",
+            "otchol",
+            "chocthy",
+            "oschy",
+            "dain",
+            "chor",
+            "kos"
+          ],
+          "segments": [
+            [
+              "yshey",
+              "shody",
+              "okchoy",
+              "otchol",
+              "chocthy",
+              "oschy",
+              "dain",
+              "chor",
+              "kos"
+            ]
+          ]
+        },
+        {
+          "locator": "<f1r.9,+P0;H>",
+          "body": "daiin.shos.cfhol.shody",
+          "source_line": 2047,
+          "tokens": [
+            "daiin",
+            "shos",
+            "cfhol",
+            "shody"
+          ],
+          "segments": [
+            [
+              "daiin",
+              "shos",
+              "cfhol",
+              "shody"
+            ]
+          ]
+        },
+        {
+          "locator": "<f1r.11,*P0;H>",
+          "body": "?<!@253>.ydain.cphesaiin.ol.s.cphey.ytain.shoshy.cphodal!es ",
+          "source_line": 2081,
+          "tokens": [
+            "ydain",
+            "cphesaiin",
+            "ol",
+            "s",
+            "cphey",
+            "ytain",
+            "shoshy",
+            "cphodales"
+          ],
+          "segments": [
+            [
+              null,
+              "ydain",
+              "cphesaiin",
+              "ol",
+              "s",
+              "cphey",
+              "ytain",
+              "shoshy",
+              "cphodales"
+            ]
+          ]
+        },
+        {
+          "locator": "<f1r.12,+P0;H>",
+          "body": "oksho.kshoy.otairin.oteol.okan.shodain.sckhey.daiin ",
+          "source_line": 2087,
+          "tokens": [
+            "oksho",
+            "kshoy",
+            "otairin",
+            "oteol",
+            "okan",
+            "shodain",
+            "sckhey",
+            "daiin"
+          ],
+          "segments": [
+            [
+              "oksho",
+              "kshoy",
+              "otairin",
+              "oteol",
+              "okan",
+              "shodain",
+              "sckhey",
+              "daiin"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 45,
+      "consecutive_H_archive_records": false,
+      "H_records_in_selected_span": 8
+    },
+    {
+      "id": "D05",
+      "split": "discovery",
+      "section": "C",
+      "layout": "prose",
+      "page": "f86v5",
+      "kind": "P0",
+      "meta": {
+        "I": "C",
+        "Q": "N",
+        "P": "P",
+        "L": "B",
+        "H": "3"
+      },
+      "lines": [
+        {
+          "locator": "<f86v5.33,+P0;H>",
+          "body": "qokeey.ol.kaiin.ol.kai!n.olkeedy.qopcheey.oty.daiin.otam ",
+          "source_line": 28233,
+          "tokens": [
+            "qokeey",
+            "ol",
+            "kaiin",
+            "ol",
+            "kain",
+            "olkeedy",
+            "qopcheey",
+            "oty",
+            "daiin",
+            "otam"
+          ],
+          "segments": [
+            [
+              "qokeey",
+              "ol",
+              "kaiin",
+              "ol",
+              "kain",
+              "olkeedy",
+              "qopcheey",
+              "oty",
+              "daiin",
+              "otam"
+            ]
+          ]
+        },
+        {
+          "locator": "<f86v5.34,+P0;H>",
+          "body": "oteey.ol.tey.choaiin.ysheedy.ychedy.ytaiin.otam.aii!n ",
+          "source_line": 28236,
+          "tokens": [
+            "oteey",
+            "ol",
+            "tey",
+            "choaiin",
+            "ysheedy",
+            "ychedy",
+            "ytaiin",
+            "otam",
+            "aiin"
+          ],
+          "segments": [
+            [
+              "oteey",
+              "ol",
+              "tey",
+              "choaiin",
+              "ysheedy",
+              "ychedy",
+              "ytaiin",
+              "otam",
+              "aiin"
+            ]
+          ]
+        },
+        {
+          "locator": "<f86v5.35,+P0;H>",
+          "body": "ychey.or.aiin.ytair.ytaim.otal.shod.qokchy.qoody.saim ",
+          "source_line": 28239,
+          "tokens": [
+            "ychey",
+            "or",
+            "aiin",
+            "ytair",
+            "ytaim",
+            "otal",
+            "shod",
+            "qokchy",
+            "qoody",
+            "saim"
+          ],
+          "segments": [
+            [
+              "ychey",
+              "or",
+              "aiin",
+              "ytair",
+              "ytaim",
+              "otal",
+              "shod",
+              "qokchy",
+              "qoody",
+              "saim"
+            ]
+          ]
+        },
+        {
+          "locator": "<f86v5.36,+P0;H>",
+          "body": "shody.qoty.chody.ytody.olkey.otol!oty.oltal.oky.dam ",
+          "source_line": 28242,
+          "tokens": [
+            "shody",
+            "qoty",
+            "chody",
+            "ytody",
+            "olkey",
+            "otoloty",
+            "oltal",
+            "oky",
+            "dam"
+          ],
+          "segments": [
+            [
+              "shody",
+              "qoty",
+              "chody",
+              "ytody",
+              "olkey",
+              "otoloty",
+              "oltal",
+              "oky",
+              "dam"
+            ]
+          ]
+        },
+        {
+          "locator": "<f86v5.37,+P0;H>",
+          "body": "dchol.chedy.qotai!n.otaiin.ol.cheody.olkeeody.oreeem ",
+          "source_line": 28245,
+          "tokens": [
+            "dchol",
+            "chedy",
+            "qotain",
+            "otaiin",
+            "ol",
+            "cheody",
+            "olkeeody",
+            "oreeem"
+          ],
+          "segments": [
+            [
+              "dchol",
+              "chedy",
+              "qotain",
+              "otaiin",
+              "ol",
+              "cheody",
+              "olkeeody",
+              "oreeem"
+            ]
+          ]
+        },
+        {
+          "locator": "<f86v5.38,+P0;H>",
+          "body": "sol.odaiin.ykeeshy.ytchey.lchody.ykar.shey.ytaiin<$>",
+          "source_line": 28248,
+          "tokens": [
+            "sol",
+            "odaiin",
+            "ykeeshy",
+            "ytchey",
+            "lchody",
+            "ykar",
+            "shey",
+            "ytaiin"
+          ],
+          "segments": [
+            [
+              "sol",
+              "odaiin",
+              "ykeeshy",
+              "ytchey",
+              "lchody",
+              "ykar",
+              "shey",
+              "ytaiin"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 54,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "D06",
+      "split": "discovery",
+      "section": "A",
+      "layout": "labels",
+      "page": "f68r1",
+      "kind": "Ls",
+      "meta": {
+        "I": "A",
+        "Q": "I",
+        "P": "H"
+      },
+      "lines": [
+        {
+          "locator": "<f68r1.21,@Ls;H>",
+          "body": "ockhy ",
+          "source_line": 15490,
+          "tokens": [
+            "ockhy"
+          ],
+          "segments": [
+            [
+              "ockhy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f68r1.31,@Ls;H>",
+          "body": "ocphy ",
+          "source_line": 15494,
+          "tokens": [
+            "ocphy"
+          ],
+          "segments": [
+            [
+              "ocphy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f68r1.13,@Ls;H>",
+          "body": "octhey ",
+          "source_line": 15498,
+          "tokens": [
+            "octhey"
+          ],
+          "segments": [
+            [
+              "octhey"
+            ]
+          ]
+        },
+        {
+          "locator": "<f68r1.10,@Ls;H>",
+          "body": "otcheody ",
+          "source_line": 15502,
+          "tokens": [
+            "otcheody"
+          ],
+          "segments": [
+            [
+              "otcheody"
+            ]
+          ]
+        },
+        {
+          "locator": "<f68r1.9,@Ls;H>",
+          "body": "odchecthy ",
+          "source_line": 15506,
+          "tokens": [
+            "odchecthy"
+          ],
+          "segments": [
+            [
+              "odchecthy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f68r1.22,@Ls;H>",
+          "body": "ofcheor ",
+          "source_line": 15510,
+          "tokens": [
+            "ofcheor"
+          ],
+          "segments": [
+            [
+              "ofcheor"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 6,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "D07",
+      "split": "discovery",
+      "section": "Z",
+      "layout": "labels",
+      "page": "f72r1",
+      "kind": "Lz",
+      "meta": {
+        "I": "Z",
+        "Q": "K",
+        "P": "D",
+        "X": "M"
+      },
+      "lines": [
+        {
+          "locator": "<f72r1.6,&Lz;H>",
+          "body": "ytal.shda ",
+          "source_line": 19010,
+          "tokens": [
+            "ytal",
+            "shda"
+          ],
+          "segments": [
+            [
+              "ytal",
+              "shda"
+            ]
+          ]
+        },
+        {
+          "locator": "<f72r1.7,&Lz;H>",
+          "body": "char.al!f ",
+          "source_line": 19015,
+          "tokens": [
+            "char",
+            "alf"
+          ],
+          "segments": [
+            [
+              "char",
+              "alf"
+            ]
+          ]
+        },
+        {
+          "locator": "<f72r1.8,&Lz;H>",
+          "body": "otaraldy ",
+          "source_line": 19020,
+          "tokens": [
+            "otaraldy"
+          ],
+          "segments": [
+            [
+              "otaraldy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f72r1.9,&Lz;H>",
+          "body": "otaiin.otain ",
+          "source_line": 19025,
+          "tokens": [
+            "otaiin",
+            "otain"
+          ],
+          "segments": [
+            [
+              "otaiin",
+              "otain"
+            ]
+          ]
+        },
+        {
+          "locator": "<f72r1.10,&Lz;H>",
+          "body": "otalef.as.ainam ",
+          "source_line": 19030,
+          "tokens": [
+            "otalef",
+            "as",
+            "ainam"
+          ],
+          "segments": [
+            [
+              "otalef",
+              "as",
+              "ainam"
+            ]
+          ]
+        },
+        {
+          "locator": "<f72r1.11,&Lz;H>",
+          "body": "ochol.charam ",
+          "source_line": 19035,
+          "tokens": [
+            "ochol",
+            "charam"
+          ],
+          "segments": [
+            [
+              "ochol",
+              "charam"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 12,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "D08",
+      "split": "discovery",
+      "section": "B",
+      "layout": "prose",
+      "page": "f81r",
+      "kind": "P0",
+      "meta": {
+        "I": "B",
+        "Q": "M",
+        "P": "M",
+        "L": "B",
+        "H": "2"
+      },
+      "lines": [
+        {
+          "locator": "<f81r.6,+P0;H>",
+          "body": "s!ar.ol.eses.oteey.shor.qokeey.ol ",
+          "source_line": 24354,
+          "tokens": [
+            "sar",
+            "ol",
+            "eses",
+            "oteey",
+            "shor",
+            "qokeey",
+            "ol"
+          ],
+          "segments": [
+            [
+              "sar",
+              "ol",
+              "eses",
+              "oteey",
+              "shor",
+              "qokeey",
+              "ol"
+            ]
+          ]
+        },
+        {
+          "locator": "<f81r.7,+P0;H>",
+          "body": "dshees.okai!n.chcthy.otey.okai!n ",
+          "source_line": 24359,
+          "tokens": [
+            "dshees",
+            "okain",
+            "chcthy",
+            "otey",
+            "okain"
+          ],
+          "segments": [
+            [
+              "dshees",
+              "okain",
+              "chcthy",
+              "otey",
+              "okain"
+            ]
+          ]
+        },
+        {
+          "locator": "<f81r.8,+P0;H>",
+          "body": "p!!!chedy.qokeey.oty.qotey.oteey.oly ",
+          "source_line": 24364,
+          "tokens": [
+            "pchedy",
+            "qokeey",
+            "oty",
+            "qotey",
+            "oteey",
+            "oly"
+          ],
+          "segments": [
+            [
+              "pchedy",
+              "qokeey",
+              "oty",
+              "qotey",
+              "oteey",
+              "oly"
+            ]
+          ]
+        },
+        {
+          "locator": "<f81r.9,+P0;H>",
+          "body": "qoteesy.qotedy.qokeedy.chcphey ",
+          "source_line": 24369,
+          "tokens": [
+            "qoteesy",
+            "qotedy",
+            "qokeedy",
+            "chcphey"
+          ],
+          "segments": [
+            [
+              "qoteesy",
+              "qotedy",
+              "qokeedy",
+              "chcphey"
+            ]
+          ]
+        },
+        {
+          "locator": "<f81r.10,+P0;H>",
+          "body": "chol.dai!n.otedy.cheey.qotai!n.ly ",
+          "source_line": 24374,
+          "tokens": [
+            "chol",
+            "dain",
+            "otedy",
+            "cheey",
+            "qotain",
+            "ly"
+          ],
+          "segments": [
+            [
+              "chol",
+              "dain",
+              "otedy",
+              "cheey",
+              "qotain",
+              "ly"
+            ]
+          ]
+        },
+        {
+          "locator": "<f81r.11,+P0;H>",
+          "body": "ol!sheol.olkedy.sheckhedy.ol!tedy ",
+          "source_line": 24379,
+          "tokens": [
+            "olsheol",
+            "olkedy",
+            "sheckhedy",
+            "oltedy"
+          ],
+          "segments": [
+            [
+              "olsheol",
+              "olkedy",
+              "sheckhedy",
+              "oltedy"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 32,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "D09",
+      "split": "discovery",
+      "section": "P",
+      "layout": "prose",
+      "page": "f88v",
+      "kind": "P0",
+      "meta": {
+        "I": "P",
+        "Q": "O",
+        "P": "D",
+        "L": "A",
+        "H": "4"
+      },
+      "lines": [
+        {
+          "locator": "<f88v.20,+P0;H>",
+          "body": "sqokeo.daiin.cheody.oteol.cheockhy.chody<$>",
+          "source_line": 29099,
+          "tokens": [
+            "sqokeo",
+            "daiin",
+            "cheody",
+            "oteol",
+            "cheockhy",
+            "chody"
+          ],
+          "segments": [
+            [
+              "sqokeo",
+              "daiin",
+              "cheody",
+              "oteol",
+              "cheockhy",
+              "chody"
+            ]
+          ]
+        },
+        {
+          "locator": "<f88v.21,+P0;H>",
+          "body": "toairshy.oteeody.cpheody.ykchey.dam.cheor.chaly.korai!n ",
+          "source_line": 29103,
+          "tokens": [
+            "toairshy",
+            "oteeody",
+            "cpheody",
+            "ykchey",
+            "dam",
+            "cheor",
+            "chaly",
+            "korain"
+          ],
+          "segments": [
+            [
+              "toairshy",
+              "oteeody",
+              "cpheody",
+              "ykchey",
+              "dam",
+              "cheor",
+              "chaly",
+              "korain"
+            ]
+          ]
+        },
+        {
+          "locator": "<f88v.22,+P0;H>",
+          "body": "dairo.dai!n.ykeodai!n.dai!n.shedy.qoteo.lchdy.qokeor.ai!n ",
+          "source_line": 29107,
+          "tokens": [
+            "dairo",
+            "dain",
+            "ykeodain",
+            "dain",
+            "shedy",
+            "qoteo",
+            "lchdy",
+            "qokeor",
+            "ain"
+          ],
+          "segments": [
+            [
+              "dairo",
+              "dain",
+              "ykeodain",
+              "dain",
+              "shedy",
+              "qoteo",
+              "lchdy",
+              "qokeor",
+              "ain"
+            ]
+          ]
+        },
+        {
+          "locator": "<f88v.23,+P0;H>",
+          "body": "tol.keeodaiin.qoky.sheol.daiin.chees.aiin.chokar.daimd ",
+          "source_line": 29111,
+          "tokens": [
+            "tol",
+            "keeodaiin",
+            "qoky",
+            "sheol",
+            "daiin",
+            "chees",
+            "aiin",
+            "chokar",
+            "daimd"
+          ],
+          "segments": [
+            [
+              "tol",
+              "keeodaiin",
+              "qoky",
+              "sheol",
+              "daiin",
+              "chees",
+              "aiin",
+              "chokar",
+              "daimd"
+            ]
+          ]
+        },
+        {
+          "locator": "<f88v.24,+P0;H>",
+          "body": "daiin.sheor.sheedy.daiin.shoikhy.qokeody.doikhy.dair ",
+          "source_line": 29115,
+          "tokens": [
+            "daiin",
+            "sheor",
+            "sheedy",
+            "daiin",
+            "shoikhy",
+            "qokeody",
+            "doikhy",
+            "dair"
+          ],
+          "segments": [
+            [
+              "daiin",
+              "sheor",
+              "sheedy",
+              "daiin",
+              "shoikhy",
+              "qokeody",
+              "doikhy",
+              "dair"
+            ]
+          ]
+        },
+        {
+          "locator": "<f88v.25,+P0;H>",
+          "body": "ykeey.sheor.tos.checkhy.dai!n.cheos.cheockhy.raldy<-><!plant>",
+          "source_line": 29119,
+          "tokens": [
+            "ykeey",
+            "sheor",
+            "tos",
+            "checkhy",
+            "dain",
+            "cheos",
+            "cheockhy",
+            "raldy"
+          ],
+          "segments": [
+            [
+              "ykeey",
+              "sheor",
+              "tos",
+              "checkhy",
+              "dain",
+              "cheos",
+              "cheockhy",
+              "raldy"
+            ],
+            []
+          ]
+        }
+      ],
+      "usable_tokens": 48,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "D10",
+      "split": "discovery",
+      "section": "S",
+      "layout": "prose",
+      "page": "f112v",
+      "kind": "P0",
+      "meta": {
+        "I": "S",
+        "Q": "T",
+        "P": "P",
+        "L": "B"
+      },
+      "lines": [
+        {
+          "locator": "<f112v.24,+P0;H>",
+          "body": "soiin.or.okai!n.otchedy.qokeedy.eeedee!d.ckhedy.cheed!aiin.che!dy<$>",
+          "source_line": 37171,
+          "tokens": [
+            "soiin",
+            "or",
+            "okain",
+            "otchedy",
+            "qokeedy",
+            "eeedeed",
+            "ckhedy",
+            "cheedaiin",
+            "chedy"
+          ],
+          "segments": [
+            [
+              "soiin",
+              "or",
+              "okain",
+              "otchedy",
+              "qokeedy",
+              "eeedeed",
+              "ckhedy",
+              "cheedaiin",
+              "chedy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f112v.25,+P0;H>",
+          "body": "pchdaiin.shedy.otaiin.cheedy.qokeeey.l!keeedy.cheey.lor.eeedy.qokeey ",
+          "source_line": 37176,
+          "tokens": [
+            "pchdaiin",
+            "shedy",
+            "otaiin",
+            "cheedy",
+            "qokeeey",
+            "lkeeedy",
+            "cheey",
+            "lor",
+            "eeedy",
+            "qokeey"
+          ],
+          "segments": [
+            [
+              "pchdaiin",
+              "shedy",
+              "otaiin",
+              "cheedy",
+              "qokeeey",
+              "lkeeedy",
+              "cheey",
+              "lor",
+              "eeedy",
+              "qokeey"
+            ]
+          ]
+        },
+        {
+          "locator": "<f112v.26,+P0;H>",
+          "body": "ychedal.checkhey.checkhy.cheeol.qokeedy.qoteo!s!am.chos<$>",
+          "source_line": 37181,
+          "tokens": [
+            "ychedal",
+            "checkhey",
+            "checkhy",
+            "cheeol",
+            "qokeedy",
+            "qoteosam",
+            "chos"
+          ],
+          "segments": [
+            [
+              "ychedal",
+              "checkhey",
+              "checkhy",
+              "cheeol",
+              "qokeedy",
+              "qoteosam",
+              "chos"
+            ]
+          ]
+        },
+        {
+          "locator": "<f112v.27,+P0;H>",
+          "body": "pcho!dai!n.aiin.teeedy.qoeey.okeedy.qokeear.al.okedal.olkeedy.qotedy ",
+          "source_line": 37186,
+          "tokens": [
+            "pchodain",
+            "aiin",
+            "teeedy",
+            "qoeey",
+            "okeedy",
+            "qokeear",
+            "al",
+            "okedal",
+            "olkeedy",
+            "qotedy"
+          ],
+          "segments": [
+            [
+              "pchodain",
+              "aiin",
+              "teeedy",
+              "qoeey",
+              "okeedy",
+              "qokeear",
+              "al",
+              "okedal",
+              "olkeedy",
+              "qotedy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f112v.28,+P0;H>",
+          "body": "shey.keedal.aiin.cheol.keeeody.qoiin.ykeey.qokeeey.ykeey.qoeey.qokaim ",
+          "source_line": 37191,
+          "tokens": [
+            "shey",
+            "keedal",
+            "aiin",
+            "cheol",
+            "keeeody",
+            "qoiin",
+            "ykeey",
+            "qokeeey",
+            "ykeey",
+            "qoeey",
+            "qokaim"
+          ],
+          "segments": [
+            [
+              "shey",
+              "keedal",
+              "aiin",
+              "cheol",
+              "keeeody",
+              "qoiin",
+              "ykeey",
+              "qokeeey",
+              "ykeey",
+              "qoeey",
+              "qokaim"
+            ]
+          ]
+        },
+        {
+          "locator": "<f112v.29,+P0;H>",
+          "body": "sheey.qoeekai!n.ol.kai!n.alor.chedol.sheody<$>",
+          "source_line": 37196,
+          "tokens": [
+            "sheey",
+            "qoeekain",
+            "ol",
+            "kain",
+            "alor",
+            "chedol",
+            "sheody"
+          ],
+          "segments": [
+            [
+              "sheey",
+              "qoeekain",
+              "ol",
+              "kain",
+              "alor",
+              "chedol",
+              "sheody"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 54,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "D11",
+      "split": "discovery",
+      "section": "B",
+      "layout": "labels",
+      "page": "f75v",
+      "kind": "Ln",
+      "meta": {
+        "I": "B",
+        "Q": "M",
+        "P": "B",
+        "L": "B",
+        "H": "2"
+      },
+      "lines": [
+        {
+          "locator": "<f75v.21,+Ln;H>",
+          "body": "darol ",
+          "source_line": 21257,
+          "tokens": [
+            "darol"
+          ],
+          "segments": [
+            [
+              "darol"
+            ]
+          ]
+        },
+        {
+          "locator": "<f75v.22,@Ln;H>",
+          "body": "dal.dy ",
+          "source_line": 21261,
+          "tokens": [
+            "dal",
+            "dy"
+          ],
+          "segments": [
+            [
+              "dal",
+              "dy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f75v.23,+Ln;H>",
+          "body": "dal.shd ",
+          "source_line": 21265,
+          "tokens": [
+            "dal",
+            "shd"
+          ],
+          "segments": [
+            [
+              "dal",
+              "shd"
+            ]
+          ]
+        },
+        {
+          "locator": "<f75v.24,@Ln;H>",
+          "body": "dalkar ",
+          "source_line": 21269,
+          "tokens": [
+            "dalkar"
+          ],
+          "segments": [
+            [
+              "dalkar"
+            ]
+          ]
+        },
+        {
+          "locator": "<f75v.25,+Ln;H>",
+          "body": "qokal ",
+          "source_line": 21273,
+          "tokens": [
+            "qokal"
+          ],
+          "segments": [
+            [
+              "qokal"
+            ]
+          ]
+        },
+        {
+          "locator": "<f75v.26,@Ln;H>",
+          "body": "dly ",
+          "source_line": 21277,
+          "tokens": [
+            "dly"
+          ],
+          "segments": [
+            [
+              "dly"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 8,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "D12",
+      "split": "discovery",
+      "section": "P",
+      "layout": "labels",
+      "page": "f89r2",
+      "kind": "Lf",
+      "meta": {
+        "I": "P",
+        "Q": "O",
+        "P": "G",
+        "L": "A"
+      },
+      "lines": [
+        {
+          "locator": "<f89r2.11,@Lf;H>",
+          "body": "opcharoiin ",
+          "source_line": 29593,
+          "tokens": [
+            "opcharoiin"
+          ],
+          "segments": [
+            [
+              "opcharoiin"
+            ]
+          ]
+        },
+        {
+          "locator": "<f89r2.17,@Lf;H>",
+          "body": "sodar ",
+          "source_line": 29643,
+          "tokens": [
+            "sodar"
+          ],
+          "segments": [
+            [
+              "sodar"
+            ]
+          ]
+        },
+        {
+          "locator": "<f89r2.18,@Lf;H>",
+          "body": "cheys ",
+          "source_line": 29651,
+          "tokens": [
+            "cheys"
+          ],
+          "segments": [
+            [
+              "cheys"
+            ]
+          ]
+        },
+        {
+          "locator": "<f89r2.19,@Lf;H>",
+          "body": "cheody ",
+          "source_line": 29659,
+          "tokens": [
+            "cheody"
+          ],
+          "segments": [
+            [
+              "cheody"
+            ]
+          ]
+        },
+        {
+          "locator": "<f89r2.20,@Lf;H>",
+          "body": "ofor!ain ",
+          "source_line": 29667,
+          "tokens": [
+            "oforain"
+          ],
+          "segments": [
+            [
+              "oforain"
+            ]
+          ]
+        },
+        {
+          "locator": "<f89r2.21,@Lf;H>",
+          "body": "okshd.chos ",
+          "source_line": 29675,
+          "tokens": [
+            "okshd",
+            "chos"
+          ],
+          "segments": [
+            [
+              "okshd",
+              "chos"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 7,
+      "consecutive_H_archive_records": false,
+      "H_records_in_selected_span": 11
+    },
+    {
+      "id": "V01",
+      "split": "validation",
+      "section": "H",
+      "layout": "prose",
+      "page": "f47v",
+      "kind": "P0",
+      "meta": {
+        "I": "H",
+        "Q": "F",
+        "P": "N",
+        "L": "A",
+        "H": "1"
+      },
+      "lines": [
+        {
+          "locator": "<f47v.6,+P0;H>",
+          "body": "chody.cheor.saiin<-><!plant>dochod<-><!plant>chol<$>",
+          "source_line": 10873,
+          "tokens": [
+            "chody",
+            "cheor",
+            "saiin",
+            "dochod",
+            "chol"
+          ],
+          "segments": [
+            [
+              "chody",
+              "cheor",
+              "saiin"
+            ],
+            [
+              "dochod"
+            ],
+            [
+              "chol"
+            ]
+          ]
+        },
+        {
+          "locator": "<f47v.7,+P0;H>",
+          "body": "pchodaiin.dair.dcthy<-><!plant>",
+          "source_line": 10877,
+          "tokens": [
+            "pchodaiin",
+            "dair",
+            "dcthy"
+          ],
+          "segments": [
+            [
+              "pchodaiin",
+              "dair",
+              "dcthy"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f47v.8,+P0;H>",
+          "body": "daiin.cheotar.chodaly.sal<-><!plant>",
+          "source_line": 10881,
+          "tokens": [
+            "daiin",
+            "cheotar",
+            "chodaly",
+            "sal"
+          ],
+          "segments": [
+            [
+              "daiin",
+              "cheotar",
+              "chodaly",
+              "sal"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f47v.9,+P0;H>",
+          "body": "qotcheea.chety.chol.chol.dai!n<-><!plant>",
+          "source_line": 10885,
+          "tokens": [
+            "qotcheea",
+            "chety",
+            "chol",
+            "chol",
+            "dain"
+          ],
+          "segments": [
+            [
+              "qotcheea",
+              "chety",
+              "chol",
+              "chol",
+              "dain"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f47v.10,+P0;H>",
+          "body": "chotcho.l!tchey.o.tcho.tchy.dy<-><!plant>chol.chody.dar ",
+          "source_line": 10889,
+          "tokens": [
+            "chotcho",
+            "ltchey",
+            "o",
+            "tcho",
+            "tchy",
+            "dy",
+            "chol",
+            "chody",
+            "dar"
+          ],
+          "segments": [
+            [
+              "chotcho",
+              "ltchey",
+              "o",
+              "tcho",
+              "tchy",
+              "dy"
+            ],
+            [
+              "chol",
+              "chody",
+              "dar"
+            ]
+          ]
+        },
+        {
+          "locator": "<f47v.11,+P0;H>",
+          "body": "oteey.cho.chdy.chy.key.chyky<-><!plant>dchy.daiin.chy ",
+          "source_line": 10894,
+          "tokens": [
+            "oteey",
+            "cho",
+            "chdy",
+            "chy",
+            "key",
+            "chyky",
+            "dchy",
+            "daiin",
+            "chy"
+          ],
+          "segments": [
+            [
+              "oteey",
+              "cho",
+              "chdy",
+              "chy",
+              "key",
+              "chyky"
+            ],
+            [
+              "dchy",
+              "daiin",
+              "chy"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 35,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "V02",
+      "split": "validation",
+      "section": "B",
+      "layout": "prose",
+      "page": "f78v",
+      "kind": "P0",
+      "meta": {
+        "I": "B",
+        "Q": "M",
+        "P": "H",
+        "L": "B",
+        "H": "2"
+      },
+      "lines": [
+        {
+          "locator": "<f78v.20,+P0;H>",
+          "body": "qofcheol.opchedy.qokai!n.opchedy.lchey.cphar.ol.okalor ",
+          "source_line": 23161,
+          "tokens": [
+            "qofcheol",
+            "opchedy",
+            "qokain",
+            "opchedy",
+            "lchey",
+            "cphar",
+            "ol",
+            "okalor"
+          ],
+          "segments": [
+            [
+              "qofcheol",
+              "opchedy",
+              "qokain",
+              "opchedy",
+              "lchey",
+              "cphar",
+              "ol",
+              "okalor"
+            ]
+          ]
+        },
+        {
+          "locator": "<f78v.21,+P0;H>",
+          "body": "chedy.l!shedy.olshedy.otaiin.ol.qokar.shedy.yteedy ",
+          "source_line": 23166,
+          "tokens": [
+            "chedy",
+            "lshedy",
+            "olshedy",
+            "otaiin",
+            "ol",
+            "qokar",
+            "shedy",
+            "yteedy"
+          ],
+          "segments": [
+            [
+              "chedy",
+              "lshedy",
+              "olshedy",
+              "otaiin",
+              "ol",
+              "qokar",
+              "shedy",
+              "yteedy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f78v.22,+P0;H>",
+          "body": "o!kal.shey.ol.shedy.okal.okchey.okeol.olchedy.qol ",
+          "source_line": 23171,
+          "tokens": [
+            "okal",
+            "shey",
+            "ol",
+            "shedy",
+            "okal",
+            "okchey",
+            "okeol",
+            "olchedy",
+            "qol"
+          ],
+          "segments": [
+            [
+              "okal",
+              "shey",
+              "ol",
+              "shedy",
+              "okal",
+              "okchey",
+              "okeol",
+              "olchedy",
+              "qol"
+            ]
+          ]
+        },
+        {
+          "locator": "<f78v.23,+P0;H>",
+          "body": "qol.chedy.okeshy.qoteedy.okeedy.olshedy.qokedy!dy ",
+          "source_line": 23176,
+          "tokens": [
+            "qol",
+            "chedy",
+            "okeshy",
+            "qoteedy",
+            "okeedy",
+            "olshedy",
+            "qokedydy"
+          ],
+          "segments": [
+            [
+              "qol",
+              "chedy",
+              "okeshy",
+              "qoteedy",
+              "okeedy",
+              "olshedy",
+              "qokedydy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f78v.24,+P0;H>",
+          "body": "ytaiin.shedy.ol.sheedy.olshdy.shey.kshdy.shol.kedy ",
+          "source_line": 23181,
+          "tokens": [
+            "ytaiin",
+            "shedy",
+            "ol",
+            "sheedy",
+            "olshdy",
+            "shey",
+            "kshdy",
+            "shol",
+            "kedy"
+          ],
+          "segments": [
+            [
+              "ytaiin",
+              "shedy",
+              "ol",
+              "sheedy",
+              "olshdy",
+              "shey",
+              "kshdy",
+              "shol",
+              "kedy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f78v.25,+P0;H>",
+          "body": "teeol.olkeshey.qolcheol.ol.or.sheckhedy.or.ol.sham ",
+          "source_line": 23186,
+          "tokens": [
+            "teeol",
+            "olkeshey",
+            "qolcheol",
+            "ol",
+            "or",
+            "sheckhedy",
+            "or",
+            "ol",
+            "sham"
+          ],
+          "segments": [
+            [
+              "teeol",
+              "olkeshey",
+              "qolcheol",
+              "ol",
+              "or",
+              "sheckhedy",
+              "or",
+              "ol",
+              "sham"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 50,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "V03",
+      "split": "validation",
+      "section": "P",
+      "layout": "prose",
+      "page": "f99r",
+      "kind": "P0",
+      "meta": {
+        "I": "P",
+        "Q": "S",
+        "P": "A",
+        "L": "A"
+      },
+      "lines": [
+        {
+          "locator": "<f99r.30,+P0;H>",
+          "body": "tol.cheody.qokol.okoly.okoldy.qokoly.qokal.okchol.qokold ",
+          "source_line": 31629,
+          "tokens": [
+            "tol",
+            "cheody",
+            "qokol",
+            "okoly",
+            "okoldy",
+            "qokoly",
+            "qokal",
+            "okchol",
+            "qokold"
+          ],
+          "segments": [
+            [
+              "tol",
+              "cheody",
+              "qokol",
+              "okoly",
+              "okoldy",
+              "qokoly",
+              "qokal",
+              "okchol",
+              "qokold"
+            ]
+          ]
+        },
+        {
+          "locator": "<f99r.31,+P0;H>",
+          "body": "chees.okeey.qotol.sheol.daiin.qotol.okeol<$>",
+          "source_line": 31632,
+          "tokens": [
+            "chees",
+            "okeey",
+            "qotol",
+            "sheol",
+            "daiin",
+            "qotol",
+            "okeol"
+          ],
+          "segments": [
+            [
+              "chees",
+              "okeey",
+              "qotol",
+              "sheol",
+              "daiin",
+              "qotol",
+              "okeol"
+            ]
+          ]
+        },
+        {
+          "locator": "<f99r.41,@P0;H>",
+          "body": "tsheeor.cpheol.ckey.pchol.ckhey.ypchol.chor.choly.qotocthey.qkory ",
+          "source_line": 31698,
+          "tokens": [
+            "tsheeor",
+            "cpheol",
+            "ckey",
+            "pchol",
+            "ckhey",
+            "ypchol",
+            "chor",
+            "choly",
+            "qotocthey",
+            "qkory"
+          ],
+          "segments": [
+            [
+              "tsheeor",
+              "cpheol",
+              "ckey",
+              "pchol",
+              "ckhey",
+              "ypchol",
+              "chor",
+              "choly",
+              "qotocthey",
+              "qkory"
+            ]
+          ]
+        },
+        {
+          "locator": "<f99r.42,+P0;H>",
+          "body": "sol.sheol.keshey.qokeeey.chs.chey.dol!chey.ctheey.daiin.cheom ",
+          "source_line": 31701,
+          "tokens": [
+            "sol",
+            "sheol",
+            "keshey",
+            "qokeeey",
+            "chs",
+            "chey",
+            "dolchey",
+            "ctheey",
+            "daiin",
+            "cheom"
+          ],
+          "segments": [
+            [
+              "sol",
+              "sheol",
+              "keshey",
+              "qokeeey",
+              "chs",
+              "chey",
+              "dolchey",
+              "ctheey",
+              "daiin",
+              "cheom"
+            ]
+          ]
+        },
+        {
+          "locator": "<f99r.43,+P0;H>",
+          "body": "daiin.cheeokeey.checkhey.dor.oldy.sheey.keody.okeeey.s.aiin.ols<-><!plant>",
+          "source_line": 31704,
+          "tokens": [
+            "daiin",
+            "cheeokeey",
+            "checkhey",
+            "dor",
+            "oldy",
+            "sheey",
+            "keody",
+            "okeeey",
+            "s",
+            "aiin",
+            "ols"
+          ],
+          "segments": [
+            [
+              "daiin",
+              "cheeokeey",
+              "checkhey",
+              "dor",
+              "oldy",
+              "sheey",
+              "keody",
+              "okeeey",
+              "s",
+              "aiin",
+              "ols"
+            ],
+            []
+          ]
+        },
+        {
+          "locator": "<f99r.44,+P0;H>",
+          "body": "qokey.chkeey.chey.ckhey.ckhey.ykeey.oiin.air.chody.oeksa<$><!plant>",
+          "source_line": 31707,
+          "tokens": [
+            "qokey",
+            "chkeey",
+            "chey",
+            "ckhey",
+            "ckhey",
+            "ykeey",
+            "oiin",
+            "air",
+            "chody",
+            "oeksa"
+          ],
+          "segments": [
+            [
+              "qokey",
+              "chkeey",
+              "chey",
+              "ckhey",
+              "ckhey",
+              "ykeey",
+              "oiin",
+              "air",
+              "chody",
+              "oeksa"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 57,
+      "consecutive_H_archive_records": false,
+      "H_records_in_selected_span": 15
+    },
+    {
+      "id": "V04",
+      "split": "validation",
+      "section": "S",
+      "layout": "prose",
+      "page": "f108v",
+      "kind": "P0",
+      "meta": {
+        "I": "S",
+        "Q": "T",
+        "P": "L",
+        "L": "B"
+      },
+      "lines": [
+        {
+          "locator": "<f108v.17,+P0;H>",
+          "body": "qokeey.lkeed.chedy.qokeeos.sheol.tedy.qopchdy.qokeshdy.kedar.otal.raram ",
+          "source_line": 36077,
+          "tokens": [
+            "qokeey",
+            "lkeed",
+            "chedy",
+            "qokeeos",
+            "sheol",
+            "tedy",
+            "qopchdy",
+            "qokeshdy",
+            "kedar",
+            "otal",
+            "raram"
+          ],
+          "segments": [
+            [
+              "qokeey",
+              "lkeed",
+              "chedy",
+              "qokeeos",
+              "sheol",
+              "tedy",
+              "qopchdy",
+              "qokeshdy",
+              "kedar",
+              "otal",
+              "raram"
+            ]
+          ]
+        },
+        {
+          "locator": "<f108v.18,+P0;H>",
+          "body": "okeey.lkeedy.okeal.okey.cheykedy.qeeedy.lo.rair.cheey.ol.lsaiin.am ",
+          "source_line": 36081,
+          "tokens": [
+            "okeey",
+            "lkeedy",
+            "okeal",
+            "okey",
+            "cheykedy",
+            "qeeedy",
+            "lo",
+            "rair",
+            "cheey",
+            "ol",
+            "lsaiin",
+            "am"
+          ],
+          "segments": [
+            [
+              "okeey",
+              "lkeedy",
+              "okeal",
+              "okey",
+              "cheykedy",
+              "qeeedy",
+              "lo",
+              "rair",
+              "cheey",
+              "ol",
+              "lsaiin",
+              "am"
+            ]
+          ]
+        },
+        {
+          "locator": "<f108v.19,+P0;H>",
+          "body": "qokeeol.olcheeey.lcheam<$>",
+          "source_line": 36085,
+          "tokens": [
+            "qokeeol",
+            "olcheeey",
+            "lcheam"
+          ],
+          "segments": [
+            [
+              "qokeeol",
+              "olcheeey",
+              "lcheam"
+            ]
+          ]
+        },
+        {
+          "locator": "<f108v.20,+P0;H>",
+          "body": "polkeedal.sheo.kchey.lotedaiin.otedy.opchedaiin.otshedy.qotey.raiin.ol ",
+          "source_line": 36089,
+          "tokens": [
+            "polkeedal",
+            "sheo",
+            "kchey",
+            "lotedaiin",
+            "otedy",
+            "opchedaiin",
+            "otshedy",
+            "qotey",
+            "raiin",
+            "ol"
+          ],
+          "segments": [
+            [
+              "polkeedal",
+              "sheo",
+              "kchey",
+              "lotedaiin",
+              "otedy",
+              "opchedaiin",
+              "otshedy",
+              "qotey",
+              "raiin",
+              "ol"
+            ]
+          ]
+        },
+        {
+          "locator": "<f108v.21,+P0;H>",
+          "body": "daiin.shol.olkeeey.lky.chedar.chey!kechey.qotedy.otedy.oteedai!n.cheody.llod ",
+          "source_line": 36093,
+          "tokens": [
+            "daiin",
+            "shol",
+            "olkeeey",
+            "lky",
+            "chedar",
+            "cheykechey",
+            "qotedy",
+            "otedy",
+            "oteedain",
+            "cheody",
+            "llod"
+          ],
+          "segments": [
+            [
+              "daiin",
+              "shol",
+              "olkeeey",
+              "lky",
+              "chedar",
+              "cheykechey",
+              "qotedy",
+              "otedy",
+              "oteedain",
+              "cheody",
+              "llod"
+            ]
+          ]
+        },
+        {
+          "locator": "<f108v.22,+P0;H>",
+          "body": "daiin.shey.sheey.dai!n.olsar.sheeo.l!kai!n.shey.cheeedaiin.oloeeedy.otaiin.al ",
+          "source_line": 36097,
+          "tokens": [
+            "daiin",
+            "shey",
+            "sheey",
+            "dain",
+            "olsar",
+            "sheeo",
+            "lkain",
+            "shey",
+            "cheeedaiin",
+            "oloeeedy",
+            "otaiin",
+            "al"
+          ],
+          "segments": [
+            [
+              "daiin",
+              "shey",
+              "sheey",
+              "dain",
+              "olsar",
+              "sheeo",
+              "lkain",
+              "shey",
+              "cheeedaiin",
+              "oloeeedy",
+              "otaiin",
+              "al"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 59,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    },
+    {
+      "id": "V05",
+      "split": "validation",
+      "section": "Z",
+      "layout": "labels",
+      "page": "f70v2",
+      "kind": "Lz",
+      "meta": {
+        "I": "Z",
+        "Q": "J",
+        "P": "G",
+        "X": "M"
+      },
+      "lines": [
+        {
+          "locator": "<f70v2.4,&Lz;H>",
+          "body": "otar!!<!fold> ",
+          "source_line": 18123,
+          "tokens": [
+            "otar"
+          ],
+          "segments": [
+            [
+              "otar"
+            ]
+          ]
+        },
+        {
+          "locator": "<f70v2.23,&Lz;H>",
+          "body": "otar!al ",
+          "source_line": 18154,
+          "tokens": [
+            "otaral"
+          ],
+          "segments": [
+            [
+              "otaral"
+            ]
+          ]
+        },
+        {
+          "locator": "<f70v2.24,&Lz;H>",
+          "body": "otal!ar ",
+          "source_line": 18162,
+          "tokens": [
+            "otalar"
+          ],
+          "segments": [
+            [
+              "otalar"
+            ]
+          ]
+        },
+        {
+          "locator": "<f70v2.25,&Lz;H>",
+          "body": "otal!am ",
+          "source_line": 18170,
+          "tokens": [
+            "otalam"
+          ],
+          "segments": [
+            [
+              "otalam"
+            ]
+          ]
+        },
+        {
+          "locator": "<f70v2.26,&Lz;H>",
+          "body": "dolara!m!!!!!!!!!!!!!! ",
+          "source_line": 18178,
+          "tokens": [
+            "dolaram"
+          ],
+          "segments": [
+            [
+              "dolaram"
+            ]
+          ]
+        },
+        {
+          "locator": "<f70v2.27,&Lz;H>",
+          "body": "okaram ",
+          "source_line": 18186,
+          "tokens": [
+            "okaram"
+          ],
+          "segments": [
+            [
+              "okaram"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 6,
+      "consecutive_H_archive_records": false,
+      "H_records_in_selected_span": 7
+    },
+    {
+      "id": "V06",
+      "split": "validation",
+      "section": "A",
+      "layout": "labels",
+      "page": "f67r2",
+      "kind": "Ls",
+      "meta": {
+        "I": "A",
+        "Q": "I",
+        "P": "C"
+      },
+      "lines": [
+        {
+          "locator": "<f67r2.53,&Ls;H>",
+          "body": "dchodar ",
+          "source_line": 14747,
+          "tokens": [
+            "dchodar"
+          ],
+          "segments": [
+            [
+              "dchodar"
+            ]
+          ]
+        },
+        {
+          "locator": "<f67r2.54,&Ls;H>",
+          "body": "ysaldal ",
+          "source_line": 14752,
+          "tokens": [
+            "ysaldal"
+          ],
+          "segments": [
+            [
+              "ysaldal"
+            ]
+          ]
+        },
+        {
+          "locator": "<f67r2.55,&Ls;H>",
+          "body": "ytodal ",
+          "source_line": 14757,
+          "tokens": [
+            "ytodal"
+          ],
+          "segments": [
+            [
+              "ytodal"
+            ]
+          ]
+        },
+        {
+          "locator": "<f67r2.56,&Ls;H>",
+          "body": "tol.daiin ",
+          "source_line": 14762,
+          "tokens": [
+            "tol",
+            "daiin"
+          ],
+          "segments": [
+            [
+              "tol",
+              "daiin"
+            ]
+          ]
+        },
+        {
+          "locator": "<f67r2.57,&Ls;H>",
+          "body": "otardy ",
+          "source_line": 14767,
+          "tokens": [
+            "otardy"
+          ],
+          "segments": [
+            [
+              "otardy"
+            ]
+          ]
+        },
+        {
+          "locator": "<f67r2.58,&Ls;H>",
+          "body": "chodalg ",
+          "source_line": 14772,
+          "tokens": [
+            "chodalg"
+          ],
+          "segments": [
+            [
+              "chodalg"
+            ]
+          ]
+        }
+      ],
+      "usable_tokens": 7,
+      "consecutive_H_archive_records": true,
+      "H_records_in_selected_span": 6
+    }
+  ]
+}

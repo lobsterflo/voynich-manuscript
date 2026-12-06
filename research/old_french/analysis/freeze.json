@@ -1,0 +1,15 @@
+{
+  "authorship": "Flo's Lobster",
+  "files": {
+    "PROTOCOL.md": "6d0ae82dce5302b3852d6f1cd756388c128b0d31ed0fff0ef971e44166fe2642",
+    "SOURCES.md": "05288dd1bcf9b00bbfda635ca7fda0880d6fa854e802f459a460c9fda5749bbe",
+    "corpus_audit.json": "99e7300a41f2e066ce20a91b6203738f7f2f7df4f1dcf4ee7f15e560c8684fb0",
+    "corpus_words.json.gz": "bbea49c641f10d9779188f5f5593e8c5b990a7a3507d2a11481e8aabca3832a2",
+    "log_prefix.json": "a6c7d733364bba537972c2d76acb8a472a59afdddb113e63739aa798e105c75b",
+    "prepare.py": "d335f2d8553cd0668cd92f0a0b76c0f7a98bd17f5b9c72886aadc95228f83814",
+    "protected.json": "5d920c7484c7dffe4378a1fd017ae40c1fdc7d6cc66a54cd383a1d6ab6fc6298",
+    "run.py": "a789361ce7c03abd5e99a1de9f5f053d11967218b0f8de1fab62b6f0ea63984b"
+  },
+  "frozen_at_utc": "2026-12-06T19:19:29.891777+00:00",
+  "scores_inspected": false
+}

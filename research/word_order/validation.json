@@ -1,0 +1,25 @@
+{
+  "OOV_finite": "passed",
+  "aggregate_reconciliation": "passed",
+  "artifact_sha256": {
+    "PROTOCOL.md": "92120c79e3a2012a48002b8f2cb15bd00690007d2fac41fdf355173038b146f3",
+    "results.json": "09bab4cfd76fe58ec926ac19e42156090101c3941eabd5b5cec9b745a542e027"
+  },
+  "authorship": "Flo's Lobster",
+  "date": "2026-12-06",
+  "deterministic_rerun": "passed",
+  "fixtures": "passed",
+  "grouped_split": "passed",
+  "input_sha256": {
+    "research/analyze_structure.py": "f3c8fb99a23f16e7f376622b28429a3734df24b0dba0bf125d267a5d76d6f53c",
+    "research/metadata_audit/faces.csv": "8538b4bbc02e0538834c331551bb84bd955c26ad629298f992c23c83ff3f8f32",
+    "research/results/H_records.jsonl": "2cd55f23e99127cd00bd73aa522ba1a35d51f93f0b2496d38590f13939432080",
+    "research/results/source_manifest.json": "6064361da1d556138e600f1c4a8f83668abe342c1e30805cbb5e4d2934b5117a"
+  },
+  "parse_provenance": "all 5216 saved H records match source parser",
+  "permutation_invariants": "passed",
+  "probability_normalisation": "passed",
+  "script_sha256": "61ca285b1c5eefcf353bb44398b5a79ac149decdf96b40f6576b63970028a643",
+  "source_hashes": "all five unchanged",
+  "uncertain_context_reset": "passed"
+}

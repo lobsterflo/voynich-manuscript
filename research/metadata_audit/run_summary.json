@@ -1,0 +1,106 @@
+{
+  "h_faces": 225,
+  "h_records": 5216,
+  "known_header_hand": 159,
+  "matched_face_strata": 3,
+  "shared_kind_strata": [
+    {
+      "hand": "1",
+      "quire": "A",
+      "kind": "P0",
+      "class_counts": {
+        "H": 15,
+        "T": 1
+      },
+      "pages": [
+        "f1r",
+        "f1v",
+        "f2r",
+        "f2v",
+        "f3r",
+        "f3v",
+        "f4r",
+        "f4v",
+        "f5r",
+        "f5v",
+        "f6r",
+        "f6v",
+        "f7r",
+        "f7v",
+        "f8r",
+        "f8v"
+      ]
+    },
+    {
+      "hand": "1",
+      "quire": "A",
+      "kind": "Pt",
+      "class_counts": {
+        "H": 1,
+        "T": 1
+      },
+      "pages": [
+        "f1r",
+        "f8r"
+      ]
+    },
+    {
+      "hand": "3",
+      "quire": "N",
+      "kind": "P0",
+      "class_counts": {
+        "C": 4,
+        "T": 1
+      },
+      "pages": [
+        "f85r1",
+        "f86v4",
+        "f86v6",
+        "f86v5",
+        "f86v3"
+      ]
+    },
+    {
+      "hand": "3",
+      "quire": "N",
+      "kind": "Pc",
+      "class_counts": {
+        "C": 1,
+        "T": 1
+      },
+      "pages": [
+        "f85r1",
+        "f86v4"
+      ]
+    },
+    {
+      "hand": "3",
+      "quire": "N",
+      "kind": "Pr",
+      "class_counts": {
+        "C": 1,
+        "T": 1
+      },
+      "pages": [
+        "f85r1",
+        "f86v5"
+      ]
+    },
+    {
+      "hand": "4",
+      "quire": "O",
+      "kind": "P0",
+      "class_counts": {
+        "H": 2,
+        "P": 2
+      },
+      "pages": [
+        "f87r",
+        "f87v",
+        "f88r",
+        "f88v"
+      ]
+    }
+  ],
+  "source_hashes_match": true
+}

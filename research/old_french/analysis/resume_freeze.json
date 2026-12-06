@@ -1,0 +1,12 @@
+{
+  "authorship": "Flo's Lobster",
+  "files": {
+    "RESUME_NOTE.md": "9eb5701d32730a5650b79c4124cc6d90cf85703b36a0ac11fc5ee19218429ed8",
+    "optimizer_equivalence.json": "e370b334cf88b0a1ca0dbdce469a7293ba1eb66b7b95ccd2102ec06fb6632c31",
+    "resume.py": "e34b6b3f55d0d863d4cbff5b6284c88839786d7b53f83cf427504200677bcedd"
+  },
+  "frozen_at_utc": "2026-12-06T19:48:10.430993+00:00",
+  "numerical_voynich_scores_or_keys_inspected": false,
+  "original_protocol_sha256": "6d0ae82dce5302b3852d6f1cd756388c128b0d31ed0fff0ef971e44166fe2642",
+  "statistical_design_changed": false
+}

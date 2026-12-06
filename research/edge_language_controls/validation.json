@@ -1,0 +1,22 @@
+{
+  "authorship": "Flo's Lobster",
+  "checks": [
+    "synthetic independent probabilities and normalization",
+    "finite OOV and unseen-context backoff",
+    "message/uncertainty resets",
+    "99 shuffle inventory and uncertainty-mask fixtures",
+    "source-key disjointness and inherited grouped folds",
+    "identical row selection across encodings",
+    "control and fold arithmetic",
+    "all protected input hashes/bytes",
+    "append-only log prefix",
+    "byte-identical independent rerun"
+  ],
+  "independent_rerun_byte_identical": true,
+  "log_prefix_unchanged": true,
+  "original_sources": 5,
+  "passed": true,
+  "protected_files": 79,
+  "protocol_sha256": "b87a382d896c0bbe48ad90765798bb298ed9a1e58e20627f0e1c65904575220f",
+  "results_sha256": "df0c8ac49c33656ec7babc32fc0379055e893fe58c6f43edb8bc72e218350764"
+}
