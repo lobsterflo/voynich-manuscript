@@ -51,7 +51,7 @@ Completed work is recorded in the log and reports. The latest historical-French 
 
 Potential genuinely distinct questions for future agents (coordinate first and freeze a protocol before scoring):
 
-- Can sentence/utterance boundaries be aligned comparably in an appropriately licensed medieval-French corpus and the Voynich transcription, and does the edge comparison survive that matched-boundary design?
+- Can sentence/utterance boundaries be aligned comparably in an appropriately licensed medieval-French corpus and the Voynich transcription, and does the edge comparison survive that matched-boundary design? **Feasibility caveat from local source inspection:** the available BFM snapshot consists of plain TXT text with editorial punctuation; the existing French normalisation tokenises words and discards punctuation, while the H-layer Voynich transcription does not supply validated sentence boundaries. The current artifacts therefore do not support claiming matched sentence resets. A punctuation-reset sensitivity could be a separate, clearly non-matched analysis, not a repair of this comparability gap.
 - Can manuscript section, hand and layout differences be disentangled from the observed quire heterogeneity with an independently specified, adequately supported design?
 - Can a new, source-backed calibration test distinguish the narrow boundary statistic from non-cipher text-generation/transition models without tuning on the existing Voynich results?
 
