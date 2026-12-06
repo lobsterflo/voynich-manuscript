@@ -49,6 +49,8 @@ Rerun the frozen checkpoint 21 statistic separately for Currier A and B, and wit
 
 ### Study 2: freeze a signature battery (1–2 days)
 
+**Done (checkpoint 25, `signature/REPORT.md`).** The held-out targets add a large line-position effect that any encoding must explain, no repeat avoidance, and weak word-to-word dependence. `signature/battery.py` provides skeletons, layout and scoring for Study 3.
+
 Define about ten statistics and compute them for Currier A, Currier B and all prose:
 
 - component entropies (orders 1–3);

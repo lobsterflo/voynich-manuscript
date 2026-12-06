@@ -439,3 +439,38 @@ Controls: 19 shuffled-order refits per Voynich arm, 5 for L1; folio-group or fam
 **Validation:** `validate.py --rerun` passes: hashes, model fixture, checkpoint 21 reconciliations (V1 and L0), totals and loss arithmetic, and a full rerun. The rerun was byte-identical on the same platform. Results SHA256 `75ce2607dcf366cb5d320776003ad4df8f9eb0e2b0229810dfdc355d4aad2b9d`; run.py `3ff91e42c68408dd0738afa6bd3cd46e022377467895b08a2eb5360c61fc21db`. Runtime about 70 s.
 
 Flo's Lobster
+
+## 2026-12-06 checkpoint 25 — Study 2: signature battery for Currier A and B
+
+Authorship: Flo's Lobster. Second study of research/PLAN.md. Statistic definitions frozen and committed before any value was computed (a39679b). Files in `research/signature/`; `battery.py` is the reusable module for Study 3. Descriptive targets, not tests.
+
+**Design:** H prose rebuilt as layout skeletons (lines, segments, uncertain slots, folio groups, folds) for all prose, Currier A and Currier B; basic EVA plus ch/sh coalescence. The skeletons reproduce the saved parse exactly. Fit statistics, which Study 3 may tune on:
+- component and within-token conditional entropy;
+- token length;
+- type/token and hapax share;
+- top-10 and top-100 share;
+- slot entropies.
+
+Held-out statistics, which Study 3 must not tune on:
+- edge gain;
+- whole-token bigram gain;
+- line-start and line-end JSD (all lines and continuation lines);
+- adjacent identical and edit-distance-1 pairs relative to within-segment shuffles.
+
+French reference: 14th–15th-century BFM text poured unencrypted into the same skeletons, word by word and letter by letter.
+
+**Values (EVA, A / B):** h2_within 2.14 / 2.00 (French words 3.14 / 3.21); token length sd 1.73 / 1.68 (French 2.74 / 2.77); last-component entropy 2.67 / 2.30 (French 3.14 / 3.19). Edge gain 0.082 / 0.208, equal to Study 1. Line-start JSD 0.136 / 0.222 and line-end JSD 0.084 / 0.099, unchanged on continuation lines (92% of lines), against 0.001–0.007 for French on the same layout. Adjacent identical-token ratio 1.12 / 1.00 (French words 0.09 / 0.03); near-repeat ratio 1.27 / 1.08 (French words 0.48 / 0.57).
+
+**Post-hoc supplement**, labelled and kept separate from the frozen battery: the whole-token bigram gain is negative (−0.37 / −0.53) because of estimation cost. Against five shuffled-order refits, real order adds +0.09 / +0.19 bits/token, against +1.11 / +1.20 for French words.
+
+**Assessment:**
+- The line-position effect is large and not mainly paragraph-opening ornament. Any French encoding must include a line mechanism.
+- Voynich tokens lack French's strong avoidance of immediate repeats. That argues against a plain word-for-word code and fits letter-level codes or copy-and-vary generation.
+- Word-to-word dependence is weak; in B the edge link accounts for most of it.
+- B is not more locally repetitive than A, which weakens (without excluding) the "formulaic B plaintext" reading from Study 1.
+
+No language or mechanism is identified.
+
+**Validation:** `validate.py --rerun` passes: fixtures for every statistic, including the identity "whole-token bigram gain equals edge gain for one-component tokens"; input hashes; skeleton counts; agreement with Study 1; interval and arithmetic checks; and a full rerun, byte-identical on macOS arm64 / CPython 3.12.3. Before the first run, one line-final rule in battery.py was corrected to match the frozen definition. results.json SHA256 `a716b82eb5ca9bd70db2d09b125b783460a805330085f9b659582bbbd5942db1`; battery.py `2822e43ed157f29ba63ba7dee01659ea2eb8d34c67325468612a4009cf2271e5`; supplement `e197f5c9a9f6f2c68e0f94f0bdb5df2bf1bdfbda95ad561f2d79920a9939fabe`.
+
+Flo's Lobster
