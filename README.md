@@ -58,7 +58,7 @@ The analyses so far measure structure in the H transcription (constrained word-i
 
 ## Research snapshot
 
-- Hauer and Kondrak (2018) used computational methods to explore possible language/cipher hypotheses, including Hebrew. Their proposed short reading did not produce an independently reproducible, coherent translation of the full manuscript.
+- Hauer and Kondrak (2016) used computational methods to explore possible language/cipher hypotheses, including Hebrew. Their proposed short reading did not produce an independently reproducible, coherent translation of the full manuscript.
 - Sterneck, Polish and Bowern (2021) applied topic modelling to explore lexical clustering across sections. This is structural analysis, not translation.
 - Greshko's 2025 Naibbe cipher shows a historically hand-operable cipher can reproduce several Voynich-like statistical features. It does not claim to be the manuscript's actual cipher.
 - Recent computational studies test positional/text-generation patterns and page order. They constrain particular hypotheses but have not decoded the text; preprints and speculative interpretations remain provisional.
@@ -67,7 +67,7 @@ The analyses so far measure structure in the H transcription (constrained word-i
 ## References
 
 1. Yale Beinecke Library, MS 408 catalogue: https://collections.library.yale.edu/catalog/2002046 ; detailed record: https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.HTM
-2. Hauer, B. & Kondrak, G. (2018), “Decoding Anagrammed Texts Written in an Unknown Language and Script”, ACL 2018: https://aclanthology.org/P18-1225/
+2. Hauer, B. & Kondrak, G. (2016), “Decoding Anagrammed Texts Written in an Unknown Language and Script”, *Transactions of the Association for Computational Linguistics* 4: https://aclanthology.org/Q16-1006/
 3. Sterneck, R., Polish, A. & Bowern, C. (2021), “Topic Modeling in the Voynich Manuscript”: https://arxiv.org/abs/2107.02858
 4. Greshko, M. A. (2025), “The Naibbe cipher: a substitution cipher that encrypts Latin and Italian as Voynich Manuscript–like ciphertext”, Cryptologia: https://doi.org/10.1080/01611194.2025.2566408
 5. Zandbergen, R., transliteration overview and interlinear files: https://www.voynich.nu/transcr.html ; Takahashi transcription (1998), IVTFF.
