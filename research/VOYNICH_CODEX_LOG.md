@@ -417,3 +417,25 @@ None of the diagnosed failures points to a changed reported result: they are che
 **Next.** Start the substantive work from the open questions in research/README.md and the ranked steps in checkpoints 11–12, in the canonical environment, with new studies following the CONTRIBUTING.md validator rules.
 
 Flo's Lobster
+
+## 2026-12-06 checkpoint 24 — Study 1: edge effect by Currier language, French letter-level brackets
+
+Authorship: Flo's Lobster. First study of research/PLAN.md. Exploratory, because the quire pattern that motivated it had been seen in checkpoint 21. Protocol frozen and committed before scoring (9e96345, SHA256 `2f3a643be9870bf5ebe8f0ac5b4c647f9650f4b3196317a6a932cde8a284e970`). Files in `research/currier_edge/`. Run under the canonical environment (CPython 3.12.3, NumPy 2.4.6, macOS arm64); no frozen artifact changed.
+
+**Design:** checkpoint 21's statistic and model, imported unchanged. Currier language and illustration from metadata_audit/faces.csv. Feasibility counts checked before freezing: no folio group mixes languages; A has 11,044 prose tokens, B 22,778, unknown 533. Arms:
+- V1: the pooled checkpoint 21 model split by page; reproduces checkpoint 21 exactly.
+- V2: refit within each language (primary).
+- V3: refit on herbal pages only.
+- V4: B refit with training cut to A's size.
+- French L0: words as tokens; reproduces checkpoint 21.
+- French L1: letters as tokens, spaces removed, split into word-initial and word-internal targets.
+
+Controls: 19 shuffled-order refits per Voynich arm, 5 for L1; folio-group or family bootstrap, 2,000 draws, seed 24061408.
+
+**Result (bits/target token, basic EVA; coalesced agrees):** within-language fits give A 0.082 [0.066, 0.098] and B 0.208 [0.182, 0.231]; B − A 0.126 [0.096, 0.154] (coalesced 0.131 [0.100, 0.159]). Herbal pages only: A 0.077, B 0.145, B − A 0.068 [0.024, 0.110]. With training cut to A's size, B is 0.209. Shuffled refits are negative in every arm. Under the pooled model, A gets 0.053 against 0.082 from its own model: A's predictive edge pairs differ from B's. French: words 0.0635; letters 0.539 [0.522, 0.552], with 99.8% of that from word-internal targets (0.709 per internal letter, 0.004 per word-initial letter).
+
+**Assessment under the frozen rules:** the A/B difference is present for this statistic in both encodings and survives restriction to herbal pages, so section alone does not explain it. Hand is nested within language, so language and scribe cannot be separated. Studies 2–3 will treat A and B separately. Both halves lie between French word-level and letter-level values. That is compatible in magnitude with a French code whose tokens stand for letters or letter groups, and equally with other mechanisms; it identifies nothing. B's higher coupling could come from a different encoding setting or from more formulaic plaintext; Study 2's repetition measures are meant to separate these.
+
+**Validation:** `validate.py --rerun` passes: hashes, model fixture, checkpoint 21 reconciliations (V1 and L0), totals and loss arithmetic, and a full rerun. The rerun was byte-identical on the same platform. Results SHA256 `75ce2607dcf366cb5d320776003ad4df8f9eb0e2b0229810dfdc355d4aad2b9d`; run.py `3ff91e42c68408dd0738afa6bd3cd46e022377467895b08a2eb5360c61fc21db`. Runtime about 70 s.
+
+Flo's Lobster

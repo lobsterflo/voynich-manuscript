@@ -43,6 +43,8 @@ Comparators get the same families and the same search budget: Latin, Italian, Oc
 
 ### Study 1: edge statistic by Currier language and section (exploratory, about a day)
 
+**Done (checkpoint 24, `currier_edge/REPORT.md`).** The A/B difference is present: within-language gains are 0.082 for A and 0.208 for B, and the difference holds on herbal pages. French letters give 0.539, French words 0.064. Studies 2–3 therefore treat A and B separately.
+
 Rerun the frozen checkpoint 21 statistic separately for Currier A and B, and within the mixed quires, with the existing folds and controls. On the French side, compute the same statistic on letter streams: within words, across words, and with spaces removed. That brackets what a letter-level code (F1) would produce. Labelled exploratory because the quire pattern has already been seen. Its result decides whether later studies treat A and B as one system or two.
 
 ### Study 2: freeze a signature battery (1–2 days)
