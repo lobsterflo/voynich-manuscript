@@ -16,9 +16,9 @@ Install dependencies and run from the repository root:
     python -m pip install -r requirements.txt
     python scripts/render_eva2.py resources/LSI_ivtff_0d.txt --font resources/EVA2.ttf --output voynich-eva2.pdf
 
-By default the PDF contains only the EVA-encoded Voynich text from transcriber H: no folio locators, transcriber codes, archive headings or editorial comments. Paragraph-ending markers become visual spacing; line/unit endings guide spacing; text-unit codes marked T are styled as centred headings. Alignment fillers (`!`, `%`) and brace comments are omitted. Use --show-locators for a diagnostic edition, --keep-comments to include archive comment lines, or --transcriber C, F, N, etc. to select another layer. Use --transcriber all only for interlinear comparison. See archive notes below for code meanings and caveats.
+By default the PDF contains only the Voynich text from transcriber H: no folio locators, transcriber codes, archive headings or editorial comments. The IVTFF locator’s line/type markers guide layout: `*P0` starts a paragraph, `+P0` continues it, and `Pt` records are centred as titles. Each transcribed line stays on its own line, with spacing between text units. Numeric `@nnn` EVA escapes are mapped to font characters; diagram annotations, alignment fillers and brace comments are omitted. Use --show-locators for a diagnostic edition, --keep-comments to include archive comment lines, or --transcriber C, F, N, etc. to select another layer. Use --transcriber all only for interlinear comparison. See archive notes below for code meanings and caveats.
 
-The PDF uses the EVA font for selectable transliteration text, not a deciphered language. The clean view carries paragraph and text-unit endings into visual spacing, without printing their archive punctuation. --show-locators restores locators and transcriber codes for checking readings against Yale's scans.
+The PDF uses the EVA font for selectable transliteration text, not a deciphered language. The clean view carries locator-encoded paragraph and text-unit structure into visual spacing without printing archive punctuation. --show-locators restores locators and transcriber codes for checking readings against Yale's scans.
 
 ## How to read the archive
 

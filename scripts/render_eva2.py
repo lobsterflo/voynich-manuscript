@@ -49,6 +49,7 @@ s.add(ParagraphStyle(name="Comment", parent=s["BodyText"], fontName="Helvetica",
 story=[]
 kept_data=0
 seen_codes=set()
+last_unit=None
 for raw in a.transcription.read_text(encoding="utf-8", errors="replace").splitlines():
     line=raw.rstrip()
     if not line:
@@ -70,16 +71,24 @@ for raw in a.transcription.read_text(encoding="utf-8", errors="replace").splitli
         if selected != "ALL" and code != selected:
             continue
         kept_data += 1
-        # Only Voynich/EVA text is shown by default: locators, editorial
-        # braces, and alignment fillers are metadata rather than glyphs.
+        # Decode numeric EVA weirdo escapes; discard editorial diagram tags.
         text=re.sub(r"\{[^}]*\}", "", body).strip()
+        text=re.sub(r"<!@([0-9]+)>", lambda m: chr(int(m.group(1))), text)
+        text=re.sub(r"<@([0-9]+)>", lambda m: chr(int(m.group(1))), text)
+        text=re.sub(r"<![^>]*>|<->|<\$>", "", text)
         text=text.replace("!", "").replace("%", "")
-        ending=text[-1:]
-        if ending in ("-", "="):
-            text=text[:-1].rstrip()
-        unit_match=re.search(r"@([A-Za-z]+)", locator)
-        unit=unit_match.group(1).upper() if unit_match else ""
-        style=s["GlyphTitle"] if unit.startswith("T") else (s["GlyphParagraphEnd"] if ending == "=" else s["GlyphUnitEnd"] if ending == "." else s["Glyph"])
+        tail=locator.split(",")[-1].split(";")[0]
+        kind=tail[1:] if tail[:1] in "@+*=&~" else tail
+        marker=tail[:1] if tail[:1] in "@+*=&~" else ""
+        title=kind.lower().endswith("t")
+        style=s["GlyphTitle"] if title else (s["GlyphParagraphEnd"] if marker == "*" else s["GlyphUnitEnd"] if marker == "=" else s["Glyph"])
+        page_key=locator.split(".",1)[0]
+        unit_key=page_key + "." + kind
+        if last_unit is not None and unit_key != last_unit:
+            story.append(Spacer(1, 5*mm))
+        last_unit=unit_key
+        if marker == "*" and not title:
+            story.append(Spacer(1, 3*mm))
         if a.show_locators:
             story.append(Paragraph("&lt;%s&gt; [%s]" % (escape(locator), code), s["Locator"]))
         story.append(Paragraph(escape(text) or "&nbsp;", style))
