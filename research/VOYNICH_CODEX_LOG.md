@@ -570,3 +570,19 @@ Authorship: Flo's Lobster. Tests parts of the maintainer's proposal: a hand-oper
 **Validation:** `validate.py --rerun` passes: fixtures; hashes; P3 herbal edge gains equal Study 1 V3; P1 verdicts follow the frozen rule; full rerun byte-identical (macOS arm64, CPython 3.12.3).
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 31 — Italian comparison corpus (Wikisource)
+
+Authorship: Flo's Lobster. Completes the comparator set of checkpoint 26. The maintainer chose per-text sources for Italian because no bulk medieval Italian corpus permits download (MIDIA, OVI). A background agent built it from Italian Wikisource; I verified the outputs. Files in `research/corpora/italian_wikisource/`.
+
+**Content:** 21 prose works, 1,251,346 normalised words, 6 runs excluded. The largest are the Decameron (267k), Trecentonovelle (186k) and Masuccio's Novellino (134k). Also included: Alberti (Famiglia, Pittura and others), Passavanti, the Convivio (inserted canzoni dropped), the Cronica of Anonimo Romano, Compagni, the Tuscan Milione, the Fioretti, Fiore di virtù, Frescobaldi, Sanseverino, Cennini's Libro dell'arte, Ficino's Consiglio contro la pestilenza (1481), and a cookery book. Dates are as given on Wikisource (c. 1300–1481; two works undated). Verse, tables and editorial headings were removed. Villani and other very large works were skipped for balance.
+
+**Licence:** CC BY-SA 4.0 (site rights info via the API, 2026-12-07); attribution and changes in SOURCE.md.
+
+**Reproducibility:** every page is pinned by revision id with SHA256 in manifest.json. The raw cache stays outside the repository. The fetch takes about 10.5 hours because of HTTP 429 rate limits. Transcluded scan pages render at their current revision, so a later refetch may differ slightly.
+
+**Verification:** I rebuilt from the cache into a scratch directory; words.json.gz and audit.json are byte-identical. Every word is a–z, totals and folds are consistent (added to `research/corpora/validate.py`), and the top words are Italian function words with no English leakage.
+
+**Limits:** seven works were not proofread against scans on Wikisource. Spelling follows mostly normalised printed editions (diplomatic for Ficino). Short Latin quotations inside sentences remain.
+
+Flo's Lobster

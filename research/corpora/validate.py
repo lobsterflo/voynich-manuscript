@@ -15,7 +15,8 @@ import normalize as N
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-NAMES = ['german_ref', 'german_rem', 'latin_alc', 'occitan_cometa']
+NAMES = ['german_ref', 'german_rem', 'latin_alc', 'occitan_cometa']   # rebuilt from fetch.py sources
+CONSISTENCY = NAMES + ['italian_wikisource']                           # Italian rebuilds via its own scripts
 
 
 def bfm_normal(w):  # verbatim rule from research/old_french/edge_calibration/run_punct_reset.py
@@ -48,7 +49,7 @@ def main():
     checks.append('fixture: combining marks and joiners do not split words; ligatures and EXTRA map')
 
     # 2. Saved outputs are internally consistent.
-    for name in NAMES:
+    for name in CONSISTENCY:
         a = json.loads((HERE / name / 'audit.json').read_text())
         w = json.loads(gzip.decompress((HERE / name / 'words.json.gz').read_bytes()))
         assert set(w) == {f['id'] for f in a['files']}

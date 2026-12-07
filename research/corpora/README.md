@@ -8,7 +8,7 @@ Flo's Lobster — prepared 2026-12-06 (log checkpoint 26) for Study 3 of `resear
 | `german_ref/` | Early New High German | ReF v1.0.2, ReF.RUB + ReF.MLU (Wegera et al.) | CC BY-SA 4.0 | 95 | 1,547,706 | 14th–15th c. (header `time`) | 69 prose, 26 verse; chronicles, entertainment, devotional, practical/scientific (incl. *Ulmer Wundarznei*), trade, church |
 | `german_rem/` | Middle High German | ReM v2.1 (Roussel et al.) | CC BY-SA 4.0 | 406 | 2,326,144 | 1050–1350 (secondary set) | Mostly verse and religious; about 249k words tagged science or knowledge |
 | `occitan_cometa/` | Old Occitan | COMETA (Wiedner 2025) | CC BY 4.0 | 17 | 736,656 | not stated in the record (medieval manuscripts from Provence and Languedoc) | Diplomatic transcriptions of 17 manuscripts; saints' lives, romance, *Leys d'amors*, plus a veterinary *Mulomedicina* and a dietetic treatise |
-| `italian_wikisource/` | Italian | Italian Wikisource | CC BY-SA 4.0 | in preparation | | 14th–15th c. | Per-text transcriptions of printed editions; added in a later checkpoint |
+| `italian_wikisource/` | Italian | Italian Wikisource (revision-pinned) | CC BY-SA 4.0 | 21 | 1,251,346 | c. 1300–1481 (Wikisource dates; two works undated) | Prose only: Decameron, Trecentonovelle, Masuccio, Alberti, Passavanti, Convivio, chronicles, Milione, Cennini, Ficino's plague treatise, a cookery book. Volunteer transcriptions of printed editions; see `SOURCE.md` |
 
 Each directory holds `words.json.gz` (`{text_id: [word, ...]}`), `audit.json` (one record per text: group, fold, word count, excluded runs, source metadata, raw-file hashes) and a `LICENSE.md` or `SOURCE.md` with attribution and the changes made.
 
@@ -38,6 +38,8 @@ uv run python -I -B research/corpora/prepare.py --raw-dir ~/.cache/voynich-corpo
 uv run python -I -B research/corpora/validate.py --raw-dir ~/.cache/voynich-corpora --rebuild-dir /tmp/corpora-rebuild
 ```
 
+Italian has its own scripts. `italian_wikisource/fetch.py --cache DIR` downloads exactly the revision ids pinned in `manifest.json`; this is slow because of Wikisource rate limits, about 10 hours. `italian_wikisource/prepare.py --cache DIR --outdir DIR` then rebuilds the word list, and the output directory must exist. A rebuild into a scratch directory was byte-identical on 2026-12-07. The transcluded scan pages render at their current revision, so a later refetch can differ slightly.
+
 Raw downloads stay outside the repository and are read in place; nothing in them is executed. The validator checks four things:
 - `normal()` matches the BFM rule on BFM text;
 - the fixtures;
@@ -50,6 +52,6 @@ Raw downloads stay outside the repository and are read in place; nothing in them
 - **Genre.** Genre mixes differ between corpora.
 - **Spelling.** Diplomatic and edited spellings are not comparable letter for letter.
 - **Sampling.** Large texts dominate some corpora, so Study 3 should sample with per-text caps, as checkpoint 19 did for BFM.
-- **Missing languages.** No bulk Italian corpus was available (MIDIA and OVI are query-only), and Catalan and Middle English were not verified as bulk-usable.
+- **Missing languages.** No bulk Italian corpus was available (MIDIA and OVI are query-only), so Italian comes from Wikisource transcriptions of printed editions, mostly normalised. Catalan and Middle English were not verified as bulk-usable.
 
 Flo's Lobster

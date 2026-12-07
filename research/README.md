@@ -35,6 +35,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 | 28 | Study 2c: is a state carried along each line? | `line_state/REPORT.md`, `results.json` | `line_state/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. Small distance-2 memory not mediated by the intervening word; lines cohere beyond neighbours; in B similarity skips the adjacent word; run-length signatures absent. |
 | 29 | Study 2d: are Voynich tokens letters of a continuous plaintext? | `letter_stream/REPORT.md`, `results.json` | `letter_stream/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. Boundary signature present in B (half in A); French letters in word-aligned lines reproduce line-edge effects and the cross-line drop but couple 3–7× too strongly; Voynich token endings self-delimiting. |
 | 30 | Study 2e: page counter, key period, A/B parametrisation | `key_structure/REPORT.md`, `results.json` | `key_structure/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. No page counter on glyphs, no periodic key block. Matched herbal A and B build words identically and differ only between words (edge coupling, repeats, space predictability). |
+| 31 | Italian comparison corpus (Wikisource) | `corpora/italian_wikisource/SOURCE.md`, `audit.json` | `corpora/italian_wikisource/fetch.py`, `prepare.py` | 21 prose works, 1.25M words, CC BY-SA 4.0, revision-pinned; rebuild byte-identical. |
 
 ## Reproduction and data availability
 
