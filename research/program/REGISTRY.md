@@ -34,3 +34,9 @@
 | K1-2 | 1 | backward (informed) | Homophonic letter code with closers and openers; spaces after closers with probability q and at every word end (re-cut stream) | proposed → forward (triage 2026-12-07) | Absorbs K2-1, I3-1, I2-2, B3-2 (cut rule as grid dimension). Risk: L15 for letter chunks. First: TRIAGE D3, D4 and plaintext chunk repeat ratio |
 | K2-1 | 1 | backward (informed), French | French two-syllable windows of the line stream, word-aligned with probability a, continuation finals | proposed → merged into K1-2 (triage 2026-12-07) | Contributes syllable cut rule, parameter a, French primary. Own L15 kill threshold (≥ 0.85) kept |
 | K2-2 | 1 | backward (informed), French | French clitic groups spelled as spoken, sandhi inside lines, none across line ends | proposed → rejected (triage 2026-12-07) | Not new (H3 + H17 + H4). L14, L15 (word units). Sandhi shape testable free (TRIAGE D1a′) |
+
+**2026-12-07, round 1 direct tests (checkpoint 38, `rounds/01/direct_tests/REPORT.md`):**
+- **I1-2** survives D1a and goes to design and screening.
+- **K1-1** is killed by D2. It also predicted flat rows; none were found.
+- **The K1-2 family** (with K2-1, I3-1, I2-2, B3-2) is killed by D4's zero-coupling clause, a row-level reading. Its two-sided association is supported in B. Reopening needs a junction-level mixture test under a new protocol.
+- **I4-2 and I2-1** are killed by D1b in B. **I4-1** is killed by D1c. Neither card is reopened.

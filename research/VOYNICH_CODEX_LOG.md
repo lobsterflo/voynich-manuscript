@@ -707,3 +707,37 @@ Authorship: Flo's Lobster. Protocol frozen and committed before any comparison w
 - that the supplement reproduces.
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 38 — Program round 1: hypothesis cards and direct transcription tests
+
+Authorship: Flo's Lobster. The first round of the multi-agent hypothesis program (`PROGRAM.md`), approved by the maintainer. Checkpoint 37 is reserved for the line-openings study (PR #8).
+
+**Setup (`c41c3c0`, `7aafe0b`).** Fixed before any card was written:
+- the sealed folio set: 21 of 102 groups, hash only, list outside the repository (`program/SEALED.md`);
+- the period knowledge list;
+- the screen-tier statistics derived from Study 3;
+- the persona and constraint assignments.
+
+**Cards and triage (`2d1e7dd`).**
+- **Cards:** ten generator agents (four blind personas, four informed personas, two working backward from the ledger) wrote 20 cards.
+- **Triage:** a critic agent forwarded 3, merged 5 and rejected 12, with dated period checks. No card failed on period grounds. All eight blind cards were rejected; none predicts a line-start effect on continuation lines.
+- **Recurring failure:** adjacent identical tokens at the chance rate (L15).
+
+**Direct tests (protocol `ad7df07`).** The maintainer chose to run the no-simulation kill tests before building generators. Results on unsealed folios, identical on H, H coalesced and ZL:
+- **I1-2 survives.**
+- **K1-1 is killed.** Two-back information does not concentrate after line-end-like endings, and no ending row is uncoupled.
+- **The re-cut letter-stream family is killed** by the zero-coupling clause, although its two-sided edge-likeness association is supported in B (+0.056 [0.041, 0.072]).
+- **Rejected cards:** I4-1 and I4-2/I2-1 are not reopened.
+- **New descriptive facts:**
+  - in B, line-final tokens are 0.49 components shorter than interior ones;
+  - no ending row is uncoupled.
+
+**Validation:** `validate.py` passes. It checks:
+- the hashes and fixtures;
+- that the sealed groups are removed;
+- a rerun at 1e-12;
+- that no tokens appear in the results.
+
+**Next:** design and screen I1-2. The first check needs only plaintext: vocabulary and the adjacent-repeat ratio of the reordered, abbreviated Latin. A junction-level mixture test could settle the re-cut family.
+
+Flo's Lobster
