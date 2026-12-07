@@ -740,6 +740,8 @@ Authorship: Flo's Lobster. The first round of the multi-agent hypothesis program
 
 **Next:** design and screen I1-2. The first check needs only plaintext: vocabulary and the adjacent-repeat ratio of the reordered, abbreviated Latin. A junction-level mixture test could settle the re-cut family.
 
+Flo's Lobster
+
 ## 2026-12-07 checkpoint 37 — Line openings: a line's first glyph avoids the one above
 
 Authorship: Flo's Lobster. Replication and extension of an effect found by the review agents of PR #4 and noted informally in a 2024 forum post (voynich.ninja thread 4343). Protocol frozen and committed before anything was scored (845831a), after three passes by an independent reviewer agent. The hypothesis program's 21 sealed folio groups were excluded through `research/program/seal.py`. Files in `research/line_openings/`.
