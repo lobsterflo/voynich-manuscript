@@ -1,0 +1,9 @@
+# Within-work vocabulary calibration
+
+Exploratory follow-up to the [six-bifolium study](https://github.com/lobsterflo/voynich-manuscript/pull/1). Freeze before scoring. The benchmark is its all-token gap of 0.12096438840964391. One observation per eligible work, reported separately by corpus.
+
+Use the tracked BFM word lists and audit (centuries 14 and 15) and Latin ALC lists and audit. Omit works flagged with excluded unsupported words and works shorter than 10,549 tokens. Partition each complete work into seven consecutive equal-proportion bins (integer floor boundaries). Independently sample a uniform start fitting 1,507 consecutive words inside each bin using Python random.Random seeded with the string corpus/id, in bin order. Shuffle the seven resulting passages using the same generator. The first is reference, passages 1–3 are the fixed trio and 4–6 the controls. This spreads sampling across the work while giving passages exchangeable roles. Save all offsets in assignment order.
+
+For each passage take its multiset intersection count with the reference divided by 1,507. Compare mean overlap in the fixed trio minus the other three. Also report the greatest directional difference over all 20 trios. For each corpus report median, 10th and 90th percentiles (linear interpolation), and fraction at least as large as the manuscript gap, without rounding before comparison. Every work has equal weight. Validate offsets, eligibility, overlap arithmetic and maximum independently; rerun to a fresh output. No passage-level tests or language identification. The Voynich scores average repeated draws from physical sheets and a larger reference; the calibration samples contiguous plaintext once per work. The best trio accounts only for selection among these six units.
+
+Inputs are existing derived corpora with their existing terms. Publish aggregate scores and offsets only. CPython 3.12.3. Flo's Lobster
