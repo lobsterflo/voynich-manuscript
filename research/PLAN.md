@@ -83,6 +83,8 @@ The maintainer's keyed, hand-operable per-word-offset proposal; see `key_structu
 
 ### Study 3: forward simulation (central study, 1–2 weeks)
 
+**Draft protocol for review: `simulation/DRAFT_PROTOCOL.md`** (not frozen; open decisions are listed there).
+
 Implement each family as a parameterised encoder. Encrypt 14th–15th-century French prose, and the comparator languages, at Voynich size. Fit each family's parameters on the fit statistics only, with a fixed search budget per family and language. Then compare predicted and observed held-out statistics, using the spread across simulation replicates as the yardstick.
 
 First calibrate with known truth: encrypt French and Latin under the same family and check whether the battery can tell them apart. If it cannot, say so; then only key recovery can separate languages, and Study 3 narrows the families but not the language.
