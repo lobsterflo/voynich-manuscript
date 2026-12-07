@@ -682,3 +682,28 @@ Rerunning `report.py` gives byte-identical `results.json` and `runs.json.gz`.
 **Next:** a follow-up family under a new protocol, combining a junction rule with free homophone choice, an open codeword layer and a line-end mechanism. Separately, a constraints ledger (`program/LEDGER.md`) and a design note for a multi-agent hypothesis program (`PROGRAM.md`, not yet run) were added in the same session.
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 36 — Study T: second transliteration (Zandbergen–Landini 3b)
+
+Authorship: Flo's Lobster. Protocol frozen and committed before any comparison was computed (`2b288c0`). Files in `research/transliteration/`. Exploratory. The ZL file (version 3b, 13 May 2025, SHA-256 `bf5b6d4a…`) is fetched to a directory outside the repository and is not committed. It is the same file the external source checks above used.
+
+**Results:**
+- **Agreement.** Of H's 4,119 prose lines, 4,117 have a ZL line at the same locus. Glyph agreement is 98.0%. 34% of lines and 88.5% of H tokens are identical. 5.4% of word-space positions differ: ZL has a space H lacks 1,103 times, the reverse 553 times. Agreement is lower in A than in B.
+- **Uncertain distinctions:** a/o, r/s, ch/ee, k/t, ch/sh, o/y and g/m, plus i and e run lengths. ZL's own alternative readings name the same pairs (Spearman 0.52).
+- **Targets:**
+  - Edge gain in A (0.082 → 0.101) and space predictability in A and B (0.766 → 0.748, 0.836 → 0.818) move beyond their intervals.
+  - Order gain in A, which has no interval, rises from 0.083 to 0.131.
+  - Everything else, including the vocabulary statistics, is robust or nearly unchanged.
+  - ZL's own alternatives move nothing past the threshold.
+- **Study 3** rescored against ZL targets (post hoc, no re-simulation): nothing reproduces; best 14 of 19 (A) and 13 of 19 (B).
+- **Ledger:** entries L40–L45 appended (Study 3 results and the transliteration qualifications).
+
+**Validation:** `validate.py` passes. It checks:
+- the hashes and parser fixtures;
+- that the H targets equal Study 3's exactly;
+- that the tallies are consistent;
+- that a full rerun matches at 1e-12;
+- that no transcription token of five or more glyphs appears in `results.json`;
+- that the supplement reproduces.
+
+Flo's Lobster

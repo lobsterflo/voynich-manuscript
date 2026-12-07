@@ -42,6 +42,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 | 33 | Stars bifolia: vocabulary and edge prediction by physical sheet; early/late Herbal A | `bifolio_vocabulary/REPORT.md`, `results.json` | `bifolio_vocabulary/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. Zandbergen's predicted trio overlaps biological B 12.10 points more; edge prediction does not follow the split, so Study 3 keeps the pooled B target. |
 | 34 | Known-text calibration of the stars vocabulary gap | `known_text_overlap/REPORT.md`, `results.json` | `known_text_overlap/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory, one draw per work; rates superseded by checkpoint 35. |
 | 35 | Attribution of the stars vocabulary gap; reference and calibration checks | `stars_attribution/REPORT.md`, `results.json`, `DIRECT_CHECK.md` | `stars_attribution/PROTOCOL.md`, `run.py`, `direct.py`, `validate.py` | Exploratory. Ten forms carry 59% of the gap; it vanishes with herbal B as reference; the within-quire split is supported only post hoc.
+| 36 | Study T: second transliteration (Zandbergen–Landini 3b) | `transliteration/REPORT.md`, `results.json`, `supplement_study3_rescore.json` | `transliteration/PROTOCOL.md`, `fetch.py`, `run.py`, `validate.py` | Exploratory. 98.0% glyph agreement; doubts concentrate on a/o, r/s, ch/ee, k/t, ch/sh and about 5% of word spaces. Edge gain in A and space predictability are transliteration-sensitive; Study 3's outcome is unchanged. ZL file not committed. |
 
 ## Reproduction and data availability
 

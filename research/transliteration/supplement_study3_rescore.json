@@ -1,0 +1,193 @@
+{
+ "authorship": "Flo's Lobster",
+ "results": {
+  "A": {
+   "best_by_misses": [
+    {
+     "config": "C2a:K=K1,eps=0,h=6,p=0|Italian|A",
+     "fit_ok": false,
+     "matches": 14,
+     "matches_under_H": 14,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2c:K=K1,eps=0,h=2,p=0.3|German|A",
+     "fit_ok": false,
+     "matches": 14,
+     "matches_under_H": 14,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "N2:lam=0.5,overlay=False|None|A",
+     "fit_ok": false,
+     "matches": 14,
+     "matches_under_H": 13,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "N2:lam=0.8,overlay=True|None|A",
+     "fit_ok": false,
+     "matches": 12,
+     "matches_under_H": 12,
+     "of": 17,
+     "reproduces": false
+    },
+    {
+     "config": "C2a:K=K2,eps=0,h=6,p=0|Italian|A",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 12,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2a:K=K2,eps=0.02,h=6,p=0.3|Italian|A",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 13,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2c:K=K1,eps=0.02,h=2,p=0.3|German|A",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 12,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2c:K=K1,eps=0.02,h=2,p=0|Italian|A",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 13,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2c:K=K1,eps=0.02,h=6,p=0.3|Italian|A",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 12,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2c:K=K1,eps=0.02,h=6,p=0.3|Occitan|A",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 13,
+     "of": 19,
+     "reproduces": false
+    }
+   ],
+   "configurations": 456,
+   "fit_ok": [
+    "C4:eps=0,h=4|French|A",
+    "C4:eps=0.02,h=4|French|A"
+   ],
+   "max_matches_17": 12,
+   "max_matches_19": 14,
+   "mean_change_in_matches": -0.05263157894736842,
+   "reproducing": []
+  },
+  "B": {
+   "best_by_misses": [
+    {
+     "config": "N2:lam=0.5,overlay=True|None|B",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 13,
+     "of": 17,
+     "reproduces": false
+    },
+    {
+     "config": "C2a:K=K2,eps=0,h=2,p=0|Italian|B",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 13,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2b:K=K1,eps=0,h=6,p=0|Italian|B",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 12,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2b:K=K2,eps=0,h=2,p=0.3|French|B",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 13,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2b:K=K2,eps=0,h=2,p=0.3|Italian|B",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 12,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2b:K=K2,eps=0,h=6,p=0|French|B",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 14,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "C2b:K=K2,eps=0.02,h=2,p=0.3|Italian|B",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 10,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "N2:lam=0.5,overlay=False|None|B",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 13,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "N2:lam=0.8,overlay=False|None|B",
+     "fit_ok": false,
+     "matches": 13,
+     "matches_under_H": 13,
+     "of": 19,
+     "reproduces": false
+    },
+    {
+     "config": "N2:lam=0.8,overlay=True|None|B",
+     "fit_ok": false,
+     "matches": 11,
+     "matches_under_H": 12,
+     "of": 17,
+     "reproduces": false
+    }
+   ],
+   "configurations": 456,
+   "fit_ok": [
+    "C4:eps=0,h=1|Occitan|B",
+    "C4:eps=0,h=4|French|B",
+    "C4:eps=0.02,h=4|French|B"
+   ],
+   "max_matches_17": 13,
+   "max_matches_19": 13,
+   "mean_change_in_matches": 0.15789473684210525,
+   "reproducing": []
+  }
+ },
+ "study": "Study T / checkpoint 36, post-hoc supplement"
+}
