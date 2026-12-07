@@ -1,0 +1,28 @@
+===== A
+  I(prev last ; first)                       plug-in 0.099  perm-null 0.017  excess 0.082
+  I(prev last ; body)                        plug-in 0.689  perm-null 0.601  excess 0.087
+  I(prev last ; body | first)                plug-in 0.776  perm-null 0.735  excess 0.041
+  I(prev last ; first | body)                plug-in 0.187  perm-null 0.164  excess 0.023
+  I(prev last ; 2nd glyph | first)           plug-in 0.078  perm-null 0.058  excess 0.020
+  I(prev last ; first two glyphs)            plug-in 0.177  perm-null 0.078  excess 0.099
+  I(prev last ; rest after 2 | first two)    plug-in 0.910  perm-null 0.881  excess 0.029
+  I(prev last two ; first two glyphs)        plug-in 0.349  perm-null 0.225  excess 0.124
+  I(prev last ; last)                        plug-in 0.035  perm-null 0.017  excess 0.019
+  I(prev body ; body | prev last, first)     plug-in 3.274  perm-null 3.242  excess 0.033
+  Voynich tokens>=3: H(token) 9.83; H(first) 2.97 H(body) 8.09 H(last) 2.62; total correlation 3.85 (independent-parts null 1.82)
+  French words>=3 (n=10149): H(word) 9.77; H(first) 4.09 H(body) 8.98 H(last) 2.90; total correlation 6.21 (null 3.24)
+  Latin words>=3 (n=10149): H(word) 9.98; H(first) 4.02 H(body) 9.09 H(last) 3.37; total correlation 6.50 (null 3.65)
+===== B
+  I(prev last ; first)                       plug-in 0.209  perm-null 0.008  excess 0.200
+  I(prev last ; body)                        plug-in 0.541  perm-null 0.355  excess 0.186
+  I(prev last ; body | first)                plug-in 0.484  perm-null 0.441  excess 0.043
+  I(prev last ; first | body)                plug-in 0.151  perm-null 0.120  excess 0.031
+  I(prev last ; 2nd glyph | first)           plug-in 0.051  perm-null 0.031  excess 0.020
+  I(prev last ; first two glyphs)            plug-in 0.259  perm-null 0.041  excess 0.219
+  I(prev last ; rest after 2 | first two)    plug-in 0.543  perm-null 0.506  excess 0.037
+  I(prev last two ; first two glyphs)        plug-in 0.372  perm-null 0.124  excess 0.248
+  I(prev last ; last)                        plug-in 0.018  perm-null 0.007  excess 0.011
+  I(prev body ; body | prev last, first)     plug-in 3.085  perm-null 2.995  excess 0.090
+  Voynich tokens>=3: H(token) 9.92; H(first) 3.17 H(body) 8.31 H(last) 2.23; total correlation 3.78 (independent-parts null 1.33)
+  French words>=3 (n=21108): H(word) 10.27; H(first) 4.11 H(body) 9.41 H(last) 2.88; total correlation 6.13 (null 2.84)
+  Latin words>=3 (n=21108): H(word) 10.48; H(first) 4.09 H(body) 9.60 H(last) 3.35; total correlation 6.56 (null 3.29)

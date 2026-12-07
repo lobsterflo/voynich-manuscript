@@ -14,7 +14,7 @@ Five reviewer agents read the project on 2026-12-07, each through one lens, and 
 | [`information_theory.md`](information_theory.md) | generative models, capacity and identifiability |
 | [`contrarian.md`](contrarian.md) | the case that the text is not an enciphered natural-language text |
 
-[`BRIEF.md`](BRIEF.md) is the brief they received. This file summarises where they agree and disagree and lists the suggestions that follow.
+[`BRIEF.md`](BRIEF.md) is the brief they received. [`CITATIONS.md`](CITATIONS.md) checks every citation in the reports against sources. [`scripts/`](scripts/) holds the reviewers' exploratory scripts. This file summarises where they agree and disagree and lists the suggestions that follow.
 
 The maintainer asked for skeptical commentary on direction, missing assumptions and missing ideas, with new hypotheses about the cipher or obfuscation as the farther goal. Reviewers were told to assume the computations are correct unless they happened to find otherwise.
 
@@ -22,9 +22,9 @@ The maintainer asked for skeptical commentary on direction, missing assumptions 
 
 - **State reviewed.** `main` at `941464a`, plus files that were in the maintainer's working tree and not yet committed: `research/PROGRAM.md`, `research/program/LEDGER.md`, the Study 3 code and its draft report. The L-numbers (L1–L39) refer to `LEDGER.md`, which is not on `main` at this commit.
 - **Study 3 had no results.** `research/simulation/REPORT.md` read "RESULTS PENDING" in every results section. The brief wrongly called the study complete; the reviews cover its design only.
-- **The reviewers' own numbers are unvalidated.** All five ran quick scripts over `research/results/H_records.jsonl`, outside the repository. Most use plug-in estimates with shuffle nulls and no folio folds, intervals or multiplicity control. The scripts are not part of this directory.
+- **The reviewers' own numbers are unvalidated.** All five ran quick scripts over `research/results/H_records.jsonl`. Most use plug-in estimates with shuffle nulls and no folio folds, intervals or multiplicity control. The scripts are in [`scripts/`](scripts/), with their input paths made repository-relative and nothing else changed.
 - **Agreement between reviewers is weaker than it looks.** They are five runs of one language model (Claude Fable 5.2) with the same brief and the same data. Their scripts were written separately, so matching numbers make a scripting error less likely, and nothing more.
-- **Citations are from memory.** Attributions to published Voynich work in the reports were not checked against the sources.
+- **Citations were written from memory and have since been checked.** See [`CITATIONS.md`](CITATIONS.md). Most hold; two attributions are wrong (Hermes, and Roman numerals to Zandbergen), several are imprecise, and the reports are left as written.
 - **Keep this directory away from generator agents.** `PROGRAM.md` rule 1 bars generators from published Voynich theories. Each report puts what it recalled from the literature under a separate heading, but the hypotheses elsewhere in the reports were written by reviewers who know that literature.
 
 ## What all five found
@@ -39,7 +39,7 @@ The maintainer asked for skeptical commentary on direction, missing assumptions 
 | information theory | 0.41 | 0.57 |
 | contrarian | 0.40 | 0.55 |
 
-Values are the observed same-glyph rate divided by the rate under a shuffle of lines. French laid into the same layout gives 0.98–1.04 (contrarian). The effect appears at lag 1 only and in the first slot only; the second token's opening and the line-final glyph show nothing. No reviewer recalls it from the literature, and none searched for it.
+Values are the observed same-glyph rate divided by the rate under a shuffle of lines. French laid into the same layout gives 0.98–1.04 (contrarian). The effect appears at lag 1 only and in the first slot only; the second token's opening and the line-final glyph show nothing. No reviewer recalled it from the literature. The citation check found an informal forerunner: a 2024 voynich.ninja post (thread 4343, by the user tavie) noted that Scribe 1 avoids stacking `o` under `o` and `q` under `q` at line start, with informal expected counts. No systematic test was found. The reviewers' result is a replication and generalisation of that observation, and a frozen study should cite it.
 
 This matters because every Study 3 cipher family resets its state at the line start, and a letter-level code with word-aligned lines predicts independence between consecutive line openings. L20 (no coupling from a line's last token to the next line's first) still stands. What changes is the reading of it: the line start is not a reset, it answers to a different neighbour.
 
@@ -60,6 +60,7 @@ This matters because every Study 3 cipher family resets its state at the line st
 
 ## Points from one reviewer worth checking
 
+- **Naibbe tables** (contrarian, confirmed by the citation check). Greshko's cipher has public Python implementations (GitHub greshko/naibbe-cipher) and the original spreadsheets on Zenodo (doi:10.5281/zenodo.16415087). Study 3's protocol decision 6 treats the tables as not public.
 - **The French edge value** (philology). BFM splits elided clitics into separate tokens. Rejoined as a scribe wrote them, the French word-level coupling drops from 0.062 to 0.035 in a rough calculation, near Latin (0.027) and German (0.028). "Currier A sits near the French value" may be an artefact of editorial apostrophes.
 - **Period** (cryptology). Four of the five Study 3 cipher families key each unit from the previous glyph or letter. That is progressive or autokey thinking, documented from the 1550s, while `PROGRAM.md` bars Alberti and later.
 - **Justified margins** (philology). One letter per token with no word split across lines gives simulated line widths with a relative standard deviation of 0.21–0.26; the manuscript's non-final lines give 0.05–0.09.
@@ -92,7 +93,7 @@ On the larger question, the information theory reviewer puts 55% on no natural-l
 
 None of these edits a frozen file. Each would be a new study with its own protocol.
 
-1. **Replicate the line-opening avoidance.** Use the project parser, folio folds and bootstrap, by hand and section, with the full transition table, on the H layer and on the partial second readings already in the archive. Search the literature before calling it new. Check on the scans whether line-initial glyphs stand apart from their words.
+1. **Replicate the line-opening avoidance.** Use the project parser, folio folds and bootstrap, by hand and section, with the full transition table, on the H layer and on the partial second readings already in the archive. Cite voynich.ninja thread 4343 as the forerunner. Check on the scans whether line-initial glyphs stand apart from their words.
 2. **Define a canonical token form and re-measure.** Remove the added line-initial glyph, merge line-final variants, class the opening variants. Recompute L9, L13–L15 and page-level vocabulary on raw and canonical text. If the stripped text still has chance-level repeats and weak order, the letter-level families lose the fact that motivated them. If it gains order and starts avoiding repeats, a word-like base exists and checkpoint 19's logic can be rerun on it.
 3. **Run a reduction search before Study 4.** Find the many-to-one map from tokens to K classes that maximises held-out adjacent-class information, on the manuscript, on French words and letters, on Study 3 cipher outputs and on a glyph-chain null. Gate Study 4 on the result.
 4. **Read Study 3's results with the analytic bounds in hand.** Before interpreting the grid, derive which components each family can reach at all (criticism 2). In a follow-up bench, give every family the same line overlay, add a floor configuration and a fitted descriptive null, score body → body coupling, the vertical statistic, labels and line-width dispersion, and require each family to build codewords from a stated hand rule.

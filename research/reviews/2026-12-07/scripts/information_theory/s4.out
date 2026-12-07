@@ -1,0 +1,33 @@
+markers Counter({'+': 3795, '@': 260, '=': 46, '*': 18})
+===== A
+  paragraphs 177 lines 1557 lines/para 8.8
+  continuation-line vertical initial first glyph  n=1238 MI obs 0.2554 null 0.0916 (95th 0.1091) | same-glyph rate obs 0.0590 null 0.1449 [2.5% 0.1268, 97.5% 0.1640]
+  continuation-line vertical final last glyph     n=1238 MI obs 0.0829 null 0.0817 (95th 0.0995) | same-glyph rate obs 0.2334 null 0.2352 [2.5% 0.2197, 97.5% 0.2536]
+  para line 1          n=138 first glyph: p 0.38 k 0.20 t 0.20 f 0.08 c 0.06 o 0.03 s 0.02 d 0.01
+  line 2               n=138 first glyph: d 0.33 o 0.21 y 0.17 s 0.12 q 0.09 c 0.04 t 0.02 k 0.01
+  line 3               n=138 first glyph: q 0.27 d 0.17 o 0.15 y 0.15 s 0.09 t 0.08 c 0.06 k 0.01
+  last line (para>=4)  n=138 first glyph: o 0.22 y 0.22 d 0.20 s 0.12 c 0.09 q 0.09 t 0.03 l 0.01
+  tokens per line: para line1 8.3, middle 7.3, last 4.7
+  MI(line-initial glyph ; interior first glyph at positions 3..n-1) obs 0.0405  null 0.0346  95th 0.0404
+  MI(line-initial glyph ; interior last glyph at positions 3..n-1) obs 0.0239  null 0.0266  95th 0.0317
+  MI(line-initial glyph ; interior whole token (top types only) at positions 3..n-1) obs 0.1021  null 0.1006  95th 0.1087
+  line-final -m tokens: 167 self attested interior>=2: 0.347
+     m->r    attested interior>=2: 0.593     m->l    attested interior>=2: 0.551     m->n    attested interior>=2: 0.240     m->in   attested interior>=2: 0.347     m->iin  attested interior>=2: 0.509     m->y    attested interior>=2: 0.096     m->s    attested interior>=2: 0.090     m->d    attested interior>=2: 0.102     m->Ø    attested interior>=2: 0.377
+     control interior -r tokens n=1207: r->l 0.698 r->n 0.160 r->m 0.432 r->y 0.246
+     top line-final -m tokens: [('dam', 26), ('chom', 6), ('dom', 6), ('sam', 5), ('cham', 4), ('cthom', 4), ('otam', 4), ('oldam', 3), ('daiim', 3), ('odam', 2)]
+===== B
+  paragraphs 121 lines 2466 lines/para 20.4
+  continuation-line vertical initial first glyph  n=2229 MI obs 0.1742 null 0.0745 (95th 0.0850) | same-glyph rate obs 0.0893 null 0.1557 [2.5% 0.1418, 97.5% 0.1709]
+  continuation-line vertical final last glyph     n=2229 MI obs 0.0476 null 0.0379 (95th 0.0474) | same-glyph rate obs 0.2647 null 0.2681 [2.5% 0.2535, 97.5% 0.2835]
+  para line 1          n=107 first glyph: p 0.45 t 0.21 k 0.14 q 0.06 o 0.06 s 0.04 f 0.04 c 0.01
+  line 2               n=107 first glyph: d 0.30 o 0.18 y 0.16 s 0.13 q 0.10 t 0.07 r 0.02 k 0.01
+  line 3               n=107 first glyph: q 0.25 d 0.21 y 0.15 s 0.12 t 0.12 o 0.07 p 0.03 a 0.03
+  last line (para>=4)  n=107 first glyph: s 0.23 y 0.21 d 0.15 o 0.12 q 0.08 l 0.07 t 0.06 p 0.05
+  tokens per line: para line1 9.1, middle 9.4, last 5.9
+  MI(line-initial glyph ; interior first glyph at positions 3..n-1) obs 0.0296  null 0.0183  95th 0.0208
+  MI(line-initial glyph ; interior last glyph at positions 3..n-1) obs 0.0170  null 0.0145  95th 0.0168
+  MI(line-initial glyph ; interior whole token (top types only) at positions 3..n-1) obs 0.0636  null 0.0510  95th 0.0544
+  line-final -m tokens: 405 self attested interior>=2: 0.311
+     m->r    attested interior>=2: 0.657     m->l    attested interior>=2: 0.600     m->n    attested interior>=2: 0.217     m->in   attested interior>=2: 0.551     m->iin  attested interior>=2: 0.580     m->y    attested interior>=2: 0.002     m->s    attested interior>=2: 0.217     m->d    attested interior>=2: 0.010     m->Ø    attested interior>=2: 0.119
+     control interior -r tokens n=2047: r->l 0.688 r->n 0.324 r->m 0.332 r->y 0.031
+     top line-final -m tokens: [('dam', 29), ('otam', 25), ('qokam', 19), ('okam', 14), ('ram', 13), ('oram', 8), ('qotam', 7), ('ytam', 6), ('chdam', 6), ('olkam', 6)]

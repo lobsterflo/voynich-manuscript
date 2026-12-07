@@ -1,0 +1,18 @@
+===== A
+  doubling heterogeneity over 15 types with shuffle-expected>=1 pair: chi2-like obs 25.5, shuffle mean 10.6, 95th 17.6, max 27.4
+  per type obs/exp: daiin 13/20.6 chol 22/11.5 chor 6/3.4 shol 4/3.0 dy 4/2.9 s 1/2.3 or 0/1.9 chy 2/1.6 dar 1/1.6 sho 3/1.5 okeol 3/1.5 qokol 1/1.4 dal 0/1.2 shor 3/1.1
+  vertical same-glyph rate obs/null by slot (continuation lines within paragraph; null = line order shuffled within paragraph)
+   first glyph pos +1: 0.045/0.123*  pos +2: 0.219/0.221  pos +3: 0.207/0.205  pos +4: 0.206/0.191  pos +5: 0.187/0.164  pos -2: 0.217/0.211  pos -1: 0.206/0.215
+   last glyph  pos +1: 0.232/0.219  pos +2: 0.256/0.236  pos +3: 0.269/0.252  pos +4: 0.243/0.253  pos +5: 0.249/0.253  pos -2: 0.243/0.224  pos -1: 0.228/0.231
+  margin 3-grams: repeated-instance count obs 898, Markov-1 surrogate 927 [902, 951]; block entropy obs 8.198 surrogate 8.112 [7.973, 8.217]
+  margin 4-grams: repeated-instance count obs 364, Markov-1 surrogate 377 [332, 425]; block entropy obs 9.410 surrogate 9.378 [9.272, 9.474]
+  margin 5-grams: repeated-instance count obs 61, Markov-1 surrogate 73 [47, 107]; block entropy obs 9.630 surrogate 9.612 [9.574, 9.648]
+===== B
+  doubling heterogeneity over 39 types with shuffle-expected>=1 pair: chi2-like obs 45.3, shuffle mean 29.0, 95th 40.7, max 69.7
+  per type obs/exp: ol 7/11.2 chedy 10/11.2 qokeedy 18/11.1 qokedy 14/10.6 shedy 8/9.4 qokeey 12/7.2 aiin 0/7.1 qokain 3/6.6 daiin 3/6.5 chey 1/4.8 or 4/4.5 okaiin 5/4.5 ar 8/4.5 shey 0/3.8
+  vertical same-glyph rate obs/null by slot (continuation lines within paragraph; null = line order shuffled within paragraph)
+   first glyph pos +1: 0.086/0.155*  pos +2: 0.207/0.183*  pos +3: 0.193/0.189  pos +4: 0.204/0.183*  pos +5: 0.186/0.177  pos -2: 0.193/0.163*  pos -1: 0.172/0.160
+   last glyph  pos +1: 0.301/0.260*  pos +2: 0.340/0.321*  pos +3: 0.342/0.330  pos +4: 0.349/0.331  pos +5: 0.316/0.300  pos -2: 0.291/0.299  pos -1: 0.257/0.257
+  margin 3-grams: repeated-instance count obs 1862, Markov-1 surrogate 1886 [1854, 1915]; block entropy obs 8.712 surrogate 8.698 [8.607, 8.793]
+  margin 4-grams: repeated-instance count obs 941, Markov-1 surrogate 924 [855, 992]; block entropy obs 10.294 surrogate 10.337 [10.264, 10.399]
+  margin 5-grams: repeated-instance count obs 231, Markov-1 surrogate 191 [146, 232]; block entropy obs 10.760 surrogate 10.788 [10.762, 10.817]
