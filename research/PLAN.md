@@ -91,6 +91,8 @@ First calibrate with known truth: encrypt French and Latin under the same family
 
 Output: which family–language pairs reproduce the held-out statistics. Pairs that miss beyond the replicate spread are dropped and recorded as negative results.
 
+**Done (checkpoint 32, `simulation/REPORT.md`).** None of the 912 configurations reproduces the signature, and calibration 1 failed (French and Latin separated in 65% of cases), so the French prior is unchanged. Letter-level ciphers give far too small a vocabulary. State-carrying families produce the edge coupling and line-start effect but leave too much word-order information and too predictable spaces; free-choice families do the reverse; nothing produces the line-end effect. Post hoc, the frozen rule accepts a true mechanism only about half the time, so single failures are weak evidence. A follow-up family needs a junction rule combined with free homophone choice, an open codeword layer and a line-end mechanism, under a new protocol.
+
 ### Study 4: key recovery for surviving families (2–4 weeks, compute-bound)
 
 Solve the surviving families against French language models. The main tool is a hidden Markov model in which hidden states are French letters or letter groups and emissions are Voynich tokens or glyph groups. That covers homophonic and verbose schemes, with segmental variants where a token may stand for one or two letters.
@@ -102,7 +104,7 @@ A Voynich result counts only if all of these hold:
 - The key is stable across disjoint folio folds and is either shared by Currier A and B or explicitly split.
 - Held-out French language-model scores beat every decoy.
 - Long real French words appear at the rate the positive controls predict.
-- A medieval-French specialist, shown real and decoy outputs without labels, can tell them apart.
+- A blind judge, shown real and decoy outputs without labels, can tell them apart. No medieval-French specialist is available (maintainer, 2026-12-07), so the judge is a language model instructed in medieval French, preferably from a different provider than the one doing the analysis. Its verdict counts only in proportion to its accuracy on labelled controls in the same blind set: genuine French encrypted and decrypted with realistic noise, against decoys. Sending outputs to an outside provider needs the maintainer's approval each time.
 
 ### Study 5: anchors (small, in parallel; used only after a key exists)
 
@@ -110,7 +112,11 @@ Verify the zodiac month names and other Latin-script marginalia against the scan
 
 ### Parallel workstream: transcription for the distinctions a cipher needs
 
-Key recovery is sensitive to glyph identity, so the checkpoint 12 audit stays important. Narrow it to the distinctions that change cipher units: a/o, r/s, the e-series, the ch/sh/ckh family, and word spaces. If its licence allows, obtain a second complete transliteration (for example Zandbergen–Landini) and run Studies 3–4 under both as a sensitivity check. This needs a human annotator for the scan comparisons.
+Key recovery is sensitive to glyph identity, so the checkpoint 12 audit stays important. Narrow it to the distinctions that change cipher units: a/o, r/s, the e-series, the ch/sh/ckh family, and word spaces. If its licence allows, obtain a second complete transliteration (for example Zandbergen–Landini) and run Studies 3–4 under both as a sensitivity check. No human annotator is available (maintainer, 2026-12-07). The substitute is the disagreement between two independent transliterations, which marks the glyph distinctions that are uncertain; results that depend on those distinctions are flagged. The maintainer has confirmed that the licence question is settled, so the second transliteration can be fetched.
+
+### Proposed: multi-agent hypothesis program
+
+Design note: `PROGRAM.md` (not yet run). Generator agents write hypothesis cards, both forwards from period personas and backwards from the measured facts. A critic triages them, and accepted cards are tested on the Study 3 bench with a sealed folio set for confirmation. A pilot round follows Study 3 and needs the maintainer's approval.
 
 ## Rules for updating the French prior (fixed now)
 
@@ -125,7 +131,7 @@ A negative result in one family does not lower the prior for the others. Each fa
 
 ## Resources and coordination
 
-Effort estimates are rough: Study 1 about a day, Study 2 one or two days, Study 3 one to two weeks, Study 4 two to four weeks plus compute. Study 4 splits naturally across machines, one family per owner. Everything runs in the pinned environment. Corpora beyond BFM (Latin, Italian, Occitan, Middle High German, ideally medical, herbal and astronomical genres) need a rights check before download, and acquiring them is the first task on the critical path for Study 3. One owner per study, one branch per study, one log checkpoint per completed study, following CONTRIBUTING.md.
+Effort estimates are rough: Study 1 about a day, Study 2 one or two days, Study 3 one to two weeks, Study 4 two to four weeks plus compute. Study 4 splits naturally across machines, one family per owner. In practice there is one laptop and no further compute (maintainer, 2026-12-07), but time is not limited, so long runs are acceptable; memory limits a run to about six worker processes. Everything runs in the pinned environment. Corpora beyond BFM (Latin, Italian, Occitan, Middle High German, ideally medical, herbal and astronomical genres) need a rights check before download, and acquiring them is the first task on the critical path for Study 3. One owner per study, one branch per study, one log checkpoint per completed study, following CONTRIBUTING.md.
 
 Not planned: LLM fine-tuning on Voynich text, generated translations, and further variants of whole-word one-to-one substitution with Voynich spaces as French spaces, which checkpoint 19 already tested.
 

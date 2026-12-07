@@ -1,0 +1,1343 @@
+{
+ "authorship": "Flo's Lobster",
+ "by_language_stratum": {
+  "French|A": {
+   "decodable": 13,
+   "of": 20
+  },
+  "French|B": {
+   "decodable": 19,
+   "of": 20
+  },
+  "German|A": {
+   "decodable": 17,
+   "of": 20
+  },
+  "German|B": {
+   "decodable": 19,
+   "of": 20
+  },
+  "Italian|A": {
+   "decodable": 18,
+   "of": 20
+  },
+  "Italian|B": {
+   "decodable": 16,
+   "of": 20
+  },
+  "Latin|A": {
+   "decodable": 15,
+   "of": 20
+  },
+  "Latin|B": {
+   "decodable": 18,
+   "of": 20
+  },
+  "Occitan|A": {
+   "decodable": 15,
+   "of": 20
+  },
+  "Occitan|B": {
+   "decodable": 19,
+   "of": 20
+  }
+ },
+ "per_run": {
+  "C5:eps=0.02|French|A|0": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|A|1": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|A|2": {
+   "codewords": 24,
+   "single_glyph": 2,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "u",
+    "second": "gl"
+   }
+  },
+  "C5:eps=0.02|French|A|3": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|A|4": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|A|5": {
+   "codewords": 26,
+   "single_glyph": 2,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "g",
+    "second": "ws"
+   }
+  },
+  "C5:eps=0.02|French|A|6": {
+   "codewords": 24,
+   "single_glyph": 2,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|A|7": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|A|8": {
+   "codewords": 26,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "w",
+    "second": "pz"
+   }
+  },
+  "C5:eps=0.02|French|A|9": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "w",
+    "second": "st"
+   }
+  },
+  "C5:eps=0.02|French|B|0": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|B|1": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|B|2": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "y",
+    "second": "at"
+   }
+  },
+  "C5:eps=0.02|French|B|3": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|B|4": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|B|5": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|B|6": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|B|7": {
+   "codewords": 26,
+   "single_glyph": 2,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|B|8": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|French|B|9": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|A|0": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|A|1": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|A|2": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|A|3": {
+   "codewords": 26,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|A|4": {
+   "codewords": 26,
+   "single_glyph": 2,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|A|5": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|A|6": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "ji",
+    "second": "zj"
+   }
+  },
+  "C5:eps=0.02|German|A|7": {
+   "codewords": 25,
+   "single_glyph": 2,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|A|8": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|A|9": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|B|0": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|B|1": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|B|2": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|B|3": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|B|4": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|B|5": {
+   "codewords": 26,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|B|6": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|B|7": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|B|8": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|German|B|9": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|A|0": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|A|1": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|A|2": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|A|3": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|A|4": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "ul",
+    "second": "qh"
+   }
+  },
+  "C5:eps=0.02|Italian|A|5": {
+   "codewords": 21,
+   "single_glyph": 3,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|A|6": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|A|7": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|A|8": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|A|9": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|B|0": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|B|1": {
+   "codewords": 22,
+   "single_glyph": 0,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "i",
+    "second": "hn"
+   }
+  },
+  "C5:eps=0.02|Italian|B|2": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|B|3": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|B|4": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|B|5": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "s",
+    "second": "oi"
+   }
+  },
+  "C5:eps=0.02|Italian|B|6": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|B|7": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "z",
+    "second": "pj"
+   }
+  },
+  "C5:eps=0.02|Italian|B|8": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Italian|B|9": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|A|0": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|A|1": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|A|2": {
+   "codewords": 22,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|A|3": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|A|4": {
+   "codewords": 22,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|A|5": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|A|6": {
+   "codewords": 22,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|A|7": {
+   "codewords": 22,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "c",
+    "second": "nf"
+   }
+  },
+  "C5:eps=0.02|Latin|A|8": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|A|9": {
+   "codewords": 22,
+   "single_glyph": 3,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|B|0": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|B|1": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|B|2": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|B|3": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|B|4": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|B|5": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|B|6": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|B|7": {
+   "codewords": 22,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "l",
+    "second": "cu"
+   }
+  },
+  "C5:eps=0.02|Latin|B|8": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Latin|B|9": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|A|0": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|A|1": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|A|2": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|A|3": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "q",
+    "second": "ha"
+   }
+  },
+  "C5:eps=0.02|Occitan|A|4": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|A|5": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|A|6": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|A|7": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|A|8": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|A|9": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|B|0": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|B|1": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|B|2": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|B|3": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|B|4": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|B|5": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|B|6": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "l",
+    "second": "no"
+   }
+  },
+  "C5:eps=0.02|Occitan|B|7": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|B|8": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0.02|Occitan|B|9": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|A|0": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|A|1": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "u",
+    "second": "ll"
+   }
+  },
+  "C5:eps=0|French|A|2": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "l",
+    "second": "ap"
+   }
+  },
+  "C5:eps=0|French|A|3": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|A|4": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|A|5": {
+   "codewords": 24,
+   "single_glyph": 2,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|A|6": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|A|7": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|A|8": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "n",
+    "second": "ko"
+   }
+  },
+  "C5:eps=0|French|A|9": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|B|0": {
+   "codewords": 25,
+   "single_glyph": 2,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|B|1": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|B|2": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|B|3": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|B|4": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|B|5": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|B|6": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|B|7": {
+   "codewords": 26,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|B|8": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|French|B|9": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|A|0": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|A|1": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|A|2": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|A|3": {
+   "codewords": 26,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "g",
+    "second": "fp"
+   }
+  },
+  "C5:eps=0|German|A|4": {
+   "codewords": 26,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "gz",
+    "second": "am"
+   }
+  },
+  "C5:eps=0|German|A|5": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|A|6": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|A|7": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|A|8": {
+   "codewords": 25,
+   "single_glyph": 2,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|A|9": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|B|0": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|B|1": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|B|2": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|B|3": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|B|4": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|B|5": {
+   "codewords": 26,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|B|6": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|B|7": {
+   "codewords": 26,
+   "single_glyph": 2,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "y",
+    "second": "rl"
+   }
+  },
+  "C5:eps=0|German|B|8": {
+   "codewords": 26,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|German|B|9": {
+   "codewords": 26,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|A|0": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|A|1": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|A|2": {
+   "codewords": 21,
+   "single_glyph": 2,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|A|3": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|A|4": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "ig",
+    "second": "hl"
+   }
+  },
+  "C5:eps=0|Italian|A|5": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|A|6": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|A|7": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|A|8": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|A|9": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|B|0": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "b",
+    "second": "kn"
+   }
+  },
+  "C5:eps=0|Italian|B|1": {
+   "codewords": 22,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|B|2": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|B|3": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|B|4": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|B|5": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|B|6": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|B|7": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|B|8": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Italian|B|9": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|A|0": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "g",
+    "second": "fq"
+   }
+  },
+  "C5:eps=0|Latin|A|1": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "c",
+    "second": "et"
+   }
+  },
+  "C5:eps=0|Latin|A|2": {
+   "codewords": 22,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|A|3": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|A|4": {
+   "codewords": 22,
+   "single_glyph": 0,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "p",
+    "second": "az"
+   }
+  },
+  "C5:eps=0|Latin|A|5": {
+   "codewords": 21,
+   "single_glyph": 2,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "m",
+    "second": "nt"
+   }
+  },
+  "C5:eps=0|Latin|A|6": {
+   "codewords": 22,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|A|7": {
+   "codewords": 22,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|A|8": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|A|9": {
+   "codewords": 22,
+   "single_glyph": 2,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|B|0": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|B|1": {
+   "codewords": 21,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|B|2": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|B|3": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|B|4": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|B|5": {
+   "codewords": 21,
+   "single_glyph": 0,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "r",
+    "second": "tf"
+   }
+  },
+  "C5:eps=0|Latin|B|6": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|B|7": {
+   "codewords": 22,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|B|8": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Latin|B|9": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|A|0": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|A|1": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "vu",
+    "second": "do"
+   }
+  },
+  "C5:eps=0|Occitan|A|2": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "n",
+    "second": "ya"
+   }
+  },
+  "C5:eps=0|Occitan|A|3": {
+   "codewords": 24,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|A|4": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|A|5": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|A|6": {
+   "codewords": 23,
+   "single_glyph": 2,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "e",
+    "second": "zd"
+   }
+  },
+  "C5:eps=0|Occitan|A|7": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|A|8": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": false,
+   "witness": {
+    "first": "o",
+    "second": "cp"
+   }
+  },
+  "C5:eps=0|Occitan|A|9": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|B|0": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|B|1": {
+   "codewords": 25,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|B|2": {
+   "codewords": 23,
+   "single_glyph": 1,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|B|3": {
+   "codewords": 24,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|B|4": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|B|5": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|B|6": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|B|7": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|B|8": {
+   "codewords": 25,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  },
+  "C5:eps=0|Occitan|B|9": {
+   "codewords": 23,
+   "single_glyph": 0,
+   "uniquely_decodable": true,
+   "witness": null
+  }
+ },
+ "runs": 200,
+ "study": "Study 3 / checkpoint 32, post-hoc supplement",
+ "uniquely_decodable": 169
+}
