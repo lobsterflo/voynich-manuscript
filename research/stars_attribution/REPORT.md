@@ -1,6 +1,6 @@
 # What accounts for the stars-section vocabulary split?
 
-Ten EVA forms account for 7.15 percentage points of the 12.10-point excess overlap with biological B. The same ten forms each contribute more on every predicted sheet than on the average comparison sheet. Direct comparisons among the six stars sheets also favor the published grouping. The contrasting result with herbal B narrows the interpretation: the vocabulary grouping is visible within the stars section, while the advantage over an outside reference depends on which section supplies that reference.
+Ten EVA forms account for 7.15 percentage points of the 12.10-point excess overlap with biological B. The same ten forms each contribute more on every predicted sheet than on the average comparison sheet. A post-hoc direct comparison among the six stars sheets also favors the published grouping. The contrasting result with herbal B narrows the interpretation: the vocabulary grouping is visible within the stars section in that post-hoc check, while the advantage over an outside reference depends on which section supplies that reference.
 
 ## Exact contributions
 
