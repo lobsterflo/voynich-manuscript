@@ -1,5 +1,7 @@
 # Review from the cryptology lens
 
+> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed.
+
 Source marks. [file]: read in the named file. [inference]: my reasoning. [own count]: throwaway scripts I ran read-only on `research/results/H_records.jsonl`, kept in a scratch directory outside the repository (not included in this pull request) (a1–a8.py). Own counts are plug-in mutual information minus a within-line or within-page shuffle null, not held out, without intervals or a frozen protocol. Treat them as leads to re-measure.
 
 Study 3's `REPORT.md` still read "RESULTS PENDING" in five sections when I read it (file time 12:20). I reviewed its protocol and `generators.py`, not its results.
@@ -14,7 +16,7 @@ The measurements are careful, and they have already excluded nearly everything a
 
 **2. Nobody has read the ledger for the direction of its couplings (L9, L20, L27).** Coupling exists to the left neighbour (L9) and to the token above (L27), and is absent from line end to next line start (L20). [own count] A fourth coupling runs down the left margin. Consecutive lines' first glyphs share 0.165 (A) and 0.113 (B) bits above a within-page shuffle, about the size of L12's within-line last → first. They avoid repeating: the same-glyph rate is 0.38 (A) and 0.56 (B) of chance. Lag 2 shows nothing (A −0.005 ± 0.013, B +0.018 ± 0.009). Interior slots do the opposite: identical tokens directly above occur at 1.1–1.6 times chance, against 0.29 (A) and 0.69 (B) at slot 1. L20 survives stripping the extra line-initial glyph described under H1 (B excess 0.018 either way). A copied cipher stream has its dependences in reading order. Dependences between things that are close on the page mean the writer chose with the page in view, so part of every token is free choice. Instead: model that layer and strip it (H1).
 
-**3. The Study 3 grid is not what a period practitioner would build (PROTOCOL.md families; PROGRAM.md period list).** C2a, C2b, C2c and C3 key each unit from the previous cipher glyph or plaintext letter. That is progressive and autokey thinking, documented from Cardano (1550) and Bellaso (1553); PROGRAM.md's own list bars Alberti and later. Uniform random homophone choice needs dice or cards, whereas clerks cycle through homophones or favour one. PLAN.md's F2, F4 and F6 were not simulated, and F3 appears only as negative control C5. Documented practice before 1440 is monoalphabetic substitution with nulls, a few vowel homophones and a short name list (Lavinde 1379, Mantua 1401); outside chanceries, vowel-substitution ciphers, invented alphabets (Fontana, about 1420–40, in illustrated technical books) and number-for-letter schemes (Bischoff's 1954 survey). All are in effect monoalphabetic and fall to L32 with L13–L15. Also, with independently chosen homophones the adjacent-repeat ratio of the cipher text equals that of the plaintext units whatever h is (0.03–0.09 for words, 0.67 for letters; Voynich 1.0–1.4, L15) [inference]. Only a choice that depends on what was just written can lift it. Instead: state that the text belongs to no documented European family of its time, and test cyclic and sticky homophone choice in place of further stateful variants.
+**3. The Study 3 grid is not what a period practitioner would build (PROTOCOL.md families; PROGRAM.md period list).** C2a, C2b, C2c and C3 key each unit from the previous cipher glyph or plaintext letter. That is progressive and autokey thinking, documented in Europe only from Trithemius (progressive key, *Polygraphia*, printed 1518) and Cardano (autokey, 1550), with Bellaso's autokey in 1564; PROGRAM.md's own list bars Alberti and later. Uniform random homophone choice needs dice or cards, whereas clerks cycle through homophones or favour one. PLAN.md's F2, F4 and F6 were not simulated, and F3 appears only as negative control C5. Documented practice before 1440 is monoalphabetic substitution with nulls, a few vowel homophones and a short name list (Lavinde 1379, Mantua 1401); outside chanceries, vowel-substitution ciphers, invented alphabets (Fontana, about 1420–40, in illustrated technical books) and number-for-letter schemes (Bischoff's 1954 survey). All are in effect monoalphabetic and fall to L32 with L13–L15. Also, with independently chosen homophones the adjacent-repeat ratio of the cipher text equals that of the plaintext units whatever h is (0.03–0.09 for words, 0.67 for letters; Voynich 1.0–1.4, L15) [inference]. Only a choice that depends on what was just written can lift it. Instead: state that the text belongs to no documented European family of its time, and test cyclic and sticky homophone choice in place of further stateful variants.
 
 **4. Labels contradict the lead family and are unused (PLAN.md, Study 5).** [own count] 753 of 883 label records are a single token, mean length 4.9 units. Under "token = one letter or pair", some 750 drawn objects each carry a label of one or two letters. Label tokens open with `o` 52% of the time (prose 21%) and with `q` 1% (prose 15.5%); a label's type occurs in the same page's prose 10.8% of the time, against 9.3% for a random other page. PLAN's Study 2 listed "label versus prose differences"; PROTOCOL's H1–H12 dropped them. Instead: score every family on tokens per label and label onset shares. Classical practice starts from cribs; the plan allows anchors only after a key exists.
 
@@ -47,7 +49,7 @@ Credences are for "substantially right". They overlap and do not sum.
 - Cheapest test: build the normal form and recompute the ledger. [own count] Two crude rules already move it. Merging `q` with `o` takes B's last → first information from 0.223 to 0.165. Stripping `y d s t` before `ch sh o` takes the line-start JSD from 0.266 to 0.121 (B) and from 0.141 to 0.082 (A).
 
 **H2. Composition of verba ignota (about 12%).** Origin: (b); the general "glossolalia" idea is (c).
-- Mechanism: the author strings invented names on a syllabic template, each a variation of one just coined, as in the invocation strings of the Ars notoria (13th–15th century) and the Liber iuratus. Each line starts afresh and closes on a cadence form. H1 sits on top.
+- Mechanism: the author strings invented names on a syllabic template, each a variation of one just coined, as in the invocation strings of the *Ars notoria* (late 12th or early 13th century, copied into the 15th; Véronèse 2007). Each line starts afresh and closes on a cadence form. H1 sits on top.
 - Materials: none. Plaintext: none, apart possibly from a stable private nomenclature in the labels.
 - Explains: L4–L5, L13–L15, L17, L22, L25–L27, L31. Trouble: five hands sharing one idiom; L21.
 - Differs from N1: the source is a template in the writer's head, not the page. It predicts near-repeat chains without excess exact copies at line starts, as measured.
@@ -71,7 +73,7 @@ Credences are for "substantially right". They overlap and do not sum.
 - Cheapest test: run the checkpoint 19 search on the first-glyph column, with positive controls of 4,000 symbols.
 
 **H5. Table-free arithmetic homophony (1–2%).** Origin: (b).
-- Mechanism: each letter becomes its number; the scribe writes any group of valued signs that sums to it, in descending order with a terminal form; the reader adds. Al-Qalqashandi (1412), following Ibn ad-Durayhim, lists replacing a letter by two letters whose numerical values add up to it (Kahn, The Codebreakers, ch. 2; from memory, not re-verified).
+- Mechanism: each letter becomes its number; the scribe writes any group of valued signs that sums to it, in descending order with a terminal form; the reader adds. Al-Qalqashandi (1412), following Ibn ad-Durayhim, lists replacing a letter by two letters whose numerical values add up to it (Mrayati, Meer Alam and at-Tayyan (eds.), *Arabic Origins of Cryptology*, vol. 3, pp. 69–70).
 - Materials: 15–20 valued signs. Plaintext: any.
 - Explains: L1–L8; L4–L5, as the one way a reader copes with thousands of spellings without a table; L13–L14. Trouble: L15 (predicts 0.67), L6–L7.
 - Differs from C1, which needs explicit tables with h ≤ 6.
@@ -81,9 +83,9 @@ Credences are for "substantially right". They overlap and do not sum.
 
 - Currier (1976): the line is a functional unit; in B the previous word's ending affects the next word's beginning.
 - Vogt (2012): line-first words are longer. Line-final `m`, paragraph-initial gallows and `o`-initial labels are commonplaces.
-- Smith and Ponzi (Cryptologia, 2019) studied glyph combinations across word breaks; H1's junction rules overlap with their material.
-- Timm and Schinner's self-citation (already N1); Kennedy and Churchill's glossolalia (behind H2).
-- Marginal glyph columns on f49v and f76r are often cited as key-like. I do not know whether the repeat avoidance between consecutive line starts has been reported.
+- Smith and Ponzi (*Cryptologia* 43(6), 2019) studied glyph combinations across word breaks; H1's junction rules overlap with their material.
+- Timm and Schinner's self-citation (already N1); Kennedy and Churchill's glossolalia (*The Voynich Manuscript*, 2004; behind H2).
+- Marginal glyph columns on f49v and f76r are often cited as key-like. A 2024 forum post comes close: voynich.ninja thread 4343 (user tavie, 8 August 2024) noted that Scribe 1 rarely stacks `o` under `o` or `q` under `q` at line start, with informal expected counts. No systematic test was found, so this result is a replication and generalisation of that observation.
 
 ## 5. The one experiment
 
@@ -97,3 +99,12 @@ Run a reduction search for a hidden sequence. For Voynich A and B, find the many
 
 - The headline "A and B differ only between words" does not hold for the glyph sequences themselves (criticism 5). L29 carries the caveat; the summaries drop it.
 - PROGRAM.md lists Alberti-type and later devices as unavailable, while four of five Study 3 cipher families use keying of that later kind (criticism 3).
+
+## Citation corrections (2026-12-07)
+
+- Progressive key is Trithemius' (1518); Bellaso's 1553 cipher is phrase-keyed, his autokey is 1564.
+- *Ars notoria* dated; the *Liber iuratus* removed, since no source confirms it contains strings of unknown words.
+- The abjad-sum technique is confirmed in Ibn ad-Durayhim's treatise; source changed from Kahn to Mrayati et al.
+- Smith and Ponzi volume added.
+- Kennedy and Churchill reference added.
+- Forerunner of the line-start avoidance added.

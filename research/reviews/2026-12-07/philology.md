@@ -1,5 +1,7 @@
 # Review from the philology lens
 
+> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed.
+
 Sources. Statements marked [file] come from reading the repository. Statements marked [calc] are my own rough calculations, made read-only from `research/results/H_records.jsonl`, `metadata_audit/faces.csv` and the corpus word lists, with scripts kept in a scratch directory outside the repository (not included in this pull request). They use plug-in mutual information, shuffle nulls within paragraph or line, a crude syllabifier and no folio bootstrap. As a check on the estimator, they reproduce L33 (French words 0.062 against 0.0635) and the within-line coupling of L20 (0.109 / 0.215 against 0.113 / 0.220). Treat every [calc] number as a lead to replicate, not a result. Study 3's `REPORT.md` still reads "RESULTS PENDING" in every results section [file], so I could not review its outcome.
 
 ## 1. Verdict
@@ -90,7 +92,18 @@ If it replicates, the line start is not a reset and the opening glyph is at leas
 
 ## 7. Recalled from published Voynich literature (origin c; keep from generator agents)
 
-- Coupling across word breaks: Emma May Smith and Marco Ponzi published on glyph combinations across word breaks (Cryptologia, about 2019, as I recall). The line as a functional unit, with line-initial words that look like ordinary words plus an added glyph: Currier (1976), later work by Elmar Vogt. Vertical and rightward patterns: Patrick Feaster's essays (about 2021). I do not recall a published statement of the line-initial avoidance in criticism 1, but have not searched.
-- Glyph shapes resembling Latin abbreviation signs, such as the 9-shaped sign that is con- initially and -us finally, matching the distribution of EVA `y`: D'Imperio (1978) and many since.
-- Milieu: the zodiac month names have been read as Occitan, Catalan or northern French; f116v and some colour notes contain German; the plant pictures have been compared with the north Italian "alchemical herbal" tradition (Toresella, Segre Rutz); the zodiac figures with south German calendars; architecture with north Italian or Alpine models (Zandbergen's summaries). On that evidence the order of priors is Latin, north Italian, German, Occitan or Catalan, then French.
-- Tokens as numerals indexing a codebook: Jürgen Hermes (dissertation, 2012). It would fit labels as rare items and adjacent independence, and needs a codebook too large for the hand-operability rule.
+- Coupling across word breaks: Emma May Smith and Marco Ponzi published on glyph combinations across word breaks (*Cryptologia* 43(6), 2019). The line as a functional unit: Currier (1976). Line-initial words that are ordinary words plus a detachable gallows: John Grove, reported by Stolfi (Note 062), who called them "Grove words". Longer line-initial words: Elmar Vogt (2012). Vertical and rightward patterns: Patrick Feaster's essays (about 2021). A 2024 forum post comes close: voynich.ninja thread 4343 (user tavie, 8 August 2024) noted that Scribe 1 rarely stacks `o` under `o` or `q` under `q` at line start, with informal expected counts. No systematic test was found, so this result is a replication and generalisation of that observation.
+- Glyph shapes resembling Latin abbreviation signs, such as the 9-shaped sign that is con- initially and -us finally, D'Imperio (1978, §4.1 and Fig. 17) compares Voynich glyphs with Latin abbreviation signs from Cappelli, including con/cum/com and -us/-os/-is. The link to the positional distribution of EVA `y` is my own; it was not found in D'Imperio.
+- Milieu: the zodiac month names have been read as Occitan (Stolfi, Pelling) or French (Toresella), and as Catalan only in forum discussion; f116v and some colour notes contain German; the plant pictures have been compared with the north Italian "alchemical herbal" tradition (Toresella 1996; Segre Rutz 2000 is the standard study of that tradition but does not discuss the Voynich manuscript); the zodiac figures with zodiac cycles in south German manuscripts; architecture with north Italian or Alpine models (Zandbergen's summaries). On that evidence the order of priors is Latin, north Italian, German, Occitan or Catalan, then French.
+- Tokens as numerals indexing a codebook: I attributed this to Jürgen Hermes's 2012 dissertation, which is wrong; that thesis analyses Trithemius' *Polygraphia III*, where each letter becomes one of many words. The idea is my own. It would fit labels as rare items and adjacent independence, and needs a codebook too large for the hand-operability rule.
+
+## Citation corrections (2026-12-07)
+
+- Smith and Ponzi reference made exact.
+- The added-glyph observation is Grove's (via Stolfi), not Currier's; Vogt's finding is word length.
+- Forerunner of the line-start avoidance added.
+- D'Imperio's actual comparison stated; the EVA `y` link marked as the reviewer's.
+- Catalan reading is a forum suggestion only; proponents named.
+- Segre Rutz did not make the comparison.
+- South German manuscripts, not calendars.
+- Hermes attribution withdrawn.

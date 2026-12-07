@@ -1,5 +1,7 @@
 # Contrarian review: is this an enciphered text at all?
 
+> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed.
+
 Sources. I read README, CONTRIBUTING, LEDGER, PLAN, PROGRAM, the Study 3 protocol, report and `generators.py`, both ideas files and the reports of Studies 2–2e. `simulation/REPORT.md` still says "RESULTS PENDING" in every results section, so I reviewed Study 3's design, not its outcome. Statements marked **[probe]** come from my own read-only scripts over `research/results/H_records.jsonl` (kept in a scratch directory outside the repository, not included in this pull request). They are exploratory, plug-in, unvalidated and use basic EVA, where `s` covers s-/sh- and `c` covers ch-. Everything else is quoted from a file or marked as inference.
 
 ## 1. Verdict
@@ -106,9 +108,9 @@ I also tested and dropped one idea: lines as verses. **[probe]** Line-final glyp
 - Currier (1976): the line as a functional unit, and word endings affecting the next word's start in B.
 - Friedman and Tiltman's synthetic-language view is the ancestor of Card 2.
 - Stolfi's layered word grammar underlies head, body and tail.
-- An extra glyph on line-initial words is a community observation I cannot attribute. I do not recall the vertical no-repeat pattern of criticism 2 being published, but I did not search for it.
-- Detached single-glyph columns on a few pages (I recall f49v, f66r and f76r; check the scans) bear on Card 4.
-- I recall Greshko's paper printing its tables, which PROTOCOL decision 6 says are not public; unverified.
+- An extra glyph on line-initial words: John Grove's detachable gallows (Stolfi, Note 062), Timm (arXiv:1407.6639, 2014) on lines starting with `y`, `o`, `d`, `s`, and Pelling (ciphermysteries.com, 2022). On the vertical no-repeat pattern of criticism 2: A 2024 forum post comes close: voynich.ninja thread 4343 (user tavie, 8 August 2024) noted that Scribe 1 rarely stacks `o` under `o` or `q` under `q` at line start, with informal expected counts. No systematic test was found, so this result is a replication and generalisation of that observation.
+- Detached single-glyph columns on a few pages (f49v, f66r and f76r; documented on voynich.nu and in Stolfi's notes) bear on Card 4.
+- Greshko's Naibbe cipher (*Cryptologia*, online 2025, doi:10.1080/01611194.2025.2566408) has public Python implementations (GitHub greshko/naibbe-cipher) and its original spreadsheets on Zenodo (doi:10.5281/zenodo.16415087). PROTOCOL decision 6 says the tables are not public. Whether the article itself prints them could not be checked.
 
 ## 5. The one experiment
 
@@ -130,3 +132,9 @@ Any encoding of a wrapped stream predicts ratios near 1, as French did. Outcomes
 - `simulation/REPORT.md` is a draft with no results, although the brief calls Study 3 complete.
 - N3 cannot exceed H token types (criticism 1). This follows the protocol, so the defect is in the design, not the code.
 - `letter_stream/REPORT.md` says 0.66 bits for French letters in its summary and 0.609 / 0.648 in its table. Its table gives a line-end JSD of 0.233 where L35 gives 0.232.
+
+## Citation corrections (2026-12-07)
+
+- Line-initial extra glyph attributed; forerunner of the vertical avoidance added.
+- Glyph columns confirmed.
+- Greshko tables: public implementations and spreadsheets confirmed.

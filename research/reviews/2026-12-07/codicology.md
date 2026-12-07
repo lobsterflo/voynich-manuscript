@@ -1,5 +1,7 @@
 # Codicological review of the Voynich research programme
 
+> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed.
+
 Reviewer lens: codicology and palaeography. 2026-12-07.
 
 How to read the sourcing. "[file]" means I read it in the repository. "[mine]" means a quick measurement I made with my own scripts on `research/results/H_records.jsonl` and `resources/LSI_ivtff_0d.txt`, written only to a scratch directory outside the repository (not included in this pull request) (m1.py to m13.py). These use plug-in mutual information minus a shuffle null, not the project's held-out estimator, and nobody has validated them. One sanity check: my last-token-to-next-line-first-token coupling is 0.003 (A) and 0.013 (B) bits, which agrees with L20. "[inference]" is my reasoning. `research/simulation/REPORT.md` still said "RESULTS PENDING" in every results section when I read it, so on Study 3 I review the protocol only.
@@ -89,4 +91,13 @@ One frozen "page geometry" study on existing data, in two steps. First replicate
 
 ## 7. Recalled from published Voynich literature (type c; keep from generator agents)
 
-From memory, not checked. Currier (1976) called the line a functional unit and defined A and B from word-internal habits, which is why I doubt criticism 7's target claim. Lisa Fagin Davis (2020) attributes five scribes and finds that a bifolium is normally the work of one scribe, the basis of criticism 8; the "mixed" quires in PLAN's table would then be nested A and B sheets. The concentration of p and f on paragraph top lines is associated with Philip Neal, and gallows-prefixed paragraph openers with John Grove. Emma May Smith and Marco Ponzi (2019) described structured glyph combinations across word breaks. Elmar Vogt reported long first words and short later words in lines. Patrick Feaster has written on left-to-right and top-to-bottom gradients. Montemurro and Zanette (2013) reported topical clustering of words. Timm and Schinner's self-citation model is already in the plan. I do not recall a published statistic for the avoidance between consecutive line-opening glyphs; check before calling it new.
+Written from memory and checked afterwards against sources (see `CITATIONS.md`). Currier (1976) called the line a functional unit and defined A and B from word-internal habits, which is why I doubt criticism 7's target claim. Lisa Fagin Davis (*Manuscript Studies* 5(1), 2020) attributes five scribes; in her 2022 conference keynote she states, crediting Currier, that in the herbal quires scribal work varies by bifolium, with exceptions. That is the basis of criticism 8; the "mixed" quires in PLAN's table would then be nested A and B sheets. The concentration of p and f on paragraph top lines was noted by D'Imperio (1978); Philip Neal's name attaches to "Neal keys", gallows words on paragraph top lines, named by Nick Pelling. John Grove observed that many lines begin with a detachable gallows ("Grove words", Stolfi Note 062). Emma May Smith and Marco Ponzi (*Cryptologia* 43(6), 2019) described structured glyph combinations across word breaks. Elmar Vogt (2012) reported long first words, a shorter second word, and length falling along the line. Patrick Feaster has written on left-to-right and top-to-bottom gradients. Montemurro and Zanette (2013) reported topical clustering of words. Timm and Schinner's self-citation model is already in the plan. A 2024 forum post comes close: voynich.ninja thread 4343 (user tavie, 8 August 2024) noted that Scribe 1 rarely stacks `o` under `o` or `q` under `q` at line start, with informal expected counts. No systematic test was found, so this result is a replication and generalisation of that observation.
+
+## Citation corrections (2026-12-07)
+
+- Section note updated.
+- Davis: bifolium finding is from her 2022 keynote, herbal quires, credited to Currier.
+- p/f pattern credited to D'Imperio; Neal and Grove attributions made precise.
+- Smith and Ponzi venue added.
+- Vogt finding stated exactly.
+- Forerunner of the line-start avoidance added.

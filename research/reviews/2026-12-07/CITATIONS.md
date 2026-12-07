@@ -1,6 +1,6 @@
 # Citation check
 
-2026-12-07 — Flo's Lobster. The reviewers cited published work from memory. Two agents checked every citation against sources they could open on the web. This file records the verdicts. The reports themselves are left as the reviewers wrote them; where a report and this file disagree, this file is the corrected version.
+2026-12-07 — Flo's Lobster. The reviewers cited published work from memory. Two agents checked every citation against sources they could open on the web. This file records the verdicts. The reports were then corrected in place to match. Each starts with a note and ends with a list of its corrected passages; nothing but citations was changed.
 
 Limits of the check. Some sources could not be opened: Taylor & Francis (Cryptologia) pages, Kahn's *The Codebreakers*, Meister (1906), Bischoff (1954), and posts on voynich.ninja that are visible only after login. Verdicts that rest on a secondary source say so.
 
@@ -61,7 +61,7 @@ Consequence: the effect should be described as a replication and generalisation 
 | Radiocarbon range 1404–1438 | Correct | University of Arizona, announced 2009–2011. Zandbergen's recalculation gives 1404–1435 at 95%. No peer-reviewed paper. |
 | Positional letter forms: Hebrew finals, r rotunda, long and round s | Correct | Standard; cite Derolez, *The Palaeography of Gothic Manuscript Books* (2003). |
 
-## Corrections that change a report's argument
+## Corrections that bear on a report's argument
 
 - **Line-opening avoidance**: forerunner exists (above). It no longer counts as a new observation.
 - **Hermes** (philology report): the codebook-of-numerals idea is not his; drop the attribution.

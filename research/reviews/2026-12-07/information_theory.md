@@ -1,5 +1,7 @@
 # Review: information theory and generative models
 
+> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed.
+
 Tags: [L#] is a ledger entry, [inference] is my reasoning, and [scratch] marks my own exploratory computations on `research/results/H_records.jsonl` (prose, strict Currier A/B, basic EVA) with permutation nulls but no frozen protocol, validator or multiplicity control. Scripts and outputs are in a scratch directory outside the repository (not included in this pull request). Nothing in the repository was changed.
 
 `research/simulation/REPORT.md` still read "RESULTS PENDING" in every results section when I read it, so my comments on Study 3 concern its design, not its outcome.
@@ -92,11 +94,11 @@ Origin: (a).
 
 ## Recalled from published Voynich literature (type c)
 
-- Currier (1976): the line as a functional unit, word endings affecting the next word's beginning in B, A and B as distinct vocabularies. L9–L12, L18–L20 and L28 restate these.
-- John Grove ("Grove words"): line- and paragraph-initial words with an extra first glyph, matching my strip test. I do not recall the vertical avoidance at line starts from the literature; it may have been noted.
-- Montemurro and Zanette (PLoS ONE, 2013) found words informative about sections over hundreds of words; Timm and Schinner (Cryptologia, 2020) answer that copying does the same. The page-level measurement in criticism 4 should be designed to split the two.
+- Currier (1976): the line as a functional unit, word endings affecting the next word's beginning in B, A and B as distinct by symbol and word frequencies. L9–L12, L18–L20 and L28 restate these.
+- John Grove ("Grove words", Stolfi Note 062): line-initial words that are ordinary words plus a detachable gallows, close to my strip test. On the vertical avoidance at line starts: A 2024 forum post comes close: voynich.ninja thread 4343 (user tavie, 8 August 2024) noted that Scribe 1 rarely stacks `o` under `o` or `q` under `q` at line start, with informal expected counts. No systematic test was found, so this result is a replication and generalisation of that observation.
+- Montemurro and Zanette (PLoS ONE, 2013) found words informative about sections over hundreds of words; Timm and Schinner (*Cryptologia* 44(1), 2020) propose self-citation copying, which would produce the same; whether the paper explicitly answers Montemurro and Zanette could not be checked. The page-level measurement in criticism 4 should be designed to split the two.
 - Friedman and Tiltman suspected a synthetic language. H-B is close kin, as H12 in `ideas/` already notes.
-- Stolfi's slot grammar and Zandbergen's comparison of word structure with Roman numerals bear on the numeral variant of H-B. Line-final m as a positional variant has been proposed; I cannot attribute it.
+- Stolfi's slot grammar and Peter Long's suggestion, passed on by Tiltman and reported by Zandbergen, that word groups might be Roman numerals bear on the numeral variant of H-B. On line-final `m`: Timm (2014) reports 62% of `m` line-final and explains it by copying; no proposal of `m` as a positional variant was found.
 
 ## 5. The experiment I would run next
 
@@ -111,3 +113,10 @@ Test spatial variant choice under a frozen protocol, on two transliterations. Fo
 - The README checkpoint 30 row and commit e2d168c say A and B "differ only between words". P3 shows only that relabelling-invariant summaries match. L29 carries the caveat; the headline does not.
 - L12 and `diagnostics/REPORT.md` D2 say the previous token informs the next token's start and body. Conditional on the first glyph, the body cell nearly vanishes [scratch]. Compute the conditional cells before generators are briefed from the ledger.
 - PROTOCOL.md Decision 4 gives only nonsemantic families a line-edge overlay fitted to the data, then lets "French loses" fire when one of them reproduces the signature while missing no more components than French does. The comparison is tilted before any run.
+
+## Citation corrections (2026-12-07)
+
+- Currier described frequency contrasts, not separate vocabularies.
+- Grove's observation is line-initial gallows; forerunner added.
+- Timm and Schinner reference made exact; the "answer" framing marked unverified.
+- Roman numerals idea is Peter Long's via Tiltman; line-final m attribution replaced.
