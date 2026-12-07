@@ -1,0 +1,37 @@
+===== A
+  adjacent identical, excluding top-0 types: obs 102  shuffle 85.5  ratio 1.19
+  adjacent identical, excluding top-10 types: obs 44  shuffle 38.5  ratio 1.14
+  adjacent identical, excluding top-30 types: obs 33  shuffle 23.4  ratio 1.41
+  adjacent identical, excluding top-100 types: obs 10  shuffle 7.5  ratio 1.34
+  identical-pair types: [('chol', 22), ('daiin', 13), ('chor', 6), ('shol', 4), ('dy', 4), ('sho', 3), ('shor', 3), ('okeol', 3), ('cthar', 2), ('chear', 2), ('ol', 2), ('ckhey', 2)] distinct 46
+  vertical MI line-initial first glyph       obs 0.2407  page-line-shuffle mean 0.0834  95th 0.0970
+  vertical MI line-final last glyph          obs 0.0655  page-line-shuffle mean 0.0684  95th 0.0828
+  vertical MI line-initial token 2nd glyph   obs 0.1327  page-line-shuffle mean 0.1170  95th 0.1346
+  vertical MI line length parity             obs 0.0001  page-line-shuffle mean 0.0004  95th 0.0014
+  self attested>=2 interior types: initial 0.529 interior 0.743 final 0.600
+  strip-first-glyph gives interior type(>=2): line-initial 0.630 (n=1452)  interior 0.386 (n=7294)
+  strip-last-glyph gives interior type(>=2):  line-final 0.302 (n=1326)  interior 0.351 (n=7294)
+  first-glyph share initial vs interior: o 0.17/0.17 d 0.15/0.13 y 0.14/0.05 q 0.14/0.10 s 0.13/0.14 t 0.09/0.02 c 0.06/0.30 p 0.05/0.00 k 0.04/0.04 f 0.01/0.00
+  last-glyph share final vs interior: y 0.34/0.33 n 0.21/0.15 m 0.12/0.02 l 0.10/0.21 r 0.09/0.17 s 0.06/0.05 d 0.04/0.01 g 0.02/0.00 o 0.01/0.05 a 0.00/0.00
+  mean length: initial 5.34 second 4.88 interior 4.81 final 4.73
+  lag-1 repeated pairs: obs 1304  line-shuffle 1043 (1.25)  page-shuffle 961 (1.36)  page-shuffle keeping first+last glyph 1149 (1.14)
+===== B
+  adjacent identical, excluding top-0 types: obs 188  shuffle 183.0  ratio 1.03
+  adjacent identical, excluding top-10 types: obs 112  shuffle 100.2  ratio 1.12
+  adjacent identical, excluding top-30 types: obs 65  shuffle 51.0  ratio 1.27
+  adjacent identical, excluding top-100 types: obs 26  shuffle 20.9  ratio 1.25
+  identical-pair types: [('qokeedy', 18), ('qokedy', 14), ('qokeey', 12), ('chedy', 10), ('shedy', 8), ('ar', 8), ('ol', 7), ('okaiin', 5), ('qotedy', 4), ('okedy', 4), ('chdy', 4), ('or', 4)] distinct 75
+  vertical MI line-initial first glyph       obs 0.1691  page-line-shuffle mean 0.0689  95th 0.0799
+  vertical MI line-final last glyph          obs 0.0464  page-line-shuffle mean 0.0354  95th 0.0449
+  vertical MI line-initial token 2nd glyph   obs 0.0950  page-line-shuffle mean 0.0702  95th 0.0816
+  vertical MI line length parity             obs 0.0000  page-line-shuffle mean 0.0003  95th 0.0013
+  self attested>=2 interior types: initial 0.561 interior 0.827 final 0.629
+  strip-first-glyph gives interior type(>=2): line-initial 0.747 (n=2363)  interior 0.558 (n=16556)
+  strip-last-glyph gives interior type(>=2):  line-final 0.320 (n=2147)  interior 0.304 (n=16556)
+  first-glyph share initial vs interior: s 0.16/0.12 d 0.15/0.05 y 0.14/0.03 q 0.13/0.20 p 0.12/0.01 o 0.11/0.24 t 0.10/0.02 c 0.03/0.17 l 0.02/0.05 k 0.01/0.03
+  last-glyph share final vs interior: y 0.42/0.47 m 0.19/0.01 n 0.12/0.17 l 0.12/0.15 r 0.08/0.14 s 0.03/0.02 d 0.02/0.02 o 0.01/0.02 g 0.01/0.00 f 0.00/0.00
+  mean length: initial 5.59 second 5.16 interior 5.16 final 4.69
+  lag-1 repeated pairs: obs 4633  line-shuffle 3458 (1.34)  page-shuffle 3308 (1.40)  page-shuffle keeping first+last glyph 4132 (1.12)
+labels: tokens 1021 share of label tokens whose type occurs in prose anywhere: 0.592  share occurring >=5x in prose: 0.424
+labels on pages with prose: n=621  type occurs in same-page prose: 0.108  expected from other same-class pages (size-adjusted): 0.093
+Counter({'Lz': 362, 'Lf': 211, 'L0': 193, 'Ls': 82, 'Ln': 68, 'Lt': 55, 'Lc': 36, 'La': 7, 'Lp': 4, 'Lx': 3})

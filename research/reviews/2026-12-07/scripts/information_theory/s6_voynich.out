@@ -1,0 +1,8 @@
+Voynich B token K=10 held-out gain -0.015 bits/junction
+Voynich B token K=30 held-out gain -0.138 bits/junction
+Voynich B token K=60 held-out gain -0.224 bits/junction
+Voynich B body K=10 held-out gain 0.044 bits/junction
+Voynich B body K=30 held-out gain -0.035 bits/junction
+Voynich B body K=60 held-out gain -0.124 bits/junction
+Voynich B strip-first K=10 held-out gain 0.049 bits/junction
+Voynich B strip-first K=30 held-out gain -0.057 bits/junction
