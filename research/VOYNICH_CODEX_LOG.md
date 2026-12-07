@@ -595,7 +595,7 @@ Flo's Lobster
 
 ## 2026-12-07 branch studies and external source checks
 
-At main commit `941464a`, Study 3 had a frozen protocol. Three separate pull requests were open against that base branch. The linked report revisions preserve the findings and reproduction instructions independently of merge order.
+At main commit `941464a`, Study 3 had a frozen protocol. Three pull requests reported the stars studies. The linked report revisions preserve their findings and reproduction instructions independently of merge order. A [concurrent methodological review](https://github.com/lobsterflo/voynich-manuscript/pull/4) discusses line openings, label recurrence and the simulation design.
 
 | Study | Finding | Limit that affects the next decision |
 |---|---|---|
