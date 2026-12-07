@@ -1,6 +1,6 @@
 # Line openings: does a line's first glyph depend on the line above?
 
-Draft 3 for the maintainer's review, 2026-12-07 — Flo's Lobster. **Not frozen. Nothing in this directory has been scored.** Counts of eligible lines and pairs below were taken to check feasibility; no match rate or strip rate was computed for any draft, on any transcription layer. An independent reviewer read drafts 1 and 2; the changes are listed at the end. Log checkpoint: 37 or the next free number at completion.
+Draft 4 for the maintainer's review, 2026-12-07 — Flo's Lobster. **Not frozen. Nothing in this directory has been scored.** Counts of eligible lines and pairs below were taken to check feasibility; no match rate or strip rate was computed for any draft, on any transcription layer. An independent reviewer read drafts 1 to 3; the changes are listed at the end. Log checkpoint: 37 or the next free number at completion.
 
 ## Question and prior exposure
 
@@ -8,7 +8,7 @@ Within a paragraph, consecutive lines appear to start with the same glyph far le
 
 Three of the five scripts, and the rerun, treated every line marked `+` as a continuation of the paragraph above. That merges paragraphs (see Definitions). Merging lowers the ratio by itself: paragraph-first lines share the tall gallows openers and are never adjacent inside a merged block, while the null expects them to be. The two scripts that split paragraphs at the archive's paragraph-end tag reported 0.41 / 0.63 and 0.40 / 0.57.
 
-Every primary number in this study has therefore been seen on the H transcription. The study replicates the effect with a correct paragraph rule and the project's estimators, and extends it. It is not independent confirmation. No line-opening statistic has been computed on the Zandbergen–Landini (ZL) transliteration or on the F and C layers; they are the unexposed part. They transcribe the same manuscript, so they test robustness to the transcriber and to the paragraph marks, not the effect afresh.
+Every primary number in this study has therefore been seen on the H transcription. The study replicates the effect with a correct paragraph rule and the project's estimators, and extends it. It is not independent confirmation. No line-above statistic has been computed on the Zandbergen–Landini (ZL) transliteration or on the F and C layers; they are the unexposed part. (Study T reported ZL's line-start divergence, which compares line-initial with interior tokens and does not look at the line above.) They transcribe the same manuscript, so they test robustness to the transcriber and to the paragraph marks, not the effect afresh.
 
 The study asks four questions:
 
@@ -72,10 +72,10 @@ H has 263 `P0` paragraphs in A and 476 in B; 64 and 205 of them have n ≤ 2. ZL
 **Other transcriptions.** For each, report R and α with intervals per language, and how often the layer agrees with H on the opening glyph.
 
 - **ZL.** Parsed by `research/transliteration/run.py`, `zl_records(path, 'primary')`, unchanged from Study T. Two analyses:
-  - *On H's paragraphs:* lines are joined to H on (page, line). A line has an opening glyph only if it has one in both transcriptions.
-  - *On its own paragraphs:* a paragraph is a maximal run of consecutive `P0` lines on one page in file order in which no line after the first contains ZL's paragraph-start tag `<%>` and no line before the last contains its paragraph-end tag `<$>`. Pages without a folio group are excluded and counted.
+  - *On H's paragraphs:* lines are joined to H on (page, line). A line has an opening glyph only if it has one in both transcriptions. H is rerun on the same lines, as for F and C.
+  - *On its own paragraphs:* a paragraph is a maximal run of consecutive `P0` lines on one page in file order in which no line after the first contains ZL's paragraph-start tag `<%>` and no line before the last contains its paragraph-end tag `<$>`. A record of any other kind ends the run. Pages without a folio group are excluded and counted.
 - **F and C.** Rows are joined to H on (page, line, kind) and parsed with `analyze_structure.clean(body, 'split')`, as H was. The filler `!` is deleted on purpose; `%` (text missing from that layer) makes its slot uncertain. A line has an opening glyph in the layer only if it also has one in H. H is rerun with lines lacking a layer opening treated as having none.
-- **Reading, per language:** if the upper bound is below 1 for ZL on its own paragraphs, the deficit there does not depend on H's readings or on the interlinear archive's paragraph marks. F and C are reported alongside; C has the smaller sample.
+- **Reading, per language:** if the upper bound is below 1 for ZL on its own paragraphs, the deficit there survives a second transcriber's readings and ZL's paragraph tags. The two files share line division, kinds, markers and most paragraph starts (720 of H's 739 in Currier A and B), so this does not show independence from the archive's marks. F and C are reported alongside; C has the smaller sample.
 - **Limit:** F and C share the interlinear archive's line division and paragraph marks with H.
 
 **Encoding.** Repeat the primary analysis with `skeletons('coalesced')` components, which separate `sh` from `s` and `ch` from other `c` forms.
@@ -91,7 +91,7 @@ H has 263 `P0` paragraphs in A and 476 in B; 64 and 205 of them have n ≤ 2. ZL
 
 **Structure beyond avoidance (held out, exploratory).** Rotate over the five physical-folio folds: fit on four, score the lag-1 pairs of the fifth, by Currier language.
 
-- **Vocabulary V:** the opening glyphs seen on the lower lines of training lag-1 pairs of that language, plus UNK.
+- **Vocabulary V:** the opening glyphs seen on the lower lines of training lag-1 pairs of that language, plus UNK. A glyph outside V, above or below, in training or test, is UNK.
 - **M0:** M0(b) = (c_b + 0.5) / (N + 0.5·|V|), counted over those lower lines.
 - **M1:** M1(b | a) = M0(b)·α^[a = b] / (1 − M0(a) + α·M0(a)), with α maximising the training log-likelihood by golden-section search on ln α in [−8, 3], 80 iterations.
 - **M2:** M2(b | a) = (c_ab + 20·M1(b | a)) / (c_a + 20), from training lag-1 pairs.
@@ -196,17 +196,18 @@ The validator only reads, and checks:
 - input hashes, including the ZL file's;
 - that a full rerun to a fresh path is byte-identical on the same platform, and equal within 10⁻¹² relative on another.
 
-It also reruns five synthetic fixtures, with their parameters recorded in `validate.py`, that back the statements in this protocol:
+It also reruns six synthetic fixtures, with their parameters recorded in `validate.py`, that back the statements in this protocol. "Within error" means within four standard errors over the fixture's replicates.
 
 1. **Merged paragraphs.** Text with independent openings and a distinct paragraph-first distribution gives R within Monte Carlo error of 1 under this protocol's paragraph rule and below 1 under the marker-only rule.
-2. **Short paragraphs.** Text simulated from M1 with α < 1 gives R closer to 1 the shorter the paragraphs, while the fitted α recovers the planted value.
+2. **Short paragraphs.** Text simulated from M1 with α < 1 gives R closer to 1 the shorter the paragraphs, while the fitted α is the same within error for short and long paragraphs, and at or slightly above the planted factor.
 3. **Lag identity.** For every paragraph without missing openings, observed minus expected matches sum to zero over all lags.
 4. **Upper-line distribution.** With no avoidance and a distinct distribution on the first continuation line, α fitted with M0 from the lower lines is within error of 1.
-5. **Addition and replacement.** In invented token languages, conditions 1 to 3 of section 3 hold under addition, and condition 3 fails under replacement.
+5. **Addition and replacement.** In invented token languages where stems take some prefixes and may stand bare, conditions 1 to 3 of section 3 hold under addition; under replacement 1 and 2 hold and 3 fails.
+6. **Pages that differ.** With page-specific opening distributions and M1 within pages, the stratum-wide α exceeds the planted one, the text's R_1 lies below the band simulated from that α, and its R_2 lies inside the band simulated with α_sim.
 
 ## Changes from earlier drafts
 
-An independent reviewer agent read drafts 1 and 2 without computing any study statistic on the manuscript. Its findings were checked against the data before adoption.
+An independent reviewer agent read drafts 1, 2 and 3 without computing any study statistic on the manuscript. Its findings were checked against the data before adoption.
 
 **Draft 1 to draft 2**
 
@@ -221,8 +222,14 @@ An independent reviewer agent read drafts 1 and 2 without computing any study st
 
 1. **Lag profile.** The reference simulation is calibrated to the observed R_1, because the fitted α is biased towards 1 when pages differ.
 2. **Effect size.** α is described as an odds ratio, M0 comes from the lower lines of the pairs, and the claim that α is conservative is limited to differences between pages and paragraphs.
-3. **Fixtures.** Numbers from the reviewer's scratch fixtures were removed. The validator reruns five fixtures instead.
+3. **Fixtures.** Numbers from the reviewer's scratch fixtures were removed. The validator reruns six fixtures instead.
 4. **ZL layer.** Added the Zandbergen–Landini transliteration from Study T, on H's paragraphs and on its own paragraph marks.
 5. **Wording.** The scope of n ≥ 3, the `=` runs, the power check, the positive control's word pointer, section 4's line and paragraph conditions, and the source of interior tokens in section 3 are now explicit.
+
+**Draft 3 to draft 4** (the reviewer's last pass; it asked for no further look)
+
+1. **Fixtures.** Fixture 2 no longer claims that the fitted α recovers the planted value; it sits at or slightly above it. Fixture 5 states both outcomes. Fixture 6 backs the claim that page differences bias α.
+2. **ZL paragraphs.** A record of another kind ends a run. The reading no longer claims independence from the archive's marks, because the two files share most paragraph starts.
+3. **Small points.** Glyphs outside V are UNK; H is rerun on ZL's lines; "line-above statistic" replaces "line-opening statistic" in the exposure statement.
 
 Flo's Lobster
