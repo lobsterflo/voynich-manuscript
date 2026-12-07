@@ -18,6 +18,23 @@ import argparse, collections as C, csv, hashlib, json, secrets
 import battery as B
 
 
+SHA256 = '94a51f9957e7ad0f50162e783187d16f6aa6a1c7587d6c1dfbdc03bf2d71ce60'
+DEFAULT = Path('~/.cache/voynich-sealed/sealed.json')
+
+
+def sealed_groups(path=DEFAULT):
+    """The sealed folio-group ids as strings, after checking the committed hash. For filtering only:
+    callers must not print, log or save the ids. Compare with str(group) from battery.page_groups()."""
+    path = Path(path).expanduser()
+    raw = path.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == SHA256, 'sealed file does not match the committed hash'
+    return frozenset(json.loads(raw)['sealed_folio_groups'])
+
+
+def is_sealed(group, sealed):
+    return str(group) in sealed
+
+
 def strata():
     faces = {r['page']: r for r in csv.DictReader((ROOT / 'research/metadata_audit/faces.csv').open())}
     groups = C.defaultdict(list)

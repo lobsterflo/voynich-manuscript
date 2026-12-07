@@ -13,3 +13,10 @@
 - The first statistic computed on the sealed folios is recorded in the log together with this hash.
 
 The earlier studies used every folio, so this set is protected only against tuning by the program, not unseen (`PROGRAM.md`).
+
+## Using the set (added 2026-12-07)
+
+- **Filtering.** `seal.sealed_groups()` checks the hash and returns the sealed group ids as strings; `seal.is_sealed(group, sealed)` tests a `battery.page_groups()` group id. Code may filter with these, but must never print, log or save the ids.
+- **Outputs.** Per-page or per-group outputs are not allowed. A stratum (quire, hand, section) is reported only if it has at least 5 unsealed folio groups, so that a dropped single group cannot be identified.
+- **Scope.** Analyses outside the program also exclude the sealed groups from any new statistic that could feed the program's screen. The line-openings study (PR #8) does so.
+- **Prior exposure.** Before the draw, review agents had computed the lag-1 line-opening match ratio on the H layer over all folios (PR #4). For that one statistic on H, the sealed folios are not unseen.
