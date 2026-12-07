@@ -30,6 +30,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 | 23 | Repository maintenance: stated aim, Python environment, cross-machine validation audit | log; this file | `../pyproject.toml`, `../uv.lock`, `../scripts/fetch_sources.py` | No new analysis. |
 | 24 | Study 1: edge effect by Currier language; French letter-level brackets | `currier_edge/REPORT.md`, `results.json` | `currier_edge/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. B ≈ 2.5× A within-language, also on herbal pages; hand nested in language. Voynich values lie between French word-level (0.064) and letter-level (0.539). |
 | 25 | Study 2: signature battery (fit and held-out statistics) for Currier A and B | `signature/REPORT.md`, `results.json` | `signature/PROTOCOL.md`, `battery.py` (module for Study 3), `run.py`, `validate.py` | Descriptive targets. Strong line-start/end effects; no repeat avoidance; weak word-to-word dependence; rigid word construction. |
+| 26 | Comparison corpora: Latin, German (ReF, ReM), Occitan | `corpora/README.md`, per-corpus `audit.json`, `LICENSE.md` | `corpora/fetch.py`, `prepare.py`, `normalize.py`, `validate.py` | Same normalisation and format as BFM; each directory keeps its source licence (CC BY-SA 4.0 or CC BY 4.0). Italian follows separately. |
 
 ## Reproduction and data availability
 

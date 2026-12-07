@@ -474,3 +474,27 @@ No language or mechanism is identified.
 **Validation:** `validate.py --rerun` passes: fixtures for every statistic, including the identity "whole-token bigram gain equals edge gain for one-component tokens"; input hashes; skeleton counts; agreement with Study 1; interval and arithmetic checks; and a full rerun, byte-identical on macOS arm64 / CPython 3.12.3. Before the first run, one line-final rule in battery.py was corrected to match the frozen definition. results.json SHA256 `a716b82eb5ca9bd70db2d09b125b783460a805330085f9b659582bbbd5942db1`; battery.py `2822e43ed157f29ba63ba7dee01659ea2eb8d34c67325468612a4009cf2271e5`; supplement `e197f5c9a9f6f2c68e0f94f0bdb5df2bf1bdfbda95ad561f2d79920a9939fabe`.
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 26 — comparison corpora for Study 3 (Latin, German, Occitan)
+
+Authorship: Flo's Lobster. Prerequisite for Study 3 of research/PLAN.md. A background agent checked rights and availability (report summarised to the maintainer); I verified every licence used here myself on Zenodo or the project's own pages. The maintainer chose to commit adapted word lists in per-corpus directories carrying their own licence, and to build Italian from per-text sources. Files in `research/corpora/`. Raw downloads stay outside the repository, verified by publisher MD5.
+
+**Corpora** (texts / normalised words):
+- `latin_alc`: Arabic and Latin Corpus v0.4.0, CC BY-SA 4.0. 156 / 6,195,929. 12th–13th-century translations; medicine, astrology, astronomy, botany; two texts hold 2.4M words.
+- `german_ref`: ReF v1.0.2, 14th–15th-century texts, CC BY-SA 4.0. 95 / 1,547,706. The Zenodo licence field says CC BY 4.0, the archive's own README/LICENSE say CC BY-SA 4.0; BY-SA is followed.
+- `german_rem`: ReM v2.1, 1050–1350, secondary set, CC BY-SA 4.0. 406 / 2,326,144.
+- `occitan_cometa`: COMETA, CC BY 4.0. 17 manuscripts / 736,656.
+
+**Normalisation:** identical to BFM (lowercase, œ/æ expanded, ſ→s, marks stripped, i/j and u/v kept, non-a–z runs excluded and counted), plus a documented map for diplomatic letters (ß→ss and similar). Source-specific extraction:
+- Latin: TEI body without notes or `<sic>`, with corrections, `break="no"` joins.
+- ReF: the `ascii` layer, where abbreviations are expanded. The raw `utf` forms would have dropped 2.5% of words to unsupported modifier letters.
+- ReM: the `norm` attribute.
+- COMETA: line-end hyphenation rejoined, dotted Roman numerals removed.
+
+Fix found during preparation: a combining mark with no precomposed form (n̄) split words under the BFM run regex. Marks, zero-width joiners and soft hyphens are now removed before splitting. This changes no run in the BFM snapshot (checked), so consistency with BFM is kept.
+
+**Validation:** `validate.py` passes. `normal()` equals the BFM rule on 1,087,993 BFM runs; fixtures; consistency (every word a–z, folds, totals); raw MD5s; and a rebuild from raw byte-identical to the committed files (CPython 3.12.3).
+
+**Limits:** Latin and ReM predate the 1300–1500 window. Genre mixes and spelling conventions (diplomatic versus edited) differ, so cross-language comparisons partly measure editorial practice. Large texts need per-text caps when sampling. Italian (Wikisource, CC BY-SA 4.0) is still downloading and will be added as its own checkpoint.
+
+Flo's Lobster

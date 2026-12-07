@@ -1,0 +1,9109 @@
+{
+ "authorship": "Flo's Lobster",
+ "excluded_unsupported_words": 0,
+ "files": [
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M001",
+   "id": "M001",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Ad equum errehet",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 92,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M002",
+   "id": "M002",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Ad fluxum sanguinis narium",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 45,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M003",
+   "id": "M003",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Ad restringendum sanguinem [=Blutsegen, Erfurter]",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 95,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M004",
+   "id": "M004",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Adelbrecht: Johannes Baptista",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 1268,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M005",
+   "id": "M005",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Aegidius, Trierer",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 8239,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M006",
+   "id": "M006",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Höxterer Aegidius",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 570,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M007",
+   "id": "M007",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Albanus",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 837,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M008",
+   "id": "M008",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Antikenroman"
+    ],
+    "title": "Straßburger Alexander",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 32702,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M009",
+   "id": "M009",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Geschichtsdichtung"
+    ],
+    "title": "Pfaffe Lambrecht: 'Alexanderlied' (V ['Vorauer Alexander])",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 8588,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M010",
+   "id": "M010",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Didaxe"
+    ],
+    "title": "Alkuins Traktat 'De virtutibus et vitiis'",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1235,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M011",
+   "id": "M011",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Andreas",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 455,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M012",
+   "id": "M012",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Anegenge",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 16165,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M013B",
+   "id": "M013B",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende, Geschichtsdichtung"
+    ],
+    "title": "Annolied (V: Bonaventura Vulcanius)",
+    "topics": [
+     "Religion",
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 358,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M013O",
+   "id": "M013O",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende, Geschichtsdichtung"
+    ],
+    "title": "Annolied (O: Opitz)",
+    "topics": [
+     "Religion",
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 4691,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M014",
+   "id": "M014",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Priester Arnold: 'Loblied a.d. hl. Geist' ('Von der Siebenzahl')",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 4562,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M015",
+   "id": "M015",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Arzneibuch"
+    ],
+    "title": "Bamberger Arzneibuch ['Arzenîbuoch Ipocratis' (B)]",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 1285,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M016",
+   "id": "M016",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Arzneibuch"
+    ],
+    "title": "Innsbrucker Arzneibuch",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 925,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M017",
+   "id": "M017",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Arzneibuch"
+    ],
+    "title": "Arzneibuch, Züricher",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 2768,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M018",
+   "id": "M018",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Augensegen, Cambridger A75",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 135,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M019",
+   "id": "M019",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Augensegen, Münchner (Regensburger)",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 51,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M020",
+   "id": "M020",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Münchener Ausfahrtsegen",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 289,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M021",
+   "id": "M021",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Reimtheologie"
+    ],
+    "title": "Auslegung des Vaterunser",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1410,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M022",
+   "id": "M022",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Frau Ava: Antichrist (V)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 566,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M023",
+   "id": "M023",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Frau Ava: Jüngstes Gericht (V)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1775,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M024",
+   "id": "M024",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Ava: Leben Jesu",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 11584,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M026",
+   "id": "M026",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Ave Maria",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 27,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M027",
+   "id": "M027",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Von der Babylonischen Gefangenschaft",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 684,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M028",
+   "id": "M028",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Balaam, Vorauer (Bücher Mosis 5)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 2232,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M029",
+   "id": "M029",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Von der Bedeutung der Buchstaben",
+    "topics": [
+     "Alltag"
+    ]
+   },
+   "tokens": 88,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M030",
+   "id": "M030",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Benediktbeuer Gebet zum Messopfer",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 480,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M031",
+   "id": "M031",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Blutsegen (Uppsalaer)",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 107,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M032",
+   "id": "M032",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Blutsegen, Abdinghofer",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 53,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M033",
+   "id": "M033",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Bamberger Blutsegen",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 119,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M034",
+   "id": "M034",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Blutsegen Contra fluxum sanguinis",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 17,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M035",
+   "id": "M035",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Blutsegen, Millstätter",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 66,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M036",
+   "id": "M036",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Schlettstädter Blutsegen",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 19,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M037",
+   "id": "M037",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Straßburger Blutsegen",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 53,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M038",
+   "id": "M038",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Minnelehre"
+    ],
+    "title": "Bote, Der heimliche",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 562,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M040",
+   "id": "M040",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Brieger Psalmenfragmente",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 340,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M041",
+   "id": "M041",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Buchunterschrift, deutsche",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 18,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M044",
+   "id": "M044",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lied"
+    ],
+    "title": "Osterlied 'Christ ist erstanden'",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 6,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M045",
+   "id": "M045",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Christi Geburt, Von",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 661,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M046",
+   "id": "M046",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Christus und Pilatus",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 382,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M047",
+   "id": "M047",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Codex Falkensteinensis",
+    "topics": [
+     "Alltag"
+    ]
+   },
+   "tokens": 155,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M048M",
+   "id": "M048M",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Contra caducum morbum (M)",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 66,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M048P",
+   "id": "M048P",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Contra caducum morbum (P)",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 139,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M049",
+   "id": "M049",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Contra malum malannum",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 57,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M050",
+   "id": "M050",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Rezept gegen Gicht"
+    ],
+    "title": "Contra paralysin theutonice",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 140,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M051",
+   "id": "M051",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Contra rehin",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 35,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M052",
+   "id": "M052",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Contra uberbein",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 56,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M053",
+   "id": "M053",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Contra vermem edentem",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 104,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M054",
+   "id": "M054",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Contra vermes pecus edentes",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 25,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M055",
+   "id": "M055",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Crescentia",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1146,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M056",
+   "id": "M056",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "philosophischer Text"
+    ],
+    "title": "De definitione (Bruchstück einer Logik)",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 334,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M058",
+   "id": "M058",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Spruchdichtung"
+    ],
+    "title": "Sangspruchstrophe MF 'Namenlos IV'",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 19,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M059",
+   "id": "M059",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gnome"
+    ],
+    "title": "Denkspruch",
+    "topics": [
+     "Alltag"
+    ]
+   },
+   "tokens": 28,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M060",
+   "id": "M060",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Spruchdichtung"
+    ],
+    "title": "MF Namenlos I-III",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 60,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M061B",
+   "id": "M061B",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Deutung der Meßgebräuche",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 2703,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M061W",
+   "id": "M061W",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Deutung der Meßgebräuche/Wolfenbüttel",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 161,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M062",
+   "id": "M062",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Drei Jünglinge im Feuerofen; Ältere Judith",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 1094,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M063",
+   "id": "M063",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Minnesang"
+    ],
+    "title": "Du bist mîn, ich bin dîn",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 28,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M064M",
+   "id": "M064M",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfische Epik"
+    ],
+    "title": "Eilhart von Oberg: 'Tristrant' (M)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 1811,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M064R",
+   "id": "M064R",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfische Epik"
+    ],
+    "title": "Eilhart von Oberg: 'Tristrant' (R)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 1802,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M064S",
+   "id": "M064S",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfische Epik"
+    ],
+    "title": "Eilhart von Oberg: 'Tristrant' (St)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 2372,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M065",
+   "id": "M065",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Linzer Entechrist",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 5939,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M066",
+   "id": "M066",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Esau und Jakob; Zehn Gebote",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 856,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M067",
+   "id": "M067",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibelübersetzung"
+    ],
+    "title": "Wien-Münchner Evangelienübersetzung",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 9780,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M068",
+   "id": "M068",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Altdeutsche Exodus",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 6294,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M069",
+   "id": "M069",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lied"
+    ],
+    "title": "Ezzos Cantilena de miraculis Christi",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 379,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M070",
+   "id": "M070",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Gothaer Fiebersegen",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 228,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M071U",
+   "id": "M071U",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Uppsalaer Frauengebete",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 2057,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M071W",
+   "id": "M071W",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Uppsalaer Frauengebete",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 131,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M072",
+   "id": "M072",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Arzneibuch"
+    ],
+    "title": "Frauengeheimnisse",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 216,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M073",
+   "id": "M073",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Friedberger Christ",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 1673,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M074",
+   "id": "M074",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Gebet einer Frau",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 524,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M075",
+   "id": "M075",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Klosterneuburger Gebet",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 82,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M076A",
+   "id": "M076A",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bildbeischriften"
+    ],
+    "title": "Gebetbuch Hildegard von Bingen (Bildbeischriften)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 865,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M076B",
+   "id": "M076B",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebete"
+    ],
+    "title": "Gebetbuch Hildegard von Bingen (Mariengebete)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 111,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M077",
+   "id": "M077",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Gebete u. Benediktionen von Muri",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 5899,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M078",
+   "id": "M078",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Engelberger Gebete",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1105,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M079",
+   "id": "M079",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Klagenfurter Gebete",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 498,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M080",
+   "id": "M080",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Rheinauer Gebete",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1490,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M081A",
+   "id": "M081A",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Seckauer (St. Lambrechter) Gebete A",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1092,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M081B",
+   "id": "M081B",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Seckauer (St. Lambrechter) Gebete B",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1178,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M082",
+   "id": "M082",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Vatikanische Gebete",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1244,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M083",
+   "id": "M083",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Zürcher Gebet",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 48,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M084A",
+   "id": "M084A",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebetsanweisung"
+    ],
+    "title": "Gebetsanweisungen zum Psalter Augsburg",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1564,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M084B",
+   "id": "M084B",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebetsanweisung"
+    ],
+    "title": "Gebetsanweisungen zum Psalter Beuron",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 61,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M084E",
+   "id": "M084E",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebetsanweisung"
+    ],
+    "title": "Gebetsanweisungen zum Psalter Erlangen",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 87,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M084L",
+   "id": "M084L",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebetsanweisung"
+    ],
+    "title": "Gebetsanweisungen zum Psalter London",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 14,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M084M",
+   "id": "M084M",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebetsanweisung"
+    ],
+    "title": "Gebetsanweisungen zum Psalter München",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 14,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M085",
+   "id": "M085",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebetsanweisung"
+    ],
+    "title": "Gebetsanweisungen zum Psalter u. Nonnengelöbnis",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 34,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M086",
+   "id": "M086",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebetsanweisung"
+    ],
+    "title": "Gebetsanweisung zum Psalter",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 98,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M087",
+   "id": "M087",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Vorauer Genesis (Bücher Mosis 1)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 6180,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M088",
+   "id": "M088",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Wiener Genesis",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 28152,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M089",
+   "id": "M089",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichtformel"
+    ],
+    "title": "Bamberger Glaube u. Beichte",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 2664,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M090",
+   "id": "M090",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichte"
+    ],
+    "title": "Benediktbeurer Glaube u. Beichte I",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 464,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M091",
+   "id": "M091",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichte"
+    ],
+    "title": "Benediktbeurer Glaube u. Beichte II",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 519,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M092",
+   "id": "M092",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichte"
+    ],
+    "title": "Benediktbeurer Glaube u. Beichte III",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1512,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M093",
+   "id": "M093",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichte"
+    ],
+    "title": "St. Galler Glaube u. Beichte I",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 258,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M094",
+   "id": "M094",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichte"
+    ],
+    "title": "St. Galler Glaube u. Beichte II",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 552,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M095",
+   "id": "M095",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichte"
+    ],
+    "title": "St. Galler Glaube u. Beichte III",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 265,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M096",
+   "id": "M096",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichte"
+    ],
+    "title": "Münchner Glauben und Beichte (A)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 720,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M097",
+   "id": "M097",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichte"
+    ],
+    "title": "Wessobrunner Glaube u. Beichte I",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1665,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M098",
+   "id": "M098",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichte"
+    ],
+    "title": "Wessobrunner Glaube u. Beichte II",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 626,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M099",
+   "id": "M099",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Credo, Beichte"
+    ],
+    "title": "Kremsmünsterer Glaube und Beichte",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 459,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M100",
+   "id": "M100",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "frühhöfischer Roman"
+    ],
+    "title": "Graf Rudolf",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 7140,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M101",
+   "id": "M101",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Grazer Hagelsegen",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 96,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M102",
+   "id": "M102",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Münchner Halssegen",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 56,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M103",
+   "id": "M103",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Reimtheologie"
+    ],
+    "title": "Der arme Hartmann: Rede vom Glauben",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 15232,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M104",
+   "id": "M104",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Zürcher Hausbesegnung",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 23,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M105",
+   "id": "M105",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Heinrich von Rugge, Leich",
+    "topics": [
+     "Literatur"
+    ]
+   },
+   "tokens": 696,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M106",
+   "id": "M106",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "frühhöfische Epik"
+    ],
+    "title": "Heinrich, Reinhart Fuchs (S)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 3699,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M107G",
+   "id": "M107G",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Heinrich: 'Litanei' (G)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 4899,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M107S",
+   "id": "M107S",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlitanei"
+    ],
+    "title": "Heinrich: 'Litanei' (S)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 7627,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M108M",
+   "id": "M108M",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "frühhöfische Epik"
+    ],
+    "title": "Herzog Ernst A (M)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 310,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M108P",
+   "id": "M108P",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "frühhöfische Epik"
+    ],
+    "title": "`Herzog Ernst A (P)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 1597,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M108S",
+   "id": "M108S",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "frühhöfische Epik"
+    ],
+    "title": "Herzog Ernst A (S)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 514,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M109",
+   "id": "M109",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Himmel und Hölle",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 623,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M110",
+   "id": "M110",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Daz himelrîche",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 3067,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M111",
+   "id": "M111",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Reimtheologie"
+    ],
+    "title": "Himmlisches Jerusalem",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 2244,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M112",
+   "id": "M112",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "allegorische Dichtung"
+    ],
+    "title": "Die Hochzeit",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 5365,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M113",
+   "id": "M113",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Allegorese"
+    ],
+    "title": "St. Trudperter Hohes Lied (A)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 11006,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M113Y",
+   "id": "M113Y",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "St. Trudperter Hohelied (A)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 12472,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M114",
+   "id": "M114",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "religiöse Unterweisung"
+    ],
+    "title": "Idsteiner Sprüche der Väter",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 1331,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M115",
+   "id": "M115",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Baumgartenberger Johannes Baptista",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 410,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M116",
+   "id": "M116",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Vorauer Joseph (Bücher Mosis 2)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 12249,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M117",
+   "id": "M117",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Eid"
+    ],
+    "title": "Erfurter Judeneid",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 120,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M118",
+   "id": "M118",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Eid"
+    ],
+    "title": "Pfälzer Judeneid",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 198,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M119",
+   "id": "M119",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Die Jüngere Judith",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 9764,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M120",
+   "id": "M120",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Jüngstes Gericht, Hamburger",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 725,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M121F",
+   "id": "M121F",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Kaiserchronik A (F: Fragmente Fr, Mz)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Religion"
+    ]
+   },
+   "tokens": 3966,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M121G",
+   "id": "M121G",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Kaiserchronik A (G: Fragmente Gr, I)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Religion"
+    ]
+   },
+   "tokens": 251,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M121K",
+   "id": "M121K",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Kaiserchronik A (Fragment K)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Religion"
+    ]
+   },
+   "tokens": 1378,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M121N",
+   "id": "M121N",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Kaiserchronik A (Fragment N)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Religion"
+    ]
+   },
+   "tokens": 1875,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M121S",
+   "id": "M121S",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Kaiserchronik A (Fragment S)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Religion"
+    ]
+   },
+   "tokens": 994,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M121V",
+   "id": "M121V",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Kaiserchronik A (V) [Ausschnitt]",
+    "topics": [
+     "Wissen(-schaft)",
+     "Religion"
+    ]
+   },
+   "tokens": 13525,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M121W",
+   "id": "M121W",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Kaiserchronik A (Fragment W)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Religion"
+    ]
+   },
+   "tokens": 4251,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M121Y",
+   "id": "M121Y",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Kaiserchronik A (V)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Religion"
+    ]
+   },
+   "tokens": 77329,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M122",
+   "id": "M122",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Kalender mit Urbareinträgen",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 144,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M123",
+   "id": "M123",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Kalendernoten, Windberger",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 206,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M124",
+   "id": "M124",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Komputistische Notiz",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 136,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M125",
+   "id": "M125",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "medizinisch-magische Praktik"
+    ],
+    "title": "Kräuterbuch, Innsbrucker Fassung",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 351,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M126",
+   "id": "M126",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Kräuterbuch"
+    ],
+    "title": "Kräuterbuch, Prüller Fassung",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 452,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M127",
+   "id": "M127",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Kirchenlied"
+    ],
+    "title": "Leis",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 14,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M128",
+   "id": "M128",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Kirchenlied"
+    ],
+    "title": "Leis Troyes 1",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 16,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M129",
+   "id": "M129",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Kirchenlied"
+    ],
+    "title": "Leis Troyes 2",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 25,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M130",
+   "id": "M130",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Kirchenlied"
+    ],
+    "title": "Leis Troyes 3",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 28,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M131",
+   "id": "M131",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Lob Salomons",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 1243,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M132G",
+   "id": "M132G",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrgespräch"
+    ],
+    "title": "Lucidarius (Gö1)",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 6569,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M132W",
+   "id": "M132W",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrgespräch"
+    ],
+    "title": "Lucidarius W",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 122,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M133",
+   "id": "M133",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Halberstädter Makkabäer",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 597,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M134",
+   "id": "M134",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Mariengebet",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 26,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M135",
+   "id": "M135",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Ältere niederrheinische Marienklage",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 958,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M136",
+   "id": "M136",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Arnsteiner Marienlied",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 1528,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M137",
+   "id": "M137",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Melker Marienlied",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 395,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M138",
+   "id": "M138",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Vorauer Marienlob (Bücher Mosis 4)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 542,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M139",
+   "id": "M139",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Marienmirakel",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 1315,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M140",
+   "id": "M140",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Mariensequenz aus Muri (A)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 390,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M140B",
+   "id": "M140B",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Mariensequenz aus Muri (B)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 389,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M140C",
+   "id": "M140C",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Mariensequenz aus Muri (C)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 187,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M140D",
+   "id": "M140D",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Mariensequenz aus Muri (D)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 383,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M141",
+   "id": "M141",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Mariensequenz aus St. Lambrecht (Seckau)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 182,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M142",
+   "id": "M142",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Memento Mori",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 824,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M143",
+   "id": "M143",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Merigarto",
+    "topics": [
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 1005,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M144",
+   "id": "M144",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Messgebet 'Got vater allir cristinheit' mit dt. Gebetsanweisung",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 80,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M145",
+   "id": "M145",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "gereimtes Messgebet 'Vater herre, vater got'",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 228,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M146",
+   "id": "M146",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Monatsregeln für die Wahl eines Freundes",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 291,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M147",
+   "id": "M147",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Grazer Monatsregeln",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 217,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M148",
+   "id": "M148",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Kölner Morgensegen",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 375,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M149",
+   "id": "M149",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Vorauer Moses (Bücher Mosis 3)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 6728,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M150",
+   "id": "M150",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Otlohs Gebet",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 886,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M151",
+   "id": "M151",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Patricius",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 644,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M152",
+   "id": "M152",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung, Sündenklage"
+    ],
+    "title": "Rheinauer Paulus",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 725,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M153",
+   "id": "M153",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Vatikanische Pferdesegen 'Ad pestem equi / Ad equum infusum'",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 79,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M154",
+   "id": "M154",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Physiologus S (Schäftlarner Fragment)",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 85,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M155",
+   "id": "M155",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Naturlehre, christliche Allegorese"
+    ],
+    "title": "Physiologus (Älterer/Ahd. Physiologus)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Religion"
+    ]
+   },
+   "tokens": 1602,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M156",
+   "id": "M156",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Millstätter Physiologus",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 6424,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M157",
+   "id": "M157",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "allegorische Naturlehre"
+    ],
+    "title": "Wiener Physiologus (Jüngerer Physiologus)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Religion"
+    ]
+   },
+   "tokens": 5925,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M158",
+   "id": "M158",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legende"
+    ],
+    "title": "Pilatus",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 2809,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M159",
+   "id": "M159",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Predigt von Christi Geburt (M/G T 38)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 831,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M160H",
+   "id": "M160H",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Priester Konrad: Predigtbuch (Ha)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 3859,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M160M",
+   "id": "M160M",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Predigten, Priester Konrad (M1)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 675,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M160P",
+   "id": "M160P",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Rothsche Predigtsammlung (P) / Priester Konrad: Predigtbuch (P)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1819,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M160R",
+   "id": "M160R",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Rothsche Predigtsammlung [Überlieferungskomplex Priester Konrad (R)]",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 10286,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M161",
+   "id": "M161",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Millstätter Predigtsammlung (M/G T 35)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 4147,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M163B",
+   "id": "M163B",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Predigten, M/G T 36, Basler Fragmente",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1722,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M163K",
+   "id": "M163K",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Predigten (M/G T 36), Krakauer Fragmente",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 5104,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M165",
+   "id": "M165",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Hoffmannsche Predigtsammlung",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 11779,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M167",
+   "id": "M167",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Leipziger Predigten (Fragment I)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 523,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M168",
+   "id": "M168",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Leysersche Predigten (M/G T 15)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 10655,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M171",
+   "id": "M171",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Predigten, Züricher",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 12187,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M172",
+   "id": "M172",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Prager Predigtentwürfe (M/G T 31)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 4358,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M173",
+   "id": "M173",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Predigtfragment (M/G T 8)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1420,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M174",
+   "id": "M174",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Predigtfragmente",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 494,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M177",
+   "id": "M177",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Predigtfragmente (M/G T 37c)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 2530,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M178",
+   "id": "M178",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Predigtfragmente (M/G T 43)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 772,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M182A",
+   "id": "M182A",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Wessobrunner (Ahd.) Predigtsammlung A",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1403,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M182B",
+   "id": "M182B",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Wessobrunner (Ahd.) Predigtsammlung B",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1773,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M182C",
+   "id": "M182C",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Wessobrunner (Ahd.) Predigtsammlung C",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 705,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M185",
+   "id": "M185",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Psalm 88, Interlinearversion",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 883,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M186",
+   "id": "M186",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Rheinfränkische Interlinearversion der Psalmen",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 609,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M187",
+   "id": "M187",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Schleizer Psalmenfragmente",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 2458,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M188",
+   "id": "M188",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Trierer Interlinearversion zum Psalter",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 12929,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M188Y",
+   "id": "M188Y",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Trierer Interlinearversion zum Psalter",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 15546,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M189",
+   "id": "M189",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Wiggertsche Psalmenfragmente",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1381,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M191",
+   "id": "M191",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Schlierbacher Psalmenfragmente",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 437,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M192",
+   "id": "M192",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmendichtung"
+    ],
+    "title": "Gereimte Psalter-Paraphrase (Ps. 58-61)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 179,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M193",
+   "id": "M193",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Millstätter Interlinearversion zum Psalter und zu den Hymnen des Römischen Breviers",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 11983,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M194",
+   "id": "M194",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Sonnenburger Psalmenfragmente",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 395,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M195",
+   "id": "M195",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Windberger Psalter",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 12710,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M195Y",
+   "id": "M195Y",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Windberger Psalter",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 12998,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M196",
+   "id": "M196",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Benediktbeurer Ratschläge u. Gebete",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 948,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M197",
+   "id": "M197",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "geistliche Belehrung"
+    ],
+    "title": "Geistliche Ratschläge",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 279,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M198",
+   "id": "M198",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Vom Rechte",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 2742,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M199A",
+   "id": "M199A",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Mittelfränkische Reimbibel (A)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 3829,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M199B",
+   "id": "M199B",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Mittelfränkische Reimbibel (B)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 4142,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M199C",
+   "id": "M199C",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Mittelfränkische Reimbibel (C)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 505,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M200",
+   "id": "M200",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen, Gebetsanweisung"
+    ],
+    "title": "Londoner Reisesegen und Bruchstücke eines Gebets",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 142,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M201",
+   "id": "M201",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Weingartner Reisesegen",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 95,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M202",
+   "id": "M202",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Rezept"
+    ],
+    "title": "Codex Falkensteinensis: Rezept gegen den Stein",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 116,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M203",
+   "id": "M203",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Rezept"
+    ],
+    "title": "Rezept gegen Lähmung 'Contra paralisin id est vergiht'",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 136,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M204",
+   "id": "M204",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Rittersitte",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 429,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M205A",
+   "id": "M205A",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Pfaffe Konrad: 'Rolandslied' (A)",
+    "topics": [
+     "Religion",
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 21740,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M205E",
+   "id": "M205E",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Pfaffe Konrad: 'Rolandslied' (E)",
+    "topics": [
+     "Religion",
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 357,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M205M",
+   "id": "M205M",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Pfaffe Konrad: 'Rolandslied' (M)",
+    "topics": [
+     "Religion",
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 138,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M205P",
+   "id": "M205P",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Pfaffe Konrad: 'Rolandslied' (P)",
+    "topics": [
+     "Religion",
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 44103,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M205S",
+   "id": "M205S",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Pfaffe Konrad: 'Rolandslied' (S)",
+    "topics": [
+     "Religion",
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 5623,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M205T",
+   "id": "M205T",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Pfaffe Konrad: 'Rolandslied' (T)",
+    "topics": [
+     "Religion",
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 490,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M205W",
+   "id": "M205W",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Legenden- und Geschichtsdichtung"
+    ],
+    "title": "Pfaffe Konrad: 'Rolandslied' (W)",
+    "topics": [
+     "Religion",
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 457,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M206",
+   "id": "M206",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "frühhöfische Epik"
+    ],
+    "title": "König Rother (H)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 24875,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M207",
+   "id": "M207",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebetsanweisungen"
+    ],
+    "title": "Deutsche Rubriken zu Texten eines Nonnenbreviers",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 535,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M208",
+   "id": "M208",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebetsanweisungen"
+    ],
+    "title": "Deutsche Rubriken zu lateinischen Gebeten",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 2907,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M209",
+   "id": "M209",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Scoph von dem lone",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 1659,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M210",
+   "id": "M210",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Oberdeutscher Servatius (n)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 191,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M212",
+   "id": "M212",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Gedicht von der Siebenzahl",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 523,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M213",
+   "id": "M213",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Trierer Silvester",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 4530,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M214",
+   "id": "M214",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Speculum ecclesiae",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 14444,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M214W",
+   "id": "M214W",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Speculum ecclesiae W (Fragment M/G T9)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 281,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M214Y",
+   "id": "M214Y",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Speculum ecclesiae deutsch",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 15508,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M217",
+   "id": "M217",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Füssener Sprachproben",
+    "topics": [
+     "Alltag"
+    ]
+   },
+   "tokens": 451,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M218A",
+   "id": "M218A",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Schulübersetzung"
+    ],
+    "title": "St. Galler Schularbeit",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 191,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M218B",
+   "id": "M218B",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Schulübersetzung"
+    ],
+    "title": "St. Galler Schularbeit, Exzerpt",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 31,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M219",
+   "id": "M219",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "St. Veit",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 290,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M220M",
+   "id": "M220M",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Medizinliteratur"
+    ],
+    "title": "Prüler Steinbuch",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 266,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M220P",
+   "id": "M220P",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Medizinliteratur"
+    ],
+    "title": "Prüler Steinbuch (M1)",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 638,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M221",
+   "id": "M221",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Sündenklage"
+    ],
+    "title": "Millstätter Sündenklage",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 3999,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M222",
+   "id": "M222",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Sündenklage"
+    ],
+    "title": "Uppsalaer Sündenklage",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 332,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M223",
+   "id": "M223",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Sündenklage"
+    ],
+    "title": "Vorauer Sündenklage",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 4091,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M224",
+   "id": "M224",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Reimpredigt"
+    ],
+    "title": "Summa Theologiae",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 1841,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M225",
+   "id": "M225",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lunar"
+    ],
+    "title": "Tegernseer Prognostica",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 327,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M226",
+   "id": "M226",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Pfaffe Lambrecht: Tobias",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 1500,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M227",
+   "id": "M227",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Tobiassegen G",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 115,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M228",
+   "id": "M228",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Tobiassegen U",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 452,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M229",
+   "id": "M229",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunde"
+    ],
+    "title": "Traditio Kuonradi",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 113,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M230",
+   "id": "M230",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Trauformel"
+    ],
+    "title": "Schwäbische Trauformel",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 376,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M232",
+   "id": "M232",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Niederrheinischer Tundalus",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 2835,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M233",
+   "id": "M233",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Spruchdichtung"
+    ],
+    "title": "Sangspruchstrophe MF 'Namenlos V'",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 29,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M234",
+   "id": "M234",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Vaterunser",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 67,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M235",
+   "id": "M235",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Vaterunser-Auslegung"
+    ],
+    "title": "Windberger Vaterunser-Erklärung",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 208,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M236",
+   "id": "M236",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "-"
+    ],
+    "title": "Verfahren beim Gottesurteil",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 350,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M238",
+   "id": "M238",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bußmahnung"
+    ],
+    "title": "Die Wahrheit",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 961,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M239",
+   "id": "M239",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Reimtheologie"
+    ],
+    "title": "Wernher v. Niederrhein: Die vier schiven",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 4019,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M240B",
+   "id": "M240B",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Wernher von Elmendorf, Fragm. B",
+    "topics": [
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 768,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M241",
+   "id": "M241",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Priester Wernher: Driu liet von der maget",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 12937,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M241E",
+   "id": "M241E",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Priester Wernher: Driu liet von der maget (E)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 895,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M241I",
+   "id": "M241I",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Priester Wernher: Driu liet von der maget (D: Bildbeischriften/Spruchbänder)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 567,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M241Y",
+   "id": "M241Y",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Priester Wernher: Driu liet von der maget (D)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 11509,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M242",
+   "id": "M242",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Wiener Notker",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 17413,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M242Y",
+   "id": "M242Y",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Psalmenübersetzung"
+    ],
+    "title": "Wiener Notker",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 4502,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M243",
+   "id": "M243",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende, Lehrdichtung"
+    ],
+    "title": "Der Wilde Mann: Dichtungen",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 9316,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M244",
+   "id": "M244",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Übersetzung und Kommentierung"
+    ],
+    "title": "Williram von Ebersberg: 'Hoheliedkommentar' (Br/B)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 14573,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M246",
+   "id": "M246",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Münchener Wundsegen",
+    "topics": [
+     "Religion",
+     "Alltag"
+    ]
+   },
+   "tokens": 219,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M247",
+   "id": "M247",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Prüler Wurmsegen",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 62,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M248",
+   "id": "M248",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Segen"
+    ],
+    "title": "Grazer Wurmsegen (B)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 101,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M249",
+   "id": "M249",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Reimparaphrase"
+    ],
+    "title": "Zehn Gebote",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 55,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M250",
+   "id": "M250",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gelöbnis"
+    ],
+    "title": "Nonnengelöbnis",
+    "topics": [
+     "Religion",
+     "Recht"
+    ]
+   },
+   "tokens": 34,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M251",
+   "id": "M251",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunde"
+    ],
+    "title": "Schreinskarten der Kölner Laurenzpfarre",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 674,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M252",
+   "id": "M252",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Predigt von Christi Geburt (M/G T 38)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 848,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M253",
+   "id": "M253",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Pariser Gebete",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 834,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M254",
+   "id": "M254",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Pierpont Morgan-Gebet",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 123,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M255",
+   "id": "M255",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Pierpont Morgan-Bildbeischriften",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1667,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M301",
+   "id": "M301",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Antikenroman"
+    ],
+    "title": "Athis und Prophilias",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 6354,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M302",
+   "id": "M302",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Arzneibuch"
+    ],
+    "title": "Bartholomäus (M1)",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 12307,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M303",
+   "id": "M303",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "städtische Rechtssatzungen"
+    ],
+    "title": "Amtleutebuch von St. Brigida",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 3246,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M304",
+   "id": "M304",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heldenepik"
+    ],
+    "title": "Dietrichs Flucht (R)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 13615,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M305",
+   "id": "M305",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Leben der heiligen Elisabeth (A)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 24331,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M306",
+   "id": "M306",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "heilsgeschichtliche Erzählung"
+    ],
+    "title": "Die Erlösung (B1)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 11348,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M307",
+   "id": "M307",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfischer Roman"
+    ],
+    "title": "Frauenfelder Flore (Bruchstücke)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 3364,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M308",
+   "id": "M308",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "historische Kleindichtungen, Preisreden, Minnerede"
+    ],
+    "title": "Schlacht bei Göllheim, Böhmenschlacht, Minnehof",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 3174,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M309",
+   "id": "M309",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende, Tagzeiten"
+    ],
+    "title": "Hartwig von dem Hage: Margaretenlegende. Tagzeiten",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 18377,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M310",
+   "id": "M310",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Marien Himmelfahrt",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 9519,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M311",
+   "id": "M311",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfischer Roman"
+    ],
+    "title": "Heinrich von Freiberg: Tristan (F)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 14002,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M312",
+   "id": "M312",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfischer Roman"
+    ],
+    "title": "Hartmann von Aue: Iwein (B)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 13151,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M313",
+   "id": "M313",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Karlsdichtung"
+    ],
+    "title": "Karl und Galie (D)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 3055,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M314",
+   "id": "M314",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "fiktive Autobiographie"
+    ],
+    "title": "Ulrich von Liechtenstein: Frauendienst (M)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 13042,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M315",
+   "id": "M315",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Kreuzzugsdichtung"
+    ],
+    "title": "Landgraf Ludwigs Kreuzfahrt",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 13902,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M316",
+   "id": "M316",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Reimpaarreden"
+    ],
+    "title": "Lupold Hornburg: Reden",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 5773,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M317",
+   "id": "M317",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Hugo von Langenstein: Martina",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 15792,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M318",
+   "id": "M318",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibelübersetzung"
+    ],
+    "title": "Evangelienbuch des Matthias von Beheim",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 17314,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M319",
+   "id": "M319",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Maria Magdalena' (Verslegende I)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 6951,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M320",
+   "id": "M320",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Stadtrechtsbuch"
+    ],
+    "title": "Mühlhäuser Rechtsbuch (N)",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 13005,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M321",
+   "id": "M321",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heldenepik"
+    ],
+    "title": "Nibelungenlied",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 15292,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M322",
+   "id": "M322",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigten"
+    ],
+    "title": "Nikolaus von Straßburg: Predigten (C)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 22564,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M323",
+   "id": "M323",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Evangelistar"
+    ],
+    "title": "Oberaltaicher Evangelistar",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 13032,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M324",
+   "id": "M324",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Ordensregel"
+    ],
+    "title": "Oxforder Benediktinerregel",
+    "topics": [
+     "Religion",
+     "Recht"
+    ]
+   },
+   "tokens": 15934,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M325",
+   "id": "M325",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfischer Roman"
+    ],
+    "title": "Wolfram von Eschenbach: Parzival (D)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 13058,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M326",
+   "id": "M326",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegenden"
+    ],
+    "title": "Passional (A)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 17035,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M327",
+   "id": "M327",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Allegorie"
+    ],
+    "title": "Die Lilie (Prosateil)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 3982,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M328",
+   "id": "M328",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Mitteldeutsche Predigten (Fr/G/H1)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 10678,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M329",
+   "id": "M329",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Millstätter Predigtsammlung",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 13728,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M330",
+   "id": "M330",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Mitteldeutsche Predigten (K)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 9334,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M331",
+   "id": "M331",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigten"
+    ],
+    "title": "Hessische Reimpredigten",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 12505,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M332",
+   "id": "M332",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Schwarzwälder Predigten (Gr)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 16905,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M333",
+   "id": "M333",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Epische Kompilation"
+    ],
+    "title": "Rappoltsteiner Parzifal (Philipp Colin und Claus Wisse: 'Der Nüwe Parzefal')",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 14182,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M334",
+   "id": "M334",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Hugo von Trimberg: Renner (E)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 13088,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M335",
+   "id": "M335",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mariendichtung"
+    ],
+    "title": "Rheinisches Marienlob",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 31238,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M336",
+   "id": "M336",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Minne- und Aventiureroman"
+    ],
+    "title": "Rudolf von Ems: Wilhelm von Orlens (M)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 12421,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M337",
+   "id": "M337",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "allegorischer Traktat"
+    ],
+    "title": "Salomons Haus (+ 'Von den Zeichen der Messe' S. 105-138, Vaterunserauslegung S. 138-148, 'Gespräch zwischen Christus und der minnenden Seele' S. 148-162)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 14674,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M338",
+   "id": "M338",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Stadtrechtsbuch"
+    ],
+    "title": "Nürnberger Stadtbuch (Satzungsbuch I/A)",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 4951,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M339",
+   "id": "M339",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Rechtsbuch"
+    ],
+    "title": "Schwabenspiegel",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 12843,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M340",
+   "id": "M340",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigten"
+    ],
+    "title": "Johannes Tauler: Predigten (W2)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 17857,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M341",
+   "id": "M341",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfischer Roman"
+    ],
+    "title": "Gottfried von Straßburg: Tristan (f1/f + m)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 5026,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M342",
+   "id": "M342",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfischer Roman"
+    ],
+    "title": "Gottfried von Straßburg: Tristan",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 13055,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M343",
+   "id": "M343",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfischer Roman"
+    ],
+    "title": "Ulrich von Türheim: Rennewart (B)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 13363,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M344",
+   "id": "M344",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Augsburger Urkunden",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 6378,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M345",
+   "id": "M345",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Augsburger Urkunden",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 13017,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M346",
+   "id": "M346",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Freiburger Urkunden (1284-1298)",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 16754,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M347",
+   "id": "M347",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Freiburger Urkunden",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 12768,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M348",
+   "id": "M348",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Jena-Weidaer Urkunden",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 1832,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M349",
+   "id": "M349",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Gottfried Hagen: Kölner Urkunden",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 17206,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M350",
+   "id": "M350",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Kölner Urkunden",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 8157,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M351",
+   "id": "M351",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Landshuter Urkunden",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 11540,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M352",
+   "id": "M352",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Mainzer Urkunden",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 12793,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M353",
+   "id": "M353",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Nürnberger Urkunden",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 15698,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M354",
+   "id": "M354",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Allegorie"
+    ],
+    "title": "Die Lilie (Versteil)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 15095,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M355",
+   "id": "M355",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lehrdichtung"
+    ],
+    "title": "Winsbeke und Winsbekin (I[J])",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 7829,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M356",
+   "id": "M356",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Rechtssatzungen"
+    ],
+    "title": "Würzburger Polizeisätze",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 8565,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M357",
+   "id": "M357",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Bruder Hermann: 'Das Leben der Gräfin Yolanda von Vianden' (M)",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 12391,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M358",
+   "id": "M358",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Ordensregel"
+    ],
+    "title": "Zwiefaltener Benediktinerregel",
+    "topics": [
+     "Religion",
+     "Recht"
+    ]
+   },
+   "tokens": 17032,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M359",
+   "id": "M359",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Geschichtsdichtung"
+    ],
+    "title": "Rudolf von Ems: Weltchronik (Z)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Poesie"
+    ]
+   },
+   "tokens": 12362,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M401",
+   "id": "M401",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebete, Predigten, Traktate"
+    ],
+    "title": "Baumgarten geistlicher Herzen (L)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 13218,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M402",
+   "id": "M402",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibelübersetzung"
+    ],
+    "title": "Berliner Evangelistar",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 16593,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M402Y",
+   "id": "M402Y",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibelübersetzung"
+    ],
+    "title": "Berliner Evangelistar",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 7389,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M403",
+   "id": "M403",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "biblische Erzählung"
+    ],
+    "title": "Buch der Könige (D1)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 12452,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M403Y",
+   "id": "M403Y",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "biblische Erzählung"
+    ],
+    "title": "Buch der Könige (D1)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 6976,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M404",
+   "id": "M404",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "mystischer Traktat"
+    ],
+    "title": "Rede von den 15 Graden (P)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 14494,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M405",
+   "id": "M405",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Traktate"
+    ],
+    "title": "David von Augsburg, Traktate",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 13417,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M405Y",
+   "id": "M405Y",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Traktate"
+    ],
+    "title": "David von Augsburg: Traktate",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 5740,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M406",
+   "id": "M406",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Schwesternbuch"
+    ],
+    "title": "Christine Ebner: 'Engelthaler Schwesternbuch' ('Von der genaden uberlast') (N2)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 12691,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M406Y",
+   "id": "M406Y",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Schwesternbuch"
+    ],
+    "title": "Christine Ebner: 'Engelthaler Schwesternbuch' ('Von der genaden uberlast') (N2)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 5910,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M407",
+   "id": "M407",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegenden, Predigten"
+    ],
+    "title": "Hermann von Fritzlar: Heiligenleben",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 14845,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M407Y",
+   "id": "M407Y",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegenden, Predigten"
+    ],
+    "title": "Hermann von Fritzlar: Heiligenleben",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 11477,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M408",
+   "id": "M408",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende, Martyrologium"
+    ],
+    "title": "Jenaer Martyrologium",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 14064,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M409",
+   "id": "M409",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "St. Pauler Predigten",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 13091,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M410",
+   "id": "M410",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Stadtrechtsbuch"
+    ],
+    "title": "Ruprecht von Freising: Freisinger Rechtsbuch",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 13408,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M411",
+   "id": "M411",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Stadtrechtsbuch"
+    ],
+    "title": "Augsburger Stadtbuch",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 20159,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M501",
+   "id": "M501",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Andachtsbuch"
+    ],
+    "title": "Lilienfelder Andachtsbuch",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 4222,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M503",
+   "id": "M503",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Albert von Augsburg: Leben des heiligen Ulrich",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 9254,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M504",
+   "id": "M504",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Mitteldeutsche Predigten (H2)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 1063,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M505",
+   "id": "M505",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Artusroman"
+    ],
+    "title": "Lancelot M",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 864,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M506",
+   "id": "M506",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Ordensregel"
+    ],
+    "title": "Hohenfurter Benediktinerregel",
+    "topics": [
+     "Religion",
+     "Recht"
+    ]
+   },
+   "tokens": 14306,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M507",
+   "id": "M507",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Interlinearversion"
+    ],
+    "title": "Sedulius, Carmen paschale, dt. Interlinearübersetzung",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 641,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M508",
+   "id": "M508",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Ordensregel"
+    ],
+    "title": "Admonter Benediktinerregel",
+    "topics": [
+     "Religion",
+     "Recht"
+    ]
+   },
+   "tokens": 18389,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M509",
+   "id": "M509",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Mettener Predigtsammlung II [Leipziger Predigten Me]",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 6697,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M510",
+   "id": "M510",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Gundacker von Judenburg: Christi Hort",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 13419,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M512",
+   "id": "M512",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Mirakelerzählung"
+    ],
+    "title": "Vorauer Novelle",
+    "topics": [
+     "Religion",
+     "Poesie"
+    ]
+   },
+   "tokens": 3207,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M513",
+   "id": "M513",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Ordensregel"
+    ],
+    "title": "Hugo von St. Victor: Expositio in regulam S. Augustini, dt. [Katharinenthaler] Übersetzung) (Zu1)",
+    "topics": [
+     "Religion",
+     "Recht"
+    ]
+   },
+   "tokens": 17047,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M514",
+   "id": "M514",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Spruchdichtung"
+    ],
+    "title": "Reinmar von Zweter",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 2932,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M516",
+   "id": "M516",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "allegorisches Gedicht"
+    ],
+    "title": "Der Sünden Widerstreit (G)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 13221,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M517",
+   "id": "M517",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Sinnsprüche"
+    ],
+    "title": "Freidank: Bescheidenheit (A)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 13518,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M518",
+   "id": "M518",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Gebet"
+    ],
+    "title": "Gebetbuch für Nonnen",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 12706,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M520",
+   "id": "M520",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibelübersetzung"
+    ],
+    "title": "Österreichischer Bibelübersetzer: Klosterneuburger Evangelienwerk",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 14626,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M521",
+   "id": "M521",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Ordensregel"
+    ],
+    "title": "Franziskanerregel (Augsburger Drittordensregel)",
+    "topics": [
+     "Religion",
+     "Recht"
+    ]
+   },
+   "tokens": 3062,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M522",
+   "id": "M522",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heldendichtung"
+    ],
+    "title": "Sigenot",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 3206,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M523",
+   "id": "M523",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Hugo von Konstanz: Predigten",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 7261,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M524",
+   "id": "M524",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Heiligenlegende"
+    ],
+    "title": "Caecilia (Verslegende)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 12343,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M525",
+   "id": "M525",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Speculum humanae salvationis, Kremsmünsterer Reimparaphrase",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 3288,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M527",
+   "id": "M527",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Ordensregel"
+    ],
+    "title": "Deutschordensregeln und -statuten",
+    "topics": [
+     "Religion",
+     "Recht"
+    ]
+   },
+   "tokens": 8956,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M528",
+   "id": "M528",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Eidbuch"
+    ],
+    "title": "Kölner Eidbücher",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 4169,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M529",
+   "id": "M529",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Geschichtsdichtung"
+    ],
+    "title": "Gottfried Hagen: Reimchronik der Stadt Köln (D)",
+    "topics": [
+     "Wissen(-schaft)"
+    ]
+   },
+   "tokens": 756,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M530",
+   "id": "M530",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Lebensgeschichte, Heiligenlegende"
+    ],
+    "title": "Rheinischer Merlin (Merlin und Lüthild)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 1838,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M531",
+   "id": "M531",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfische Epik"
+    ],
+    "title": "'Das Turnier', 'Ritterfahrt', 'Ritterpreis'",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 1762,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M532",
+   "id": "M532",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "St. Galler (mittelrheinisches) Passionsspiel",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 8420,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M533",
+   "id": "M533",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Klagschrift"
+    ],
+    "title": "Klagschrift der Gesellschaft der alten Geschlechter zu Mainz gegen die Zweiundzwanzig von der Gemeinde",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 3819,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M536",
+   "id": "M536",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Leipziger Predigten (Hs. A)",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 3968,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M537",
+   "id": "M537",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Bibeldichtung"
+    ],
+    "title": "Christherre-Chronik",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 13927,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M538",
+   "id": "M538",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Deutschordensdichtung"
+    ],
+    "title": "(Buch) Daniel",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 11122,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M539",
+   "id": "M539",
+   "metadata": {
+    "form": "unknown",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Kochbuch"
+    ],
+    "title": "Das Buch von guter Speise (A)",
+    "topics": [
+     "Wissen(-schaft)",
+     "Alltag"
+    ]
+   },
+   "tokens": 8205,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M540",
+   "id": "M540",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Satzung"
+    ],
+    "title": "Nürnberger Stadtbuch",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 11982,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M541B",
+   "id": "M541B",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Antikenroman"
+    ],
+    "title": "Herbort von Fritzlar: 'Liet von Troye' (B)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 2477,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M541H",
+   "id": "M541H",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Antikenroman"
+    ],
+    "title": "Herbort von Fritzlar: 'Liet von Troye' (H)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 89298,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M541S",
+   "id": "M541S",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Antikenroman"
+    ],
+    "title": "Herbort von Fritzlar: 'Liet von Troye' (S)",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 3338,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M543",
+   "id": "M543",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Beichte"
+    ],
+    "title": "Hamburger Beichte",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 564,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M544A",
+   "id": "M544A",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Mittelfränkische Urkunden 1248-1275",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 22782,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M544B",
+   "id": "M544B",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Mittelfränkische Urkunden 1275-1299",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 10919,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M544C",
+   "id": "M544C",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Mittelfränkische Urkunden: Lambert von Asbach 1275-1284",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 15123,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M544D",
+   "id": "M544D",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Mittelfränkische Urkunden: Henricus de Rile 1279-1299",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 7285,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M545",
+   "id": "M545",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Mittelfränkische Urkunden des 14. Jh.s",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 49851,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "M546",
+   "id": "M546",
+   "metadata": {
+    "form": "verse",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "höfischer Roman"
+    ],
+    "title": "Flors inde Blanzeflors",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 849,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M547",
+   "id": "M547",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Predigt"
+    ],
+    "title": "Kölner Klosterpredigten",
+    "topics": [
+     "Religion"
+    ]
+   },
+   "tokens": 11952,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "M548",
+   "id": "M548",
+   "metadata": {
+    "form": "prose",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Artusroman"
+    ],
+    "title": "Prosa-Lancelot Msp",
+    "topics": [
+     "Poesie"
+    ]
+   },
+   "tokens": 5559,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M549",
+   "id": "M549",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Mainzer Friedgebot von 1300",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 4822,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "M550",
+   "id": "M550",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Rheinfränkische Urkunden des 13. Jh.s",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 30434,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "M551",
+   "id": "M551",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "hessische Urkunden des 13. Jh.",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 17685,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "M552",
+   "id": "M552",
+   "metadata": {
+    "form": "charter",
+    "orig_date": [
+     "--"
+    ],
+    "period": "ReM scope 1050-1350",
+    "text_type": [
+     "Urkunden"
+    ],
+    "title": "Ostmitteldeutsche Urkunden des 13. Jh.s",
+    "topics": [
+     "Recht"
+    ]
+   },
+   "tokens": 16756,
+   "unsupported_characters": {}
+  }
+ ],
+ "normalisation": "Normalisation matches the BFM preparation used since checkpoint 19\n(research/old_french/edge_calibration/run_punct_reset.py `normal`): lowercase, œ→oe, æ→ae,\nſ→s, Unicode NFD with combining marks removed, i/j and u/v kept distinct. A run that is not\nthen purely a–z is excluded and counted, never repaired. Added for non-French diplomatic\nsources, applied before the check: ß→ss, ꝛ→r, ʒ→z, þ→th, ð→d, ł→l, ø→o, ı→i, ĳ→ij, ꝯ→con.\nEvery corpus is written as {text_id: [word, ...]} (words.json.gz) plus audit.json with one\nrecord per text: id, group, fold, tokens, excluded_unsupported_words, metadata.\nFlo's Lobster",
+ "source": {
+  "description": "Referenzkorpus Mittelhochdeutsch v2.1 (TEI, norm attribute), Zenodo 10.5281/zenodo.13982324, CC BY-SA 4.0",
+  "raw_sha256": {
+   "ReM-v2.1_tei.zip": "a04e8ac60c87b24eadd7ff3155040c09fccbd359a229fec3fdebae53295351d1"
+  }
+ },
+ "texts": 406,
+ "tokens": 2326144
+}

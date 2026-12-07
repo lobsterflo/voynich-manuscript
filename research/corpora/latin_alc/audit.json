@@ -1,0 +1,2108 @@
+{
+ "authorship": "Flo's Lobster",
+ "excluded_unsupported_words": 110,
+ "files": [
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Abeng_SimplMedIntro_la",
+   "id": "Abeng_SimplMedIntro_la",
+   "metadata": {
+    "author": "Ibn Wāfid Abenguefit",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Simple Medicines (Introd.)"
+   },
+   "tokens": 8835,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 1,
+   "fold": 0,
+   "group": "Abeng_SimplMed_la",
+   "id": "Abeng_SimplMed_la",
+   "metadata": {
+    "author": "Ibn Wāfid Abenguefit",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Simple Medicines"
+   },
+   "tokens": 198143,
+   "unsupported_characters": {
+    "ι": 1
+   }
+  },
+  {
+   "excluded_unsupported_words": 1,
+   "fold": 0,
+   "group": "Albat_Stellarum_la",
+   "id": "Albat_Stellarum_la",
+   "metadata": {
+    "author": "al-Battānī Albategnius",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Sabian Handbook"
+   },
+   "tokens": 75346,
+   "unsupported_characters": {
+    "δ": 1,
+    "ε": 1,
+    "ι": 1,
+    "ς": 1,
+    "υ": 1,
+    "ψ": 1
+   }
+  },
+  {
+   "excluded_unsupported_words": 7,
+   "fold": 3,
+   "group": "Albohali_Iudiciis_la",
+   "id": "Albohali_Iudiciis_la",
+   "metadata": {
+    "author": "Abū ʿAlī al-Ḫayyāṭ Albohali",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Nativities"
+   },
+   "tokens": 24281,
+   "unsupported_characters": {
+    "½": 5,
+    "α": 2,
+    "ε": 1,
+    "η": 2,
+    "ι": 2,
+    "μ": 2,
+    "ν": 1,
+    "ο": 1,
+    "ρ": 1,
+    "σ": 2
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Albu_Abbr_la",
+   "id": "Albu_Abbr_la",
+   "metadata": {
+    "author": "Abū Maʿšar Albumasar",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Abbreviation of the Introduction"
+   },
+   "tokens": 7181,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Albu_Coni_la",
+   "id": "Albu_Coni_la",
+   "metadata": {
+    "author": "Abū Maʿšar Albumasar",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book of Religions and Dynasties"
+   },
+   "tokens": 70961,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 1,
+   "fold": 1,
+   "group": "Albu_Intro_Her_la",
+   "id": "Albu_Intro_Her_la",
+   "metadata": {
+    "author": "Abū Maʿšar Albumasar",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Great Introduction (transl. HC)"
+   },
+   "tokens": 52846,
+   "unsupported_characters": {
+    "ج": 1,
+    "ه": 1,
+    "و": 2
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Albu_Intro_JS_la",
+   "id": "Albu_Intro_JS_la",
+   "metadata": {
+    "author": "Abū Maʿšar Albumasar",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Great Introduction (transl. JS)"
+   },
+   "tokens": 111323,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Albu_Revol_la",
+   "id": "Albu_Revol_la",
+   "metadata": {
+    "author": "Abū Maʿšar Albumasar",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Revolutions of the World-Years"
+   },
+   "tokens": 19259,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Albucasis_Chirurgia_la",
+   "id": "Albucasis_Chirurgia_la",
+   "metadata": {
+    "author": "Abū l-Qāsim Ḫalaf al-Zahrāwī Albucasis",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Surgery"
+   },
+   "tokens": 78180,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 1,
+   "fold": 1,
+   "group": "Alcab_Intro_la",
+   "id": "Alcab_Intro_la",
+   "metadata": {
+    "author": "al-Qabīṣī Alcabitius",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Introduction to Astrology"
+   },
+   "tokens": 21389,
+   "unsupported_characters": {
+    "α": 1
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Alex_Augm_la",
+   "id": "Alex_Augm_la",
+   "metadata": {
+    "author": "Alexander of Aphrodisias",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Augment and Increase"
+   },
+   "tokens": 395,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Alex_Int_la",
+   "id": "Alex_Int_la",
+   "metadata": {
+    "author": "Alexander of Aphrodisias",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Intellect"
+   },
+   "tokens": 3392,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Alex_Sens_la",
+   "id": "Alex_Sens_la",
+   "metadata": {
+    "author": "Alexander of Aphrodisias",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Senses"
+   },
+   "tokens": 2257,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Alex_Temp_la",
+   "id": "Alex_Temp_la",
+   "metadata": {
+    "author": "Alexander of Aphrodisias",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Time"
+   },
+   "tokens": 1932,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Algorismi_Algebra_GC_la",
+   "id": "Algorismi_Algebra_GC_la",
+   "metadata": {
+    "author": "al-Ḫwārizmī Alchoarismi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Calculation by Completion and Balancing (transl. GC)"
+   },
+   "tokens": 10285,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 18,
+   "fold": 0,
+   "group": "Algorismi_Algebra_RC_la",
+   "id": "Algorismi_Algebra_RC_la",
+   "metadata": {
+    "author": "al-Ḫwārizmī Alchoarismi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Calculation by Completion and Balancing (transl. RC)"
+   },
+   "tokens": 8374,
+   "unsupported_characters": {
+    "ϑ": 18
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Algorismi_Dixit_la",
+   "id": "Algorismi_Dixit_la",
+   "metadata": {
+    "author": "al-Ḫwārizmī Alchoarismi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Addition and Subtraction"
+   },
+   "tokens": 11701,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Alhaz_Conf_la",
+   "id": "Alhaz_Conf_la",
+   "metadata": {
+    "author": "Ibn al-Hayṯam Alhazen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Configuration of the World (transl. anon.)"
+   },
+   "tokens": 13194,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 16,
+   "fold": 0,
+   "group": "Alhaz_Opt_la",
+   "id": "Alhaz_Opt_la",
+   "metadata": {
+    "author": "Ibn al-Hayṯam Alhazen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Optics"
+   },
+   "tokens": 245127,
+   "unsupported_characters": {
+    "½": 7,
+    "α": 6,
+    "γ": 4,
+    "η": 2,
+    "ι": 3,
+    "κ": 2,
+    "ν": 5,
+    "υ": 3,
+    "ω": 3,
+    "⅔": 3
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Alpet_Celorum_la",
+   "id": "Alpet_Celorum_la",
+   "metadata": {
+    "author": "al-Biṭrūǧī Alpetragius",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Astronomy"
+   },
+   "tokens": 32665,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Anar_Eucl_la",
+   "id": "Anar_Eucl_la",
+   "metadata": {
+    "author": "al-Nayrīzī Anaritius",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on Euclid’s Elements"
+   },
+   "tokens": 35592,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Anon_Cibis_la",
+   "id": "Anon_Cibis_la",
+   "metadata": {
+    "author": "anonymous",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Foods"
+   },
+   "tokens": 293,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Anon_Metall_la",
+   "id": "Anon_Metall_la",
+   "metadata": {
+    "author": "anonymous",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Metals"
+   },
+   "tokens": 310,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Anon_Morieni_la",
+   "id": "Anon_Morieni_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Maryanos, Ps.-Ḫālid ibn Yazīd)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Khalid’s Questions to Maryanos"
+   },
+   "tokens": 7246,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Archimedes_Mensura_GC_la",
+   "id": "Archimedes_Mensura_GC_la",
+   "metadata": {
+    "author": "Archimedes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Measurement of the Circle (transl. GC)"
+   },
+   "tokens": 1542,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Archimedes_Mensura_PT_la",
+   "id": "Archimedes_Mensura_PT_la",
+   "metadata": {
+    "author": "Archimedes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Measurement of the Circle (transl. anon.)"
+   },
+   "tokens": 1050,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Aris_AnPost_la",
+   "id": "Aris_AnPost_la",
+   "metadata": {
+    "author": "Aristotle",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Posterior Analytics"
+   },
+   "tokens": 32454,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Aris_Anim2_la",
+   "id": "Aris_Anim2_la",
+   "metadata": {
+    "author": "Aristotle",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book of Animals II: Parts of Animals"
+   },
+   "tokens": 38643,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Aris_Anim3_la",
+   "id": "Aris_Anim3_la",
+   "metadata": {
+    "author": "Aristotle",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book of Animals III: Generation of Animals"
+   },
+   "tokens": 47065,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Aris_Caelo_la",
+   "id": "Aris_Caelo_la",
+   "metadata": {
+    "author": "Aristotle",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Heavens"
+   },
+   "tokens": 45276,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Aris_MetAlpha_la",
+   "id": "Aris_MetAlpha_la",
+   "metadata": {
+    "author": "Aristotle",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Metaphysics fragm."
+   },
+   "tokens": 570,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Aris_Meteora_la",
+   "id": "Aris_Meteora_la",
+   "metadata": {
+    "author": "Aristotle",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Meteorology 1–3"
+   },
+   "tokens": 16578,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Avenzoar_Theisir_la",
+   "id": "Avenzoar_Theisir_la",
+   "metadata": {
+    "author": "Abū Marwān ibn Zuhr Avenzoar",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Facilitation for Therapy and Diatetics"
+   },
+   "tokens": 99831,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "AverIunior_Int_la",
+   "id": "AverIunior_Int_la",
+   "metadata": {
+    "author": "Abū Muḥammad ʿAbdallāh Ibn Rušd Averroes junior",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Active Intellect"
+   },
+   "tokens": 2033,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Aver_CoAnimCerebr_la",
+   "id": "Aver_CoAnimCerebr_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on De partibus animalium 2.7"
+   },
+   "tokens": 520,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Aver_CoAnimConcep_la",
+   "id": "Aver_CoAnimConcep_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on De partibus animalium 4.10"
+   },
+   "tokens": 485,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Aver_CoAnimCord_la",
+   "id": "Aver_CoAnimCord_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on De partibus animalium 3.4"
+   },
+   "tokens": 2121,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Aver_CoAnimMasc_la",
+   "id": "Aver_CoAnimMasc_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on De partibus animalium 4.1"
+   },
+   "tokens": 1879,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Aver_CoAnimOcul_la",
+   "id": "Aver_CoAnimOcul_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on De partibus animalium 5.1 and 5"
+   },
+   "tokens": 588,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Aver_CoAnimSperm_la",
+   "id": "Aver_CoAnimSperm_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on De partibus animalium 2.1–4"
+   },
+   "tokens": 4200,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Aver_CoAnimSteril_la",
+   "id": "Aver_CoAnimSteril_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on De partibus animalium 2.6"
+   },
+   "tokens": 1006,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Aver_CoAnimVoc_la",
+   "id": "Aver_CoAnimVoc_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on De partibus animalium 5.7"
+   },
+   "tokens": 341,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 3,
+   "fold": 3,
+   "group": "Aver_Colliget_la",
+   "id": "Aver_Colliget_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Generalities of Medicine"
+   },
+   "tokens": 154961,
+   "unsupported_characters": {
+    "º": 2,
+    "е": 1
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Aver_EpParv_la",
+   "id": "Aver_EpParv_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Epitome on Parva naturalia"
+   },
+   "tokens": 13000,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Aver_LCAn_la",
+   "id": "Aver_LCAn_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Long Commentary on De anima"
+   },
+   "tokens": 122534,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Aver_MCAnPrio_la",
+   "id": "Aver_MCAnPrio_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Middle Commentary on Prior Analytics"
+   },
+   "tokens": 59629,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Aver_MCGen_la",
+   "id": "Aver_MCGen_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Middle Commentary on De generatione"
+   },
+   "tokens": 22117,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Aver_MCInt_la",
+   "id": "Aver_MCInt_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Middle Commentary on De interpretatione"
+   },
+   "tokens": 15343,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Aver_MCPoet_la",
+   "id": "Aver_MCPoet_la",
+   "metadata": {
+    "author": "Ibn Rušd Averroes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Middle Commentary on Poetics"
+   },
+   "tokens": 14065,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Avic_An_la",
+   "id": "Avic_An_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Soul"
+   },
+   "tokens": 66514,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 8,
+   "fold": 1,
+   "group": "Avic_Anim_la",
+   "id": "Avic_Anim_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Animals"
+   },
+   "tokens": 93154,
+   "unsupported_characters": {
+    "λ": 8
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Avic_Caelo_la",
+   "id": "Avic_Caelo_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Heaven"
+   },
+   "tokens": 20666,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Avic_Canon_la",
+   "id": "Avic_Canon_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Canon of Medicine"
+   },
+   "tokens": 960798,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Avic_Cantica_la",
+   "id": "Avic_Cantica_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Poem on Medicine"
+   },
+   "tokens": 17352,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Avic_Diluviis_la",
+   "id": "Avic_Diluviis_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Floods"
+   },
+   "tokens": 856,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Avic_Gen_la",
+   "id": "Avic_Gen_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Generation and Corruption"
+   },
+   "tokens": 29911,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Avic_Intent_la",
+   "id": "Avic_Intent_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Logic: Isagoge 1.1"
+   },
+   "tokens": 756,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Avic_Lapid_la",
+   "id": "Avic_Lapid_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Stones and Minerals"
+   },
+   "tokens": 1684,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Avic_Log_la",
+   "id": "Avic_Log_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Logic: Isagoge 1.2–2.4"
+   },
+   "tokens": 25505,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Avic_Met_la",
+   "id": "Avic_Met_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Metaphysics"
+   },
+   "tokens": 109941,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Avic_Qual_la",
+   "id": "Avic_Qual_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Actions and Passions"
+   },
+   "tokens": 16290,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Avic_SpecCord_la",
+   "id": "Avic_SpecCord_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Cardiac Medicines 2–9"
+   },
+   "tokens": 3512,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Avic_VirCord_la",
+   "id": "Avic_VirCord_la",
+   "metadata": {
+    "author": "Ibn Sīnā Avicenna",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Cardiac Medicines"
+   },
+   "tokens": 14673,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Butlan_Tacuinum_la",
+   "id": "Butlan_Tacuinum_la",
+   "metadata": {
+    "author": "Ibn Buṭlān",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Almanac of Health"
+   },
+   "tokens": 44418,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Fara_Exerc_la",
+   "id": "Fara_Exerc_la",
+   "metadata": {
+    "author": "al-Fārābī Alfarabi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Path to Happiness"
+   },
+   "tokens": 6718,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Fara_Int_la",
+   "id": "Fara_Int_la",
+   "metadata": {
+    "author": "al-Fārābī Alfarabi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Intellect"
+   },
+   "tokens": 4157,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Fara_Scien_GC_la",
+   "id": "Fara_Scien_GC_la",
+   "metadata": {
+    "author": "al-Fārābī Alfarabi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Enumeration of the Sciences (transl. GC)"
+   },
+   "tokens": 15139,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Galen_Accidenti_la",
+   "id": "Galen_Accidenti_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Causes of Symptoms"
+   },
+   "tokens": 39472,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Galen_CoHippAph_la",
+   "id": "Galen_CoHippAph_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on Hippocrates’ Aphorisms"
+   },
+   "tokens": 75047,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Galen_Complexion_la",
+   "id": "Galen_Complexion_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Temperaments"
+   },
+   "tokens": 36290,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Galen_Creticis_la",
+   "id": "Galen_Creticis_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Critical Days"
+   },
+   "tokens": 36138,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 2,
+   "fold": 2,
+   "group": "Galen_Crisi_la",
+   "id": "Galen_Crisi_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Crises"
+   },
+   "tokens": 49611,
+   "unsupported_characters": {
+    "ι": 1,
+    "ο": 1,
+    "χ": 1
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Galen_Elem_la",
+   "id": "Galen_Elem_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Elements"
+   },
+   "tokens": 19219,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Galen_Ingenio1-6_la",
+   "id": "Galen_Ingenio1-6_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Great Art (transl. anon.)"
+   },
+   "tokens": 57974,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Galen_Interioribus_la",
+   "id": "Galen_Interioribus_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Affected Parts"
+   },
+   "tokens": 65687,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Galen_Malitia_la",
+   "id": "Galen_Malitia_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Unbalanced Temperament"
+   },
+   "tokens": 4449,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Galen_Megategni_la",
+   "id": "Galen_Megategni_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Great Art (transl. CA)"
+   },
+   "tokens": 54034,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 1,
+   "fold": 0,
+   "group": "Galen_Motibus_la",
+   "id": "Galen_Motibus_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Problematical Movements"
+   },
+   "tokens": 8123,
+   "unsupported_characters": {
+    "ι": 1,
+    "ν": 1
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Galen_Pulsus_la",
+   "id": "Galen_Pulsus_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Use of Breathing"
+   },
+   "tokens": 5119,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Galen_Rigore_la",
+   "id": "Galen_Rigore_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Tremor"
+   },
+   "tokens": 11362,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Galen_SimplMed1-5_la",
+   "id": "Galen_SimplMed1-5_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Simple Medicines 1–5"
+   },
+   "tokens": 93851,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Galen_SimplMed6_la",
+   "id": "Galen_SimplMed6_la",
+   "metadata": {
+    "author": "Galen",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Simple Medicines 6"
+   },
+   "tokens": 17516,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Gazali_Maqasid-Log_la",
+   "id": "Gazali_Maqasid-Log_la",
+   "metadata": {
+    "author": "al-Ġazālī Algazel",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Aims of the Philosophers (Logic)"
+   },
+   "tokens": 14893,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Gazali_Maqasid_la",
+   "id": "Gazali_Maqasid_la",
+   "metadata": {
+    "author": "al-Ġazālī Algazel",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Aims of the Philosophers"
+   },
+   "tokens": 59361,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Geber_Almag_la",
+   "id": "Geber_Almag_la",
+   "metadata": {
+    "author": "Ǧābir ibn Aflaḥ Geber filius Affla",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Correction of the Almagest"
+   },
+   "tokens": 109194,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Hermes_Spatula_la",
+   "id": "Hermes_Spatula_la",
+   "metadata": {
+    "author": "al-Kindī Alkindi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Knowledge of the Shoulder Blade"
+   },
+   "tokens": 1867,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "IbnMuad_Crepusc_la",
+   "id": "IbnMuad_Crepusc_la",
+   "metadata": {
+    "author": "Ibn Muʿāḏ Abhomad",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Treatise on Twilight"
+   },
+   "tokens": 5274,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "IbnTum_Unione_la",
+   "id": "IbnTum_Unione_la",
+   "metadata": {
+    "author": "Ibn Tūmart Habentometus",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Profession of Faith"
+   },
+   "tokens": 4353,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Ikhwan_Cosmo_la",
+   "id": "Ikhwan_Cosmo_la",
+   "metadata": {
+    "author": "Iḫwān al-Ṣafāʾ Brethren of Purity",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Geography"
+   },
+   "tokens": 4803,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Ikhwan_Log_la",
+   "id": "Ikhwan_Log_la",
+   "metadata": {
+    "author": "Iḫwān al-Ṣafāʾ Brethren of Purity",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Posterior Analytics"
+   },
+   "tokens": 6180,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Ikhwan_QuatConf_la",
+   "id": "Ikhwan_QuatConf_la",
+   "metadata": {
+    "author": "Iḫwān al-Ṣafāʾ Brethren of Purity",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Quiddity of Magic"
+   },
+   "tokens": 1952,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Imrani_Elect_la",
+   "id": "Imrani_Elect_la",
+   "metadata": {
+    "author": "ʿAlī ibn Aḥmad al-ʿImrānī Haly Embrani",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Elections"
+   },
+   "tokens": 5075,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Isaac_Def_An_la",
+   "id": "Isaac_Def_An_la",
+   "metadata": {
+    "author": "Isḥāq ibn Sulaymān al-Isrāʾīlī Isaac Israeli",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Definitions and Descriptions (transl. anon.)"
+   },
+   "tokens": 4536,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Isaac_Def_GC_la",
+   "id": "Isaac_Def_GC_la",
+   "metadata": {
+    "author": "Isḥāq ibn Sulaymān al-Isrāʾīlī Isaac Israeli",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Definitions and Descriptions (transl. GC)"
+   },
+   "tokens": 7325,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Isaac_Elem_la",
+   "id": "Isaac_Elem_la",
+   "metadata": {
+    "author": "Isḥāq ibn Sulaymān al-Isrāʾīlī Isaac Israeli",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Elements"
+   },
+   "tokens": 18961,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Isaac_Febrium_la",
+   "id": "Isaac_Febrium_la",
+   "metadata": {
+    "author": "Isḥāq ibn Sulaymān al-Isrāʾīlī Isaac Israeli",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book on Fevers"
+   },
+   "tokens": 61647,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Isaac_Urinis_la",
+   "id": "Isaac_Urinis_la",
+   "metadata": {
+    "author": "Isḥāq ibn Sulaymān al-Isrāʾīlī Isaac Israeli",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book on Urine"
+   },
+   "tokens": 25599,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Jafar_Imbrium_la",
+   "id": "Jafar_Imbrium_la",
+   "metadata": {
+    "author": "anonymous (“Jafar Indus”)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book of Rains"
+   },
+   "tokens": 5393,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Jazzar_Obl_la",
+   "id": "Jazzar_Obl_la",
+   "metadata": {
+    "author": "Ibn al-Ǧazzār",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Forgetfulness"
+   },
+   "tokens": 1309,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Juzjani_Prol_la",
+   "id": "Juzjani_Prol_la",
+   "metadata": {
+    "author": "al-Ǧūzǧānī",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Introduction to Avicenna’s The Cure"
+   },
+   "tokens": 970,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Kindi_Essentiis_la",
+   "id": "Kindi_Essentiis_la",
+   "metadata": {
+    "author": "al-Kindī Alkindi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Five Essences"
+   },
+   "tokens": 2343,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 30,
+   "fold": 3,
+   "group": "Kindi_Grad_la",
+   "id": "Kindi_Grad_la",
+   "metadata": {
+    "author": "al-Kindī Alkindi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Powers of Composite Medicines"
+   },
+   "tokens": 8723,
+   "unsupported_characters": {
+    "½": 30
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Kindi_Int_DG_la",
+   "id": "Kindi_Int_DG_la",
+   "metadata": {
+    "author": "al-Kindī Alkindi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Intellect (transl. DG)"
+   },
+   "tokens": 823,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Kindi_Int_GC_la",
+   "id": "Kindi_Int_GC_la",
+   "metadata": {
+    "author": "al-Kindī Alkindi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Intellect (transl. GC)"
+   },
+   "tokens": 749,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Kindi_Radiis_la",
+   "id": "Kindi_Radiis_la",
+   "metadata": {
+    "author": "anonymous (Alkindi?)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Rays"
+   },
+   "tokens": 9247,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Kindi_Som_la",
+   "id": "Kindi_Som_la",
+   "metadata": {
+    "author": "al-Kindī Alkindi",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Sleep and Dreams"
+   },
+   "tokens": 3167,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Meslem_Note_GC_la",
+   "id": "Meslem_Note_GC_la",
+   "metadata": {
+    "author": "Maslama al-Maǧrīṭī Meslem",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Note on the Sector-Figure (transl. GC)"
+   },
+   "tokens": 396,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Messahalah_Eclips_la",
+   "id": "Messahalah_Eclips_la",
+   "metadata": {
+    "author": "Māšāʾallāh Messahalah",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book of Eclipses"
+   },
+   "tokens": 2229,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Messahalah_Nativit_la",
+   "id": "Messahalah_Nativit_la",
+   "metadata": {
+    "author": "Māšāʾallāh Messahalah",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Significations of the Planets in Nativities"
+   },
+   "tokens": 7094,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Messahalah_Recept_la",
+   "id": "Messahalah_Recept_la",
+   "metadata": {
+    "author": "Māšāʾallāh Messahalah",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Reception"
+   },
+   "tokens": 12643,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Messahalah_Revol_la",
+   "id": "Messahalah_Revol_la",
+   "metadata": {
+    "author": "Māšāʾallāh Messahalah",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Revolutions of the Years of the World"
+   },
+   "tokens": 8518,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Mesue_Aph_A_la",
+   "id": "Mesue_Aph_A_la",
+   "metadata": {
+    "author": "Yūḥannā ibn Māsawayh Mesue",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Medical Anecdotes (transl. A)"
+   },
+   "tokens": 2812,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Mesue_Aph_B_la",
+   "id": "Mesue_Aph_B_la",
+   "metadata": {
+    "author": "Yūḥannā ibn Māsawayh Mesue",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Medical Anecdotes (transl. B)"
+   },
+   "tokens": 2661,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Mutanna_CoHwarizTables_la",
+   "id": "Mutanna_CoHwarizTables_la",
+   "metadata": {
+    "author": "Ibn al-Muṯannā",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Commentary on al-Ḫwārizmī’s Tables"
+   },
+   "tokens": 37921,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Nemesius_Elem_la",
+   "id": "Nemesius_Elem_la",
+   "metadata": {
+    "author": "Nemesius of Emesa",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Elements"
+   },
+   "tokens": 1797,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Nico_Plan_la",
+   "id": "Nico_Plan_la",
+   "metadata": {
+    "author": "Nicolaus Damascenus",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Plants"
+   },
+   "tokens": 8821,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Ps-Aris_Caus_la",
+   "id": "Ps-Aris_Caus_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Aristotle)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Discourse on the Pure Good"
+   },
+   "tokens": 7514,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Ps-Aris_Secretum_JS_la",
+   "id": "Ps-Aris_Secretum_JS_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Aristotle)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Secret of Secrets (transl. JS)"
+   },
+   "tokens": 1966,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 2,
+   "fold": 2,
+   "group": "Ps-Aris_Secretum_PhT_la",
+   "id": "Ps-Aris_Secretum_PhT_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Aristotle)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Secret of Secrets (transl. PhT)"
+   },
+   "tokens": 29472,
+   "unsupported_characters": {
+    "½": 2
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Ps-Fara_Flos_la",
+   "id": "Ps-Fara_Flos_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Alfarabi, Ps.-Avicenna)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Principal Questions"
+   },
+   "tokens": 853,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Ps-Fara_Ortu_la",
+   "id": "Ps-Fara_Ortu_la",
+   "metadata": {
+    "author": "anonymous (perhaps al-Fārābī)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Rise of the Sciences"
+   },
+   "tokens": 2253,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Ps-Galen_MedExpert_la",
+   "id": "Ps-Galen_MedExpert_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Galen)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Tested Medicines"
+   },
+   "tokens": 9123,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 1,
+   "fold": 1,
+   "group": "Ps-Galen_Secretis_la",
+   "id": "Ps-Galen_Secretis_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Galen)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Secret Medicines"
+   },
+   "tokens": 11477,
+   "unsupported_characters": {
+    "ι": 2
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Ps-Ptol_Centiloq_AB_la",
+   "id": "Ps-Ptol_Centiloq_AB_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Ptolemy)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book of the Fruit (transl. AB)"
+   },
+   "tokens": 1237,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Ps-Ptol_Centiloq_PT_la",
+   "id": "Ps-Ptol_Centiloq_PT_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Ptolemy)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book of the Fruit (transl. PT)"
+   },
+   "tokens": 20651,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Ps-Ptol_Iudicia_la",
+   "id": "Ps-Ptol_Iudicia_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Ptolemy)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Judgements"
+   },
+   "tokens": 12840,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Ps-Ptol_Proiect_la",
+   "id": "Ps-Ptol_Proiect_la",
+   "metadata": {
+    "author": "anonymous (Ps.-Ptolemy)",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Projection of Rays"
+   },
+   "tokens": 323,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Ptol_Planisph_la",
+   "id": "Ptol_Planisph_la",
+   "metadata": {
+    "author": "Ptolemy",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Projecting on a Plane"
+   },
+   "tokens": 6390,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 2,
+   "fold": 4,
+   "group": "Ptol_Quadrip_PT_la",
+   "id": "Ptol_Quadrip_PT_la",
+   "metadata": {
+    "author": "Ptolemy",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Four Books (transl. PT)"
+   },
+   "tokens": 42675,
+   "unsupported_characters": {
+    "λ": 1,
+    "с": 1
+   }
+  },
+  {
+   "excluded_unsupported_words": 2,
+   "fold": 1,
+   "group": "Ptol_Quadrip_before1200_la",
+   "id": "Ptol_Quadrip_before1200_la",
+   "metadata": {
+    "author": "Ptolemy",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Four Books (transl. anon., probably HS)"
+   },
+   "tokens": 38331,
+   "unsupported_characters": {
+    "с": 2
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Qusta_Lig_la",
+   "id": "Qusta_Lig_la",
+   "metadata": {
+    "author": "Costa ben Luca Qusṭā ibn Lūqā",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Physical Ligatures"
+   },
+   "tokens": 1276,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Rhaz_Alman_B_la",
+   "id": "Rhaz_Alman_B_la",
+   "metadata": {
+    "author": "Ibn Zakarīyāʾ al-Rāzī Rhazes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book of Manṣūr on Medicine"
+   },
+   "tokens": 147320,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Rhaz_Antidot_la",
+   "id": "Rhaz_Antidot_la",
+   "metadata": {
+    "author": "Ibn Zakarīyāʾ al-Rāzī Rhazes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Great Dispensatory"
+   },
+   "tokens": 14498,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Rhaz_Aph_la",
+   "id": "Rhaz_Aph_la",
+   "metadata": {
+    "author": "Ibn Zakarīyāʾ al-Rāzī Rhazes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Secrets of Medicine"
+   },
+   "tokens": 12492,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 14,
+   "fold": 2,
+   "group": "Rhaz_Continens_la",
+   "id": "Rhaz_Continens_la",
+   "metadata": {
+    "author": "Ibn Zakarīyāʾ al-Rāzī Rhazes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Comprehensive Book"
+   },
+   "tokens": 1469675,
+   "unsupported_characters": {
+    "ж": 1,
+    "ꝝ": 16
+   }
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Rhaz_Division_la",
+   "id": "Rhaz_Division_la",
+   "metadata": {
+    "author": "Ibn Zakarīyāʾ al-Rāzī Rhazes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Book of Division"
+   },
+   "tokens": 52366,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Rhaz_Intro_la",
+   "id": "Rhaz_Intro_la",
+   "metadata": {
+    "author": "Ibn Zakarīyāʾ al-Rāzī Rhazes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Introduction to Medicine"
+   },
+   "tokens": 1720,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Rhaz_Iuncturarum_la",
+   "id": "Rhaz_Iuncturarum_la",
+   "metadata": {
+    "author": "Ibn Zakarīyāʾ al-Rāzī Rhazes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Ailments of the Joints"
+   },
+   "tokens": 12273,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Rhaz_Lapide_la",
+   "id": "Rhaz_Lapide_la",
+   "metadata": {
+    "author": "Ibn Zakarīyāʾ al-Rāzī Rhazes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Stones"
+   },
+   "tokens": 1049,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Rhaz_Medicinarum_la",
+   "id": "Rhaz_Medicinarum_la",
+   "metadata": {
+    "author": "Ibn Zakarīyāʾ al-Rāzī Rhazes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Small Dispensatory"
+   },
+   "tokens": 6825,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Rhaz_Puer_la",
+   "id": "Rhaz_Puer_la",
+   "metadata": {
+    "author": "Ibn Zakarīyāʾ al-Rāzī Rhazes",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Diseases of Children"
+   },
+   "tokens": 3335,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Saffar_Astrolab_JS_la",
+   "id": "Saffar_Astrolab_JS_la",
+   "metadata": {
+    "author": "Ibn al-Ṣaffār",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Astrolabe (transl. anon., probably JS)"
+   },
+   "tokens": 9612,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Saffar_Astrolab_PT_la",
+   "id": "Saffar_Astrolab_PT_la",
+   "metadata": {
+    "author": "Ibn al-Ṣaffār",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Astrolabe (transl. PT)"
+   },
+   "tokens": 8938,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Thab_Almag_la",
+   "id": "Thab_Almag_la",
+   "metadata": {
+    "author": "Thābit ibn Qurra Thebit",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Simplification of the Almagest"
+   },
+   "tokens": 2895,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Thab_Ann_la",
+   "id": "Thab_Ann_la",
+   "metadata": {
+    "author": "Thābit ibn Qurra Thebit",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Solar Year"
+   },
+   "tokens": 6154,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Thab_Fig_GC_la",
+   "id": "Thab_Fig_GC_la",
+   "metadata": {
+    "author": "Thābit ibn Qurra Thebit",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Sector-Figure (transl. GC)"
+   },
+   "tokens": 6188,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Thab_Imag_J_la",
+   "id": "Thab_Imag_J_la",
+   "metadata": {
+    "author": "Thābit ibn Qurra Thebit",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Talismans (version J)"
+   },
+   "tokens": 2900,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Thab_OctSphe_M_la",
+   "id": "Thab_OctSphe_M_la",
+   "metadata": {
+    "author": "Thābit ibn Qurra Thebit",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Motion of the Eighth Sphere (version M, literal)"
+   },
+   "tokens": 2368,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Thab_Sphere_la",
+   "id": "Thab_Sphere_la",
+   "metadata": {
+    "author": "Thābit ibn Qurra Thebit",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On the Sphere"
+   },
+   "tokens": 1252,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "Theod_Habit_la",
+   "id": "Theod_Habit_la",
+   "metadata": {
+    "author": "Theodosius of Bithynia",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Habitations"
+   },
+   "tokens": 4921,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "Zahel_Elect_la",
+   "id": "Zahel_Elect_la",
+   "metadata": {
+    "author": "Sahl ibn Bišr Zahel",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Elections"
+   },
+   "tokens": 8334,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "Zahel_Interr_la",
+   "id": "Zahel_Interr_la",
+   "metadata": {
+    "author": "Sahl ibn Bišr Zahel",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Interrogations"
+   },
+   "tokens": 28770,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "Zahel_Intro_la",
+   "id": "Zahel_Intro_la",
+   "metadata": {
+    "author": "Sahl ibn Bišr Zahel",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "Introduction"
+   },
+   "tokens": 5707,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Zahel_Praeceptis_la",
+   "id": "Zahel_Praeceptis_la",
+   "metadata": {
+    "author": "Sahl ibn Bišr Zahel",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "The Fifty Aphorisms"
+   },
+   "tokens": 2865,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "Zahel_Temp_la",
+   "id": "Zahel_Temp_la",
+   "metadata": {
+    "author": "Sahl ibn Bišr Zahel",
+    "period": "12th-13th c. Arabic-Latin translations (corpus scope); no per-text date in TEI",
+    "title": "On Times"
+   },
+   "tokens": 4181,
+   "unsupported_characters": {}
+  }
+ ],
+ "normalisation": "Normalisation matches the BFM preparation used since checkpoint 19\n(research/old_french/edge_calibration/run_punct_reset.py `normal`): lowercase, œ→oe, æ→ae,\nſ→s, Unicode NFD with combining marks removed, i/j and u/v kept distinct. A run that is not\nthen purely a–z is excluded and counted, never repaired. Added for non-French diplomatic\nsources, applied before the check: ß→ss, ꝛ→r, ʒ→z, þ→th, ð→d, ł→l, ø→o, ı→i, ĳ→ij, ꝯ→con.\nEvery corpus is written as {text_id: [word, ...]} (words.json.gz) plus audit.json with one\nrecord per text: id, group, fold, tokens, excluded_unsupported_words, metadata.\nFlo's Lobster",
+ "source": {
+  "description": "Arabic and Latin Corpus v0.4.0 (Hasse, Würzburg), Zenodo 10.5281/zenodo.21065898, CC BY-SA 4.0",
+  "raw_sha256": {
+   "alcorpus_0.4.0.zip": "6600b39f7264ed136659e36bccef6ffa88faef49177baaa02a17f5bf74df70f1"
+  }
+ },
+ "texts": 156,
+ "tokens": 6195929
+}

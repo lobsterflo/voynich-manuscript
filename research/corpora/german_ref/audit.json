@@ -1,0 +1,1820 @@
+{
+ "authorship": "Flo's Lobster",
+ "excluded_unsupported_words": 0,
+ "files": [
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F001",
+   "id": "F001",
+   "metadata": {
+    "date": "ca. 1350-75",
+    "genre": "P",
+    "language-area": "mittelbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Buch der Natur",
+    "text-author": "Konrad Megenberg",
+    "text-type": "RE Realientexte/Wissenschaftstexte",
+    "time": "14,2"
+   },
+   "tokens": 17108,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F002",
+   "id": "F002",
+   "metadata": {
+    "date": "1383-1407",
+    "genre": "P",
+    "language-area": "nordbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Runtingerbuch",
+    "text-author": "Angehörige Kontor der Familie Runtinger, Transkript nur Teile von Matthäus Runtinger",
+    "text-type": "RG: Handelsbuch, Handel, Münzwesen",
+    "time": "14,2"
+   },
+   "tokens": 14310,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F004",
+   "id": "F004",
+   "metadata": {
+    "date": "ca. 1400 - 1450",
+    "genre": "P",
+    "language-area": "nordbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Gebetbuch Johannes von Neumarkt (Dreifaltigkeitsgebete des Petrus Damiani in der Übersetzung des Johannes von Neumarkt)",
+    "text-author": "Johann von neumarkt",
+    "text-type": "KT",
+    "time": "15,1"
+   },
+   "tokens": 2963,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F005",
+   "id": "F005",
+   "metadata": {
+    "date": "1428",
+    "genre": "P",
+    "language-area": "nordbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Sendbrief von wahrer Andacht",
+    "text-author": "Eberhard Mardach",
+    "text-type": "EB: Erbauliche Texte",
+    "time": "15,1"
+   },
+   "tokens": 3774,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F007",
+   "id": "F007",
+   "metadata": {
+    "date": "1455-1461",
+    "genre": "P",
+    "language-area": "nordbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Practica des Algorismus Ratisbonensis",
+    "text-author": "Fridericus (Friedrich Gerhart?) (als Bearbeiter der HS CLM 14908 mit Hinzufügung weiterer Aufgaben)",
+    "text-type": "Rechenbuch",
+    "time": "15,2"
+   },
+   "tokens": 14312,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F008",
+   "id": "F008",
+   "metadata": {
+    "date": "ca. 1448",
+    "genre": "P",
+    "language-area": "nordbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Tafeln christlicher Weisheit",
+    "text-author": "unbekannt",
+    "text-type": "KT (Kirchlich-Theologisches Schrifttum) Katechismus",
+    "time": "15,2"
+   },
+   "tokens": 22829,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F010",
+   "id": "F010",
+   "metadata": {
+    "date": "1486",
+    "genre": "P",
+    "language-area": "nordbairisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Büchlein von der fialen Gerechtigkeit",
+    "text-author": "Roritzer, Matthäus",
+    "text-type": "RE Realientexte/Wissenschaftstexte",
+    "time": "15,2"
+   },
+   "tokens": 3760,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F011",
+   "id": "F011",
+   "metadata": {
+    "date": "1487/88",
+    "genre": "P",
+    "language-area": "nordbairisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Die Geometria. Deutsch",
+    "text-author": "Mathäus Roritzer (Roriczer)",
+    "text-type": "RE (Handwerk, Architektur",
+    "time": "15,2"
+   },
+   "tokens": 1339,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F019",
+   "id": "F019",
+   "metadata": {
+    "date": "6.4.1384 (100 Jahre nach Abfassung!!! Durandus 1296 gestorben)",
+    "genre": "P",
+    "language-area": "mittelbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Rationale divinorum officiorum",
+    "text-author": "Guilelmus Durandus (Wilhelm Durandus)",
+    "text-type": "6. KT (liturgisches Handbuch, kirchliche Enzyklopädie in 8 Büchern, deutsche  Übersetzungsscholastik (Anonymos für Herzog Albrecht III.))",
+    "time": "14,2"
+   },
+   "tokens": 33396,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F021",
+   "id": "F021",
+   "metadata": {
+    "date": "um 1360/70 (Roland S.13), 1370er Jahre (Schneider S.61)",
+    "genre": "V",
+    "language-area": "mittelbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Gedichte",
+    "text-author": "Heinrich der Teichner",
+    "text-type": "Lyrik",
+    "time": "14,2"
+   },
+   "tokens": 26960,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F022",
+   "id": "F022",
+   "metadata": {
+    "date": "nach 1442",
+    "genre": "P",
+    "language-area": "mittelbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Denkwürdigkeiten",
+    "text-author": "Helene Kottanerin",
+    "text-type": "CB (Bericht)",
+    "time": "15,1"
+   },
+   "tokens": 14118,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F024",
+   "id": "F024",
+   "metadata": {
+    "date": "Anfang 15. Jh.",
+    "genre": "V",
+    "language-area": "mittelbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Märterbuch Klosterneuburg",
+    "text-author": "-",
+    "text-type": "EB (Erbauliche Texte)",
+    "time": "15,1"
+   },
+   "tokens": 23907,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F025",
+   "id": "F025",
+   "metadata": {
+    "date": "4. Viertel 15. Jh.",
+    "genre": "P",
+    "language-area": "mittelbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Bayerische Chronik",
+    "text-author": "Ulrich Füetrer",
+    "text-type": "CB (chronikalische und Berichtstexte)",
+    "time": "15,2"
+   },
+   "tokens": 19669,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F027",
+   "id": "F027",
+   "metadata": {
+    "date": "Ende 15. Jh. (Petzet S. 1, Nyholm [1964] S. XXXVII); zwischen 1487 und ca. 1500 (Kat. dtspr. ill. Hss. S. 353); um 1490 (Montag/Schneider S. 96)",
+    "genre": "V",
+    "language-area": "mittelbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Lanntzilet",
+    "text-author": "Ulrich Füetrer",
+    "text-type": "5. UN Unterhaltende Texte - 5.3. Epik (Versepos)",
+    "time": "15,2"
+   },
+   "tokens": 15837,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F028",
+   "id": "F028",
+   "metadata": {
+    "date": "nach 12.07.1493",
+    "genre": "P",
+    "language-area": "mittelbairisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Begencknus:Kayserlicher Maiestat",
+    "text-author": "vom kaiserl. Rat autorisierte Fassung",
+    "text-type": "CB Chronikalische und Berichts-Texte (Bericht)",
+    "time": "15,2"
+   },
+   "tokens": 2076,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F029",
+   "id": "F029",
+   "metadata": {
+    "date": "1496",
+    "genre": "P",
+    "language-area": "mittelbairisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Practica",
+    "text-author": "Engel, Johannes",
+    "text-type": "RE Realientexte/Wissenschaftstexte (Astrologie/Astronomie)",
+    "time": "15,2"
+   },
+   "tokens": 4351,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F040",
+   "id": "F040",
+   "metadata": {
+    "date": "1363 - 1365",
+    "genre": "P",
+    "language-area": "südbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Herzog Rudolf der Stifter und die Tiroler Städte",
+    "text-author": "-",
+    "text-type": "RG Rechts- und Geschäftstexte (Urkunden)",
+    "time": "14,2"
+   },
+   "tokens": 5384,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F045",
+   "id": "F045",
+   "metadata": {
+    "date": "um 1432 fertiggestellt, mit Nachträgen um 1436/38",
+    "genre": "V",
+    "language-area": "südbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Oswald von Wolkenstein: Lieder",
+    "text-author": "Oswald von Wolkenstein",
+    "text-type": "Unterhaltende Texte - Lyrik",
+    "time": "15,1"
+   },
+   "tokens": 16164,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F046",
+   "id": "F046",
+   "metadata": {
+    "date": "ca. 1470 - 1480",
+    "genre": "P",
+    "language-area": "südbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Hystoria Troyana",
+    "text-author": "-",
+    "text-type": "unterhaltende Literatur (Epik)",
+    "time": "15,2"
+   },
+   "tokens": 19374,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F048",
+   "id": "F048",
+   "metadata": {
+    "date": "1481/96",
+    "genre": "V",
+    "language-area": "südbairisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Passion Sterzing",
+    "text-author": "-",
+    "text-type": "erbauliche Texte (unteraltende Literatur: geistliches Spiel)",
+    "time": "15,2"
+   },
+   "tokens": 6862,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F064",
+   "id": "F064",
+   "metadata": {
+    "date": "1352-1370",
+    "genre": "P",
+    "language-area": "oberrheinisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Des Gottesfreundes im Oberland: Buch von den zwei Mannen",
+    "text-author": "Rulmann Merswin",
+    "text-type": "EB",
+    "time": "14,2"
+   },
+   "tokens": 20970,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F065",
+   "id": "F065",
+   "metadata": {
+    "date": "um 1370",
+    "genre": "P",
+    "language-area": "oberrheinisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Büchlein der ewigen Weisheit",
+    "text-author": "Heinrich Seuse",
+    "text-type": "EB",
+    "time": "14,2"
+   },
+   "tokens": 16553,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F067",
+   "id": "F067",
+   "metadata": {
+    "date": "Mitte 15. Jh. (Handschriftencensus)",
+    "genre": "P",
+    "language-area": "oberrheinisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "De Nabuchodonosor",
+    "text-author": "Marquard von Lindau",
+    "text-type": "6 KT Kirchlich-Theologisches Schrifttum",
+    "time": "15,1"
+   },
+   "tokens": 23595,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F069",
+   "id": "F069",
+   "metadata": {
+    "date": "etwa 1410/1420",
+    "genre": "V",
+    "language-area": "oberrheinisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Der Ring",
+    "text-author": "Heinrich Wittenwiler",
+    "text-type": "untrhaltende Literatur",
+    "time": "15,1"
+   },
+   "tokens": 16683,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F070",
+   "id": "F070",
+   "metadata": {
+    "date": "um 1465",
+    "genre": "P",
+    "language-area": "oberrheinisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Chronik des Konzils zu Konstanz",
+    "text-author": "Ulrich von Richental",
+    "text-type": "CB Chronikalische und Berichtstexte (Chronik/Bericht)",
+    "time": "15,2"
+   },
+   "tokens": 20408,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F071",
+   "id": "F071",
+   "metadata": {
+    "date": "1490-94 (zu Paulis Lebenszeit entstanden, aber von einer unbekannten Nonne niedergeschrieben)",
+    "genre": "P",
+    "language-area": "oberrheinisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Pauli, Johannes: Predigten",
+    "text-author": "Johannes Pauli",
+    "text-type": "EB (Predigt)",
+    "time": "15,2"
+   },
+   "tokens": 17168,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F073",
+   "id": "F073",
+   "metadata": {
+    "date": "1497",
+    "genre": "P",
+    "language-area": "oberrheinisch",
+    "medium": "Druck",
+    "subcorpus": "ref-rub",
+    "text": "Das Buch der Cirurgia",
+    "text-author": "Hieronymus Brun$chwig",
+    "text-type": "RE",
+    "time": "15,2"
+   },
+   "tokens": 21073,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F074",
+   "id": "F074",
+   "metadata": {
+    "date": "1485",
+    "genre": "P",
+    "language-area": "oberrheinisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Goldene Bulle",
+    "text-author": "-",
+    "text-type": "RG (Rechts- und Geschäftstexte (Urkunde)",
+    "time": "15,2"
+   },
+   "tokens": 19126,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F088",
+   "id": "F088",
+   "metadata": {
+    "date": "Ende 14. Jhd.",
+    "genre": "P",
+    "language-area": "hochalemannisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Naturlehre Mainau",
+    "text-author": "Mainauer Deutschherr",
+    "text-type": "RE",
+    "time": "14,2"
+   },
+   "tokens": 6291,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F089",
+   "id": "F089",
+   "metadata": {
+    "date": "1396",
+    "genre": "P",
+    "language-area": "hochalemannisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Passionstraktet",
+    "text-author": "Nikolaus Schulmeister",
+    "text-type": "KT (Kirchl.-Theologisches Schrifttum)",
+    "time": "14,2"
+   },
+   "tokens": 20386,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F091",
+   "id": "F091",
+   "metadata": {
+    "date": "1402",
+    "genre": "P",
+    "language-area": "hochalemannisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Evangelienbuch",
+    "text-author": "Hans Immer",
+    "text-type": "Evangeliar",
+    "time": "15,1"
+   },
+   "tokens": 16916,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F092",
+   "id": "F092",
+   "metadata": {
+    "date": "1420/30",
+    "genre": "P",
+    "language-area": "hochalemannisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Die Chronik Erhards von Appenwiler 1439-1471, mit ihren Fortsetzungen 1472, 1474",
+    "text-author": "Erhard von Appenweiler",
+    "text-type": "CB (Chronikalische und Berichtstexte)",
+    "time": "15,1"
+   },
+   "tokens": 12186,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F094",
+   "id": "F094",
+   "metadata": {
+    "date": "1485-86 und Zusätze bis 1530",
+    "genre": "P",
+    "language-area": "hochalemannisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Edlibach: Chronik",
+    "text-author": "Gerold Edlibach",
+    "text-type": "CB Chronikalische und Berichts-Texte",
+    "time": "15,2"
+   },
+   "tokens": 19701,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F096",
+   "id": "F096",
+   "metadata": {
+    "date": "1462",
+    "genre": "V",
+    "language-area": "hochalemannisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "ohne Titel, [Berner Weltgerichtsspiel]",
+    "text-author": "unbekannt; nicht (!) Jacob am Grund, scholasticus von Luzern (vgl. Greco-Kaufmann)",
+    "text-type": "UN - Unterhaltende Texte 5.1. Drama (geistl. Spiel/Passionspiel)",
+    "time": "15,2"
+   },
+   "tokens": 6362,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F099",
+   "id": "F099",
+   "metadata": {
+    "date": "1499",
+    "genre": "V",
+    "language-area": "hochalemannisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Das Narrenschiff",
+    "text-author": "Sebastian Brant",
+    "text-type": "UN (Unterhaltende Literatur, Satire)",
+    "time": "15,2"
+   },
+   "tokens": 30500,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F112",
+   "id": "F112",
+   "metadata": {
+    "date": "um 1400",
+    "genre": "P",
+    "language-area": "schwäbisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Buch Altväter, 'Vitaspatrum', dt. ('Alemannische Vitaspatrum' [S4])",
+    "text-author": "Rufinus &lt;Aquileiensis&gt;, Kloster Reute bei Wildberg",
+    "text-type": "EB",
+    "time": "14,2"
+   },
+   "tokens": 21288,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F113",
+   "id": "F113",
+   "metadata": {
+    "date": "1376",
+    "genre": "P",
+    "language-area": "schwäbisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Das rote Buch der Stadt Ulm",
+    "text-author": "-",
+    "text-type": "RG (Rechts- und Geschäftstexte; Stadtbuch)",
+    "time": "14,2"
+   },
+   "tokens": 11318,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F115",
+   "id": "F115",
+   "metadata": {
+    "date": "1427",
+    "genre": "P",
+    "language-area": "schwäbisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Die Fuchsfalle",
+    "text-author": "Jos von Pfullendorf",
+    "text-type": "KT (Kirchlich-Theologisches Schrifttum; theolog. lehrgedicht)",
+    "time": "15,1"
+   },
+   "tokens": 13155,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F116",
+   "id": "F116",
+   "metadata": {
+    "date": "1443",
+    "genre": "P",
+    "language-area": "schwäbisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Iatromathematisches Hausbuch",
+    "text-author": "Heinrich Stegmüller von Wiesensteig",
+    "text-type": "akademische Schriften",
+    "time": "15,1"
+   },
+   "tokens": 23341,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F118",
+   "id": "F118",
+   "metadata": {
+    "date": "1486",
+    "genre": "P",
+    "language-area": "schwäbisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Facetien",
+    "text-author": "Augustin Tünger",
+    "text-type": "UN (Unterhaltende Texte: Schwanksammlung)",
+    "time": "15,2"
+   },
+   "tokens": 16824,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F120",
+   "id": "F120",
+   "metadata": {
+    "date": "4. V. 15. Jh.",
+    "genre": "P",
+    "language-area": "schwäbisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Ulmer Wundarznei",
+    "text-author": "Magnus Bengger (Bl. 179v)",
+    "text-type": "RE (Realientexte: Wundarznei)",
+    "time": "15,2"
+   },
+   "tokens": 20521,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F121",
+   "id": "F121",
+   "metadata": {
+    "date": "1486",
+    "genre": "P",
+    "language-area": "schwäbisch",
+    "medium": "Druck",
+    "subcorpus": "ref-rub",
+    "text": "Eunuchus",
+    "text-author": "Terentius, Publius / Neidhart, Hans",
+    "text-type": "Drama",
+    "time": "15,2"
+   },
+   "tokens": 19800,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F123",
+   "id": "F123",
+   "metadata": {
+    "date": "1486/87",
+    "genre": "V",
+    "language-area": "schwäbisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Der nüwen liebe bu\\och",
+    "text-author": "-",
+    "text-type": "UN (Unterhaltende Literatur (Lyrik: Minnerede)",
+    "time": "15,2"
+   },
+   "tokens": 8141,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F131",
+   "id": "F131",
+   "metadata": {
+    "date": "vollendet 1392",
+    "genre": "P",
+    "language-area": "ostschwäbisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Buch von Troja",
+    "text-author": "Hans Mair",
+    "text-type": "UN",
+    "time": "14,2"
+   },
+   "tokens": 28690,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F133",
+   "id": "F133",
+   "metadata": {
+    "date": "1447",
+    "genre": "P",
+    "language-area": "ostschwäbisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Reformatio Sigismundi",
+    "text-author": "-",
+    "text-type": "RG (Rechts- und Geschäftstexte: Verordnung, Gesetz)",
+    "time": "14,2"
+   },
+   "tokens": 20820,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F137",
+   "id": "F137",
+   "metadata": {
+    "date": "1465",
+    "genre": "P",
+    "language-area": "ostschwäbisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Buch aller verbotenen Künste",
+    "text-author": "Johannes Hartlieb",
+    "text-type": "RE (Realientexte: Alchemie/Magie/Mantik)",
+    "time": "15,2"
+   },
+   "tokens": 21349,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F138",
+   "id": "F138",
+   "metadata": {
+    "date": "letztes Viertel 15. Jh.",
+    "genre": "V",
+    "language-area": "ostschwäbisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Augsburger Passionsspiel",
+    "text-author": "-",
+    "text-type": "UN (Unterhaltende Literatur, geistl. Spiel)",
+    "time": "15,2"
+   },
+   "tokens": 19628,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F139",
+   "id": "F139",
+   "metadata": {
+    "date": "1490",
+    "genre": "P",
+    "language-area": "ostschwäbisch",
+    "medium": "Druck",
+    "subcorpus": "ref-rub",
+    "text": "Das buoch von dem leben und sitten der heydnischen maister",
+    "text-author": "Burlaeus, Gualtherus",
+    "text-type": "CB",
+    "time": "15,2"
+   },
+   "tokens": 21501,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F154",
+   "id": "F154",
+   "metadata": {
+    "date": "1360-1396",
+    "genre": "P",
+    "language-area": "ripuarisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Neues Buch Köln",
+    "text-author": "Gerlach von Hauwe",
+    "text-type": "CB",
+    "time": "14,2"
+   },
+   "tokens": 13735,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F155",
+   "id": "F155",
+   "metadata": {
+    "date": "4. Viertel, 14. Jhd.",
+    "genre": "P",
+    "language-area": "ripuarisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Sammelhandschrift München, Staatsbibliothek, Cgm 5235 [verschiedene Titel]",
+    "text-author": "-",
+    "text-type": "-",
+    "time": "14,2"
+   },
+   "tokens": 20400,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F159",
+   "id": "F159",
+   "metadata": {
+    "date": "1. Drittel 15. Jh.",
+    "genre": "V",
+    "language-area": "ripuarisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Meisters Godefrit Hagen, derzeit Stadtschreibers Reimchronik der Stadt Cöln aus dem dreizehnten Jahrhundert.",
+    "text-author": "Hagen, Gottfried",
+    "text-type": "CB Stadtchronik/Reimchronik",
+    "time": "15,1"
+   },
+   "tokens": 20143,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F161",
+   "id": "F161",
+   "metadata": {
+    "date": "1483",
+    "genre": "P",
+    "language-area": "ripuarisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Die 24 Alten",
+    "text-author": "Otto von Passau",
+    "text-type": "EB, Lebenslehre",
+    "time": "15,2"
+   },
+   "tokens": 22831,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F163",
+   "id": "F163",
+   "metadata": {
+    "date": "1499",
+    "genre": "P",
+    "language-area": "ripuarisch",
+    "medium": "Druck",
+    "subcorpus": "ref-rub",
+    "text": "Die Cronica van der hilliger $tat van Coellen",
+    "text-author": "-",
+    "text-type": "CB",
+    "time": "15,2"
+   },
+   "tokens": 22037,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F164",
+   "id": "F164",
+   "metadata": {
+    "date": "1478",
+    "genre": "P",
+    "language-area": "ripuarisch",
+    "medium": "Druck",
+    "subcorpus": "ref-rub",
+    "text": "Biblia [Bibel; Köln]",
+    "text-author": "-",
+    "text-type": "-",
+    "time": "15,2"
+   },
+   "tokens": 23606,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F165",
+   "id": "F165",
+   "metadata": {
+    "date": "1476",
+    "genre": "V",
+    "language-area": "ripuarisch",
+    "medium": "Druck",
+    "subcorpus": "ref-rub",
+    "text": "Historij des beleegs van Nuys",
+    "text-author": "Christian Wierstrait (Wierstraat)",
+    "text-type": "CB",
+    "time": "15,2"
+   },
+   "tokens": 17886,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F175",
+   "id": "F175",
+   "metadata": {
+    "date": "um 1400",
+    "genre": "P",
+    "language-area": "moselfränkisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "[Pickering] Christi Leiden in einer Vison geschaut (K)",
+    "text-author": "-",
+    "text-type": "EB",
+    "time": "14,2"
+   },
+   "tokens": 9537,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F181",
+   "id": "F181",
+   "metadata": {
+    "date": "1451; Entstehung des handschriftlichen Überlieferungsträgers 2. Hälfte 15.Jh. (um 1460-71 gemäß Wasserzeichenbefund von Hoffmann)",
+    "genre": "P",
+    "language-area": "moselfränkisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Pater Noster in wlgari expositum per cardinalem de Cusa",
+    "text-author": "Nikolaus Cusanus",
+    "text-type": "EB: Erbauliche Texte (Predigt)",
+    "time": "15,2"
+   },
+   "tokens": 3682,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F201",
+   "id": "F201",
+   "metadata": {
+    "date": "Anfang 15\tJh.",
+    "genre": "V",
+    "language-area": "hessisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Pilgerfahrt des träumenden Mönchs. Aus der Berleburger Handschrift.",
+    "text-author": "-",
+    "text-type": "EB, Pilgerbuch",
+    "time": "15,1"
+   },
+   "tokens": 20776,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F202",
+   "id": "F202",
+   "metadata": {
+    "date": "zwischen 1455 und 1472, Ergänzungen: Anfang/Mitte 17. Jh.",
+    "genre": "P",
+    "language-area": "hessisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Der Huge Scheppel der Gräfin Elisabeth von Nassau",
+    "text-author": "-",
+    "text-type": "5.3. Epik (UN: Erzählung/ Roman)",
+    "time": "15,2"
+   },
+   "tokens": 22019,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F203",
+   "id": "F203",
+   "metadata": {
+    "date": "1493-1499",
+    "genre": "P",
+    "language-area": "hessisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Die Landeschronik von Thüringen und Hessen bis 1247 und von Hessen seit 1247",
+    "text-author": "Wiegand v. Gerstenberg",
+    "text-type": "CB Chronik",
+    "time": "15,2"
+   },
+   "tokens": 22402,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F205",
+   "id": "F205",
+   "metadata": {
+    "date": "1485",
+    "genre": "P",
+    "language-area": "hessisch",
+    "medium": "Druck",
+    "subcorpus": "ref-rub",
+    "text": "Hortus sanitatis",
+    "text-author": "Johann Wonnecke von Cube (Kaub)",
+    "text-type": "RE",
+    "time": "15,2"
+   },
+   "tokens": 25133,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F206",
+   "id": "F206",
+   "metadata": {
+    "date": "1486",
+    "genre": "P",
+    "language-area": "hessisch",
+    "medium": "Druck",
+    "subcorpus": "ref-rub",
+    "text": "Breydenbach: die heyligen reyßen gen Jherusalem",
+    "text-author": "Bernhard von Breidenbach",
+    "text-type": "CB Reisebericht",
+    "time": "15,2"
+   },
+   "tokens": 24747,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F215",
+   "id": "F215",
+   "metadata": {
+    "date": "3. Viertel 14. Jh.",
+    "genre": "P",
+    "language-area": "südrheinfränkisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Bihtebuoch",
+    "text-author": "-",
+    "text-type": "KT, kirchlich theologische Texte",
+    "time": "14,2"
+   },
+   "tokens": 12517,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F216",
+   "id": "F216",
+   "metadata": {
+    "date": "1370/80",
+    "genre": "V",
+    "language-area": "südrheinfränkisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Der Rosengarten zu Worms (R)",
+    "text-author": "-",
+    "text-type": "UN",
+    "time": "14,2"
+   },
+   "tokens": 18751,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F218",
+   "id": "F218",
+   "metadata": {
+    "date": "um 1430",
+    "genre": "P",
+    "language-area": "südrheinfränkisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Der Karrenritter. Episode des mhd. Prosa Lancelot.",
+    "text-author": "-",
+    "text-type": "UN, Epik",
+    "time": "15,1"
+   },
+   "tokens": 21884,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F219",
+   "id": "F219",
+   "metadata": {
+    "date": "1400 -1420 (Wegener); um 1400 (Zimmermann); 2. Hälfte 14. Jh. (Palmer/Speckenbach S. 172)",
+    "genre": "V",
+    "language-area": "südrheinfränkisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Mondwahrsagetext / Mondbuch",
+    "text-author": "-",
+    "text-type": "RE Realientexte/ Wissenschaftstexte",
+    "time": "15,1"
+   },
+   "tokens": 8981,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F220",
+   "id": "F220",
+   "metadata": {
+    "date": "2. H., 15. Jhd.",
+    "genre": "P",
+    "language-area": "südrheinfränkisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-rub",
+    "text": "Pontus und Sidonia in der Verdeutschung eines Ungenannten aus dem 15. Jahrhundert",
+    "text-author": "-",
+    "text-type": "UN, Epik",
+    "time": "15,2"
+   },
+   "tokens": 20452,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F225",
+   "id": "F225",
+   "metadata": {
+    "date": "1490",
+    "genre": "V",
+    "language-area": "südrheinfränkisch",
+    "medium": "Druck",
+    "subcorpus": "ref-rub",
+    "text": "Des pfaffen geschicht vnd histori vom Kalenberg",
+    "text-author": "Phillipp Frankfurter (um 1445/50-1511)",
+    "text-type": "UN, Epik",
+    "time": "15,2"
+   },
+   "tokens": 15758,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F240",
+   "id": "F240",
+   "metadata": {
+    "date": "3. Viertel 14. Jh.",
+    "genre": "V",
+    "language-area": "thüringisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Thüringer Spiele",
+    "text-author": "-",
+    "text-type": "UN (Unterhaltende Literatur)",
+    "time": "14,2"
+   },
+   "tokens": 4567,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F241",
+   "id": "F241",
+   "metadata": {
+    "date": "2. Vierte/Mitte 15. Jh.",
+    "genre": "P",
+    "language-area": "thüringisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Eisenacher Chronik",
+    "text-author": "Johannes Rothe",
+    "text-type": "CB (Chronikalische und Berichts-Texte: Chronik)",
+    "time": "15,1"
+   },
+   "tokens": 18735,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F243",
+   "id": "F243",
+   "metadata": {
+    "date": "1450",
+    "genre": "V",
+    "language-area": "thüringisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Erfurter Moralität. Spiel von Frauen Ehre und Schande",
+    "text-author": "unbekannt",
+    "text-type": "EB Erbauliche Texte",
+    "time": "15,1"
+   },
+   "tokens": 26247,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F245",
+   "id": "F245",
+   "metadata": {
+    "date": "15. Jh.",
+    "genre": "P",
+    "language-area": "thüringisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Thüringische Chronik",
+    "text-author": "Konrad Stolle",
+    "text-type": "CB (Chronikalische und Berichts-Texte: Chronik)",
+    "time": "15,2"
+   },
+   "tokens": 20582,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F246",
+   "id": "F246",
+   "metadata": {
+    "date": "1492",
+    "genre": "V",
+    "language-area": "thüringisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Elisabethleben",
+    "text-author": "Johannes Rothe",
+    "text-type": "7. EB: Erbauliche Texte",
+    "time": "15,2"
+   },
+   "tokens": 20358,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F248",
+   "id": "F248",
+   "metadata": {
+    "date": "nach 06.04.1497",
+    "genre": "P",
+    "language-area": "thüringisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Erfurter Verträge",
+    "text-author": "-",
+    "text-type": "RG (Rechts- und Geschäftstexte: Verträge)",
+    "time": "15,2"
+   },
+   "tokens": 12311,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F249",
+   "id": "F249",
+   "metadata": {
+    "date": "1499",
+    "genre": "V",
+    "language-area": "thüringisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Historie Graf Soffay",
+    "text-author": "-",
+    "text-type": "UN (Unterhaltende Literatur)",
+    "time": "15,2"
+   },
+   "tokens": 2499,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F259",
+   "id": "F259",
+   "metadata": {
+    "date": "Anfang bis Mitte 14. Jh.",
+    "genre": "P",
+    "language-area": "obersächsisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Altdeutsche Predigten",
+    "text-author": "unbekannt",
+    "text-type": "7. EB: Erbauliche Texte; Predigt(-sammlung)",
+    "time": "14,2"
+   },
+   "tokens": 21268,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F260",
+   "id": "F260",
+   "metadata": {
+    "date": "1348-1526 (1350-1400)",
+    "genre": "P",
+    "language-area": "obersächsisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Zwickauer Rechtsbuch",
+    "text-author": "Stadtschreiber Heinrich",
+    "text-type": "RG (Rechts- und Geschäftstexte: Rechtsbuch)",
+    "time": "14,2"
+   },
+   "tokens": 9032,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F262",
+   "id": "F262",
+   "metadata": {
+    "date": "Auswahl: 1413-1423",
+    "genre": "P",
+    "language-area": "obersächsisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Ältestes Stadtbuch Dresden",
+    "text-author": "-",
+    "text-type": "RG (Rechts- und Geschäftstexte: Stadtbuch/Rechtsbuch)",
+    "time": "15,1"
+   },
+   "tokens": 9093,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F264",
+   "id": "F264",
+   "metadata": {
+    "date": "1. Hälfte 15. Jh.",
+    "genre": "V",
+    "language-area": "obersächsisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Leipziger Äsop",
+    "text-author": "eventuell Johannes Grundemann (Mackert 2012, S. 249)",
+    "text-type": "UN (Unterhaltende Literatur, Epik, Fabel)",
+    "time": "15,1"
+   },
+   "tokens": 10417,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F268",
+   "id": "F268",
+   "metadata": {
+    "date": "17.03.1498",
+    "genre": "P",
+    "language-area": "obersächsisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Sermon und Historia",
+    "text-author": "Johannes Tauler",
+    "text-type": "-",
+    "time": "15,2"
+   },
+   "tokens": 19919,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F270",
+   "id": "F270",
+   "metadata": {
+    "date": "ca. 1487/95",
+    "genre": "V",
+    "language-area": "obersächsisch",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Doctrinale altum seu liber parabolarum",
+    "text-author": "Alanus de Insulis",
+    "text-type": "Un (Unterhaltende Literatur)",
+    "time": "15,2"
+   },
+   "tokens": 12036,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F280",
+   "id": "F280",
+   "metadata": {
+    "date": "14. Jahrhundert",
+    "genre": "P",
+    "language-area": "schlesisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Psalmen Trebnitz",
+    "text-author": "ein Schreiber",
+    "text-type": "Psalter",
+    "time": "14,2"
+   },
+   "tokens": 21638,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 3,
+   "group": "F281",
+   "id": "F281",
+   "metadata": {
+    "date": "1381",
+    "genre": "P",
+    "language-area": "schlesisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Landregister Sorau",
+    "text-author": "Unruh, Nitze",
+    "text-type": "1. RG Rechts- und Geschäftstexte; Grundbuch",
+    "time": "14,2"
+   },
+   "tokens": 25219,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F283",
+   "id": "F283",
+   "metadata": {
+    "date": "1400-1450 (1. Hf./ 2. Vt. 15. Jh.)",
+    "genre": "P",
+    "language-area": "schlesisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Liegnitzer Stadtrechtsbuch (A)",
+    "text-author": "Nikolaus Wurm",
+    "text-type": "Prosa (Sachtext, Rechtstext)",
+    "time": "15,1"
+   },
+   "tokens": 18885,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F286",
+   "id": "F286",
+   "metadata": {
+    "date": "1451",
+    "genre": "P",
+    "language-area": "schlesisch",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Hedwigslegende",
+    "text-author": "Peter Freitag (Schreiber)",
+    "text-type": "EB (Erbauliche Literatur, Heiligenlegende)",
+    "time": "15,2"
+   },
+   "tokens": 12446,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F304",
+   "id": "F304",
+   "metadata": {
+    "date": "Ende 14. Jh. (Schneider) bis Anfang 15. Jh. (Diptmar)",
+    "genre": "P",
+    "language-area": "-",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Buch von den sechs Namen des Fronleichnams",
+    "text-author": "Mönch von Heilsbronn",
+    "text-type": "KT (Kirchlich-Theologisches Schrifttum)",
+    "time": "14,2"
+   },
+   "tokens": 22036,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F306",
+   "id": "F306",
+   "metadata": {
+    "date": "um 1400",
+    "genre": "V",
+    "language-area": "-",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Buch der sieben grade",
+    "text-author": "Mönch von Heilsbronn",
+    "text-type": "EB (Erbauliche Literatur, Mystik)",
+    "time": "14,2"
+   },
+   "tokens": 11731,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 0,
+   "group": "F308",
+   "id": "F308",
+   "metadata": {
+    "date": "1443",
+    "genre": "P",
+    "language-area": "-",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Laiendoktrinal",
+    "text-author": "Erhart Groß",
+    "text-type": "KT (Kirchlich-theologisches Schrifttum)",
+    "time": "15,1"
+   },
+   "tokens": 16411,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F309",
+   "id": "F309",
+   "metadata": {
+    "date": "Mitte 15. Jh.",
+    "genre": "V",
+    "language-area": "-",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Lobspruch auf Nürnberg",
+    "text-author": "Hans Rosenplüt",
+    "text-type": "UN (Unterhaltende Literatur)",
+    "time": "15,1"
+   },
+   "tokens": 2521,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F310",
+   "id": "F310",
+   "metadata": {
+    "date": "1477/1479",
+    "genre": "P",
+    "language-area": "-",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "St. Anselmi Fragen an Maria",
+    "text-author": "-",
+    "text-type": "EB Erbauliche Texte",
+    "time": "15,2"
+   },
+   "tokens": 5945,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F312",
+   "id": "F312",
+   "metadata": {
+    "date": "1485/1490 (Handschriftencensus)",
+    "genre": "V",
+    "language-area": "-",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Meisterlieder",
+    "text-author": "Hans Folz",
+    "text-type": "UN (Unterhaltende Literatur, Lyrik)",
+    "time": "15,2"
+   },
+   "tokens": 15315,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F313",
+   "id": "F313",
+   "metadata": {
+    "date": "1493",
+    "genre": "P",
+    "language-area": "-",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Heiltum Bamberg: Die außruffunge des hochwirdig\\n heiligthums des loblichenn stifts zu bamberg",
+    "text-author": "-",
+    "text-type": "RG (Rechts- und Geschäftstexte: Verzeichnis)",
+    "time": "15,2"
+   },
+   "tokens": 3350,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 2,
+   "group": "F315",
+   "id": "F315",
+   "metadata": {
+    "date": "1479, 1480 und 1482",
+    "genre": "V",
+    "language-area": "-",
+    "medium": "Druck",
+    "subcorpus": "ref-mlu",
+    "text": "Reimpaarsprüche",
+    "text-author": "Folz, Hans",
+    "text-type": "5. UN Unterhaltende Texte",
+    "time": "15,2"
+   },
+   "tokens": 30711,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 4,
+   "group": "F329",
+   "id": "F329",
+   "metadata": {
+    "date": "Ende 14. Jh.",
+    "genre": "P",
+    "language-area": "-",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Johann von Neumarkt: Hieronymusbriefe",
+    "text-author": "Johannes Torgau",
+    "text-type": "-",
+    "time": "14,2"
+   },
+   "tokens": 6054,
+   "unsupported_characters": {}
+  },
+  {
+   "excluded_unsupported_words": 0,
+   "fold": 1,
+   "group": "F332",
+   "id": "F332",
+   "metadata": {
+    "date": "2. Dekade 15. Jh. (d.h. zw. 1400-1407)",
+    "genre": "P",
+    "language-area": "-",
+    "medium": "Handschrift",
+    "subcorpus": "ref-mlu",
+    "text": "Bergrecht",
+    "text-author": "Johann von Gelnhausen (Übersetzer)",
+    "text-type": "RG (Rechts- und Geschäftstexte: Bergrecht)",
+    "time": "15,1"
+   },
+   "tokens": 18316,
+   "unsupported_characters": {}
+  }
+ ],
+ "normalisation": "Normalisation matches the BFM preparation used since checkpoint 19\n(research/old_french/edge_calibration/run_punct_reset.py `normal`): lowercase, œ→oe, æ→ae,\nſ→s, Unicode NFD with combining marks removed, i/j and u/v kept distinct. A run that is not\nthen purely a–z is excluded and counted, never repaired. Added for non-French diplomatic\nsources, applied before the check: ß→ss, ꝛ→r, ʒ→z, þ→th, ð→d, ł→l, ø→o, ı→i, ĳ→ij, ꝯ→con.\nEvery corpus is written as {text_id: [word, ...]} (words.json.gz) plus audit.json with one\nrecord per text: id, group, fold, tokens, excluded_unsupported_words, metadata.\nFlo's Lobster",
+ "source": {
+  "description": "Referenzkorpus Frühneuhochdeutsch v1.0.2 (ReF.RUB, ReF.MLU; time 14th-15th c.), Zenodo 10.5281/zenodo.5793616, CC BY-SA 4.0",
+  "raw_sha256": {
+   "ReF-v1.0.2.tar.gz": "288a478d02de5796d14faa0b669879dc6bf67c47e2d7ee261815e15120b99f0e"
+  }
+ },
+ "texts": 95,
+ "tokens": 1547706
+}
