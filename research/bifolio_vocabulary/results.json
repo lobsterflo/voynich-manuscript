@@ -1,0 +1,932 @@
+{
+  "bio_faces": [
+    "f75r",
+    "f75v",
+    "f76r",
+    "f76v",
+    "f77r",
+    "f77v",
+    "f78r",
+    "f78v",
+    "f79r",
+    "f79v",
+    "f80r",
+    "f80v",
+    "f81r",
+    "f81v",
+    "f82r",
+    "f82v",
+    "f83r",
+    "f83v",
+    "f84r",
+    "f84v"
+  ],
+  "bio_tokens": 6771,
+  "edge": {
+    "contrasts": {
+      "adjusted": {
+        "assignments": 20,
+        "at_least": 9,
+        "at_most": 12,
+        "difference": 0.03396053218301018,
+        "separated_negative": false,
+        "separated_positive": false
+      },
+      "external": {
+        "assignments": 20,
+        "at_least": 10,
+        "at_most": 11,
+        "difference": 0.0033990465180983587,
+        "separated_negative": false,
+        "separated_positive": false
+      },
+      "leave_one_out": {
+        "assignments": 20,
+        "at_least": 8,
+        "at_most": 13,
+        "difference": 0.03687864348492462,
+        "separated_negative": false,
+        "separated_positive": false
+      }
+    },
+    "external_tokens": 12116,
+    "sheets": {
+      "bT1": {
+        "adjacencies": 1351,
+        "adjusted": 0.2179194205975945,
+        "external": 0.22495775965892012,
+        "leave_one_out": 0.21736565555225087,
+        "shuffle_mean": -0.0005537650453436392,
+        "tokens": 1507
+      },
+      "bT2": {
+        "adjacencies": 1554,
+        "adjusted": 0.23957894515063483,
+        "external": 0.22903161210512904,
+        "leave_one_out": 0.22964315748717382,
+        "shuffle_mean": -0.009935787663461019,
+        "tokens": 1736
+      },
+      "bT3": {
+        "adjacencies": 1404,
+        "adjusted": 0.09399782925641754,
+        "external": 0.1572408208695068,
+        "leave_one_out": 0.08457678676784491,
+        "shuffle_mean": -0.009421042488572633,
+        "tokens": 1568
+      },
+      "bT4": {
+        "adjacencies": 1669,
+        "adjusted": 0.2697060022778592,
+        "external": 0.26213480457728366,
+        "leave_one_out": 0.2665318185846918,
+        "shuffle_mean": -0.0031741836931673813,
+        "tokens": 1865
+      },
+      "bT5": {
+        "adjacencies": 1557,
+        "adjusted": 0.23853604133264722,
+        "external": 0.2121193941293097,
+        "leave_one_out": 0.23543762637867166,
+        "shuffle_mean": -0.003098414953975565,
+        "tokens": 1751
+      },
+      "bT6": {
+        "adjacencies": 2025,
+        "adjusted": 0.24870891130370038,
+        "external": 0.22152722331798474,
+        "leave_one_out": 0.23858441136356187,
+        "shuffle_mean": -0.01012449994013851,
+        "tokens": 2235
+      }
+    }
+  },
+  "environment": {
+    "numpy": "2.4.6",
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "external_faces": [
+    "f26r",
+    "f26v",
+    "f31r",
+    "f31v",
+    "f33r",
+    "f33v",
+    "f34r",
+    "f34v",
+    "f39r",
+    "f39v",
+    "f40r",
+    "f40v",
+    "f41r",
+    "f41v",
+    "f43r",
+    "f43v",
+    "f46r",
+    "f46v",
+    "f48r",
+    "f48v",
+    "f50r",
+    "f50v",
+    "f55r",
+    "f55v",
+    "f57r",
+    "f66r",
+    "f66v",
+    "f75r",
+    "f75v",
+    "f76r",
+    "f76v",
+    "f77r",
+    "f77v",
+    "f78r",
+    "f78v",
+    "f79r",
+    "f79v",
+    "f80r",
+    "f80v",
+    "f81r",
+    "f81v",
+    "f82r",
+    "f82v",
+    "f83r",
+    "f83v",
+    "f84r",
+    "f84v",
+    "f85r1",
+    "f85r2",
+    "f86v3",
+    "f86v4",
+    "f86v5",
+    "f86v6",
+    "f94r",
+    "f94v",
+    "f95r1",
+    "f95r2",
+    "f95v1",
+    "f95v2"
+  ],
+  "herbal": {
+    "folios": {
+      "f1": {
+        "faces": [
+          "f1v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bA1",
+        "tokens": 90
+      },
+      "f10": {
+        "faces": [
+          "f10r",
+          "f10v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bB2",
+        "tokens": 145
+      },
+      "f11": {
+        "faces": [
+          "f11r",
+          "f11v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bB3",
+        "tokens": 104
+      },
+      "f13": {
+        "faces": [
+          "f13r",
+          "f13v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bB4",
+        "tokens": 144
+      },
+      "f14": {
+        "faces": [
+          "f14r",
+          "f14v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bB3",
+        "tokens": 145
+      },
+      "f15": {
+        "faces": [
+          "f15r",
+          "f15v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bB2",
+        "tokens": 162
+      },
+      "f16": {
+        "faces": [
+          "f16r",
+          "f16v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bB1",
+        "tokens": 149
+      },
+      "f17": {
+        "faces": [
+          "f17r",
+          "f17v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bC1",
+        "tokens": 206
+      },
+      "f18": {
+        "faces": [
+          "f18r",
+          "f18v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bC2",
+        "tokens": 154
+      },
+      "f19": {
+        "faces": [
+          "f19r",
+          "f19v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bC3",
+        "tokens": 153
+      },
+      "f2": {
+        "faces": [
+          "f2r",
+          "f2v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bA2",
+        "tokens": 160
+      },
+      "f20": {
+        "faces": [
+          "f20r",
+          "f20v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bC4",
+        "tokens": 174
+      },
+      "f21": {
+        "faces": [
+          "f21r",
+          "f21v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bC4",
+        "tokens": 151
+      },
+      "f22": {
+        "faces": [
+          "f22r",
+          "f22v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bC3",
+        "tokens": 180
+      },
+      "f23": {
+        "faces": [
+          "f23r",
+          "f23v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bC2",
+        "tokens": 195
+      },
+      "f24": {
+        "faces": [
+          "f24r",
+          "f24v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bC1",
+        "tokens": 186
+      },
+      "f25": {
+        "faces": [
+          "f25r",
+          "f25v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bD1",
+        "tokens": 104
+      },
+      "f27": {
+        "faces": [
+          "f27r",
+          "f27v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bD3",
+        "tokens": 149
+      },
+      "f28": {
+        "faces": [
+          "f28r",
+          "f28v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bD4",
+        "tokens": 135
+      },
+      "f29": {
+        "faces": [
+          "f29r",
+          "f29v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bD4",
+        "tokens": 158
+      },
+      "f3": {
+        "faces": [
+          "f3r",
+          "f3v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bA3",
+        "tokens": 197
+      },
+      "f30": {
+        "faces": [
+          "f30r",
+          "f30v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bD3",
+        "tokens": 158
+      },
+      "f32": {
+        "faces": [
+          "f32r",
+          "f32v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bD1",
+        "tokens": 162
+      },
+      "f35": {
+        "faces": [
+          "f35r",
+          "f35v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bE3",
+        "tokens": 179
+      },
+      "f36": {
+        "faces": [
+          "f36r",
+          "f36v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bE4",
+        "tokens": 133
+      },
+      "f37": {
+        "faces": [
+          "f37r",
+          "f37v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bE4",
+        "tokens": 164
+      },
+      "f38": {
+        "faces": [
+          "f38r",
+          "f38v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bE3",
+        "tokens": 106
+      },
+      "f4": {
+        "faces": [
+          "f4r",
+          "f4v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bA4",
+        "tokens": 146
+      },
+      "f42": {
+        "faces": [
+          "f42r",
+          "f42v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bF2",
+        "tokens": 249
+      },
+      "f44": {
+        "faces": [
+          "f44r",
+          "f44v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bF4",
+        "tokens": 170
+      },
+      "f45": {
+        "faces": [
+          "f45r",
+          "f45v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bF4",
+        "tokens": 173
+      },
+      "f47": {
+        "faces": [
+          "f47r",
+          "f47v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bF2",
+        "tokens": 164
+      },
+      "f49": {
+        "faces": [
+          "f49r",
+          "f49v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bG1",
+        "tokens": 253
+      },
+      "f5": {
+        "faces": [
+          "f5r",
+          "f5v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bA4",
+        "tokens": 99
+      },
+      "f51": {
+        "faces": [
+          "f51r",
+          "f51v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bG3",
+        "tokens": 164
+      },
+      "f52": {
+        "faces": [
+          "f52r",
+          "f52v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bG4",
+        "tokens": 143
+      },
+      "f53": {
+        "faces": [
+          "f53r",
+          "f53v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bG4",
+        "tokens": 130
+      },
+      "f54": {
+        "faces": [
+          "f54r",
+          "f54v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bG3",
+        "tokens": 201
+      },
+      "f56": {
+        "faces": [
+          "f56r",
+          "f56v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bG1",
+        "tokens": 186
+      },
+      "f6": {
+        "faces": [
+          "f6r",
+          "f6v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bA5",
+        "tokens": 199
+      },
+      "f7": {
+        "faces": [
+          "f7r",
+          "f7v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bA2",
+        "tokens": 135
+      },
+      "f8": {
+        "faces": [
+          "f8r",
+          "f8v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bA1",
+        "tokens": 265
+      },
+      "f87": {
+        "faces": [
+          "f87r",
+          "f87v"
+        ],
+        "hands": [
+          "4"
+        ],
+        "included": true,
+        "period": "late",
+        "sheet": "bO1",
+        "tokens": 186
+      },
+      "f9": {
+        "faces": [
+          "f9r",
+          "f9v"
+        ],
+        "hands": [
+          "1"
+        ],
+        "included": true,
+        "period": "early",
+        "sheet": "bB1",
+        "tokens": 167
+      },
+      "f90": {
+        "faces": [
+          "f90r1",
+          "f90r2",
+          "f90v1",
+          "f90v2"
+        ],
+        "hands": [
+          "UNKNOWN"
+        ],
+        "included": true,
+        "period": "late",
+        "sheet": "bO1",
+        "tokens": 282
+      },
+      "f93": {
+        "faces": [
+          "f93r",
+          "f93v"
+        ],
+        "hands": [
+          "4"
+        ],
+        "included": true,
+        "period": "late",
+        "sheet": "bQ1",
+        "tokens": 238
+      },
+      "f96": {
+        "faces": [
+          "f96r",
+          "f96v"
+        ],
+        "hands": [
+          "4"
+        ],
+        "included": true,
+        "period": "late",
+        "sheet": "bQ1",
+        "tokens": 145
+      }
+    },
+    "groups": {
+      "early/early": {
+        "overlap": 0.1847768340254184,
+        "pairs": 883
+      },
+      "early/late": {
+        "overlap": 0.11900355297157622,
+        "pairs": 172
+      },
+      "late/late": {
+        "overlap": 0.14075,
+        "pairs": 4
+      }
+    },
+    "late_vs_early": {
+      "f87": 0.10452454780361757,
+      "f90": 0.11732687338501292,
+      "f93": 0.13566537467700257,
+      "f96": 0.11849741602067183
+    },
+    "sample_size": 90
+  },
+  "sha256": {
+    "research/analyze_structure.py": "f3c8fb99a23f16e7f376622b28429a3734df24b0dba0bf125d267a5d76d6f53c",
+    "research/bifolio_vocabulary/PROTOCOL.md": "61d02e7918009091e028b4f1cadd5807c020c6ec17d30589cc0ed2a3cbaf89c1",
+    "research/bifolio_vocabulary/run.py": "7e93f38dfe159022595cac69840f17a9f481b565869363251cff922149a312a2",
+    "research/edge_language_controls/run.py": "c51d76e6bf69ef8d1581afdf850f44737018d6ce7a274c9e6d784317a9cf05b1",
+    "research/metadata_audit/faces.csv": "8538b4bbc02e0538834c331551bb84bd955c26ad629298f992c23c83ff3f8f32",
+    "research/old_french/analysis/resume_state/voynich_segments.pkl.gz": "0147e74dfa274a50b56e7d651dbf70028ce694974272b5980734dd300c3497bd",
+    "research/old_french/edge_calibration/run.py": "94aa78c8b2943c45fa509c4ad5c8d973e4bf08626694d2c52135cfd8fd105e06",
+    "research/results/H_records.jsonl": "2cd55f23e99127cd00bd73aa522ba1a35d51f93f0b2496d38590f13939432080",
+    "research/signature/battery.py": "2822e43ed157f29ba63ba7dee01659ea2eb8d34c67325468612a4009cf2271e5",
+    "research/word_order_test.py": "61ca285b1c5eefcf353bb44398b5a79ac149decdf96b40f6576b63970028a643"
+  },
+  "sheets": {
+    "bT1": {
+      "faces": [
+        "f103r",
+        "f103v",
+        "f116r"
+      ],
+      "tokens": 1507
+    },
+    "bT2": {
+      "faces": [
+        "f104r",
+        "f104v",
+        "f115r",
+        "f115v"
+      ],
+      "tokens": 1736
+    },
+    "bT3": {
+      "faces": [
+        "f105r",
+        "f105v",
+        "f114r",
+        "f114v"
+      ],
+      "tokens": 1568
+    },
+    "bT4": {
+      "faces": [
+        "f106r",
+        "f106v",
+        "f113r",
+        "f113v"
+      ],
+      "tokens": 1865
+    },
+    "bT5": {
+      "faces": [
+        "f107r",
+        "f107v",
+        "f112r",
+        "f112v"
+      ],
+      "tokens": 1751
+    },
+    "bT6": {
+      "faces": [
+        "f108r",
+        "f108v",
+        "f111r",
+        "f111v"
+      ],
+      "tokens": 2235
+    }
+  },
+  "vocabulary": {
+    "all": {
+      "contrast": {
+        "assignments": 20,
+        "at_least": 1,
+        "at_most": 20,
+        "difference": 0.12096438840964391,
+        "separated_negative": false,
+        "separated_positive": true
+      },
+      "overlaps": {
+        "bT1": 0.4900796284007963,
+        "bT2": 0.3343231585932316,
+        "bT3": 0.2949966821499668,
+        "bT4": 0.3357398805573988,
+        "bT5": 0.3974386197743862,
+        "bT6": 0.4404346383543464
+      },
+      "reference_removed": 0,
+      "removed": {
+        "bT1": 0,
+        "bT2": 0,
+        "bT3": 0,
+        "bT4": 0,
+        "bT5": 0,
+        "bT6": 0
+      },
+      "sample_size": 1507
+    },
+    "without_qokeey": {
+      "contrast": {
+        "assignments": 20,
+        "at_least": 1,
+        "at_most": 20,
+        "difference": 0.11803445128907142,
+        "separated_negative": false,
+        "separated_positive": true
+      },
+      "overlaps": {
+        "bT1": 0.48732717316906227,
+        "bT2": 0.3311533196440794,
+        "bT3": 0.2948425735797399,
+        "bT4": 0.3325154004106776,
+        "bT5": 0.39005475701574266,
+        "bT6": 0.4352327173169062
+      },
+      "reference_removed": 89,
+      "removed": {
+        "bT1": 46,
+        "bT2": 8,
+        "bT3": 3,
+        "bT4": 12,
+        "bT5": 30,
+        "bT6": 60
+      },
+      "sample_size": 1461
+    }
+  }
+}
