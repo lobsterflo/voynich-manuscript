@@ -69,6 +69,10 @@ Split them before any simulation into fit statistics, which may be used to set e
 
 Added after `research/ideas/TRIAGE.md`; see `diagnostics/REPORT.md`. The edge coupling stops at line breaks, which is compatible with a French letter-level code only if lines end at plaintext word boundaries. Study 3 should test the sharper prediction that within-line junctions split into word-internal (coupled) and word-boundary (uncoupled) classes. Line effects are edge-only. Closed-syllable and sorted-letter hypotheses are rejected.
 
+### Study 2c: line-carried state (done, checkpoint 28)
+
+The maintainer's proposal of a cipher that resets each line and carries a text-dependent state along it; see `line_state/REPORT.md`. The evidence for a carried state is weak but positive: distance-2 information not mediated by the intervening word, line cohesion, and in B a similarity peak at distances 2–4. Run-length coding is not supported. Study 3 adds a line-resetting, text-dependent cipher family (French and comparator plaintexts) and scores every generator on these statistics as well.
+
 ### Study 3: forward simulation (central study, 1–2 weeks)
 
 Implement each family as a parameterised encoder. Encrypt 14th–15th-century French prose, and the comparator languages, at Voynich size. Fit each family's parameters on the fit statistics only, with a fixed search budget per family and language. Then compare predicted and observed held-out statistics, using the spread across simulation replicates as the yardstick.

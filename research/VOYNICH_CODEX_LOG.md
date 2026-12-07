@@ -518,3 +518,19 @@ Interpretation: vanishing fits a line-level cause (writing habit, variant choice
 **Validation:** `validate.py --rerun` passes: fixtures; hashes; within-line junction counts equal Study 1 adjacencies; the generic model reproduces Study 2 edge gain within 1e-12; verdicts follow the frozen rule; full rerun byte-identical (macOS arm64, CPython 3.12.3). Runtime about 50 s.
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 28 — Study 2c: is a state carried along each line?
+
+Authorship: Flo's Lobster. Tests the maintainer's proposal of a recursive or run-length-like encoding that resets at every line, with earlier choices changing the rest of the line. Exploratory; protocol frozen and committed before computing (c4cf398). Files in `research/line_state/`.
+
+**Results (basic EVA; A / B):**
+- **M1, memory beyond the previous word.** The token two back adds information about the current first component beyond the previous last component. Frozen verdict: absent in A (0.011 [−0.001, 0.022]; present when coalesced), present in B (last glyph two back 0.006 [0.001, 0.012]; first glyph two back 0.019 [0.012, 0.026]). A post-hoc mediation check conditioning on the previous token's first, body and last still finds A 0.007 [0.002, 0.012] and B 0.006–0.008: not routed through the intervening word.
+- **M2, lines as units.** Present in both: cohesion against neighbouring lines 0.010 [0.001, 0.020] / 0.008 [0.003, 0.014].
+- **M3, distance profile.** The frozen identity-based distance-2 rule is not met. On similarity, B peaks at distance 2 (1.077 [1.062, 1.091] against 1.008 at distance 1) with excess to distance 4, while A decays from distance 1.
+- **M4, run-length signatures.** Absent: i runs behave as fixed clusters (ii > i), e runs are not count-like, no dependence on the previous word. Line-final words differ in e runs.
+
+**Assessment:** the reset is established (checkpoint 27). The carried state has weak positive evidence, a few percent of the adjacent coupling. It could equally come from copying from words one or two back, or from lines being content units. Study 3 adds a line-resetting, text-dependent cipher family and scores all generators on M1–M3. Run-length coding is set aside.
+
+**Validation:** `validate.py --rerun` passes: fixtures; hashes; M3 reproduces Study 2b D4; verdicts follow the frozen rules; full rerun byte-identical (macOS arm64, CPython 3.12.3).
+
+Flo's Lobster

@@ -32,6 +32,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 | 25 | Study 2: signature battery (fit and held-out statistics) for Currier A and B | `signature/REPORT.md`, `results.json` | `signature/PROTOCOL.md`, `battery.py` (module for Study 3), `run.py`, `validate.py` | Descriptive targets. Strong line-start/end effects; no repeat avoidance; weak word-to-word dependence; rigid word construction. |
 | 26 | Comparison corpora: Latin, German (ReF, ReM), Occitan | `corpora/README.md`, per-corpus `audit.json`, `LICENSE.md` | `corpora/fetch.py`, `prepare.py`, `normalize.py`, `validate.py` | Same normalisation and format as BFM; each directory keeps its source licence (CC BY-SA 4.0 or CC BY 4.0). Italian follows separately. |
 | 27 | Study 2b: diagnostics from the independent hypotheses | `diagnostics/REPORT.md`, `results.json` | `diagnostics/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. Edge coupling vanishes across line breaks; line effects are edge-only; H2 and H8 rejected; small vertical copying signal in B. |
+| 28 | Study 2c: is a state carried along each line? | `line_state/REPORT.md`, `results.json` | `line_state/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. Small distance-2 memory not mediated by the intervening word; lines cohere beyond neighbours; in B similarity skips the adjacent word; run-length signatures absent. |
 
 ## Reproduction and data availability
 
