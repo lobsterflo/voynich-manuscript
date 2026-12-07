@@ -1,6 +1,6 @@
 # Review from the cryptology lens
 
-> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed.
+> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed. Four conclusions shared by several reports were later qualified in the summary ([`README.md`, Revisions after review](README.md#revisions-after-review)); the text below still states them as the reviewer wrote them.
 
 Source marks. [file]: read in the named file. [inference]: my reasoning. [own count]: throwaway scripts I ran read-only on `research/results/H_records.jsonl`, kept in a scratch directory outside the repository (not included in this pull request) (a1–a8.py). Own counts are plug-in mutual information minus a within-line or within-page shuffle null, not held out, without intervals or a frozen protocol. Treat them as leads to re-measure.
 

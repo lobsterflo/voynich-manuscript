@@ -37,7 +37,7 @@ On 2026-12-07 every script was started from an unrelated working directory with 
 |---|---|
 | Consecutive line openings avoid the same glyph | cryptology `a2.py`, `a3.py`, `a8.py`; philology `acro.py`, `vert.py`, `trans.py`; codicology `m5.py`–`m8.py`, `m12.py` (line lags); information theory `s4.py`, `s5.py`, `s7.py`; contrarian `probe2.py`, `probe3.py` (with the French calibration) |
 | The line-initial glyph does not predict the rest of its line | philology `indic.py`; contrarian `probe4.py` |
-| Line-initial token minus its first glyph is an attested interior type | codicology `m3.py`, `m11.py`; philology `vm.py`; information theory `s3.py` |
+| Strip test: line-initial token minus its first glyph, against interior tokens | codicology `m3.py`, `m11.py`; philology `vm.py`; information theory `s3.py` |
 | Normal-form rules (merge `q` with `o`, strip `y d s t` before `ch sh o`) | cryptology `a7.py`, `a8.py` |
 | Repeats after removing first glyphs; opening choice within a fixed token rest | codicology `m10.py` |
 | Labels | cryptology `a3.py`; codicology `m4.py`; information theory `s1.py`; contrarian `probe.py`; philology `vm.py` |

@@ -1,6 +1,6 @@
 # Review: information theory and generative models
 
-> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed.
+> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed. Four conclusions shared by several reports were later qualified in the summary ([`README.md`, Revisions after review](README.md#revisions-after-review)); the text below still states them as the reviewer wrote them.
 
 Tags: [L#] is a ledger entry, [inference] is my reasoning, and [scratch] marks my own exploratory computations on `research/results/H_records.jsonl` (prose, strict Currier A/B, basic EVA) with permutation nulls but no frozen protocol, validator or multiplicity control. Scripts and outputs are in a scratch directory outside the repository (not included in this pull request). Nothing in the repository was changed.
 

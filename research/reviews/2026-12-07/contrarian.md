@@ -1,6 +1,6 @@
 # Contrarian review: is this an enciphered text at all?
 
-> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed.
+> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed. Four conclusions shared by several reports were later qualified in the summary ([`README.md`, Revisions after review](README.md#revisions-after-review)); the text below still states them as the reviewer wrote them.
 
 Sources. I read README, CONTRIBUTING, LEDGER, PLAN, PROGRAM, the Study 3 protocol, report and `generators.py`, both ideas files and the reports of Studies 2–2e. `simulation/REPORT.md` still says "RESULTS PENDING" in every results section, so I reviewed Study 3's design, not its outcome. Statements marked **[probe]** come from my own read-only scripts over `research/results/H_records.jsonl` (kept in a scratch directory outside the repository, not included in this pull request). They are exploratory, plug-in, unvalidated and use basic EVA, where `s` covers s-/sh- and `c` covers ch-. Everything else is quoted from a file or marked as inference.
 

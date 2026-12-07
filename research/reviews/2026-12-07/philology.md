@@ -1,6 +1,6 @@
 # Review from the philology lens
 
-> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed.
+> Citations in this report were written from memory and corrected on 2026-12-07 after a source check (see [`CITATIONS.md`](CITATIONS.md)). The corrected passages are listed at the end. Nothing else was changed. Four conclusions shared by several reports were later qualified in the summary ([`README.md`, Revisions after review](README.md#revisions-after-review)); the text below still states them as the reviewer wrote them.
 
 Sources. Statements marked [file] come from reading the repository. Statements marked [calc] are my own rough calculations, made read-only from `research/results/H_records.jsonl`, `metadata_audit/faces.csv` and the corpus word lists, with scripts kept in a scratch directory outside the repository (not included in this pull request). They use plug-in mutual information, shuffle nulls within paragraph or line, a crude syllabifier and no folio bootstrap. As a check on the estimator, they reproduce L33 (French words 0.062 against 0.0635) and the within-line coupling of L20 (0.109 / 0.215 against 0.113 / 0.220). Treat every [calc] number as a lead to replicate, not a result. Study 3's `REPORT.md` still reads "RESULTS PENDING" in every results section [file], so I could not review its outcome.
 
