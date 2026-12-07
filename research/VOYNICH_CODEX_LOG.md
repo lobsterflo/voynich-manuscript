@@ -707,3 +707,25 @@ Authorship: Flo's Lobster. Protocol frozen and committed before any comparison w
 - that the supplement reproduces.
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 37 — Line openings: a line's first glyph avoids the one above
+
+Authorship: Flo's Lobster. Replication and extension of an effect found by the review agents of PR #4 and noted informally in a 2024 forum post (voynich.ninja thread 4343). Protocol frozen and committed before anything was scored (845831a), after three passes by an independent reviewer agent. The hypothesis program's 21 sealed folio groups were excluded through `research/program/seal.py`. Files in `research/line_openings/`.
+
+**Primary (H layer, unsealed folios, paragraphs split at `<$>`):** within a paragraph, consecutive continuation lines open with the same glyph 51 times against 113.4 expected in Currier A and 100 against 164.1 in B. Match ratio 0.450 [0.328, 0.584] and 0.609 [0.493, 0.720]; odds factor α 0.40 [0.27, 0.53] and 0.70 [0.53, 0.86]. Both upper bounds are below 1, the frozen criterion. The effect had been seen on H before, so this is a replication.
+
+**Results:**
+- **Other transcriptions.** ZL on its own paragraph marks gives 0.460 / 0.596, F 0.447 / 0.615, C 0.501 / 0.500, all with upper bounds below 1. No line-above statistic had been computed on them before the freeze.
+- **Structure.** One line deep: lags 2–6 lie inside bands simulated from lag-1 avoidance alone. The second glyph of the first token shows a weaker deficit (0.75 / 0.90); later tokens and the line end show none. `o`, `q`, `d` and `y` avoid themselves, `s` does not. In B the full transition table beats the avoidance model held out (+0.071 bits per pair [0.039, 0.100]).
+- **Strata.** α about 0.40–0.47 for hand 1, hand 2 and the biological section; 0.89 [0.55, 1.14] in the stars section.
+- **Plain text.** French and Latin as words or letters on the manuscript's lines give about 1. Word-aligned letters give 0.87–0.94. A planted avoidance rule was recovered (1.00 → 0.60 in A, 1.01 → 0.63 in B).
+- **Addition or replacement.** In A all three frozen conditions hold: the opening glyph reads as an addition to an ordinary token. In B conditions 1 and 2 hold and 3 fails: the first glyph differs, addition is not shown. The second slot shows nothing.
+- **After drawing interruptions.** 0.90 [0.70, 1.09] in A and 1.11 [0.86, 1.65] in B: not shown.
+
+**Consequences:** the line start is not a reset; it answers to the line above. No Study 3 family has such a rule. The lag-1 ratio joins the hypothesis program's screen (`program/SCREEN.md`). An addendum will score Study 3's regenerated texts with the same code.
+
+**Limits:** one manuscript in four transcriptions; no check of vertical alignment on the scans; hand, section and quire inseparable; sealed folios unused.
+
+**Validation:** `validate.py` passes: 40 match counts recomputed independently, permutation means against exact expectations, six synthetic fixtures, no per-page or per-group output, full rerun byte-identical (macOS arm64, CPython 3.12.3, NumPy 2.4.6).
+
+Flo's Lobster
