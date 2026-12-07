@@ -1,0 +1,412 @@
+{
+  "T1": {
+    "coalesced": {
+      "A": {
+        "boundary_signature_present": false,
+        "endings_used": 10,
+        "events": 8901,
+        "mean_gain": 0.09715833399951532,
+        "r_bwd": -0.025697834412837166,
+        "r_bwd_ci95": [
+          -0.24505723181297606,
+          0.1474111660368919
+        ],
+        "r_fwd": -0.30931588087794326,
+        "r_fwd_ci95": [
+          -0.5721095212131896,
+          -0.04596547952707074
+        ],
+        "starts_used": 15
+      },
+      "B": {
+        "boundary_signature_present": true,
+        "endings_used": 10,
+        "events": 20065,
+        "mean_gain": 0.22588678165194628,
+        "r_bwd": -0.3798476623454084,
+        "r_bwd_ci95": [
+          -0.5433022653815822,
+          -0.19300705121161577
+        ],
+        "r_fwd": -0.2785633137853583,
+        "r_fwd_ci95": [
+          -0.4259585786879727,
+          -0.13090026104942923
+        ],
+        "starts_used": 16
+      }
+    },
+    "eva": {
+      "A": {
+        "boundary_signature_present": false,
+        "endings_used": 10,
+        "events": 8901,
+        "mean_gain": 0.09014497007383959,
+        "r_bwd": -0.004816326246524873,
+        "r_bwd_ci95": [
+          -0.22612414192943167,
+          0.16672336029242202
+        ],
+        "r_fwd": -0.307165224788926,
+        "r_fwd_ci95": [
+          -0.5676486424020002,
+          -0.06608314881929574
+        ],
+        "starts_used": 13
+      },
+      "B": {
+        "boundary_signature_present": true,
+        "endings_used": 10,
+        "events": 20065,
+        "mean_gain": 0.2185354005211719,
+        "r_bwd": -0.437826516944629,
+        "r_bwd_ci95": [
+          -0.5884139249329985,
+          -0.2603509230254817
+        ],
+        "r_fwd": -0.27025173085937687,
+        "r_fwd_ci95": [
+          -0.42269698529218136,
+          -0.12094460542782723
+        ],
+        "starts_used": 14
+      }
+    }
+  },
+  "T1_french_letter_reference": {
+    "A": {
+      "boundary_signature_present": true,
+      "cross_line": {
+        "events": 1380,
+        "real_minus_null": 0.04278088476377851
+      },
+      "endings_used": 24,
+      "events": 13585,
+      "letters": 15142,
+      "line_end_jsd": 0.23248824911084298,
+      "line_start_jsd": 0.15631083602714127,
+      "mean_gain": 0.6629746622639564,
+      "r_bwd": -0.30525289624321816,
+      "r_bwd_ci95": [
+        -0.4286054049962166,
+        -0.18655595463280156
+      ],
+      "r_fwd": -0.6684286846337675,
+      "r_fwd_ci95": [
+        -0.6939073575866832,
+        -0.6165720366420345
+      ],
+      "starts_used": 24,
+      "within_matched": {
+        "real_minus_null": 0.609337339611296
+      },
+      "words_used": 3290
+    },
+    "B": {
+      "boundary_signature_present": true,
+      "cross_line": {
+        "events": 2344,
+        "real_minus_null": 0.04725854614787858
+      },
+      "endings_used": 24,
+      "events": 26955,
+      "letters": 29421,
+      "line_end_jsd": 0.22979632046168608,
+      "line_start_jsd": 0.16805862305489677,
+      "mean_gain": 0.6598408384184,
+      "r_bwd": -0.29686950245204174,
+      "r_bwd_ci95": [
+        -0.39038931406175964,
+        -0.20317585660307486
+      ],
+      "r_fwd": -0.6779090749395892,
+      "r_fwd_ci95": [
+        -0.7028891572974294,
+        -0.6251501230116342
+      ],
+      "starts_used": 24,
+      "within_matched": {
+        "real_minus_null": 0.6479004328730116
+      },
+      "words_used": 6340
+    }
+  },
+  "T2": {
+    "A": {
+      "French": {
+        "both": {
+          "accuracy": 0.9335327757087327,
+          "fraction_removed": 0.6357591925869446,
+          "fraction_removed_ci95": [
+            0.6128737197352667,
+            0.6573490789124163
+          ]
+        },
+        "boundaries": 49137,
+        "left": {
+          "accuracy": 0.8598408531249364,
+          "fraction_removed": 0.34079590469024434
+        },
+        "right": {
+          "accuracy": 0.8808026538046686,
+          "fraction_removed": 0.42204810532380743
+        },
+        "space_rate": 0.18114659014591855
+      },
+      "German": {
+        "both": {
+          "accuracy": 0.9462679741883034,
+          "fraction_removed": 0.7278390466656575,
+          "fraction_removed_ci95": [
+            0.7040019678240115,
+            0.7483897967777551
+          ]
+        },
+        "boundaries": 39362,
+        "left": {
+          "accuracy": 0.874269600121945,
+          "fraction_removed": 0.49222354026770143
+        },
+        "right": {
+          "accuracy": 0.8546059651440475,
+          "fraction_removed": 0.4089522767818635
+        },
+        "space_rate": 0.22613180224582083
+      },
+      "Latin": {
+        "both": {
+          "accuracy": 0.9391168560770365,
+          "fraction_removed": 0.6070456491615048,
+          "fraction_removed_ci95": [
+            0.5934834875479715,
+            0.620529972711726
+          ]
+        },
+        "boundaries": 57635,
+        "left": {
+          "accuracy": 0.8889043116162054,
+          "fraction_removed": 0.36336600484101056
+        },
+        "right": {
+          "accuracy": 0.8816344235273705,
+          "fraction_removed": 0.3924932910682192
+        },
+        "space_rate": 0.15443740782510626
+      },
+      "Occitan": {
+        "both": {
+          "accuracy": 0.9105972664295076,
+          "fraction_removed": 0.5600388261594782,
+          "fraction_removed_ci95": [
+            0.5516868557614891,
+            0.5687108730286525
+          ]
+        },
+        "boundaries": 42728,
+        "left": {
+          "accuracy": 0.8123010672158771,
+          "fraction_removed": 0.24834978543114938
+        },
+        "right": {
+          "accuracy": 0.8535620670286463,
+          "fraction_removed": 0.3725901666593676
+        },
+        "space_rate": 0.20831773076202958
+      },
+      "Voynich coalesced": {
+        "both": {
+          "accuracy": 0.9545093322451084,
+          "fraction_removed": 0.7531485677736076,
+          "fraction_removed_ci95": [
+            0.7421645511650932,
+            0.7639616620134073
+          ]
+        },
+        "boundaries": 46559,
+        "left": {
+          "accuracy": 0.9456388668141498,
+          "fraction_removed": 0.6869533989243602
+        },
+        "right": {
+          "accuracy": 0.8693700466075303,
+          "fraction_removed": 0.4059522904721772
+        },
+        "space_rate": 0.19117678644300778
+      },
+      "Voynich eva": {
+        "both": {
+          "accuracy": 0.9594829584975655,
+          "fraction_removed": 0.7656054477984094,
+          "fraction_removed_ci95": [
+            0.7545715174485814,
+            0.7758785209000817
+          ]
+        },
+        "boundaries": 51756,
+        "left": {
+          "accuracy": 0.9492232784604684,
+          "fraction_removed": 0.6873660429267361
+        },
+        "right": {
+          "accuracy": 0.8758018394002628,
+          "fraction_removed": 0.4224164564869486
+        },
+        "space_rate": 0.17198006028286575
+      },
+      "voynich_eva_exceeds_all_languages": true
+    },
+    "B": {
+      "French": {
+        "both": {
+          "accuracy": 0.9271570966748769,
+          "fraction_removed": 0.6256232614436573,
+          "fraction_removed_ci95": [
+            0.6105994232077556,
+            0.6437025534899732
+          ]
+        },
+        "boundaries": 103936,
+        "left": {
+          "accuracy": 0.8433170412561576,
+          "fraction_removed": 0.314299160890287
+        },
+        "right": {
+          "accuracy": 0.8691310036945813,
+          "fraction_removed": 0.3876374636914701
+        },
+        "space_rate": 0.19305149322660098
+      },
+      "German": {
+        "both": {
+          "accuracy": 0.9354449020916266,
+          "fraction_removed": 0.6904236643869278,
+          "fraction_removed_ci95": [
+            0.6608220978761035,
+            0.7231327094358655
+          ]
+        },
+        "boundaries": 86918,
+        "left": {
+          "accuracy": 0.8361098966842311,
+          "fraction_removed": 0.38684893483694616
+        },
+        "right": {
+          "accuracy": 0.8500655790515198,
+          "fraction_removed": 0.3989253881253413
+        },
+        "space_rate": 0.23084976644653582
+      },
+      "Latin": {
+        "both": {
+          "accuracy": 0.9460418946515816,
+          "fraction_removed": 0.6729692056931564,
+          "fraction_removed_ci95": [
+            0.6527190782834674,
+            0.6910678918317422
+          ]
+        },
+        "boundaries": 116053,
+        "left": {
+          "accuracy": 0.8767804365246913,
+          "fraction_removed": 0.3609941144827771
+        },
+        "right": {
+          "accuracy": 0.8792620612995786,
+          "fraction_removed": 0.41802684209523644
+        },
+        "space_rate": 0.17289514273650833
+      },
+      "Occitan": {
+        "both": {
+          "accuracy": 0.9219865230305448,
+          "fraction_removed": 0.6255025844978727,
+          "fraction_removed_ci95": [
+            0.6174328173237292,
+            0.632260266430026
+          ]
+        },
+        "boundaries": 90228,
+        "left": {
+          "accuracy": 0.8025668306955712,
+          "fraction_removed": 0.2526272707413243
+        },
+        "right": {
+          "accuracy": 0.8533714589706078,
+          "fraction_removed": 0.3892225449316904
+        },
+        "space_rate": 0.22238107904419915
+      },
+      "Voynich coalesced": {
+        "both": {
+          "accuracy": 0.9673539194194573,
+          "fraction_removed": 0.8287111235854656,
+          "fraction_removed_ci95": [
+            0.8152655177347728,
+            0.8407624062091289
+          ]
+        },
+        "boundaries": 105832,
+        "left": {
+          "accuracy": 0.9588782220878374,
+          "fraction_removed": 0.7830564619954781
+        },
+        "right": {
+          "accuracy": 0.8699826139541915,
+          "fraction_removed": 0.41300441861173065
+        },
+        "space_rate": 0.1895929397535717
+      },
+      "Voynich eva": {
+        "both": {
+          "accuracy": 0.9702246652670459,
+          "fraction_removed": 0.836431493321899,
+          "fraction_removed_ci95": [
+            0.8238073986750477,
+            0.84747461477681
+          ]
+        },
+        "boundaries": 114793,
+        "left": {
+          "accuracy": 0.9614523533664945,
+          "fraction_removed": 0.7856840863692277
+        },
+        "right": {
+          "accuracy": 0.8754018102149086,
+          "fraction_removed": 0.42360990479289995
+        },
+        "space_rate": 0.17479288806808777
+      },
+      "voynich_eva_exceeds_all_languages": true
+    }
+  },
+  "authorship": "Flo's Lobster",
+  "bootstrap_draws": 2000,
+  "date": "2026-12-07",
+  "environment": {
+    "numpy": "2.4.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.3"
+  },
+  "input_sha256": {
+    "research/corpora/german_ref/audit.json": "11514c3433146e387df121c14af82ee90b93b0999ef6612a42d4d93013c19421",
+    "research/corpora/german_ref/words.json.gz": "3959d825561df933f4527c9ed87c6e1995b893005066bb93bb033e0b694df764",
+    "research/corpora/latin_alc/audit.json": "f86d87aa09b58c46ab014d5219b09201dd241aa2a9e71f9716abf4bb4e9b779e",
+    "research/corpora/latin_alc/words.json.gz": "183cf44fb5c2419a0c1b869a0b766d7a0c6bd271b0ccea17c5427167fb61acbe",
+    "research/corpora/occitan_cometa/audit.json": "a21bbf00fb87bbc0502f2b566b9e7e909c0ade230a06da0fd964a79c88aaf166",
+    "research/corpora/occitan_cometa/words.json.gz": "2ae011b0c3457a1a8f589959c196202dfde998b5e849679bc36a80a534bbb220",
+    "research/diagnostics/run.py": "e6cb9ac43d328c20325257b279c15021a6de8a35c5234d5ea12a41205b486726",
+    "research/letter_stream/PROTOCOL.md": "1dafc50583c18f65c5ba1c05d7a84c677cccb0a03e710204c9ced8c4f0769fd9",
+    "research/metadata_audit/faces.csv": "8538b4bbc02e0538834c331551bb84bd955c26ad629298f992c23c83ff3f8f32",
+    "research/old_french/analysis/corpus_audit.json": "99e7300a41f2e066ce20a91b6203738f7f2f7df4f1dcf4ee7f15e560c8684fb0",
+    "research/old_french/analysis/corpus_words.json.gz": "bbea49c641f10d9779188f5f5593e8c5b990a7a3507d2a11481e8aabca3832a2",
+    "research/old_french/analysis/resume_state/voynich_segments.pkl.gz": "0147e74dfa274a50b56e7d651dbf70028ce694974272b5980734dd300c3497bd",
+    "research/results/H_records.jsonl": "2cd55f23e99127cd00bd73aa522ba1a35d51f93f0b2496d38590f13939432080",
+    "research/signature/battery.py": "2822e43ed157f29ba63ba7dee01659ea2eb8d34c67325468612a4009cf2271e5"
+  },
+  "protocol_sha256": "1dafc50583c18f65c5ba1c05d7a84c677cccb0a03e710204c9ced8c4f0769fd9",
+  "reps": 19,
+  "script_sha256": "ed75a549e43c83a7a33fcd5c95a4ea87c631d2c60a6ec478f900aa80a07aa886",
+  "seed": 29061408,
+  "study": "Study 2d / checkpoint 29",
+  "words_per_text_cap": 30000
+}

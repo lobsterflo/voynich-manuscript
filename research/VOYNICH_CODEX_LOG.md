@@ -534,3 +534,22 @@ Authorship: Flo's Lobster. Tests the maintainer's proposal of a recursive or run
 **Validation:** `validate.py --rerun` passes: fixtures; hashes; M3 reproduces Study 2b D4; verdicts follow the frozen rules; full rerun byte-identical (macOS arm64, CPython 3.12.3).
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 29 — Study 2d: are Voynich tokens letters of a continuous plaintext?
+
+Authorship: Flo's Lobster. Tests the maintainer's question whether the text is continuous letter by letter. Exploratory; protocol frozen and committed before computing (0201b6a). Motivated in part by an informal check, after checkpoint 28, that word-edge letters in four languages differ from word-internal letters by JSD 0.14–0.27. Files in `research/letter_stream/`.
+
+**T1, boundary signature.** Within lines, the coupling after an ending is correlated with how line-final-like that ending is, and the coupling into a start with how line-initial-like it is.
+- **B, present** in both encodings: r_fwd −0.27 [−0.42, −0.12], r_bwd −0.44 [−0.59, −0.26].
+- **A, not present:** r_fwd −0.31 [−0.57, −0.07], r_bwd −0.00 [−0.23, 0.17].
+- **French letters in word-aligned lines** (calibration, no cipher): r_fwd −0.67, r_bwd −0.30; line-start and line-end JSD 0.16 / 0.23; cross-line coupling 0.04 against 0.61–0.65 within lines.
+
+So a letter-level reading reproduces the Voynich line-edge effects and the loss of coupling at line breaks without tuning, but couples 3–7× more strongly than Voynich tokens. Line ends coincide with a unit boundary that also occurs inside lines; a plaintext word is one candidate, a phrase or item boundary another.
+
+**T2, space predictability.** The two glyphs on each side remove 0.77 (A) / 0.84 (B) of the uncertainty about where spaces fall, against 0.56–0.73 for French, Latin, German and Occitan on the same skeleton. A token's last two glyphs alone remove 0.69 / 0.79, against 0.25–0.49 in the languages. Voynich token endings are self-delimiting.
+
+**Consequence:** Study 3's lead French family is a verbose homophonic letter code with word-aligned lines and closed terminal glyphs. It must dilute coupling to Voynich levels while keeping the line-edge effects, the boundary signature, the distance-2 memory and the self-delimiting endings, under identical scoring for comparator languages and nonsemantic generators. Currier A may need a different setting.
+
+**Validation:** `validate.py --rerun` passes: fixtures; hashes; T1 mean gain reproduces Study 2b within-line gain; verdicts follow the frozen rules; full rerun byte-identical (macOS arm64, CPython 3.12.3).
+
+Flo's Lobster

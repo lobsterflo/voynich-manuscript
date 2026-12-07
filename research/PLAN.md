@@ -73,6 +73,10 @@ Added after `research/ideas/TRIAGE.md`; see `diagnostics/REPORT.md`. The edge co
 
 The maintainer's proposal of a cipher that resets each line and carries a text-dependent state along it; see `line_state/REPORT.md`. The evidence for a carried state is weak but positive: distance-2 information not mediated by the intervening word, line cohesion, and in B a similarity peak at distances 2–4. Run-length coding is not supported. Study 3 adds a line-resetting, text-dependent cipher family (French and comparator plaintexts) and scores every generator on these statistics as well.
 
+### Study 2d: continuous letter stream (done, checkpoint 29)
+
+See `letter_stream/REPORT.md`. In Currier B, glyphs typical of line edges mark weakly coupled junctions inside lines, as a letter-level code with word-aligned lines predicts. French letters laid out that way reproduce the line-edge effects and the loss of coupling at line breaks, but couple 3–7× more strongly than Voynich tokens. Token endings are self-delimiting. The lead French family in Study 3 is therefore a verbose homophonic letter code with word-aligned lines and closed terminal glyphs, which must dilute coupling to 0.08–0.22 bits without tuning on held-out statistics.
+
 ### Study 3: forward simulation (central study, 1–2 weeks)
 
 Implement each family as a parameterised encoder. Encrypt 14th–15th-century French prose, and the comparator languages, at Voynich size. Fit each family's parameters on the fit statistics only, with a fixed search budget per family and language. Then compare predicted and observed held-out statistics, using the spread across simulation replicates as the yardstick.
