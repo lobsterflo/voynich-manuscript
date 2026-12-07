@@ -1,0 +1,42 @@
+{
+  "A": {
+    "cross_line": {
+      "H_cur_first": 3.0113971871727054,
+      "H_prev_last": 2.714095842118209,
+      "events": 1356,
+      "plugin_MI": 0.06309126914076035
+    },
+    "cross_segment": {
+      "H_cur_first": 2.5412726893050803,
+      "H_prev_last": 2.6651192820624385,
+      "events": 534,
+      "plugin_MI": 0.13998790153434193
+    },
+    "within": {
+      "H_cur_first": 2.9358695488631663,
+      "H_prev_last": 2.5953494783301476,
+      "events": 8901,
+      "plugin_MI": 0.12919866209933417
+    }
+  },
+  "B": {
+    "cross_line": {
+      "H_cur_first": 3.135942142026868,
+      "H_prev_last": 2.4410351071231755,
+      "events": 2337,
+      "plugin_MI": 0.0684468741994646
+    },
+    "cross_segment": {
+      "H_cur_first": 2.697077429039058,
+      "H_prev_last": 2.221127885181759,
+      "events": 211,
+      "plugin_MI": 0.3383582850425322
+    },
+    "within": {
+      "H_cur_first": 3.0772226678364407,
+      "H_prev_last": 2.211468161870103,
+      "events": 20065,
+      "plugin_MI": 0.23727882100126596
+    }
+  }
+}

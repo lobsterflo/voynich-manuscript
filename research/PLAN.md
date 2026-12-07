@@ -65,6 +65,10 @@ Define about ten statistics and compute them for Currier A, Currier B and all pr
 
 Split them before any simulation into fit statistics, which may be used to set encoder parameters, and held-out statistics, which may not. The edge gain, word-order gain and line effects go in the held-out set.
 
+### Study 2b: diagnostics from the independent hypotheses (done, checkpoint 27)
+
+Added after `research/ideas/TRIAGE.md`; see `diagnostics/REPORT.md`. The edge coupling stops at line breaks, which is compatible with a French letter-level code only if lines end at plaintext word boundaries. Study 3 should test the sharper prediction that within-line junctions split into word-internal (coupled) and word-boundary (uncoupled) classes. Line effects are edge-only. Closed-syllable and sorted-letter hypotheses are rejected.
+
 ### Study 3: forward simulation (central study, 1–2 weeks)
 
 Implement each family as a parameterised encoder. Encrypt 14th–15th-century French prose, and the comparator languages, at Voynich size. Fit each family's parameters on the fit statistics only, with a fixed search budget per family and language. Then compare predicted and observed held-out statistics, using the spread across simulation replicates as the yardstick.

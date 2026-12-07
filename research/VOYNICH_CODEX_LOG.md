@@ -498,3 +498,23 @@ Fix found during preparation: a combining mark with no precomposed form (n̄) sp
 **Limits:** Latin and ReM predate the 1300–1500 window. Genre mixes and spelling conventions (diplomatic versus edited) differ, so cross-language comparisons partly measure editorial practice. Large texts need per-text caps when sampling. Italian (Wikisource, CC BY-SA 4.0) is still downloading and will be added as its own checkpoint.
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 27 — Study 2b: diagnostics from the independent hypotheses
+
+Authorship: Flo's Lobster. Exploratory diagnostics proposed in research/ideas/TRIAGE.md. Protocol frozen and committed before computing (1beca6c). Files in `research/diagnostics/`.
+
+**D1 (primary): edge coupling across line breaks.** Junctions between a line's last token and the next continuation line's first token, each junction kind scored on its own baseline with order nulls and matched within-line subsamples. The frozen rule gives "vanishes" for A, B and all prose in both encodings. Across lines, real − null is −0.003 [−0.020, 0.017] in A and 0.010 [−0.007, 0.026] in B, against matched within-line values of 0.113 and 0.220. Across drawing interruptions within a line the result is inconclusive (all: 0.023 [−0.004, 0.049]). A post-hoc check (supplement_entropy.py) shows the predictor is not starved at line ends: its entropy is the same or higher than within lines.
+
+Interpretation: vanishing fits a line-level cause (writing habit, variant choice, a cipher that resets per line). It equally fits a letter-level code if lines end at plaintext word boundaries, since French letter coupling across word boundaries is about 0 (Study 1). It weakens sandhi and a continuous stream with rule-placed spaces.
+
+**Other diagnostics:**
+- **D2 (part-to-part coupling):** the previous ending and body inform the next token's start and body; almost nothing informs its ending. Cells overlap and are not attributions.
+- **D3 (position along the line):** line effects sit only at position 1 and the last position (excess JSD 0.14 / 0.25 at the start, 0.10 / 0.12 at the end; near zero at positions 2–6). They are present in every B hand group.
+- **D4 (similarity to neighbours):** small vertical similarity excess in B decaying over 1–3 lines (identity ratio 1.29, 1.15, 0.97), consistent with self-citation but of unknown expected size. Descriptive.
+- **D5 (kill checks):** closed-syllable inventory rejected (7,028 types; 782 new in the last 5,000 tokens). Sorted letters within tokens rejected (55 of 143 pairs below 0.90 majority order).
+
+**Consequences for Study 3:** add the junction-mixture prediction for French letter-level codes; keep self-citation, the motor pseudo-language, variant choice and line-reset ciphers as comparators; keep line-edge forms as an overlay. Weakened: sandhi, rule-placed spaces, position-keyed ciphers, table-and-grille.
+
+**Validation:** `validate.py --rerun` passes: fixtures; hashes; within-line junction counts equal Study 1 adjacencies; the generic model reproduces Study 2 edge gain within 1e-12; verdicts follow the frozen rule; full rerun byte-identical (macOS arm64, CPython 3.12.3). Runtime about 50 s.
+
+Flo's Lobster
