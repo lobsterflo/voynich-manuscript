@@ -77,6 +77,10 @@ The maintainer's proposal of a cipher that resets each line and carries a text-d
 
 See `letter_stream/REPORT.md`. In Currier B, glyphs typical of line edges mark weakly coupled junctions inside lines, as a letter-level code with word-aligned lines predicts. French letters laid out that way reproduce the line-edge effects and the loss of coupling at line breaks, but couple 3–7× more strongly than Voynich tokens. Token endings are self-delimiting. The lead French family in Study 3 is therefore a verbose homophonic letter code with word-aligned lines and closed terminal glyphs, which must dilute coupling to 0.08–0.22 bits without tuning on held-out statistics.
 
+### Study 2e: keyed per-word offset, page counter, A/B (done, checkpoint 30)
+
+The maintainer's keyed, hand-operable per-word-offset proposal; see `key_structure/REPORT.md`. A page counter acting on glyphs and a periodic key block are excluded. On matched herbal pages, A and B have identical word construction (h2 2.10 both) and differ in the between-word layer: edge gain 0.06 against 0.15, adjacent repeats 1.44 against 0.88, space predictability 0.74 against 0.78. Study 3 therefore models one word-construction layer with A/B-specific between-word parameters. Every cipher family must be hand-operable: a few small tables, one lookup per letter, at most one rule per word, and state no richer than the previous word's ending or a simple counter. Simulations include a few percent scribal errors.
+
 ### Study 3: forward simulation (central study, 1–2 weeks)
 
 Implement each family as a parameterised encoder. Encrypt 14th–15th-century French prose, and the comparator languages, at Voynich size. Fit each family's parameters on the fit statistics only, with a fixed search budget per family and language. Then compare predicted and observed held-out statistics, using the spread across simulation replicates as the yardstick.

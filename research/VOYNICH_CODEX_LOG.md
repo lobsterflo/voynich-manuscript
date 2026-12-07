@@ -553,3 +553,20 @@ So a letter-level reading reproduces the Voynich line-edge effects and the loss 
 **Validation:** `validate.py --rerun` passes: fixtures; hashes; T1 mean gain reproduces Study 2b within-line gain; verdicts follow the frozen rules; full rerun byte-identical (macOS arm64, CPython 3.12.3).
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 30 — Study 2e: page counter, key period and A/B parametrisation
+
+Authorship: Flo's Lobster. Tests parts of the maintainer's proposal: a hand-operable cipher with a known text as key, a per-word offset from the previous word, a reset each line, possibly a per-page counter, and Currier A and B as one plaintext language under differently parametrised encodings. The maintainer added that the per-word offset would have been manageable by hand. Exploratory; protocol frozen and committed before computing (7abd871). Files in `research/key_structure/`.
+
+**Results (basic EVA):**
+- **P1, page counter.** Consecutive matched pages differ by excess JSD 0.014 [0.011, 0.018] (A, 14 pairs) and 0.010 [0.008, 0.012] (B, 48 pairs), against 0.34 / 0.28 for a one-step relabelling per page. A counter acting on glyph identities is excluded in both by the frozen rule.
+- **P2, key period.** Excess first-glyph matching only at short lags within lines, and a broad, slowly declining excess across the page stream. No repeating period.
+- **P3, A versus B.** Herbal pages, A subsampled to B's size. Relabelling-invariant word-construction statistics are essentially equal (h2 within token 2.10 / 2.10; length 4.82 ± 1.73 / 4.92 ± 1.72; types per token 0.389 / 0.391). The Study 2 difference in h2 (2.14 / 2.00) was a section effect. Between-word statistics differ with separate intervals: edge gain 0.059 / 0.145, adjacent repeat ratio 1.44 / 0.88, space predictability 0.738 / 0.776.
+
+**Assessment:** A and B are not the same text under two keys, since a relabelling cannot change junction coupling. They fit one word-building system with different between-word rules, which is where the maintainer's per-word offset would act. They equally fit different scribal habits (hand nested in language) or text types.
+
+**Consequences for Study 3:** drop the page counter on glyphs and periodic key blocks; model one word-construction layer with A/B-specific between-word parameters; admit only hand-operable families (a few small tables, one lookup per letter, at most one rule per word, state no richer than the previous ending or a simple counter); simulate a few percent scribal errors.
+
+**Validation:** `validate.py --rerun` passes: fixtures; hashes; P3 herbal edge gains equal Study 1 V3; P1 verdicts follow the frozen rule; full rerun byte-identical (macOS arm64, CPython 3.12.3).
+
+Flo's Lobster
