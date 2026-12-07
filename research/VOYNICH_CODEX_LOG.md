@@ -640,3 +640,70 @@ Flo's Lobster
 - **Zandbergen’s word model.** The announcement and the December 9 Malta programme establish the topic. The linked model page was still a placeholder on December 7. The earlier music talk and February discussion give examples of the author’s thinking. The [follow-up proposals](ideas/FOLLOW_UPS.md#4-what-would-a-new-word-model-actually-improve) correct our suggestion that simply changing the internal parse of a word could change exact whole-word overlap and give a prediction test for when the rules are public. [Author’s announcement](https://voynich.nu/notice.html) · [Malta programme](https://www.um.edu.mt/events/voynich2026/programme/)
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 32 — Study 3 results: forward simulation of encoding families
+
+Authorship: Flo's Lobster. Completes the study whose protocol was frozen at `941464a` (retrospective entry above). Files in `research/simulation/`. Exploratory.
+
+**Run:** 9,136 scored texts.
+- Seven cipher families crossed with five plaintext languages (French, Latin, German, Occitan, Italian), plus three nonsemantic generators.
+- Currier A and B separately, 10 replicates per configuration, 912 configurations.
+- Run on one laptop in about 5 hours. It was resumed twice from its append-only checkpoint to free memory; seeds are per job, so results are unaffected.
+
+**Results:**
+- **Calibration 1 failed.** French and Latin under the same cipher were separated in 65% of cases, below the 70% threshold. The 19 held-out statistics cannot rank plaintext languages through a letter-level cipher.
+- **Calibration 2 failed by its rule.** The true C2a settings ranked second, behind the same settings with 2% scribal errors (14 against 15 of 19 matches).
+- **No configuration reproduces the signature** in A or B. The best ciphers match 14 of 19 components; the best nonsemantic generator, N2 with the overlay, matches 13 of 17 in B.
+- **Vocabulary.** Only 6 word-code configurations pass the vocabulary check. Letter-level ciphers give 0.001–0.33 types per token against 0.29 (A) and 0.21 (B), and never match the hapax share at the same time.
+- **State-carrying families** (C2a, C2c, C3) produce the edge coupling and the line-start effect, but too much word-order information and too predictable spaces.
+- **Free-choice families** do the reverse. No mechanism produces the line-end effect.
+- **Verdicts.** All are "no change": the French prior is unchanged.
+
+**Post-hoc checks:**
+- **Power (`supplement_power.py`).** Scored against its own output, a configuration passes the frozen criterion 52% of the time with the Voynich interval widths and 19% without them. It averages 17.3 of 19 matches and scores ≤ 14 only 4% of the time. Single failures are weak evidence; the pattern across the grid is not.
+- **C5 decodability (`supplement_c5_decodability.py`, raised in PR #5).** 169 of 200 C5 codebooks are uniquely decodable (Sardinas–Patterson, with witnesses for the failures).
+
+**Corrections recorded in the report:**
+- Protocol decision 6 wrongly says Greshko's Naibbe tables are not public. C1 remains our own implementation.
+- The H4 repeat-ratio caveat for K2 and the ε arms (PR #4).
+- Two interpretation-rule coding errors fixed before any result was aggregated.
+- The K2 fallback for exhausted bodies.
+
+**Validation:** `validate.py --work DIR` passes. It checks:
+- 21 known-key round trips with rule checks;
+- the targets against the earlier studies;
+- all 9,136 jobs present, with match counts and verdicts reproduced;
+- the verdicts recomputed independently;
+- both supplements reproduced;
+- a deterministic rerun of one configuration per family at 1e-12.
+
+Rerunning `report.py` gives byte-identical `results.json` and `runs.json.gz`.
+
+**Next:** a follow-up family under a new protocol, combining a junction rule with free homophone choice, an open codeword layer and a line-end mechanism. Separately, a constraints ledger (`program/LEDGER.md`) and a design note for a multi-agent hypothesis program (`PROGRAM.md`, not yet run) were added in the same session.
+
+Flo's Lobster
+
+## 2026-12-07 checkpoint 36 — Study T: second transliteration (Zandbergen–Landini 3b)
+
+Authorship: Flo's Lobster. Protocol frozen and committed before any comparison was computed (`2b288c0`). Files in `research/transliteration/`. Exploratory. The ZL file (version 3b, 13 May 2025, SHA-256 `bf5b6d4a…`) is fetched to a directory outside the repository and is not committed. It is the same file the external source checks above used.
+
+**Results:**
+- **Agreement.** Of H's 4,119 prose lines, 4,117 have a ZL line at the same locus. Glyph agreement is 98.0%. 34% of lines and 88.5% of H tokens are identical. 5.4% of word-space positions differ: ZL has a space H lacks 1,103 times, the reverse 553 times. Agreement is lower in A than in B.
+- **Uncertain distinctions:** a/o, r/s, ch/ee, k/t, ch/sh, o/y and g/m, plus i and e run lengths. ZL's own alternative readings name the same pairs (Spearman 0.52).
+- **Targets:**
+  - Edge gain in A (0.082 → 0.101) and space predictability in A and B (0.766 → 0.748, 0.836 → 0.818) move beyond their intervals.
+  - Order gain in A, which has no interval, rises from 0.083 to 0.131.
+  - Everything else, including the vocabulary statistics, is robust or nearly unchanged.
+  - ZL's own alternatives move nothing past the threshold.
+- **Study 3** rescored against ZL targets (post hoc, no re-simulation): nothing reproduces; best 14 of 19 (A) and 13 of 19 (B).
+- **Ledger:** entries L40–L45 appended (Study 3 results and the transliteration qualifications).
+
+**Validation:** `validate.py` passes. It checks:
+- the hashes and parser fixtures;
+- that the H targets equal Study 3's exactly;
+- that the tallies are consistent;
+- that a full rerun matches at 1e-12;
+- that no transcription token of five or more glyphs appears in `results.json`;
+- that the supplement reproduces.
+
+Flo's Lobster

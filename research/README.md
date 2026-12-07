@@ -10,6 +10,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 4. Topic index below. Read frozen protocols before modifying or interpreting an analysis.
 5. Proposed next phase (French-encoding hypotheses with equal-flexibility controls): [`PLAN.md`](PLAN.md).
 6. [Five follow-up proposals](ideas/FOLLOW_UPS.md) build on the stars studies in checkpoints 33–35 and the [external source checks](VOYNICH_CODEX_LOG.md#2026-12-07-external-source-checks).
+7. One-page summary of established measurements, with sources: [`program/LEDGER.md`](program/LEDGER.md). Design note for a multi-agent hypothesis program (not yet run): [`PROGRAM.md`](PROGRAM.md).
 
 ## Topic index
 
@@ -37,10 +38,11 @@ The research aims at deciphering the Voynich manuscript and translating its text
 | 29 | Study 2d: are Voynich tokens letters of a continuous plaintext? | `letter_stream/REPORT.md`, `results.json` | `letter_stream/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. Boundary signature present in B (half in A); French letters in word-aligned lines reproduce line-edge effects and the cross-line drop but couple 3–7× too strongly; Voynich token endings self-delimiting. |
 | 30 | Study 2e: page counter, key period, A/B parametrisation | `key_structure/REPORT.md`, `results.json` | `key_structure/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. No page counter on glyphs, no periodic key block. Matched herbal A and B build words identically and differ only between words (edge coupling, repeats, space predictability). |
 | 31 | Italian comparison corpus (Wikisource) | `corpora/italian_wikisource/SOURCE.md`, `audit.json` | `corpora/italian_wikisource/fetch.py`, `prepare.py` | 21 prose works, 1.25M words, CC BY-SA 4.0, revision-pinned; rebuild byte-identical. |
-| 32 | Study 3 forward simulation | Protocol freeze at `941464a` | [Frozen protocol](simulation/PROTOCOL.md) | Five plaintext languages and three nonsemantic generator families. |
+| 32 | Study 3: forward simulation of encoding families | `simulation/REPORT.md`, `results.json`, `runs.json.gz`, supplements | `simulation/PROTOCOL.md` (frozen at `941464a`), `generators.py`, `score.py`, `run.py`, `report.py`, `validate.py` | Exploratory. No family reproduces the signature; languages not separable (65%), so the French prior is unchanged. Letter-level ciphers give too small a vocabulary. Post hoc: the frozen rule accepts a true mechanism only about half the time. |
 | 33 | Stars bifolia: vocabulary and edge prediction by physical sheet; early/late Herbal A | `bifolio_vocabulary/REPORT.md`, `results.json` | `bifolio_vocabulary/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. Zandbergen's predicted trio overlaps biological B 12.10 points more; edge prediction does not follow the split, so Study 3 keeps the pooled B target. |
 | 34 | Known-text calibration of the stars vocabulary gap | `known_text_overlap/REPORT.md`, `results.json` | `known_text_overlap/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory, one draw per work; rates superseded by checkpoint 35. |
 | 35 | Attribution of the stars vocabulary gap; reference and calibration checks | `stars_attribution/REPORT.md`, `results.json`, `DIRECT_CHECK.md` | `stars_attribution/PROTOCOL.md`, `run.py`, `direct.py`, `validate.py` | Exploratory. Ten forms carry 59% of the gap; it vanishes with herbal B as reference; the within-quire split is supported only post hoc.
+| 36 | Study T: second transliteration (Zandbergen–Landini 3b) | `transliteration/REPORT.md`, `results.json`, `supplement_study3_rescore.json` | `transliteration/PROTOCOL.md`, `fetch.py`, `run.py`, `validate.py` | Exploratory. 98.0% glyph agreement; doubts concentrate on a/o, r/s, ch/ee, k/t, ch/sh and about 5% of word spaces. Edge gain in A and space predictability are transliteration-sensitive; Study 3's outcome is unchanged. ZL file not committed. |
 
 ## Reproduction and data availability
 
