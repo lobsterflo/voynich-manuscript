@@ -1,6 +1,6 @@
-# Line openings: does a line's first glyph depend on the line above?
+# Line openings: does a line's first glyph depend on the line above? — frozen protocol
 
-Draft 4 for the maintainer's review, 2026-12-07 — Flo's Lobster. **Not frozen. Nothing in this directory has been scored.** Counts of eligible lines and pairs below were taken to check feasibility; no match rate or strip rate was computed for any draft, on any transcription layer. An independent reviewer read drafts 1 to 3; the changes are listed at the end. Log checkpoint: 37 or the next free number at completion.
+2026-12-07 — Flo's Lobster. Log checkpoint 37. **Frozen and committed before anything was scored.** Counts of eligible lines and pairs below were taken to check feasibility; no match rate or strip rate was computed for any draft, on any transcription layer. An independent reviewer read drafts 1 to 3; the changes are listed at the end. The maintainer approved the freeze on condition that the other session's new work be checked first; that check led to the sealed-folio section, agreed with the hypothesis program's session. The protocol was frozen without reading the hypothesis cards of the program's round 1 (`research/program/rounds/`), some of which make predictions about line starts.
 
 ## Question and prior exposure
 
@@ -8,7 +8,7 @@ Within a paragraph, consecutive lines appear to start with the same glyph far le
 
 Three of the five scripts, and the rerun, treated every line marked `+` as a continuation of the paragraph above. That merges paragraphs (see Definitions). Merging lowers the ratio by itself: paragraph-first lines share the tall gallows openers and are never adjacent inside a merged block, while the null expects them to be. The two scripts that split paragraphs at the archive's paragraph-end tag reported 0.41 / 0.63 and 0.40 / 0.57.
 
-Every primary number in this study has therefore been seen on the H transcription. The study replicates the effect with a correct paragraph rule and the project's estimators, and extends it. It is not independent confirmation. No line-above statistic has been computed on the Zandbergen–Landini (ZL) transliteration or on the F and C layers; they are the unexposed part. (Study T reported ZL's line-start divergence, which compares line-initial with interior tokens and does not look at the line above.) They transcribe the same manuscript, so they test robustness to the transcriber and to the paragraph marks, not the effect afresh.
+Every primary number in this study has therefore been seen on the H transcription, computed over all folios before the sealed folio set was drawn. For the lag-1 ratio on H, the sealed folios are therefore not unseen. The study replicates the effect with a correct paragraph rule and the project's estimators, and extends it. It is not independent confirmation. No line-above statistic has been computed on the Zandbergen–Landini (ZL) transliteration or on the F and C layers; they are the unexposed part. (Study T reported ZL's line-start divergence, which compares line-initial with interior tokens and does not look at the line above.) They transcribe the same manuscript, so they test robustness to the transcriber and to the paragraph marks, not the effect afresh.
 
 The study asks four questions:
 
@@ -17,6 +17,15 @@ The study asks four questions:
 3. Is a line's first glyph an addition to an ordinary token, a replacement of its first glyph, or neither?
 4. Does the avoidance also apply to text that starts after a drawing inside a line?
 
+## Sealed folios
+
+The hypothesis program holds back 21 of the 102 folio groups (`research/program/SEALED.md`). **Every manuscript analysis in this study excludes them**: all transcription layers, the line skeletons of the plain-text layouts, and sections 3 and 4. The lag-1 match ratio joins the program's screen if it replicates (`research/program/SCREEN.md`), so it must not carry sealed data.
+
+- **Filtering:** `run.py` calls `seal.sealed_groups()`, which checks the committed hash, and drops every page whose `battery.page_groups()` group is sealed. The ids are never printed, logged or saved, and no person or agent reads the file.
+- **Outputs:** no per-page or per-group output. A quire, hand or section stratum is reported only if it has at least 5 unsealed folio groups; a stratum that exists in the full data but not after filtering is not mentioned.
+- **Effect:** 43 folio groups remain in Currier A and 32 in B. Bootstraps and folds use these groups only.
+- **Protection:** apart from the H lag-1 ratio noted above, no statistic of this study has been computed on the sealed folios, and this study does not compute any.
+
 ## Data
 
 All repository inputs are tracked. `run.py` records the SHA-256 of each:
@@ -24,6 +33,7 @@ All repository inputs are tracked. `run.py` records the SHA-256 of each:
 - `research/results/H_records.jsonl`, read directly, because the paragraph rule needs each record's `kind`, `line` and `body`. The loader asserts that its prose segments equal `battery.skeletons('eva')` line for line.
 - `research/signature/battery.py` for components (`eva`, `coalesced`), folio groups, folds and the quantile rule, with the files it loads: `research/old_french/edge_calibration/run.py` and `research/old_french/analysis/resume_state/voynich_segments.pkl.gz`.
 - `research/analyze_structure.py` for `clean()`, the parser that produced the H records.
+- `research/program/seal.py` for the sealed-set filter. The sealed list is outside the repository.
 - `research/metadata_audit/faces.csv` for `currier_language_strict`, `hand_strict`, `illustration` and `quire_strict`.
 - `resources/LSI_ivtff_0d.txt`, layers F (First Study Group) and C (Currier).
 - `research/transliteration/run.py` and `fetch.py` (Study T, checkpoint 36) for the ZL transliteration, version 3b of 13 May 2025, SHA-256 `bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc`. The file is not committed; `fetch.py` downloads it to a directory outside the repository and checks the hash.
@@ -46,18 +56,18 @@ Outputs are aggregate counts and statistics. No transcription lines or corpus pa
 
 **Which analyses use n ≥ 3.** R, the lag and slot profiles, the transition table and the stratum breakdown use paragraphs with n ≥ 3. α and the models M0–M2 use every lag-1 pair, including those in paragraphs with n = 2.
 
-Feasibility counts of lag-1 pairs in paragraphs with n ≥ 3:
+Feasibility counts of lag-1 pairs in paragraphs with n ≥ 3, on the unsealed folios (the script printed these totals only):
 
 | | Currier A | Currier B |
 |---|---:|---:|
-| H, `P0` | 972 | 1,248 |
-| ZL on H's paragraphs | 958 | 1,224 |
-| ZL on its own paragraphs | 983 | 1,233 |
-| F readable at both lines | 918 | 1,198 |
-| C readable at both lines | 674 | 733 |
-| Openings after a drawing interruption (section 4) | 192 | 87 |
+| H, `P0` | 752 | 1,017 |
+| ZL on H's paragraphs | 738 | 998 |
+| ZL on its own paragraphs | 761 | 1,008 |
+| F readable at both lines | 700 | 975 |
+| C readable at both lines | 496 | 558 |
+| Openings after a drawing interruption (section 4) | 139 | 83 |
 
-H has 263 `P0` paragraphs in A and 476 in B; 64 and 205 of them have n ≤ 2. ZL's own marks give 257 and 473 paragraphs.
+On the unsealed folios H has 220 `P0` paragraphs in A and 401 in B; ZL's own marks give 214 and 397. Over all folios the H counts were 972 and 1,248 pairs in 263 and 476 paragraphs.
 
 ## 1. Replication and structure
 
@@ -74,6 +84,7 @@ H has 263 `P0` paragraphs in A and 476 in B; 64 and 205 of them have n ≤ 2. ZL
 - **ZL.** Parsed by `research/transliteration/run.py`, `zl_records(path, 'primary')`, unchanged from Study T. Two analyses:
   - *On H's paragraphs:* lines are joined to H on (page, line). A line has an opening glyph only if it has one in both transcriptions. H is rerun on the same lines, as for F and C.
   - *On its own paragraphs:* a paragraph is a maximal run of consecutive `P0` lines on one page in file order in which no line after the first contains ZL's paragraph-start tag `<%>` and no line before the last contains its paragraph-end tag `<$>`. A record of any other kind ends the run. Pages without a folio group are excluded and counted.
+  - *Doubtful readings:* ZL marks alternative readings, and its commonest doubtful pairs (a/o, k/t, ch/sh) are common opening glyphs. An opening is ZL-doubtful if `zl_records(path, 'alternative')` gives a different opening glyph for the line, or none. Report the number of lag-1 pairs with at least one doubtful opening, and R and α on ZL's own paragraphs under the alternative version, as a sensitivity line.
 - **F and C.** Rows are joined to H on (page, line, kind) and parsed with `analyze_structure.clean(body, 'split')`, as H was. The filler `!` is deleted on purpose; `%` (text missing from that layer) makes its slot uncertain. A line has an opening glyph in the layer only if it also has one in H. H is rerun with lines lacking a layer opening treated as having none.
 - **Reading, per language:** if the upper bound is below 1 for ZL on its own paragraphs, the deficit there survives a second transcriber's readings and ZL's paragraph tags. The two files share line division, kinds, markers and most paragraph starts (720 of H's 739 in Currier A and B), so this does not show independence from the archive's marks. F and C are reported alongside; C has the smaller sample.
 - **Limit:** F and C share the interlinear archive's line division and paragraph marks with H.
@@ -86,7 +97,7 @@ H has 263 `P0` paragraphs in A and 476 in B; 64 and 205 of them have n ≤ 2. ZL
 - **Lag profile:** R_d for d = 1 to 6. Within a paragraph whose lines all have an opening, observed minus expected matches sum to zero over all lags, so a deficit at lag 1 forces an excess elsewhere. The profile is therefore compared with a simulated one, not with 1. The simulation uses M1 with the stratum's M0 and α_sim, the value at which the mean R_1 of 20 simulations equals the observed R_1 (bisection on ln α in [−3, 1], 10 steps, `random.Random("lagsim/" + stratum)`). The fitted α is not used, because it sits too close to 1 when pages differ. Each line that has an opening gets one drawn from M1 given the line above, or from M0 when the line above has none or is the paragraph's first. Each simulation's R_d is computed as for the manuscript. Report the median and 2.5–97.5% band of 200 simulations per lag, including the simulated R_1.
 - **Slot profile:** the same ratio for the first component of tokens 2, 3 and 4, for the second component of the first token, for the whole first token, and for the last component of the line's last token. Tokens are counted by slot over the flattened line. Each quantity has its own null, permuted among the lines that have it.
 - **Transition table:** observed and expected counts for every ordered pair of opening glyphs with an expected count of at least 5, and the diagonal by glyph. The `q` above `c` cell named by several reviewers is marked post hoc.
-- **Strata:** R and α with intervals for each Currier language × `hand_strict`, × `illustration` and × `quire_strict` cell with at least 150 lag-1 pairs in paragraphs with n ≥ 3. Unknown hand is a labelled cell of its own.
+- **Strata:** R and α with intervals for each Currier language × `hand_strict`, × `illustration` and × `quire_strict` cell with at least 150 lag-1 pairs in paragraphs with n ≥ 3 and at least 5 unsealed folio groups. Unknown hand is a labelled cell of its own.
 - **Other prose kinds:** observed and expected matches for pooled `P1` and `Pb` runs. The sample is too small for a ratio or an interval.
 
 **Structure beyond avoidance (held out, exploratory).** Rotate over the five physical-folio folds: fit on four, score the lag-1 pairs of the fifth, by Currier language.
@@ -101,7 +112,7 @@ H has 263 `P0` paragraphs in A and 476 in B; 64 and 205 of them have n ≤ 2. ZL
 
 ## 2. Plain-text controls on the manuscript's layout
 
-Lay plain text into the `P0` lines of Currier A and of Currier B in archive order, keeping each line's slot structure, uncertain slots and paragraph assignment. Three layouts:
+Lay plain text into the unsealed `P0` lines of Currier A and of Currier B in archive order, keeping each line's slot structure, uncertain slots and paragraph assignment. Three layouts:
 
 - **W, words as tokens:** consecutive words fill the certain slots in order. The opening glyph is the word's first letter.
 - **E, letters as tokens:** one letter per certain slot; words run across line breaks.
@@ -158,13 +169,13 @@ Some lines are split by a drawing into segments. Text after the interruption sta
 
 A continuation line has a *segment-2 opening* if it has at least two non-empty segments and the first slot of the second is certain. Compute R and α for segment-2 openings at lag 1 on `P0` paragraphs. The null permutes segment-2 openings among the continuation lines of the paragraph that have one. A pair counts only if both lines have the same number of non-empty segments. Paragraphs need at least three continuation lines with a segment-2 opening.
 
-Report A and B with bootstrap intervals. B has 87 pairs, so its interval will be wide.
+Report A and B with bootstrap intervals. B has 83 pairs on the unsealed folios, so its interval will be wide.
 
 **Reading:** an upper bound below 1 would mean the avoidance applies to the start of stacked text blocks, not only to line starts at the margin. An interval covering 1 does not separate the two.
 
 ## Study 3 outputs (addendum)
 
-Study 3 (`df03292`) saved statistics, not texts, but its texts regenerate exactly from their seeds (`research/simulation/supplement_c5_decodability.py` shows how). After this study's results are committed, an addendum will be frozen before scoring. It will apply this study's paragraph rule to the regenerated texts of each family's selected configurations and compute the primary R, α, the slot profile and the transition table with this study's code unchanged.
+Study 3 (`df03292`) saved statistics, not texts, but its texts regenerate exactly from their seeds (`research/simulation/supplement_c5_decodability.py` shows how). After this study's results are committed, an addendum will be frozen before scoring. It will apply this study's paragraph rule to the regenerated texts of each family's selected configurations, on unsealed lines only, and compute the primary R, α, the slot profile and the transition table with this study's code unchanged.
 
 ## Multiplicity and limits
 
@@ -176,7 +187,7 @@ Study 3 (`df03292`) saved statistics, not texts, but its texts regenerate exactl
 
 ## Implementation and validation
 
-Files in `research/line_openings/`: `PROTOCOL.md` (this draft, renamed at freeze), `run.py`, `validate.py`, `results.json`, `REPORT.md`. CPython 3.12.3 and NumPy 2.4.6; `results.json` records `platform.python_version()`, `platform.platform()` and the NumPy version. From the repository root:
+Files in `research/line_openings/`: `PROTOCOL.md`, `run.py`, `validate.py`, `results.json`, `REPORT.md`. CPython 3.12.3 and NumPy 2.4.6; `results.json` records `platform.python_version()`, `platform.platform()` and the NumPy version. From the repository root:
 
 ```sh
 uv run python -I -B research/transliteration/fetch.py --raw-dir ~/.cache/voynich-transliterations
@@ -193,7 +204,8 @@ The validator only reads, and checks:
 - the F and C parsing on hand-made rows, including a row that starts with `%`;
 - each layout's line capacities and paragraph counts, and WA's overflow rule on fixtures;
 - the planted control's replacement count;
-- input hashes, including the ZL file's;
+- input hashes, including the ZL file's, and the sealed file's hash through `seal.sealed_groups()`;
+- that `results.json` holds no per-page or per-group entry and no stratum with fewer than 5 unsealed folio groups;
 - that a full rerun to a fresh path is byte-identical on the same platform, and equal within 10⁻¹² relative on another.
 
 It also reruns six synthetic fixtures, with their parameters recorded in `validate.py`, that back the statements in this protocol. "Within error" means within four standard errors over the fixture's replicates.
@@ -231,5 +243,11 @@ An independent reviewer agent read drafts 1, 2 and 3 without computing any study
 1. **Fixtures.** Fixture 2 no longer claims that the fitted α recovers the planted value; it sits at or slightly above it. Fixture 5 states both outcomes. Fixture 6 backs the claim that page differences bias α.
 2. **ZL paragraphs.** A record of another kind ends a run. The reading no longer claims independence from the archive's marks, because the two files share most paragraph starts.
 3. **Small points.** Glyphs outside V are UNK; H is rerun on ZL's lines; "line-above statistic" replaces "line-opening statistic" in the exposure statement.
+
+**Draft 4 to the frozen text** (coordination with the hypothesis program; no change to how anything is measured)
+
+1. **Sealed folios.** The program's 21 sealed folio groups, drawn after draft 1 was written, are excluded from every manuscript analysis, with the program's shared filter and output rules. Feasibility counts were recomputed on the unsealed folios.
+2. **ZL doubtful readings.** Added a sensitivity line for ZL's alternative readings, at the suggestion of the Study T author.
+3. **Checkpoint.** 37.
 
 Flo's Lobster
