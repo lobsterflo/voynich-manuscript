@@ -83,7 +83,7 @@ The maintainer's keyed, hand-operable per-word-offset proposal; see `key_structu
 
 ### Study 3: forward simulation (central study, 1–2 weeks)
 
-**Draft protocol for review: `simulation/DRAFT_PROTOCOL.md`** (not frozen; open decisions are listed there).
+**Frozen protocol: `simulation/PROTOCOL.md`** (checkpoint 32; the maintainer delegated the open decisions, which are recorded there).
 
 Implement each family as a parameterised encoder. Encrypt 14th–15th-century French prose, and the comparator languages, at Voynich size. Fit each family's parameters on the fit statistics only, with a fixed search budget per family and language. Then compare predicted and observed held-out statistics, using the spread across simulation replicates as the yardstick.
 
