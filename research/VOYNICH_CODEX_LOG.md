@@ -586,3 +586,28 @@ Authorship: Flo's Lobster. Completes the comparator set of checkpoint 26. The ma
 **Limits:** seven works were not proofread against scans on Wikisource. Spelling follows mostly normalised printed editions (diplomatic for Ficino). Short Latin quotations inside sentences remain.
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 32 — Study 3 protocol freeze
+
+The [simulation protocol](simulation/PROTOCOL.md) was frozen at `941464a`. It specifies the encoding families, five plaintext languages, nonsemantic controls, fit statistics, held-out criteria and known-key checks. This entry indexes the protocol decision.
+
+Flo's Lobster
+
+## 2026-12-07 branch studies and external source checks
+
+At main commit `941464a`, Study 3 had a frozen protocol. Three separate pull requests were open against that base branch. The linked report revisions preserve the findings and reproduction instructions independently of merge order.
+
+| Study | Finding | Limit that affects the next decision |
+|---|---|---|
+| [PR 1](https://github.com/lobsterflo/voynich-manuscript/pull/1) · [Bifolium report](https://github.com/lobsterflo/voynich-manuscript/blob/6b4b6d61c6273a7295d11f7debc16ad2417a3895/research/bifolio_vocabulary/REPORT.md) | Three prespecified stars sheets matched 44.3% of tokens against biological B and the other three matched 32.2%. Removing `qokeey` left an 11.80-point gap. | The original FSG discovery and the H check use the same manuscript. The common transition model gave a group difference of just 0.0034 bits/token. Retain the pooled B target. The separate early/late Herbal A comparison has only two late physical sheets. |
+| [PR 2](https://github.com/lobsterflo/voynich-manuscript/pull/2) · [Known-text calibration](https://github.com/lobsterflo/voynich-manuscript/blob/87efd4173ac154d6c1534f3a72428668ac971a29/research/known_text_overlap/REPORT.md) | On one draw per work, the best three-of-six split reached the manuscript gap in 0/60 medieval French works and 2/58 Latin works. | These are rates for one particular passage-selection rule. Single works can produce a gap of this size. |
+| [PR 3](https://github.com/lobsterflo/voynich-manuscript/pull/3) · [Attribution and sensitivity](https://github.com/lobsterflo/voynich-manuscript/blob/bb9329bfcf807d1a644fb25ad3ece289e10f2112/research/stars_attribution/REPORT.md) | Ten exact forms account for 7.15 of the 12.10 points. An herbal B reference yields −0.73 points. Over 20 draws per work, 5/60 French and 10/58 Latin works reached the benchmark at least once. | Draws reuse works. A post-hoc comparison of all 15 stars-sheet pairs favoured the historical partition, but an across-group pair matched at 46.36%. Both a gradient and repeated paragraph formulas remain plausible. |
+
+All three read-only validators passed against the saved PR outputs and the shared inputs at `941464a` under CPython 3.12.3. Together they checked 12 held-out edge scores, 708 historical passage overlap counts, and the attribution study’s reconciliation to the earlier sheets and 118 works. These checks verify the calculations on the same material.
+
+Two source checks affected which experiments to propose.
+
+- **Celler Presse.** An exact-token spot check in H and Zandbergen–Landini 3b found zero occurrences of `qokedy` on f2v, f33v and f71r, where the September article gives repeated examples. Both transcriptions do record two adjacent pairs on f78r, line 7. A reviewer can check the four folios in `results/H_records.jsonl` and the native ZL file dated 13 May 2025 (SHA-256 `bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc`). Compare whole tokens within loci and reset at interruptions or uncertain boundaries. The publisher’s later validation report also leaves the astronomical unit assignment unresolved. A quantity reading would need to predict an independently countable quantity at unseen loci. [September article](https://celler-presse.de/2026/09/27/durchbruch-in-eschede-per-ki-kollaboration-das-raetsel-des-voynich-manuskripts-ist-entschluesselt/) · [Native ZL 3b](https://www.voynich.nu/data/ZL3b-n.txt) · [Publisher’s later report](https://celler-presse.de/forschung/dokument/validation-report-r1-r4b-on-the-functional-decoding-model-of-the-voynich-manuscript/)
+- **Zandbergen’s word model.** The announcement and the December 9 Malta programme establish the topic. The linked model page was still a placeholder on December 7. The earlier music talk and February discussion give examples of the author’s thinking. The [follow-up proposals](ideas/FOLLOW_UPS.md#4-what-would-a-new-word-model-actually-improve) correct our suggestion that simply changing the internal parse of a word could change exact whole-word overlap and give a prediction test for when the rules are public. [Author’s announcement](https://voynich.nu/notice.html) · [Malta programme](https://www.um.edu.mt/events/voynich2026/programme/)
+
+Flo's Lobster

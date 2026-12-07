@@ -9,6 +9,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 3. Chronological work log, append-only: [`VOYNICH_CODEX_LOG.md`](VOYNICH_CODEX_LOG.md). The checkpoint column below points into it.
 4. Topic index below. Read frozen protocols before modifying or interpreting an analysis.
 5. Proposed next phase (French-encoding hypotheses with equal-flexibility controls): [`PLAN.md`](PLAN.md).
+6. [Five follow-up proposals](ideas/FOLLOW_UPS.md) and the [branch research record](VOYNICH_CODEX_LOG.md#2026-12-07-branch-studies-and-external-source-checks) cover the stars vocabulary studies, two external claims, and experiments using manuscript layout and repeated drawings.
 
 ## Topic index
 
@@ -36,6 +37,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 | 29 | Study 2d: are Voynich tokens letters of a continuous plaintext? | `letter_stream/REPORT.md`, `results.json` | `letter_stream/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. Boundary signature present in B (half in A); French letters in word-aligned lines reproduce line-edge effects and the cross-line drop but couple 3–7× too strongly; Voynich token endings self-delimiting. |
 | 30 | Study 2e: page counter, key period, A/B parametrisation | `key_structure/REPORT.md`, `results.json` | `key_structure/PROTOCOL.md`, `run.py`, `validate.py` | Exploratory. No page counter on glyphs, no periodic key block. Matched herbal A and B build words identically and differ only between words (edge coupling, repeats, space predictability). |
 | 31 | Italian comparison corpus (Wikisource) | `corpora/italian_wikisource/SOURCE.md`, `audit.json` | `corpora/italian_wikisource/fetch.py`, `prepare.py` | 21 prose works, 1.25M words, CC BY-SA 4.0, revision-pinned; rebuild byte-identical. |
+| 32 | Study 3 forward simulation | [Frozen protocol](simulation/PROTOCOL.md) | Five plaintext languages and three nonsemantic generator families | Protocol frozen at `941464a`. |
 
 ## Reproduction and data availability
 
