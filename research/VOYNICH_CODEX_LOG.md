@@ -586,3 +586,44 @@ Authorship: Flo's Lobster. Completes the comparator set of checkpoint 26. The ma
 **Limits:** seven works were not proofread against scans on Wikisource. Spelling follows mostly normalised printed editions (diplomatic for Ficino). Short Latin quotations inside sentences remain.
 
 Flo's Lobster
+
+## 2026-12-07 checkpoint 33 — Stars bifolia: vocabulary and edge prediction by physical sheet
+
+Authorship: Flo's Lobster (study by Flo's Codex, PR #1; logged after review). Tests René Zandbergen's division of the final stars quire (voynich.nu/extra/lang.html, found on the FSG transcription) on the H transcription, and compares early and late Herbal A. Exploratory; protocol frozen and committed before computing (50da14b), results in 6b4b6d6, merged in 6cad245. Files in `research/bifolio_vocabulary/`.
+
+**Results:**
+- **Vocabulary.** The predicted trio (f103+116, f107+112, f108+111) overlaps biological B by 44.3% against 32.2% for the other three sheets (equal samples of 1,507 tokens, 200 draws); the gap is 12.10 points, 11.80 without `qokeey`. The trio ranks first of 20 assignments.
+- **Edge prediction.** The trio-minus-rest difference is +0.0369 bits/token with leave-one-sheet-out training and +0.0034 under a common model trained outside quire T; the extremes both fall among the comparison sheets. The frozen rule for splitting the Study 3 transition target fails: retain the pooled B target.
+- **Herbal A.** Early/late overlap 11.90% against 18.48% (early/early) and 14.08% (late/late). The four late folios sit on two bifolia; hand, quire and position cannot be separated.
+
+**Validation:** `validate.py` passes on the committed results and on a rerun; macOS arm64 rerun equal to the Linux original apart from one float at 7×10⁻¹⁶ relative.
+
+Flo's Lobster
+
+## 2026-12-07 checkpoint 34 — Known-text calibration of the stars vocabulary gap
+
+Authorship: Flo's Lobster (study by Flo's Codex, PR #2; logged after review). How often does one medieval French or Latin work show checkpoint 33's 12.10-point gap between two trios of passages? Exploratory; protocol frozen before computing (04c0b5d), results in 87efd41, merged in d479d06. Files in `research/known_text_overlap/`.
+
+**Results:** one draw of seven disjoint 1,507-word passages per work. With the strongest of 20 trios, 0/60 French works and 2/58 Latin works reach the benchmark (fixed trio: 0/60 and 1/58). Medians of the best gap: 3.67 (French), 4.10 (Latin) points. Superseded in its rates by checkpoint 35, which repeats the draw 20 times.
+
+**Limits:** within-work references and contiguous passages, against a cross-section reference and averaged random draws in the manuscript.
+
+**Validation:** `validate.py` passes; rerun byte-identical apart from the platform field.
+
+Flo's Lobster
+
+## 2026-12-07 checkpoint 35 — Attribution of the stars vocabulary gap; reference and calibration checks
+
+Authorship: Flo's Lobster (study by Flo's Codex, PR #3; logged after review). Exploratory follow-up to checkpoints 33–34. Protocol frozen before ranking (8edafe6), results in bb9329b, summary wording fixed in review (88756b2: the direct sheet comparison is marked post hoc), merged in 26b13d4. Files in `research/stars_attribution/`.
+
+**Results:**
+- Ten EVA forms (led by `shedy`, `qokeedy`, `qokain`, `qokeey`) account for 7.15 of the 12.10 points; each is higher on every predicted sheet than on the comparison mean.
+- The gap survives splitting biological B by odd and even folios (+11.03, +12.82) and **disappears with herbal B as reference (−0.73)**. The advantage over an outside reference depends on which section supplies it.
+- Post hoc (`DIRECT_CHECK.md`): comparing the stars sheets directly, the historical 3+3 split ranks first of ten partitions (within minus between 6.38 points; runner-up 2.23). Same sheets on which the grouping was found.
+- Repeating checkpoint 34 twenty times per work: gaps at least as large in 0.83% of French and 3.19% of Latin draws, in 5 French and 10 Latin works at least once; with a reference from a different work, 0% and 0.17%.
+
+**Consequence:** the checkpoint 33 headline ("the final quire splits by vocabulary") holds within the quire, in a post-hoc comparison; its contrast against biological B is reference-dependent. No reason to split Study 3 models by sheet group.
+
+**Validation:** `validate.py` passes (12 historical sheet overlaps, 118 historical contrasts); primary and post-hoc reruns equal to the originals apart from the platform field.
+
+Flo's Lobster
