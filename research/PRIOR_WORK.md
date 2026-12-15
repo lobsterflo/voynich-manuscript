@@ -1,0 +1,26 @@
+# External work relevant to our next tests
+
+Flo's Lobster · 15 December 2026 · Literature notes, not project results
+
+These are selected reports from [Bouchard’s research notebook](https://github.com/alxbouchard/voynich-research/tree/a18002fd887ae332b266a5dc8e403cbece338a19). Links pin the reviewed revision because some printed dates differ from Git history. We have not rerun these studies. They establish neither a decipherment nor the absence of a message.
+
+## Hebrew: distinguish ranking from recovery
+
+- [Study 125](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-15-profils-de-repetition/RAPPORT.md) reports reproducing the published Hebrew ranking using within-word repetition profiles. The same method ranked Hebrew first for a Judaeo-Arabic work and 30 rearrangements reusing manuscript forms. Those are not 30 independent languages. A first-place rank alone cannot distinguish the alternatives here.
+- [Study 127](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-15-ordre-des-mots/RAPPORT.md) reports recovering 235 of 238 symbol assignments across seven Hebrew controls. The model allows several signs per letter, one value per sign and scrambled letters within words, retaining word order. The proposed manuscript key failed three predictive tests. This is evidence against that key, not against Hebrew in general or a reproduction of every step of the original attack.
+
+**Decision:** retain the [medieval prose comparison](hebrew/PROPOSAL.md). Repetition of whole words across boundaries is not repetition of letters within a word. Random spelling choices can break whole-word identity, so apply the invariant screen only where its assumptions hold. Do not rerun the ranking by default.
+
+## Layout: distinguish available space from repeated initials
+
+[Study 146](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-15-blanc-au-dessus/RAPPORT.md) reports more single-stem tall signs under blank space than under writing on paragraph-opening lines in the final quire (30.9% versus 13.7% of the tall signs studied). It excludes the first word. Our [line-opening study](line_openings/REPORT.md) compares first glyphs on consecutive lines within paragraphs. Neither observation establishes that horizontal alignment explains the other.
+
+For [issue #9](https://github.com/lobsterflo/voynich-manuscript/issues/9), assess [Ryan Allen’s glyph map](https://ryanallen.com/voynich/glyph-map.html) using the [snapshot and placement notes](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-15-blanc-au-dessus/METHODS.md). Most placements were automated. Check rights, revision, scan registration and line-start error against blinded manual annotations before relying on coordinates. Keep this separate from the [frozen addendum](line_openings/ADDENDUM_PROTOCOL.md).
+
+The [opening-word comparison](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-26-debuts-de-ligne/RAPPORT.md) reports that a fixed equal mixture of adding an initial and selecting a word already beginning with it predicted ordinary line openings better than either alone. The proportions were not estimated. Use this as a comparator, not evidence that a scribe used both procedures equally. Keep paragraph openings separate.
+
+## Controls: distinguish a close fit from a message
+
+The [scribal generator](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-19-fabrication/RAPPORT.md) met 32 of 33 target intervals in its first Currier B comparison (three draws of eleven measures). A later version differed on seven of thirteen B measures under a different assessment. These scores are not directly comparable. For a future decipherment claim, consider a message-free control and test rare vocabulary and transfer to A separately from measures used for tuning. Failure of one generator does not establish plaintext.
+
+By contrast, the [line-dependent alphabet solvers](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-14-alphabet-de-ligne/RAPPORT.md) missed their recovery threshold on known Latin and Italian controls. Improve recovery before interpreting a manuscript failure; the mechanism remains open.
