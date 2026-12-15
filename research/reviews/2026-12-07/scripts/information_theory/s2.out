@@ -1,0 +1,84 @@
+== Voynich A
+   G                  loss 11.126    w=['1.000']
+   G+page             loss 11.055  gain 0.071  w=['0.901', '0.099']
+   G+page+adj         loss 11.032  gain 0.023  w=['0.880', '0.092', '0.028']
+   G+page+adj+line    loss 11.016  gain 0.016  w=['0.868', '0.088', '0.027', '0.018']
+   page-shuffled:  G 11.126 G+page 11.039 G+page+adj 11.025 G+page+adj+line 11.020
+   global-shuffled: G 11.098 G+page 11.096 G+page+adj 11.096 G+page+adj+line 11.095
+   lag 1 repeated ordered pairs: obs 1304  line-shuffle 1044  ratio 1.25
+   lag 2 repeated ordered pairs: obs 881  line-shuffle 798  ratio 1.10
+   lag 3 repeated ordered pairs: obs 541  line-shuffle 588  ratio 0.92
+   lag 4 repeated ordered pairs: obs 394  line-shuffle 380  ratio 1.04
+   lag 5 repeated ordered pairs: obs 249  line-shuffle 241  ratio 1.03
+   lag 6 repeated ordered pairs: obs 162  line-shuffle 136  ratio 1.19
+   unordered same-line pairs repeated: obs 10026  page-shuffle 9382 ratio 1.069  global-shuffle 9314 ratio 1.076
+== French words in A layout
+   G                  loss 9.499    w=['1.000']
+   G+page             loss 9.377  gain 0.122  w=['0.865', '0.135']
+   G+page+adj         loss 9.352  gain 0.025  w=['0.841', '0.130', '0.030']
+   G+page+adj+line    loss 9.346  gain 0.007  w=['0.836', '0.129', '0.030', '0.006']
+   page-shuffled:  G 9.499 G+page 9.375 G+page+adj 9.355 G+page+adj+line 9.346
+   global-shuffled: G 9.449 G+page 9.448 G+page+adj 9.447 G+page+adj+line 9.447
+   lag 1 repeated ordered pairs: obs 4115  line-shuffle 2480  ratio 1.66
+   lag 2 repeated ordered pairs: obs 2541  line-shuffle 1910  ratio 1.33
+   lag 3 repeated ordered pairs: obs 1569  line-shuffle 1391  ratio 1.13
+   lag 4 repeated ordered pairs: obs 967  line-shuffle 963  ratio 1.00
+   lag 5 repeated ordered pairs: obs 626  line-shuffle 602  ratio 1.04
+   lag 6 repeated ordered pairs: obs 330  line-shuffle 344  ratio 0.96
+   unordered same-line pairs repeated: obs 18236  page-shuffle 15914 ratio 1.146  global-shuffle 16054 ratio 1.136
+== Latin words in A layout
+   G                  loss 10.529    w=['1.000']
+   G+page             loss 10.113  gain 0.416  w=['0.760', '0.240']
+   G+page+adj         loss 9.984  gain 0.129  w=['0.708', '0.211', '0.080']
+   G+page+adj+line    loss 9.959  gain 0.025  w=['0.696', '0.209', '0.079', '0.016']
+   page-shuffled:  G 10.529 G+page 10.061 G+page+adj 10.000 G+page+adj+line 9.973
+   global-shuffled: G 10.387 G+page 10.385 G+page+adj 10.385 G+page+adj+line 10.385
+   lag 1 repeated ordered pairs: obs 3432  line-shuffle 1820  ratio 1.89
+   lag 2 repeated ordered pairs: obs 1868  line-shuffle 1379  ratio 1.35
+   lag 3 repeated ordered pairs: obs 1137  line-shuffle 983  ratio 1.16
+   lag 4 repeated ordered pairs: obs 658  line-shuffle 637  ratio 1.03
+   lag 5 repeated ordered pairs: obs 413  line-shuffle 398  ratio 1.04
+   lag 6 repeated ordered pairs: obs 200  line-shuffle 213  ratio 0.94
+   unordered same-line pairs repeated: obs 13784  page-shuffle 11190 ratio 1.232  global-shuffle 11221 ratio 1.228
+== Voynich B
+   G                  loss 10.737    w=['1.000']
+   G+page             loss 10.632  gain 0.105  w=['0.813', '0.187']
+   G+page+adj         loss 10.621  gain 0.011  w=['0.801', '0.175', '0.023']
+   G+page+adj+line    loss 10.606  gain 0.015  w=['0.791', '0.167', '0.022', '0.020']
+   page-shuffled:  G 10.737 G+page 10.620 G+page+adj 10.616 G+page+adj+line 10.613
+   global-shuffled: G 10.709 G+page 10.708 G+page+adj 10.708 G+page+adj+line 10.708
+   lag 1 repeated ordered pairs: obs 4633  line-shuffle 3488  ratio 1.33
+   lag 2 repeated ordered pairs: obs 3157  line-shuffle 2862  ratio 1.10
+   lag 3 repeated ordered pairs: obs 2564  line-shuffle 2311  ratio 1.11
+   lag 4 repeated ordered pairs: obs 1813  line-shuffle 1798  ratio 1.01
+   lag 5 repeated ordered pairs: obs 1345  line-shuffle 1300  ratio 1.03
+   lag 6 repeated ordered pairs: obs 877  line-shuffle 899  ratio 0.98
+   unordered same-line pairs repeated: obs 35204  page-shuffle 34923 ratio 1.008  global-shuffle 36224 ratio 0.972
+== French words in B layout
+   G                  loss 9.720    w=['1.000']
+   G+page             loss 9.467  gain 0.252  w=['0.710', '0.290']
+   G+page+adj         loss 9.421  gain 0.046  w=['0.684', '0.273', '0.043']
+   G+page+adj+line    loss 9.414  gain 0.008  w=['0.677', '0.271', '0.043', '0.009']
+   page-shuffled:  G 9.720 G+page 9.439 G+page+adj 9.429 G+page+adj+line 9.423
+   global-shuffled: G 9.651 G+page 9.646 G+page+adj 9.646 G+page+adj+line 9.645
+   lag 1 repeated ordered pairs: obs 10909  line-shuffle 6286  ratio 1.74
+   lag 2 repeated ordered pairs: obs 7574  line-shuffle 5276  ratio 1.44
+   lag 3 repeated ordered pairs: obs 5274  line-shuffle 4286  ratio 1.23
+   lag 4 repeated ordered pairs: obs 3907  line-shuffle 3380  ratio 1.16
+   lag 5 repeated ordered pairs: obs 2811  line-shuffle 2547  ratio 1.10
+   lag 6 repeated ordered pairs: obs 1903  line-shuffle 1831  ratio 1.04
+   unordered same-line pairs repeated: obs 52422  page-shuffle 45541 ratio 1.151  global-shuffle 45157 ratio 1.161
+== Latin words in B layout
+   G                  loss 10.747    w=['1.000']
+   G+page             loss 10.143  gain 0.604  w=['0.609', '0.391']
+   G+page+adj         loss 10.042  gain 0.101  w=['0.578', '0.353', '0.068']
+   G+page+adj+line    loss 10.018  gain 0.024  w=['0.569', '0.348', '0.066', '0.017']
+   page-shuffled:  G 10.747 G+page 10.066 G+page+adj 10.039 G+page+adj+line 10.030
+   global-shuffled: G 10.590 G+page 10.586 G+page+adj 10.586 G+page+adj+line 10.586
+   lag 1 repeated ordered pairs: obs 8474  line-shuffle 4635  ratio 1.83
+   lag 2 repeated ordered pairs: obs 5299  line-shuffle 3859  ratio 1.37
+   lag 3 repeated ordered pairs: obs 3550  line-shuffle 3086  ratio 1.15
+   lag 4 repeated ordered pairs: obs 2562  line-shuffle 2430  ratio 1.05
+   lag 5 repeated ordered pairs: obs 1812  line-shuffle 1828  ratio 0.99
+   lag 6 repeated ordered pairs: obs 1211  line-shuffle 1302  ratio 0.93
+   unordered same-line pairs repeated: obs 40121  page-shuffle 34150 ratio 1.175  global-shuffle 32223 ratio 1.245

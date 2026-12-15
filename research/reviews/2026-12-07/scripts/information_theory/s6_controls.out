@@ -1,0 +1,9 @@
+French C1 K1 h=6 p=0 tokens 28807 types 147 token K=30 held-out gain 0.662
+French C1 K1 h=6 p=0 tokens 28807 types 147 token K=60 held-out gain 0.582
+French C1 K1 h=6 p=0 tokens 28807 types 147 body K=30 held-out gain 0.458
+French C1 K1 h=6 p=0 tokens 28807 types 147 body K=60 held-out gain 0.389
+French C1 K2 h=6 p=0 tokens 28807 types 1964 token K=30 held-out gain 0.458
+French C1 K2 h=6 p=0 tokens 28807 types 1964 token K=60 held-out gain 0.302
+French C1 K2 h=6 p=0 tokens 28807 types 1964 body K=30 held-out gain 0.667
+French C1 K2 h=6 p=0 tokens 28807 types 1964 body K=60 held-out gain 0.586
+French C1 K2 h=6 p=0.3 tokens 27416 types 4720 token K=30 held-out gain -0.131
