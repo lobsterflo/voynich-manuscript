@@ -4,7 +4,7 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md) and the [research map](research/README
 
 ## Independence comes first
 
-The project deliberately keeps its hypotheses independent of other people's Voynich theories (maintainer, 2026). External work is consulted for two purposes only:
+The project deliberately keeps its hypotheses independent of other people's Voynich theories (the maintainer's instruction of 2026-12-07). External work is consulted for two purposes only:
 
 1. **to avoid repeating an experiment** that has already been done;
 2. **to borrow a control or method.**
