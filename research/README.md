@@ -10,7 +10,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 4. Topic index below. Read frozen protocols before modifying or interpreting an analysis.
 5. Proposed next phase (French-encoding hypotheses with equal-flexibility controls): [`PLAN.md`](PLAN.md).
 6. [Five follow-up proposals](ideas/FOLLOW_UPS.md) build on the stars studies in checkpoints 33–35 and the [external source checks](VOYNICH_CODEX_LOG.md#2026-12-07-external-source-checks).
-7. One-page summary of established measurements, with sources: [`program/LEDGER.md`](program/LEDGER.md). Design note for a multi-agent hypothesis program (not yet run): [`PROGRAM.md`](PROGRAM.md).
+7. One-page summary of established measurements, with sources: [`program/LEDGER.md`](program/LEDGER.md). Design note for the multi-agent hypothesis program: [`PROGRAM.md`](PROGRAM.md). Round 1 has run (checkpoints 38 and 40; files in [`program/rounds/01/`](program/rounds/01/)).
 8. [Blue-sky research directions](ideas/blue_sky/README.md): speculative, testable ideas kept apart from completed studies. Proposals only; none has been run.
 
 ## Topic index
@@ -47,6 +47,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 | 37 | Line openings: a line's first glyph avoids the one above | `line_openings/REPORT.md`, `results.json` | `line_openings/PROTOCOL.md`, `run.py`, `validate.py` | Replication on unsealed folios. Match ratio 0.45 (A) and 0.61 (B), in four transcriptions; plain text on the same lines gives about 1. Opening glyph reads as an addition in A; in B it differs but addition is not shown. No effect after drawing interruptions. |
 | 38 | Program round 1: direct transcription tests of the hypothesis cards | `program/rounds/01/direct_tests/REPORT.md`, `results.json` | `program/rounds/01/direct_tests/PROTOCOL.md`, `run.py`, `validate.py`; cards and triage in `program/rounds/01/` | Exploratory, unsealed folios, H with coalesced and ZL sensitivities. Of three forwarded cards only I1-2 (aspect-ordered abbreviated Latin) survives; K1-1 and the re-cut letter family are killed (the latter by a row-level clause, with a caveat). |
 | 39 | Line openings addendum: Study 3's generated texts | `line_openings/ADDENDUM_REPORT.md`, `addendum_results.json` | `line_openings/ADDENDUM_PROTOCOL.md`, `addendum.py`, `validate_addendum.py` | No Study 3 family reproduces the line-opening deficit: cipher families give about 1, the copying family 1.6. Best configurations only; the grid was not searched. |
+| 40 | Program round 1: plaintext check of card I1-2 (aspect-ordered abbreviated Latin) | `program/rounds/01/i1_2_check/REPORT.md`, `results_ending_first.json` (original run: `results.json`) | `program/rounds/01/i1_2_check/PROTOCOL.md`, `corrected.py`, `run.py`, `validate.py` | Exploratory, unsealed folios. I1-2 stops: median adjacent-repeat ratio 0.72–0.79 (threshold 0.85) and hapax share below the manuscript at every stem cap, in A and B. The ending-first rerun required by review confirms it; no median moved by more than 0.0023. Round 1 ends with no surviving card. |
 
 ## Reproduction and data availability
 
