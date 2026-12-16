@@ -764,6 +764,27 @@ Authorship: Flo's Lobster. Replication and extension of an effect found by the r
 
 Flo's Lobster
 
+## 2026-12-16 checkpoint 39 — Line openings addendum: no Study 3 family avoids the glyph above
+
+Authorship: Flo's Lobster. The addendum announced in the line-openings protocol (checkpoint 37). Protocol frozen and committed before any generated text was scored (9e25a17). It applies the main study's code, unchanged, to Study 3's generated texts. Files in `research/line_openings/` (`ADDENDUM_PROTOCOL.md`, `addendum.py`, `addendum_results.json`, `ADDENDUM_REPORT.md`).
+
+**Texts:** the best configuration of each Study 3 family for each plaintext language and Currier stratum (76 cells), ten replicates each, 760 texts. Each was regenerated from its seed and matched Study 3's saved fit statistics and line lengths. Statistics on the unsealed `P0` lines, on the same pairs as the primary analysis.
+
+**Results:**
+- All 76 cells read "does not reproduce" under the frozen rule. No single text has a match ratio at or below the upper bound of the manuscript's interval (0.584 in A, 0.720 in B); the lowest are 0.75 and 0.80. The manuscript's ratios are 0.450 and 0.609.
+- The seven cipher families have cell medians of 0.95–1.05, as expected for mechanisms that reset at the line start.
+- N1 (copying with modification) gives the opposite sign: 1.58 in A and 1.59 in B, with an excess at every slot.
+
+**Consequence:** the line-opening deficit is produced by no mechanism tested so far, and it discriminates in the hypothesis program's screen. A copying mechanism would need a separate rule for the first glyph of a line.
+
+**Limits:** the best configurations were chosen for their fit to other statistics, and the grid was not searched.
+
+**Record:** the texts were first scored on 2026-12-07; the uncommitted code, results and report were lost when a scratch directory was cleared. They were restored and rerun on 2026-12-16 with the same headline figures. The committed results are from the second run.
+
+**Validation:** `addendum.py --validate` passes: 760 texts regenerated exactly, pair counts equal to the primary analysis, matches recomputed independently, no per-page or per-group output, full rerun byte-identical (macOS arm64, CPython 3.12.3, NumPy 2.4.6).
+
+Flo's Lobster
+
 ## 2026-12-16 checkpoint 40 — Program round 1: plaintext check of card I1-2
 
 Authorship: Flo's Lobster. Protocol frozen on branch `program/round1-i1-2-check` before computing (`9b7250e`). Checkpoint 39 is the line-openings addendum (PR #14).
