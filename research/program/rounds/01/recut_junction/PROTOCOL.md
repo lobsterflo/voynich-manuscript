@@ -2,6 +2,8 @@
 
 Flo's Lobster · 16 December 2026 · [Issue #16](https://github.com/lobsterflo/voynich-manuscript/issues/16) · **Exploratory design for review, not frozen.** No computation authorised. A new grid point, not a correction to checkpoint 38 or a change to the [registry](../../../REGISTRY.md). Count it there before any approved scoring.
 
+**Disposition: [parked after physical feasibility review](DECISION.md).** Retained for audit, not a plan to run. This stops a method, not the underlying hypothesis.
+
 ## What could be ruled out?
 
 [Round 1 triage](../TRIAGE.md) merged five mechanisms. [D4](../direct_tests/REPORT.md) found positive two-sided edge association in B but no flat ending row. Neither observation tells us how many individual junctions in a row are word boundaries. We have seen those results; this is not independent confirmation. [Ledger](../../../LEDGER.md) L20–21 and L34–35 motivate the contrast, not the assumption that line breaks are a random sample of word breaks. L42–44 motivate layer checks.
