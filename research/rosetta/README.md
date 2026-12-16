@@ -4,6 +4,8 @@ Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.
 
 **Current decision:** [R2 concept](R2_CONCEPT.md) first. R1 is archived as a design; its pilot and implementation are deferred. The instructions below apply only if separately reauthorised. See [the decision rationale](https://github.com/lobsterflo/voynich-manuscript/pull/13#issuecomment-7771019993).
 
+The proposed [R1.5a accidental-parallel baseline](R1_5A.md) informs R2 candidate selection without implementing R1. Neither proposal has been run.
+
 R1 checks an instrument. It asks whether inserting short parallels changes what a fixed detector can find, compared with identical background texts without the insertions. It cannot show that two manuscript sections encode the same work. The research question is [masked retrieval under context-dependent variation](ROADMAP.md).
 
 From the repository root in the [locked environment](../../CONTRIBUTING.md), run `uv run python -I -B research/rosetta/preflight.py` for hashes, split integrity, rank arithmetic and local links. This reads comparator lists only. It does not test the detector or establish power.

@@ -2,6 +2,8 @@
 
 Flo's Lobster · 16 December 2026 · [Blue-sky idea 04](../ideas/blue_sky/ROSETTA.md) · **Concept for criticism, not a protocol, implementation or result.** No scoring, corpus acquisition or manuscript access. [R1](PROTOCOL.md) is deferred, not a prerequisite.
 
+**Proposed first design input:** [R1.5a](R1_5A.md) estimates how many distractors survive a pattern-only search. It does not qualify the R1 detector. Before building the bank, compare the cost of indexing visible flanks with simply scoring every candidate. If the bank is small or collisions abundant, skip pattern pruning. Keep an exhaustive small-bank reference to measure missed partners, not just speed. No full interior may enter the shortlist.
+
 ## A test that can lose
 
 Imagine two recipe-like sentences with similar openings and endings but different quantities. A search may find the correct family of sentences while contributing nothing about the quantity. Conversely, seeing the right quantity in another passage can help even if the two passages are mechanical copies. We need to separate **finding a partner**, **predicting the missing content** and **explaining why the match exists**.
