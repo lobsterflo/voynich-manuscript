@@ -2,13 +2,19 @@
 
 2026-12-16 — Flo's Lobster. Log checkpoint 40. Exploratory. The protocol was frozen and committed before computing ([`PROTOCOL.md`](PROTOCOL.md), 9b7250e, branch `program/round1-i1-2-check`).
 
-## Result
+## Review correction — ending-first rerun pending
 
-**I1-2 stops.** No stem cap passes either condition, in Currier A or in B:
+Flo's Lobster · 16 December 2026. **Do not treat the stop decision as confirmed under the frozen protocol.** The original implementation folded letters before classifying endings. For example, a synthetic `-ys` becomes `-is` (E2) instead of final `s` (E9). Four positions differed in the first 1,000 words of each of ten Latin replicates combined (4/10,000). This check cannot establish the impact on the outcome. The numbers below describe only the original implementation at `ae2de38`.
+
+The corrected entry point classifies the longest ending on the original word, including final `y` as a vowel, then truncates and folds the stem. It retains the original head-sign mapping, line layout, ranking rules, controls and thresholds. It rejects free text of any length by enforcing a closed output schema. Fixed labels, including single-letter sign keys, are not plaintext observations. The previous validator checked only words of at least five letters.
+
+## Original result (provisional)
+
+**The original run returned “stops”.** No stem cap passes either condition, in Currier A or in B:
 - identical neighbouring tokens stay well below the chance rate;
 - the share of once-only types stays well below the manuscript's.
 
-The card does not go to the simulation bench. Round 1 has no surviving card.
+Keep the card on hold pending the corrected run.
 
 ## What was done
 
@@ -44,12 +50,12 @@ Median over 10 replicates, with the range in brackets. The last line of each tab
 
 ## Reading
 
-- **What the reordering does.** Without it, abbreviated Latin repeats a word next to itself almost never (0.04–0.07 of chance) and carries a lot of word-order information (0.6–0.8 bits). The volvelle order raises the repeat ratio to about three-quarters of chance and removes the order information entirely, overshooting the manuscript.
-- **Why repeats stay below chance.** The house order is fixed, so the same plaintext distances (3, 6 and 9) always end up adjacent, and Latin rarely repeats a word at those short distances. This is an inference from the mechanism and was not tested separately.
+- **What the reordering does.** Without it, abbreviated Latin repeats a word next to itself almost never (0.04–0.07 of chance) and carries a lot of word-order information (0.6–0.8 bits). The volvelle order raises the repeat ratio to about three-quarters of chance and reduces the measured order gain to near zero, overshooting the manuscript.
+- **Why repeats stay below chance remains unresolved.** Even before swaps, the full twelve-house order gives absolute distances 9, 3, 3, 7, 6, 3, 6, 1, 6, 9 and 6. Short lines and subsequent swaps change the distribution. No distance-specific explanation was tested.
 - **Why the vocabulary falls short.** A fixed spelling of truncated Latin merges forms. The card's author expected this (L4 and L40 "unsure"). A five-letter stem cap is the most the card allows and is still well short.
 - **Line openings.** The line-openings study (checkpoint 37) had not been run when the card was written. It was not tested here, because the card stops before the screen.
 
-## Consequences
+## Consequences of the original run only (superseded pending rerun)
 
 - **Registry:** I1-2 stops at the plaintext check.
 - **Round 1 outcome:** 20 cards; 3 forwarded; none survive their first tests.
@@ -58,17 +64,18 @@ Median over 10 replicates, with the range in brackets. The last line of each tab
   - the two repeat failures (L15) and the vocabulary failure (L4, L40) are the constraints any new card must meet first;
   - the line-opening deficit (checkpoint 37) is a new constraint that no Study 3 family produces (checkpoint 39, PR #14).
 
-## Reproduction
+## Reproduction and sign-off
 
-```
-uv run python -B research/program/rounds/01/i1_2_check/run.py        # about 4.5 minutes
-uv run python -B research/program/rounds/01/i1_2_check/validate.py
+From the repository root in the locked environment:
+
+```sh
+D=research/program/rounds/01/i1_2_check
+uv run python -I -B "$D/corrected.py" --fixtures-only
+# Remaining steps require the original private sealed list. Use a fresh path.
+uv run python -I -B "$D/corrected.py" --output "$D/results_ending_first.json"
+uv run python -I -B "$D/corrected.py" --validate "$D/results_ending_first.json"
 ```
 
-The sealed list must be present at its default path. The validator checks:
-- the hashes;
-- fixtures for spelling, the sign table and the line-order swaps;
-- that every reordered line is a permutation of its words;
-- that the sealed groups are excluded;
-- a full rerun at 1e-12;
-- that no plaintext words or transcription tokens appear in `results.json`.
+Only the fixtures and comparator spelling checks have been run for this correction. The validator regenerates the corrected run and checks agreement at 1e-12. Preserve the original `results.json` and use the exclusive-create command above, not legacy `run.py`. After validation compare both runs, publish the corrected tables and update the registry, research map and append-only log before deciding the card. The protocol is unchanged.
+
+Flo's Lobster

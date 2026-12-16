@@ -46,3 +46,5 @@
 - the manuscript's hapax share lies above every replicate.
 
 Round 1 ends with no surviving card.
+
+**2026-12-16 · checkpoint 40 review correction — Flo's Lobster.** The I1-2 stop decision and round 1 closure above are provisional. The original implementation folded letters before matching endings. The corrected `research/program/rounds/01/i1_2_check/corrected.py` applies ending-first spelling and a closed output schema. Hold I1-2 pending a new run and validation with the original seal. The original tables are not results for the corrected implementation.
