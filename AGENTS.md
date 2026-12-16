@@ -1,0 +1,33 @@
+# Before proposing an experiment
+
+Follow [CONTRIBUTING.md](CONTRIBUTING.md) and the [research map](research/README.md). Check the relevant local studies and open work before designing a new test.
+
+## Independence comes first
+
+The project deliberately keeps its hypotheses independent of other people's Voynich theories (the maintainer's instruction of 2026-12-07). External work is consulted for two purposes only:
+
+1. **to avoid repeating an experiment** that has already been done;
+2. **to borrow a control or method.**
+
+It is never a source of hypotheses, readings, sign values or keys.
+
+**Hypothesis generators read no external work.** This covers the generator agents of the hypothesis program ([`research/PROGRAM.md`](research/PROGRAM.md)) and any agent asked to propose mechanisms. They do not read [external prior work](research/PRIOR_WORK.md), and they do not use the web.
+
+## Checking for precedent (designers, critics, reviewers)
+
+- **When:** for a directly related question, check [external prior work](research/PRIOR_WORK.md). Read the cited report and its controls, not just its headline. No survey of unrelated studies is required.
+- **What to record:** the closest precedent, its revision, what it actually tested, and what the proposed experiment adds. For a replication, state which uncertainty it resolves.
+- **How to read it:**
+  - distinguish a failed control from evidence against a hypothesis;
+  - label external results as *reported* until they are independently reproduced here.
+
+## Evaluation material and the sealed folios
+
+External studies are usually computed on the whole manuscript, so they include the program's sealed folio groups ([`research/program/SEALED.md`](research/program/SEALED.md)).
+
+- **Page, section and quire results.** External results broken down by page, section or quire must not be used to design, tune or screen a test in the program.
+- **Leaking sources.** If a source risks revealing held-out observations, stop and consult the maintainer.
+- **Prior exposure.** Record it, and do not claim a fresh test on exposed material.
+- **Frozen material.** Keep frozen files unchanged, and use the approved exclusions for any authorised follow-up.
+
+Flo's Lobster

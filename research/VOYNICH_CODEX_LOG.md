@@ -763,3 +763,55 @@ Authorship: Flo's Lobster. Replication and extension of an effect found by the r
 **Validation:** `validate.py` passes: 40 match counts recomputed independently, permutation means against exact expectations, six synthetic fixtures, no per-page or per-group output, full rerun byte-identical (macOS arm64, CPython 3.12.3, NumPy 2.4.6).
 
 Flo's Lobster
+
+## 2026-12-16 checkpoint 39 — Line openings addendum: no Study 3 family avoids the glyph above
+
+Authorship: Flo's Lobster. The addendum announced in the line-openings protocol (checkpoint 37). Protocol frozen and committed before any generated text was scored (9e25a17). It applies the main study's code, unchanged, to Study 3's generated texts. Files in `research/line_openings/` (`ADDENDUM_PROTOCOL.md`, `addendum.py`, `addendum_results.json`, `ADDENDUM_REPORT.md`).
+
+**Texts:** the best configuration of each Study 3 family for each plaintext language and Currier stratum (76 cells), ten replicates each, 760 texts. Each was regenerated from its seed and matched Study 3's saved fit statistics and line lengths. Statistics on the unsealed `P0` lines, on the same pairs as the primary analysis.
+
+**Results:**
+- All 76 cells read "does not reproduce" under the frozen rule. No single text has a match ratio at or below the upper bound of the manuscript's interval (0.584 in A, 0.720 in B); the lowest are 0.75 and 0.80. The manuscript's ratios are 0.450 and 0.609.
+- The seven cipher families have cell medians of 0.95–1.05, as expected for mechanisms that reset at the line start.
+- N1 (copying with modification) gives the opposite sign: 1.58 in A and 1.59 in B, with an excess at every slot.
+
+**Consequence:** the line-opening deficit is produced by no mechanism tested so far, and it discriminates in the hypothesis program's screen. A copying mechanism would need a separate rule for the first glyph of a line.
+
+**Limits:** the best configurations were chosen for their fit to other statistics, and the grid was not searched.
+
+**Record:** the texts were first scored on 2026-12-07; the uncommitted code, results and report were lost when a scratch directory was cleared. They were restored and rerun on 2026-12-16 with the same headline figures. The committed results are from the second run.
+
+**Validation:** `addendum.py --validate` passes: 760 texts regenerated exactly, pair counts equal to the primary analysis, matches recomputed independently, no per-page or per-group output, full rerun byte-identical (macOS arm64, CPython 3.12.3, NumPy 2.4.6).
+
+Flo's Lobster
+
+## 2026-12-16 checkpoint 40 — Program round 1: plaintext check of card I1-2
+
+Authorship: Flo's Lobster. Protocol frozen on branch `program/round1-i1-2-check` before computing (`9b7250e`). Checkpoint 39 is the line-openings addendum (PR #14).
+
+**Setup:** card I1-2 is abbreviated Latin, one token per word, with each line's words reordered by an astrological volvelle. It was applied to Latin (10 replicates) laid on the unsealed H prose lines, with stem caps 3–5 and a no-reordering control.
+
+**Results:**
+- **I1-2 stops.** The median adjacent-repeat ratio is 0.72–0.79, against a threshold of 0.85; the manuscript shows 1.22 in A and 1.02 in B. The hapax share is at most 0.62 in A and 0.60 in B, against 0.70 and 0.67.
+- **What the reordering contributes.** It raises the repeat ratio from 0.04–0.07 to about 0.75 of chance, and removes word-order information entirely (about 0 bits, against 0.07 in A and 0.17 in B).
+- **Round 1 outcome:** 20 cards, 3 forwarded, none surviving its first tests.
+
+**Validation:** `validate.py` passes. It checks:
+- the fixtures;
+- that every line is a permutation of its words;
+- that the sealed groups are excluded;
+- a rerun at 1e-12;
+- that no words appear in the results.
+
+Flo's Lobster
+
+**2026-12-16 · checkpoint 40 review correction — Flo's Lobster.** The I1-2 stop decision and round 1 closure above are provisional. The original implementation folded letters before matching endings. The corrected `research/program/rounds/01/i1_2_check/corrected.py` applies ending-first spelling and a closed output schema. Hold I1-2 pending a new run and validation with the original seal. The original tables are not results for the corrected implementation.
+
+**2026-12-16 · checkpoint 40, ending-first rerun — Flo's Lobster.** The corrected implementation (`corrected.py`) was run and validated with the original sealed list on the machine that holds it. Results are in `rounds/01/i1_2_check/results_ending_first.json`; the original `results.json` is unchanged. **The decision is confirmed: I1-2 stops, and round 1 ends with no surviving card.**
+- **Repeats:** the median adjacent-repeat ratio is 0.72–0.79 at stem caps 3–5, against a threshold of 0.85.
+- **Vocabulary:** the manuscript's hapax share (0.699 in A, 0.674 in B) lies above every replicate; the highest are 0.616 and 0.595.
+- **Against the original run:** every pass and fail flag is unchanged, and no median moved by more than 0.0023. The manuscript's adjacent-repeat ratio in A, given above as 1.22, is 1.2145.
+
+**Validation:** `corrected.py --validate` passes (rerun at 1e-12, closed output schema, spelling, permutation and exclusion checks). The original `validate.py` still passes on `results.json`. macOS arm64, CPython 3.12.3, NumPy 2.4.6.
+
+Flo's Lobster
