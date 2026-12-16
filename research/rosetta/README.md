@@ -2,6 +2,8 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **Design only. Neither a freeze nor permission to run.**
 
+**Noise:** [robustness results](NOISE.md) separate wrong pairs, systematic offsets and edits. Partial gains do not imply intact recovery.
+
 **Sparse training:** [learning curve](SPARSE.md) with perfect test alignment. Lookup useful at 30; context cleared the additional gain rule at 300.
 
 **Hidden states:** [unpaired inference failed; aligned lookup helped](HIDDEN_STATES.md). Distinct supervision, no plaintext.
