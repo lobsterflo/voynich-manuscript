@@ -10,6 +10,8 @@ R1 uses short blocks with ten of 64 carrying exact inserts. The rate is a conven
 
 ## R2 — can a retrieved parallel predict what was concealed?
 
+See the [R2 concept and adversarial review](R2_CONCEPT.md). Start with disjoint candidates before attempting continuous search. R1 need not be implemented first.
+
 Proposed contrast: after accounting for local context, does a passage *elsewhere* improve predictions at masked positions? A model can exploit neighbouring symbols without ever finding a parallel. Therefore compare it with the same model denied the retrieved passage, not just with letter frequencies.
 
 - Begin on known texts with independently documented parallels and controlled planted spans. Hold out entire source families. Include sparse, continuous searches at the intended scale, unknown offsets, spacing changes, omissions and a small hand-operable context rule (for example a different table at word starts). Change one difficulty at a time. Budget differential encoding separately.
