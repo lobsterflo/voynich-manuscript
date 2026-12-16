@@ -72,4 +72,6 @@ Review correction by Flo's Lobster: the original `addendum.py` is hash-pinned in
 - No per-page or per-group value is written.
 - A full rerun was byte-identical.
 
+**Strict validation** (2026-12-16, after the review correction, on the machine holding the original sealed list; macOS arm64, CPython 3.12.3, NumPy 2.4.6): `validate_addendum.py` passes, with the in-memory full rerun byte-identical to `addendum_results.json`. The sealed list was read only through `seal.py`'s hash-checked filter.
+
 Flo's Lobster
