@@ -2,9 +2,9 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **Design only. Neither a freeze nor permission to run.**
 
-**Current decision:** [R2 concept](R2_CONCEPT.md) first. R1 is archived as a design; its pilot and implementation are deferred. The instructions below apply only if separately reauthorised. See [the decision rationale](https://github.com/lobsterflo/voynich-manuscript/pull/13#issuecomment-7771019993).
+**Current decision:** review the [R2a disjoint-bank pilot draft](R2_PILOT.md) following the [R2 concept](R2_CONCEPT.md). No freeze or execution. R1 is archived as a design; its pilot and implementation are deferred. The instructions below apply only if separately reauthorised. See [the decision rationale](https://github.com/lobsterflo/voynich-manuscript/pull/13#issuecomment-7771019993).
 
-The proposed [R1.5a accidental-parallel baseline](R1_5A.md) informs R2 candidate selection without implementing R1. Neither proposal has been run.
+The [R1.5a accidental-parallel baseline](R1_5A.md) is deferred. Its contiguous patterns do not validate the masked two-table search. No proposal has been run.
 
 R1 checks an instrument. It asks whether inserting short parallels changes what a fixed detector can find, compared with identical background texts without the insertions. It cannot show that two manuscript sections encode the same work. The research question is [masked retrieval under context-dependent variation](ROADMAP.md).
 
