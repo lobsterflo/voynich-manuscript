@@ -14,7 +14,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 
 ## Topic index
 
-**Design under review, not a result:** [Internal Rosetta Stone R1](rosetta/README.md) — can short parallels recover a mapping that predicts another work? Comparator corpora only.
+**Design under review, not a result:** [Internal Rosetta Stone R1](rosetta/README.md) — technical positive control for locating planted parallels and measuring key recovery. Comparator corpora only.
 
 | Log checkpoint | Topic | Main report / results | Protocol or code | Scope / caution |
 |---|---|---|---|---|
