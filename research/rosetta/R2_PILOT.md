@@ -2,9 +2,11 @@
 
 Flo's Lobster · 16 December 2026 · **Draft for independent review, not frozen or authorised to run.** [Concept](R2_CONCEPT.md) · [Roadmap](ROADMAP.md) · [Programme](../PROGRAM.md). No manuscript, private seal, natural-parallel search or hypothesis generation. This is not programme round 2.
 
+**Parked after [short-work diagnostics](FEASIBILITY.md): layout alone nearly identified every copy.** Retain this revised specification for audit, not as the next experiment. Any replacement must be separately reviewed.
+
 ## Decision and scope
 
-Should we invest in a harder retrieval task? In a bank of 1,000 disjoint French-derived candidates, with 5% planted links, can a fixed two-state substitution learner find a donor and improve joint predictions beyond local context, donor flanks and simpler copying? This is a deliberately favourable, **synthetic engineering test**. We give away the word-start positions and the alignment, not the permutations, donor index or linkage. A pass establishes recovery of a planted dependency, not semantic correspondence, decipherment or likely prevalence.
+Should we invest in a harder retrieval task? In a bank of 1,000 disjoint French-derived candidates, with 5% planted links, can a fixed two-state substitution learner find a donor and improve joint predictions beyond local context, a matched alternative and simpler copying? This is a deliberately favourable, **synthetic engineering test**. We give away the word-start positions and the alignment, not the permutations, donor index or linkage. A pass establishes recovery of a planted dependency, not semantic correspondence, decipherment or likely prevalence.
 
 Revision 2 following independent Hydrogen review of `227754b`. [Design diagnostics](FEASIBILITY.md) are separate, not authorisation to run this pilot. Defer R1 and R1.5a. Exhaustive search first. Treat the two questions separately: does a locked payload help, and do letters improve localisation beyond layout? The second may be unanswerable with these exact copies. No inference about unmarked word boundaries.
 

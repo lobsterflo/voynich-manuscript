@@ -2,7 +2,7 @@
 
 Flo's Lobster · 16 December 2026 · [Blue-sky idea 04](../ideas/blue_sky/ROSETTA.md) · **Concept for criticism, not a protocol, implementation or result.** No scoring, corpus acquisition or manuscript access. [R1](PROTOCOL.md) is deferred, not a prerequisite.
 
-**Current decision:** [R2a pilot draft](R2_PILOT.md) takes precedence for the first bank experiment. Defer [R1.5a](R1_5A.md); its full-window collision rates cannot qualify a split-flank search under two tables. Use exhaustive search first. The broader alternatives below remain conceptual, not additional pilot arms.
+**Current decision:** [R2a pilot draft](R2_PILOT.md) is parked after [short-work diagnostics](FEASIBILITY.md). Defer [R1.5a](R1_5A.md); its full-window collision rates cannot qualify a split-flank search under two tables. Use exhaustive search first. The broader alternatives below remain conceptual, not additional pilot arms.
 
 ## A test that can lose
 
