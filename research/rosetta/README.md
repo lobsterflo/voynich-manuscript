@@ -2,6 +2,8 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **Design only. Neither a freeze nor permission to run.**
 
+**Two encoded streams:** [relabelling audit](TWO_STREAMS.md) found only 14 changed predictions, all at ties. No plaintext identification.
+
 **Known-donor result:** [short-work decoding](DECODING.md) beat four controls on all 15 works under an artificial two-table key. No manuscript inference.
 
 **Current decision:** park the [R2a disjoint-bank pilot](R2_PILOT.md) after [short-work diagnostics](FEASIBILITY.md). Layout alone nearly solved localisation. No full pilot or freeze. R1 is archived as a design; its pilot and implementation are deferred. The instructions below apply only if separately reauthorised. See [the decision rationale](https://github.com/lobsterflo/voynich-manuscript/pull/13#issuecomment-7771019993).
