@@ -1,0 +1,482 @@
+{
+  "author": "Flo's Lobster",
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "packages": "stdlib only",
+  "means": {
+    "local": 3.2345951993315416,
+    "two": 2.108056905824193,
+    "pooled": 3.385996785847749,
+    "literal": 3.4012002848509226,
+    "oracle": 0.48858479457961873,
+    "displaced": 3.3364004037258215,
+    "hard": 2.8708372844855314
+  },
+  "comparison": {
+    "local": {
+      "gain": 1.1265382935073485,
+      "wins": 15,
+      "min_delete": 1.0710247882830453,
+      "worst": 0.388307497417383
+    },
+    "two": {
+      "gain": 0.0,
+      "wins": 0,
+      "min_delete": 0.0,
+      "worst": 0.0
+    },
+    "pooled": {
+      "gain": 1.2779398800235562,
+      "wins": 15,
+      "min_delete": 1.2222381273709775,
+      "worst": 0.5237518157316141
+    },
+    "literal": {
+      "gain": 1.2931433790267297,
+      "wins": 15,
+      "min_delete": 1.2376256036325919,
+      "worst": 0.5548851033888833
+    },
+    "oracle": {
+      "gain": -1.6194721112445742,
+      "wins": 0,
+      "min_delete": -1.6828787815719521,
+      "worst": -2.355811032527705
+    },
+    "displaced": {
+      "gain": 1.2283434979016288,
+      "wins": 15,
+      "min_delete": 1.1721876530988726,
+      "worst": 0.5183834255765487
+    },
+    "hard": {
+      "gain": 0.7627803786613383,
+      "wins": 15,
+      "min_delete": 0.7420032788521368,
+      "worst": 0.4674893544440901
+    }
+  },
+  "totals": {
+    "letters": {
+      "two": 26139,
+      "pooled": 7508,
+      "literal": 131,
+      "oracle": 36000,
+      "displaced": 5247
+    },
+    "blocks": {
+      "two": 1025,
+      "pooled": 0,
+      "literal": 0,
+      "oracle": 6000,
+      "displaced": 46
+    }
+  },
+  "folds": [
+    {
+      "loss": {
+        "local": 3.1911807731433766,
+        "two": 2.284261161799913,
+        "pooled": 3.350644311070411,
+        "literal": 3.357804023394161,
+        "oracle": 0.48858376847353147,
+        "displaced": 3.3153480218194025,
+        "hard": 3.0782523090247875
+      },
+      "letters": {
+        "two": 1675,
+        "pooled": 384,
+        "literal": 6,
+        "oracle": 2400,
+        "displaced": 316
+      },
+      "blocks": {
+        "two": 34,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 0
+      },
+      "singleton": 10,
+      "identical": 10
+    },
+    {
+      "loss": {
+        "local": 3.2961316223617514,
+        "two": 2.530551635655841,
+        "pooled": 3.428865312406421,
+        "literal": 3.462246128981185,
+        "oracle": 0.4885850309664585,
+        "displaced": 3.417585643239629,
+        "hard": 3.2289326891997074
+      },
+      "letters": {
+        "two": 1536,
+        "pooled": 563,
+        "literal": 13,
+        "oracle": 2400,
+        "displaced": 326
+      },
+      "blocks": {
+        "two": 29,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 3
+      },
+      "singleton": 9,
+      "identical": 11
+    },
+    {
+      "loss": {
+        "local": 3.3022204897192893,
+        "two": 2.331428018932964,
+        "pooled": 3.4587097338684587,
+        "literal": 3.4688796005794735,
+        "oracle": 0.48858482869955416,
+        "displaced": 3.407988895393066,
+        "hard": 3.112269723273948
+      },
+      "letters": {
+        "two": 1679,
+        "pooled": 371,
+        "literal": 3,
+        "oracle": 2400,
+        "displaced": 347
+      },
+      "blocks": {
+        "two": 44,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 1
+      },
+      "singleton": 16,
+      "identical": 18
+    },
+    {
+      "loss": {
+        "local": 3.3719176004376816,
+        "two": 2.7974209945590562,
+        "pooled": 3.521540334756045,
+        "literal": 3.53854838369983,
+        "oracle": 0.4885868341466734,
+        "displaced": 3.4913665163839718,
+        "hard": 3.4471553238389205
+      },
+      "letters": {
+        "two": 1407,
+        "pooled": 488,
+        "literal": 5,
+        "oracle": 2400,
+        "displaced": 332
+      },
+      "blocks": {
+        "two": 12,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 0
+      },
+      "singleton": 8,
+      "identical": 8
+    },
+    {
+      "loss": {
+        "local": 3.2434341318553934,
+        "two": 1.9779932063457193,
+        "pooled": 3.387479114408223,
+        "literal": 3.4100626551090647,
+        "oracle": 0.4885855967323787,
+        "displaced": 3.317240947221415,
+        "hard": 2.871304021518728
+      },
+      "letters": {
+        "two": 1822,
+        "pooled": 572,
+        "literal": 17,
+        "oracle": 2400,
+        "displaced": 395
+      },
+      "blocks": {
+        "two": 67,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 5
+      },
+      "singleton": 12,
+      "identical": 14
+    },
+    {
+      "loss": {
+        "local": 3.184883476516591,
+        "two": 1.8936325228772664,
+        "pooled": 3.326943491801545,
+        "literal": 3.351541619237847,
+        "oracle": 0.4885824604488225,
+        "displaced": 3.2836575219772217,
+        "hard": 2.8371314398367846
+      },
+      "letters": {
+        "two": 1861,
+        "pooled": 569,
+        "literal": 9,
+        "oracle": 2400,
+        "displaced": 351
+      },
+      "blocks": {
+        "two": 67,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 2
+      },
+      "singleton": 13,
+      "identical": 15
+    },
+    {
+      "loss": {
+        "local": 3.1205932616580636,
+        "two": 1.756447135121455,
+        "pooled": 3.2844959948549644,
+        "literal": 3.287255150396328,
+        "oracle": 0.4885861602631783,
+        "displaced": 3.1886694982650514,
+        "hard": 2.515336088245519
+      },
+      "letters": {
+        "two": 1920,
+        "pooled": 491,
+        "literal": 11,
+        "oracle": 2400,
+        "displaced": 403
+      },
+      "blocks": {
+        "two": 106,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 7
+      },
+      "singleton": 22,
+      "identical": 22
+    },
+    {
+      "loss": {
+        "local": 3.2016470536720707,
+        "two": 2.5318345303212237,
+        "pooled": 3.3452352304789996,
+        "literal": 3.368292881392089,
+        "oracle": 0.48858383793443494,
+        "displaced": 3.3125796123569464,
+        "hard": 3.2268896792948003
+      },
+      "letters": {
+        "two": 1552,
+        "pooled": 585,
+        "literal": 12,
+        "oracle": 2400,
+        "displaced": 321
+      },
+      "blocks": {
+        "two": 19,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 4
+      },
+      "singleton": 13,
+      "identical": 13
+    },
+    {
+      "loss": {
+        "local": 3.409502728763887,
+        "two": 1.9244501697008294,
+        "pooled": 3.555185619457292,
+        "literal": 3.5761230615045534,
+        "oracle": 0.4885821136521224,
+        "displaced": 3.5262712813882278,
+        "hard": 2.978109945690989
+      },
+      "letters": {
+        "two": 1849,
+        "pooled": 462,
+        "literal": 11,
+        "oracle": 2400,
+        "displaced": 313
+      },
+      "blocks": {
+        "two": 71,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 2
+      },
+      "singleton": 11,
+      "identical": 11
+    },
+    {
+      "loss": {
+        "local": 3.1542516644979584,
+        "two": 1.3313171664367733,
+        "pooled": 3.319970582958941,
+        "literal": 3.320915259520552,
+        "oracle": 0.48858453290288606,
+        "displaced": 3.227983942958956,
+        "hard": 2.103220366410324
+      },
+      "letters": {
+        "two": 2093,
+        "pooled": 381,
+        "literal": 6,
+        "oracle": 2400,
+        "displaced": 387
+      },
+      "blocks": {
+        "two": 163,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 10
+      },
+      "singleton": 14,
+      "identical": 14
+    },
+    {
+      "loss": {
+        "local": 3.232701981445301,
+        "two": 2.844394484027918,
+        "pooled": 3.368146299759532,
+        "literal": 3.3992795874168014,
+        "oracle": 0.48858345150021276,
+        "displaced": 3.3627779096044668,
+        "hard": 3.311883838472008
+      },
+      "letters": {
+        "two": 1317,
+        "pooled": 599,
+        "literal": 7,
+        "oracle": 2400,
+        "displaced": 329
+      },
+      "blocks": {
+        "two": 10,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 0
+      },
+      "singleton": 16,
+      "identical": 21
+    },
+    {
+      "loss": {
+        "local": 3.149713065432852,
+        "two": 1.7376219988474324,
+        "pooled": 3.309263459346415,
+        "literal": 3.3163772854777127,
+        "oracle": 0.48858579429063825,
+        "displaced": 3.224098489938381,
+        "hard": 2.554189499191859
+      },
+      "letters": {
+        "two": 1928,
+        "pooled": 513,
+        "literal": 4,
+        "oracle": 2400,
+        "displaced": 343
+      },
+      "blocks": {
+        "two": 99,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 5
+      },
+      "singleton": 19,
+      "identical": 19
+    },
+    {
+      "loss": {
+        "local": 3.1240925677944213,
+        "two": 1.220365201146828,
+        "pooled": 3.2781296183064854,
+        "literal": 3.2907574356914866,
+        "oracle": 0.48858647448554177,
+        "displaced": 3.234890526287042,
+        "hard": 1.8575041123811615
+      },
+      "letters": {
+        "two": 2133,
+        "pooled": 510,
+        "literal": 6,
+        "oracle": 2400,
+        "displaced": 363
+      },
+      "blocks": {
+        "two": 191,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 2
+      },
+      "singleton": 12,
+      "identical": 13
+    },
+    {
+      "loss": {
+        "local": 3.2200562972276563,
+        "two": 1.7213024248874869,
+        "pooled": 3.3795140850691077,
+        "literal": 3.3867013409288322,
+        "oracle": 0.4885874119061718,
+        "displaced": 3.297810922340878,
+        "hard": 2.5435428875858217
+      },
+      "letters": {
+        "two": 1929,
+        "pooled": 495,
+        "literal": 10,
+        "oracle": 2400,
+        "displaced": 358
+      },
+      "blocks": {
+        "two": 102,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 5
+      },
+      "singleton": 19,
+      "identical": 20
+    },
+    {
+      "loss": {
+        "local": 3.316601275446827,
+        "two": 2.7378329367021883,
+        "pooled": 3.4758285991733966,
+        "literal": 3.4832198594339236,
+        "oracle": 0.48858362229167585,
+        "displaced": 3.437736326712668,
+        "hard": 3.39683734331761
+      },
+      "letters": {
+        "two": 1438,
+        "pooled": 525,
+        "literal": 11,
+        "oracle": 2400,
+        "displaced": 363
+      },
+      "blocks": {
+        "two": 11,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 0
+      },
+      "singleton": 13,
+      "identical": 14
+    }
+  ]
+}

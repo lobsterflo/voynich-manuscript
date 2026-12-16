@@ -2,6 +2,8 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **Design only. Neither a freeze nor permission to run.**
 
+**Known-donor result:** [short-work decoding](DECODING.md) beat four controls on all 15 works under an artificial two-table key. No manuscript inference.
+
 **Current decision:** park the [R2a disjoint-bank pilot](R2_PILOT.md) after [short-work diagnostics](FEASIBILITY.md). Layout alone nearly solved localisation. No full pilot or freeze. R1 is archived as a design; its pilot and implementation are deferred. The instructions below apply only if separately reauthorised. See [the decision rationale](https://github.com/lobsterflo/voynich-manuscript/pull/13#issuecomment-7771019993).
 
 The [R1.5a accidental-parallel baseline](R1_5A.md) is deferred. Its contiguous patterns do not validate the masked two-table search. No proposal has been run.

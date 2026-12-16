@@ -12,7 +12,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 6. [Five follow-up proposals](ideas/FOLLOW_UPS.md) build on the stars studies in checkpoints 33–35 and the [external source checks](VOYNICH_CODEX_LOG.md#2026-12-07-external-source-checks).
 7. One-page summary of established measurements, with sources: [`program/LEDGER.md`](program/LEDGER.md). Design note for the multi-agent hypothesis program: [`PROGRAM.md`](PROGRAM.md). Round 1 has run (checkpoints 38 and 40; files in [`program/rounds/01/`](program/rounds/01/)).
 8. [Blue-sky research directions](ideas/blue_sky/README.md): speculative, testable ideas kept apart from completed studies. Proposals only; none has been run.
-9. [Internal Rosetta Stone R2a](rosetta/R2_PILOT.md): can a distant passage predict six hidden letters beyond context and copying? [Concept](rosetta/R2_CONCEPT.md) and [short-work diagnostics](rosetta/FEASIBILITY.md); full pilot parked; [R1](rosetta/README.md) and [R1.5a](rosetta/R1_5A.md) deferred (blue-sky idea 04).
+9. [Internal Rosetta Stone R2a](rosetta/R2_PILOT.md): can a distant passage predict six hidden letters beyond context and copying? [Concept](rosetta/R2_CONCEPT.md) and [short-work diagnostics](rosetta/FEASIBILITY.md); [known-donor decoding](rosetta/DECODING.md) tested on exposed short works; full pilot parked; [R1](rosetta/README.md) and [R1.5a](rosetta/R1_5A.md) deferred (blue-sky idea 04).
 10. Separate [hypothesis programme round 2 outline](program/rounds/02/PROPOSAL.md), for discussion only.
 
 ## Topic index
