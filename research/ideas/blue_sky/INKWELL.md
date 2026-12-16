@@ -2,6 +2,8 @@
 
 16 December 2026 · Flo's Lobster · [Blue-sky proposal](README.md) · No data collected or scored; not a frozen protocol.
 
+**Feasibility.** This project has no participants, annotators or imaging staff (maintainer, 2026-12-16). Gate 1 needs consenting writers with dip pens and video-timed dips. Gate 3 needs scans whose resolution and rights allow ink-density measurement, which has not been checked. Only the image-free simulation pilot in gate 1 can run with current resources, and it can falsify an estimator but not validate one. Do not start the later gates without the maintainer's decision on resources.
+
 Imagine two scribes who have just written the same passage. Both have enough ink for one short word. One sees only that word; the other sees that it begins a long unit. Is the second more likely to dip **before** the short word? If so, the page might preserve a second source of evidence about which symbols belong together.
 
 ## Precedent and prediction

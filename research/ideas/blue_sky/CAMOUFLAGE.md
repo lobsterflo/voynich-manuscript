@@ -5,3 +5,7 @@
 What if the apparent language is camouflage? The writer might choose among several plausible, interchangeable forms to encode each underlying element.
 
 **Test:** Learn sets of contextually interchangeable tokens, then subtract predictable variation and examine the residual sequence of choices. Does it carry reproducible dependencies on unseen passages beyond ordinary variant choice and matched random selection? If not, do not read a second message into it.
+
+- **Rival:** habitual free variation in spelling and homophone choice.
+- **Needs:** transcription only, unsealed folios.
+- **Changes:** whether to look for a second message in variant choice at all.

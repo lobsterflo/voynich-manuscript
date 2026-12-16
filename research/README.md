@@ -11,8 +11,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 5. Proposed next phase (French-encoding hypotheses with equal-flexibility controls): [`PLAN.md`](PLAN.md).
 6. [Five follow-up proposals](ideas/FOLLOW_UPS.md) build on the stars studies in checkpoints 33–35 and the [external source checks](VOYNICH_CODEX_LOG.md#2026-12-07-external-source-checks).
 7. One-page summary of established measurements, with sources: [`program/LEDGER.md`](program/LEDGER.md). Design note for a multi-agent hypothesis program (not yet run): [`PROGRAM.md`](PROGRAM.md).
-
-[Blue-sky research directions](ideas/blue_sky/README.md) collect speculative, testable ideas separately from completed studies. The first asks whether pen refills reveal advance planning.
+8. [Blue-sky research directions](ideas/blue_sky/README.md): speculative, testable ideas kept apart from completed studies. Proposals only; none has been run.
 
 ## Topic index
 
