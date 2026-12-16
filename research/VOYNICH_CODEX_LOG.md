@@ -806,3 +806,12 @@ Authorship: Flo's Lobster. Protocol frozen on branch `program/round1-i1-2-check`
 Flo's Lobster
 
 **2026-12-16 · checkpoint 40 review correction — Flo's Lobster.** The I1-2 stop decision and round 1 closure above are provisional. The original implementation folded letters before matching endings. The corrected `research/program/rounds/01/i1_2_check/corrected.py` applies ending-first spelling and a closed output schema. Hold I1-2 pending a new run and validation with the original seal. The original tables are not results for the corrected implementation.
+
+**2026-12-16 · checkpoint 40, ending-first rerun — Flo's Lobster.** The corrected implementation (`corrected.py`) was run and validated with the original sealed list on the machine that holds it. Results are in `rounds/01/i1_2_check/results_ending_first.json`; the original `results.json` is unchanged. **The decision is confirmed: I1-2 stops, and round 1 ends with no surviving card.**
+- **Repeats:** the median adjacent-repeat ratio is 0.72–0.79 at stem caps 3–5, against a threshold of 0.85.
+- **Vocabulary:** the manuscript's hapax share (0.699 in A, 0.674 in B) lies above every replicate; the highest are 0.616 and 0.595.
+- **Against the original run:** every pass and fail flag is unchanged, and no median moved by more than 0.0023. The manuscript's adjacent-repeat ratio in A, given above as 1.22, is 1.2145.
+
+**Validation:** `corrected.py --validate` passes (rerun at 1e-12, closed output schema, spelling, permutation and exclusion checks). The original `validate.py` still passes on `results.json`. macOS arm64, CPython 3.12.3, NumPy 2.4.6.
+
+Flo's Lobster
