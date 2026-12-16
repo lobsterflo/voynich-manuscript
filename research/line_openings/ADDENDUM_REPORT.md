@@ -31,7 +31,7 @@ Each cell has ten replicates. "Cell medians" is the range of the median ratio ov
 
 For the manuscript row, the "single texts" column holds the 95% interval.
 
-- **Expectation met.** The protocol expected ratios near 1 for the cipher families, a small deficit at most from word-aligned line breaking, and a possible excess for N1. The lowest cipher cell medians (0.95, for C3 and C5 with French in A) are in the range plain French gave on word-aligned lines (0.87–0.94 in the main study).
+- **Expectation met.** The protocol expected ratios near 1 for the cipher families, a small deficit at most from word-aligned line breaking, and a possible excess for N1. The lowest cipher cell medians (0.95, for C3 and C5 with French in A) are just above the range plain French gave on word-aligned lines (0.87–0.94 in the main study).
 - **Other slots.** For the cipher cells, the medians for the second glyph of the first token and for tokens 2 to 4 lie between 0.92 and 1.08. N1 shows its excess at every slot (about 1.4 to 1.5), where the manuscript shows a deficit at the first slot and nothing after.
 - **By glyph.** In N1's pooled table every common glyph repeats above its expectation, `q` included (269 against 150.4 in A). In the manuscript `q` follows itself 2 times against 12.0 expected.
 
@@ -55,12 +55,13 @@ For the manuscript row, the "single texts" column holds the 95% interval.
 
 ## Reproduction
 
+Use the strict, read-only entry point for new validations (original seal required):
+
 ```sh
-PYTHONDONTWRITEBYTECODE=1 uv run python -B research/line_openings/addendum.py --raw-dir ~/.cache/voynich-transliterations /tmp/line-openings-addendum.json
-PYTHONDONTWRITEBYTECODE=1 uv run python -B research/line_openings/addendum.py --raw-dir ~/.cache/voynich-transliterations --validate research/line_openings/addendum_results.json --rerun /tmp/line-openings-addendum-rerun.json
+uv run python -I -B research/line_openings/validate_addendum.py --raw-dir ~/.cache/voynich-transliterations
 ```
 
-The run takes about two and a half minutes.
+Review correction by Flo's Lobster: the original `addendum.py` is hash-pinned in the results. Its optional rerun comparison allowed numerical tolerance after any byte mismatch. The new entry point retains the original independent checks, reruns in memory and requires identical bytes on the same recorded platform. Only differing platform strings permit the cross-platform comparison. The following validation record refers to the original run, not a new strict rerun.
 
 **Validation** (2026-12-16, macOS arm64, CPython 3.12.3, NumPy 2.4.6): `addendum.py --validate` passes.
 
