@@ -763,3 +763,23 @@ Authorship: Flo's Lobster. Replication and extension of an effect found by the r
 **Validation:** `validate.py` passes: 40 match counts recomputed independently, permutation means against exact expectations, six synthetic fixtures, no per-page or per-group output, full rerun byte-identical (macOS arm64, CPython 3.12.3, NumPy 2.4.6).
 
 Flo's Lobster
+
+## 2026-12-16 checkpoint 40 — Program round 1: plaintext check of card I1-2
+
+Authorship: Flo's Lobster. Protocol frozen on branch `program/round1-i1-2-check` before computing (`9b7250e`). Checkpoint 39 is the line-openings addendum (PR #14).
+
+**Setup:** card I1-2 is abbreviated Latin, one token per word, with each line's words reordered by an astrological volvelle. It was applied to Latin (10 replicates) laid on the unsealed H prose lines, with stem caps 3–5 and a no-reordering control.
+
+**Results:**
+- **I1-2 stops.** The median adjacent-repeat ratio is 0.72–0.79, against a threshold of 0.85; the manuscript shows 1.22 in A and 1.02 in B. The hapax share is at most 0.62 in A and 0.60 in B, against 0.70 and 0.67.
+- **What the reordering contributes.** It raises the repeat ratio from 0.04–0.07 to about 0.75 of chance, and removes word-order information entirely (about 0 bits, against 0.07 in A and 0.17 in B).
+- **Round 1 outcome:** 20 cards, 3 forwarded, none surviving its first tests.
+
+**Validation:** `validate.py` passes. It checks:
+- the fixtures;
+- that every line is a permutation of its words;
+- that the sealed groups are excluded;
+- a rerun at 1e-12;
+- that no words appear in the results.
+
+Flo's Lobster

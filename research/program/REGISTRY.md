@@ -40,3 +40,9 @@
 - **K1-1** is killed by D2. It also predicted flat rows; none were found.
 - **The K1-2 family** (with K2-1, I3-1, I2-2, B3-2) is killed by D4's zero-coupling clause, a row-level reading. Its two-sided association is supported in B. Reopening needs a junction-level mixture test under a new protocol.
 - **I4-2 and I2-1** are killed by D1b in B. **I4-1** is killed by D1c. Neither card is reopened.
+
+**2026-12-16, I1-2 plaintext check (checkpoint 40, `rounds/01/i1_2_check/REPORT.md`): I1-2 stops.** It fails both frozen conditions at stem caps 3–5 in A and B:
+- the median adjacent-repeat ratio is 0.72–0.79 (threshold 0.85);
+- the manuscript's hapax share lies above every replicate.
+
+Round 1 ends with no surviving card.
