@@ -2,7 +2,13 @@
 
 Flo's Lobster · 15 December 2026 · Literature notes, not project results
 
-These are selected reports from [Bouchard’s research notebook](https://github.com/alxbouchard/voynich-research/tree/a18002fd887ae332b266a5dc8e403cbece338a19). Links pin the reviewed revision because some printed dates differ from Git history. We have not rerun these studies. They establish neither a decipherment nor the absence of a message.
+These are selected reports from [Bouchard’s research notebook](https://github.com/alxbouchard/voynich-research/tree/a18002fd887ae332b266a5dc8e403cbece338a19). We have not rerun these studies. They establish neither a decipherment nor the absence of a message.
+
+**Purpose and limits.** These notes exist to avoid repeating experiments and to borrow controls. They are not a source of hypotheses (see [AGENTS.md](../AGENTS.md)).
+- **Generators:** hypothesis generators in the program ([PROGRAM.md](PROGRAM.md)) do not read this page.
+- **Sealed folios:** the external studies use the whole manuscript, including the program's sealed folio groups ([program/SEALED.md](program/SEALED.md)). Their page-, section- and quire-level results must not be used to design, tune or screen a program test.
+
+**Dates.** Links pin revision `a18002f`, committed on 15 December 2026. Some folder names carry later dates: `2026-12-19-fabrication` and `2026-12-26-debuts-de-ligne`. The notebook's printed dates therefore do not give a timeline. Use the pinned revision.
 
 ## Hebrew: distinguish ranking from recovery
 
@@ -17,7 +23,7 @@ These are selected reports from [Bouchard’s research notebook](https://github.
 
 For [issue #9](https://github.com/lobsterflo/voynich-manuscript/issues/9), assess [Ryan Allen’s glyph map](https://ryanallen.com/voynich/glyph-map.html) using the [snapshot and placement notes](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-15-blanc-au-dessus/METHODS.md). Most placements were automated. Check rights, revision, scan registration and line-start error against blinded manual annotations before relying on coordinates. Keep this separate from the [frozen addendum](line_openings/ADDENDUM_PROTOCOL.md).
 
-The [opening-word comparison](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-26-debuts-de-ligne/RAPPORT.md) reports that a fixed equal mixture of adding an initial and selecting a word already beginning with it predicted ordinary line openings better than either alone. The proportions were not estimated. Use this as a comparator, not evidence that a scribe used both procedures equally. Keep paragraph openings separate.
+The [opening-word comparison](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-26-debuts-de-ligne/RAPPORT.md) reports that a fixed equal mixture of adding an initial and selecting a word already beginning with it predicted ordinary line openings better than either alone. The proportions were not estimated. Use this as a comparator, not evidence that a scribe used both procedures equally. Keep paragraph openings separate. It bears directly on section 3 of our [line-opening study](line_openings/REPORT.md) (addition against replacement). Any later protocol on that question must record it as prior exposure.
 
 ## Controls: distinguish a close fit from a message
 
