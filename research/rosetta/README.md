@@ -2,6 +2,8 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **Design only. Neither a freeze nor permission to run.**
 
+**Hidden states:** [unpaired inference failed; aligned lookup helped](HIDDEN_STATES.md). Distinct supervision, no plaintext.
+
 **Two encoded streams:** [relabelling audit](TWO_STREAMS.md) found only 14 changed predictions, all at ties. No plaintext identification.
 
 **Known-donor result:** [short-work decoding](DECODING.md) beat four controls on all 15 works under an artificial two-table key. No manuscript inference.
