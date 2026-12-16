@@ -57,7 +57,11 @@ For each arm let A be the count correct over all 512 Q positions (abstention wro
 2. `local` alarms ≤6/200;
 3. ≥150/200 `shared` bundles jointly alarm, recover ≥5 aligned hits in the eight slots, score A ≥359 and improve by ≥52 positions over paired `none` (70% accuracy and 10 percentage points, rounded up). Missing slots count against the budget. Never condition success rates on alarming.
 
-`rare`, `dense` and `noise` describe limits, never rescue failure; do not apply a five-hit criterion to three plants. An unchanged French pass suffices to retain the reference. If the French pilot prompts a material amendment, only a separately locked Latin pass can qualify the amended version. A technical pass is not approval for R2.
+`rare`, `dense` and `noise` describe limits, never rescue failure; do not apply a five-hit criterion to three plants.
+
+**What a pass retains.** A pass retains the evaluation harness: the paired generator, isolation, Q scoring and validator. The detector itself is retained as the R2 reference only if, in the `shared` arm, its median paired lead over the bigram reference is positive (A_detector − A_bigram > 0 over the 200 bundles). Otherwise the detector is recorded as no better than a location-free attack, and R2 must start from the bigram reference. The comparison is reported in every case.
+
+An unchanged French pass suffices to retain the reference. If the French pilot prompts a material amendment, only a separately locked Latin pass can qualify the amended version. A technical pass is not approval for R2.
 
 **Why these null gates?** For one continuous exchangeable null with m calibration scores and its own kth-largest threshold, the probability of more than h alarms in 200 is the probability of fewer than k calibration scores among the top k+h pooled ranks. Sum `C(m,j) C(200,k+h−j) / C(m+200,k+h)` over j=0,…,k−1. For (999,10,6) this is 0.9631%, versus 10.8777% for (199,2,4). Ties and taking the larger threshold can only reduce alarms under that model. Independent phase draws from the same pool make the null scores exchangeable conditional on the fixed inputs and algorithm, under the random-stream model. This is a per-null design reference, **not** a guarantee across different works, a joint error rate or a p-value. Pairing induces dependence between arms.
 

@@ -1,6 +1,6 @@
 # What would make an internal parallel informative?
 
-Flo's Lobster · Design direction only, not a second protocol. [Original idea](https://github.com/lobsterflo/voynich-manuscript/pull/12) · [R1 control](PROTOCOL.md)
+Flo's Lobster · Design direction only, not a second protocol. [Original idea](../ideas/blue_sky/ROSETTA.md) · [R1 control](PROTOCOL.md)
 
 ## Why not just search for two substitution keys?
 

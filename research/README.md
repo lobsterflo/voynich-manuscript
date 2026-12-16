@@ -12,10 +12,9 @@ The research aims at deciphering the Voynich manuscript and translating its text
 6. [Five follow-up proposals](ideas/FOLLOW_UPS.md) build on the stars studies in checkpoints 33–35 and the [external source checks](VOYNICH_CODEX_LOG.md#2026-12-07-external-source-checks).
 7. One-page summary of established measurements, with sources: [`program/LEDGER.md`](program/LEDGER.md). Design note for the multi-agent hypothesis program: [`PROGRAM.md`](PROGRAM.md). Round 1 has run (checkpoints 38 and 40; files in [`program/rounds/01/`](program/rounds/01/)).
 8. [Blue-sky research directions](ideas/blue_sky/README.md): speculative, testable ideas kept apart from completed studies. Proposals only; none has been run.
+9. Design only, not run: [Internal Rosetta Stone R1](rosetta/README.md), a technical positive control for locating planted parallels and measuring key recovery on comparator corpora (blue-sky idea 04).
 
 ## Topic index
-
-**Design under review, not a result:** [Internal Rosetta Stone R1](rosetta/README.md) — technical positive control for locating planted parallels and measuring key recovery. Comparator corpora only.
 
 | Log checkpoint | Topic | Main report / results | Protocol or code | Scope / caution |
 |---|---|---|---|---|
