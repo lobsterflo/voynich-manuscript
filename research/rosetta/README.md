@@ -2,6 +2,8 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **Design only. Neither a freeze nor permission to run.**
 
+**Sparse training:** [learning curve](SPARSE.md) with perfect test alignment. Lookup useful at 30; context cleared the additional gain rule at 300.
+
 **Hidden states:** [unpaired inference failed; aligned lookup helped](HIDDEN_STATES.md). Distinct supervision, no plaintext.
 
 **Two encoded streams:** [relabelling audit](TWO_STREAMS.md) found only 14 changed predictions, all at ties. No plaintext identification.
