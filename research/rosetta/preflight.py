@@ -3,6 +3,7 @@ import gzip
 import hashlib
 import json
 import math
+from collections import Counter
 from pathlib import Path
 import re
 import sys
@@ -27,14 +28,19 @@ def check(corpus, expected):
     for r in records:
         key = r['id']
         text = ''.join(data[key])
-        if r['fold'] not in (1, 2, 3, 4) or len(text) < 12000:
+        if r['fold'] not in (3, 4) or len(text) < 12000:
             continue
         assert re.fullmatch('[a-z]+', text)
+        assert r['group']
         if french:
+            author = r['metadata']['auteur']
+            assert author
             tags = {('group', r['group'])}
+            if author not in ('anonyme', 'anonyme (traducteur)'):
+                tags.add(('author', author))
         else:
             assert r['group'] == key and r['metadata']['author']
-            tags = {('author', r['metadata']['author']), ('prefix', key.split('_')[0])}
+            tags = {('author', r['metadata']['author']), ('prefix', key.split('_')[0].removeprefix('Ps-'))}
         rows.append((r['fold'], tags, hashlib.sha256(text.encode()).digest()))
     # Propagate labels to a fixed point, including indirect aliases.
     while True:
@@ -45,15 +51,11 @@ def check(corpus, expected):
                     tags.update(other)
         if old == sum(len(t) for _, t, _ in rows):
             break
-    cal = [r for r in rows if r[0] <= 2]
-    ev = [r for r in rows if r[0] >= 3]
-    kept = [r for r in cal if not any(r[1] & e[1] for e in ev)]
-    counts = len(cal), len(kept), len(ev)
-    print(corpus, counts)
-    assert counts == expected, counts
-    assert len({r[2] for r in kept + ev}) == len(kept + ev)
-    for pool in (kept, ev):
-        assert len({frozenset(r[1]) for r in pool}) >= 3
+    sizes = Counter(frozenset(tags) for _, tags, _ in rows)
+    assert len({r[2] for r in rows}) == len(rows) and len(sizes) >= 3
+    pairs = sum(n * (len(rows) - n) for n in sizes.values())
+    print(corpus, len(rows), 'texts;', len(sizes), 'components;', pairs, 'ordered pairs')
+    assert (len(rows), len(sizes), pairs) == expected
 
 
 def tail(m, k, h):
@@ -62,13 +64,12 @@ def tail(m, k, h):
 
 
 if __name__ == '__main__':
-    check('latin_alc', (61, 18, 40))
-    check('italian_wikisource', (12, 8, 7))
-    check('bfm', (75, 75, 64))
+    check('bfm', (64, 51, 3990))
+    check('latin_alc', (40, 22, 1502))
     assert round(tail(999, 10, 6)*100, 4) == 0.9631
     assert round(tail(199, 2, 4)*100, 4) == 10.8777
     assert (math.ceil(.70*512), math.ceil(.10*512)) == (359, 52)
-    assert 2*(999*2+200*6) == 6396
+    assert 999*2 + 200*6 == 3198
     for path in ROOT.glob('*.md'):
         assert "Flo's Lobster" in path.read_text()
         for link in re.findall(r'\]\(([^)]+)\)', path.read_text()):
