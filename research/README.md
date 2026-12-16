@@ -10,7 +10,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 4. Topic index below. Read frozen protocols before modifying or interpreting an analysis.
 5. Proposed next phase (French-encoding hypotheses with equal-flexibility controls): [`PLAN.md`](PLAN.md).
 6. [Five follow-up proposals](ideas/FOLLOW_UPS.md) build on the stars studies in checkpoints 33–35 and the [external source checks](VOYNICH_CODEX_LOG.md#2026-12-07-external-source-checks).
-7. One-page summary of established measurements, with sources: [`program/LEDGER.md`](program/LEDGER.md). Design note for a multi-agent hypothesis program (not yet run): [`PROGRAM.md`](PROGRAM.md).
+7. One-page summary of established measurements, with sources: [`program/LEDGER.md`](program/LEDGER.md). Design note for the multi-agent hypothesis program: [`PROGRAM.md`](PROGRAM.md). Round 1 has run (checkpoints 38 and 40; files in [`program/rounds/01/`](program/rounds/01/)).
 
 ## Topic index
 
