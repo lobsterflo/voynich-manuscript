@@ -2,6 +2,8 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **Design only. Neither a freeze nor permission to run.**
 
+**200-candidate discovery:** [paired bank test](BANK.md) passed at assumed 5% presence with clean training. Omission readout repair failed.
+
 **Local alignment:** [blind correction](REALIGN.md) repairs offsets for known passages. Omission readout forces a repeated symbol; discovery untested.
 
 **Noise:** [robustness results](NOISE.md) separate wrong pairs, systematic offsets and edits. Partial gains do not imply intact recovery.
