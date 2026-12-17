@@ -4,7 +4,7 @@ import hashlib, json
 
 PRIMARY = Path.home()/'.local/share/voynich-sealed/v2/sealed.json'
 BACKUP = Path.home()/'backups/voynich-sealed/v2/sealed.json'
-SHA256 = None  # pinned once before scoring
+SHA256 = 'c792a796455c18c33f74de8dc703b595ecc264f2f90cb2a7d59748310c4b9508'  # pinned once before scoring
 
 
 def sealed_groups(path=PRIMARY):
