@@ -2,7 +2,7 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **Design only. Neither a freeze nor permission to run.**
 
-**Development-only preview:** [reviewed protocol and guarded handoff](PREVIEW.md). No manuscript results; requires original exclusion file.
+**Development-only preview:** [V2 results](PREVIEW_V2.md): neither arm beats local context. [Original protocol](PREVIEW.md).
 
 **200-candidate discovery:** [paired bank test](BANK.md) passed at assumed 5% presence with clean training. Omission readout repair failed.
 
