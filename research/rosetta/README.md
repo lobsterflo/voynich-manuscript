@@ -2,7 +2,7 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **R1 remains design only.** The completed exploratory studies below do not authorise further runs.
 
-**New design question:** [Can an unlabelled bank teach a reusable rule?](SHARED_RULES.md) Conditional coding proposal only; no new run.
+**Synthetic shared-rule result:** [retrieval improved chiefly through selection](SHARED_RESULTS.md); no manuscript inference. [Design](SHARED_RULES.md).
 
 **Development-only preview:** [V2 results](PREVIEW_V2.md): neither arm beats local context. [Original protocol](PREVIEW.md).
 
