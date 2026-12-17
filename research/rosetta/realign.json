@@ -1,0 +1,450 @@
+{
+  "author": "Flo's Lobster",
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "packages": "stdlib only",
+  "results": {
+    "clean": {
+      "raw_symbol": 0.8589166666666661,
+      "raw_exact": 0.3812583333333333,
+      "raw_gain": 2.2337643596670635,
+      "raw_accept": 1.0,
+      "raw_correct": 1.0,
+      "fixed_symbol": 0.7841180555555555,
+      "fixed_exact": 0.348125,
+      "fixed_gain": 2.037038735488948,
+      "fixed_accept": 0.9123083333333334,
+      "fixed_correct": 0.9123083333333334,
+      "full_symbol": 0.7837819444444443,
+      "full_exact": 0.3480583333333333,
+      "full_gain": 2.036402089372971,
+      "full_accept": 0.911875,
+      "full_correct": 0.911875,
+      "oracle_symbol": 0.8589166666666661,
+      "oracle_exact": 0.3812583333333333,
+      "oracle_gain": 2.2337643596670635,
+      "oracle_accept": 1.0,
+      "oracle_correct": 1.0,
+      "vs_raw_gain": {
+        "avg": -0.19736227029409223,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.20255985793534426,
+        "passed": false
+      },
+      "vs_raw_exact": {
+        "avg": -0.0332,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.03427678571428572,
+        "passed": false
+      },
+      "vs_fixed_gain": {
+        "avg": -0.00063664611597668,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.0006821208385464428,
+        "passed": false
+      },
+      "vs_fixed_exact": {
+        "avg": -6.666666666666667e-05,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -7.142857142857143e-05,
+        "passed": false
+      }
+    },
+    "-2": {
+      "raw_symbol": 0.06084166666666672,
+      "raw_exact": 0.0,
+      "raw_gain": -0.16381678981386913,
+      "raw_accept": 1.0,
+      "raw_correct": 0.0,
+      "fixed_symbol": 0.7841180555555555,
+      "fixed_exact": 0.348125,
+      "fixed_gain": 2.037038735488948,
+      "fixed_accept": 0.9123083333333334,
+      "fixed_correct": 0.9123083333333334,
+      "full_symbol": 0.7841180555555555,
+      "full_exact": 0.348125,
+      "full_gain": 2.037038735488948,
+      "full_accept": 0.9123083333333334,
+      "full_correct": 0.9123083333333334,
+      "oracle_symbol": 0.8589166666666661,
+      "oracle_exact": 0.3812583333333333,
+      "oracle_gain": 2.2337643596670635,
+      "oracle_accept": 1.0,
+      "oracle_correct": 1.0,
+      "vs_raw_gain": {
+        "avg": 2.200855525302817,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 2.191648795776801,
+        "passed": true
+      },
+      "vs_raw_exact": {
+        "avg": 0.348125,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.34334821428571427,
+        "passed": true
+      },
+      "vs_fixed_gain": {
+        "avg": 0.0,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": 0.0,
+        "passed": false
+      },
+      "vs_fixed_exact": {
+        "avg": 0.0,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": 0.0,
+        "passed": false
+      }
+    },
+    "-1": {
+      "raw_symbol": 0.027181944444444436,
+      "raw_exact": 0.0,
+      "raw_gain": -0.16480202906718217,
+      "raw_accept": 1.0,
+      "raw_correct": 0.0,
+      "fixed_symbol": 0.7841180555555555,
+      "fixed_exact": 0.348125,
+      "fixed_gain": 2.037038735488948,
+      "fixed_accept": 0.9123083333333334,
+      "fixed_correct": 0.9123083333333334,
+      "full_symbol": 0.7837819444444443,
+      "full_exact": 0.3480583333333333,
+      "full_gain": 2.036402089372971,
+      "full_accept": 0.911875,
+      "full_correct": 0.911875,
+      "oracle_symbol": 0.8589166666666661,
+      "oracle_exact": 0.3812583333333333,
+      "oracle_gain": 2.2337643596670635,
+      "oracle_accept": 1.0,
+      "oracle_correct": 1.0,
+      "vs_raw_gain": {
+        "avg": 2.2012041184401534,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 2.191883394483911,
+        "passed": true
+      },
+      "vs_raw_exact": {
+        "avg": 0.3480583333333333,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.3432767857142857,
+        "passed": true
+      },
+      "vs_fixed_gain": {
+        "avg": -0.00063664611597668,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.0006821208385464428,
+        "passed": false
+      },
+      "vs_fixed_exact": {
+        "avg": -6.666666666666667e-05,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -7.142857142857143e-05,
+        "passed": false
+      }
+    },
+    "1": {
+      "raw_symbol": 0.033424999999999976,
+      "raw_exact": 0.0,
+      "raw_gain": -0.16488626710821336,
+      "raw_accept": 1.0,
+      "raw_correct": 0.0,
+      "fixed_symbol": 0.7841180555555555,
+      "fixed_exact": 0.348125,
+      "fixed_gain": 2.037038735488948,
+      "fixed_accept": 0.9123083333333334,
+      "fixed_correct": 0.9123083333333334,
+      "full_symbol": 0.7837819444444443,
+      "full_exact": 0.3480583333333333,
+      "full_gain": 2.036402089372971,
+      "full_accept": 0.911875,
+      "full_correct": 0.911875,
+      "oracle_symbol": 0.8589166666666661,
+      "oracle_exact": 0.3812583333333333,
+      "oracle_gain": 2.2337643596670635,
+      "oracle_accept": 1.0,
+      "oracle_correct": 1.0,
+      "vs_raw_gain": {
+        "avg": 2.2012883564811845,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 2.191961051466273,
+        "passed": true
+      },
+      "vs_raw_exact": {
+        "avg": 0.3480583333333333,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.3432767857142857,
+        "passed": true
+      },
+      "vs_fixed_gain": {
+        "avg": -0.00063664611597668,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.0006821208385464428,
+        "passed": false
+      },
+      "vs_fixed_exact": {
+        "avg": -6.666666666666667e-05,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -7.142857142857143e-05,
+        "passed": false
+      }
+    },
+    "2": {
+      "raw_symbol": 0.06088333333333339,
+      "raw_exact": 0.0,
+      "raw_gain": -0.16394637975490262,
+      "raw_accept": 1.0,
+      "raw_correct": 0.0,
+      "fixed_symbol": 0.7841180555555555,
+      "fixed_exact": 0.348125,
+      "fixed_gain": 2.037038735488948,
+      "fixed_accept": 0.9123083333333334,
+      "fixed_correct": 0.9123083333333334,
+      "full_symbol": 0.7837819444444443,
+      "full_exact": 0.3480583333333333,
+      "full_gain": 2.036402089372971,
+      "full_accept": 0.911875,
+      "full_correct": 0.911875,
+      "oracle_symbol": 0.8589166666666661,
+      "oracle_exact": 0.3812583333333333,
+      "oracle_gain": 2.2337643596670635,
+      "oracle_accept": 1.0,
+      "oracle_correct": 1.0,
+      "vs_raw_gain": {
+        "avg": 2.200348469127874,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 2.191127594901534,
+        "passed": true
+      },
+      "vs_raw_exact": {
+        "avg": 0.3480583333333333,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.3432767857142857,
+        "passed": true
+      },
+      "vs_fixed_gain": {
+        "avg": -0.00063664611597668,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.0006821208385464428,
+        "passed": false
+      },
+      "vs_fixed_exact": {
+        "avg": -6.666666666666667e-05,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -7.142857142857143e-05,
+        "passed": false
+      }
+    },
+    "insert": {
+      "raw_symbol": 0.3729069444444445,
+      "raw_exact": 0.00245,
+      "raw_gain": 0.24539648776685907,
+      "raw_accept": 1.0,
+      "raw_correct": 0.0,
+      "fixed_symbol": 0.001373611111111111,
+      "fixed_exact": 0.0001,
+      "fixed_gain": 0.0019365723356065392,
+      "fixed_accept": 0.0027,
+      "fixed_correct": 0.0,
+      "full_symbol": 0.6445097222222224,
+      "full_exact": 0.12027499999999999,
+      "full_gain": 1.7996484282806977,
+      "full_accept": 0.910625,
+      "full_correct": 0.910625,
+      "oracle_symbol": 0.7071902777777779,
+      "oracle_exact": 0.13141666666666668,
+      "oracle_gain": 1.977050589404317,
+      "oracle_accept": 1.0,
+      "oracle_correct": 1.0,
+      "vs_raw_gain": {
+        "avg": 1.5542519405138386,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 1.5456744037197776,
+        "passed": true
+      },
+      "vs_raw_exact": {
+        "avg": 0.117825,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.11632142857142858,
+        "passed": true
+      },
+      "vs_fixed_gain": {
+        "avg": 1.797711855945091,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 1.7891503830436672,
+        "passed": true
+      },
+      "vs_fixed_exact": {
+        "avg": 0.120175,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.11858035714285714,
+        "passed": true
+      }
+    },
+    "omit": {
+      "raw_symbol": 0.3763736111111111,
+      "raw_exact": 0.0025416666666666665,
+      "raw_gain": 0.25100631081612756,
+      "raw_accept": 1.0,
+      "raw_correct": 0.0,
+      "fixed_symbol": 0.0010555555555555555,
+      "fixed_exact": 0.0,
+      "fixed_gain": 0.0003305414035215472,
+      "fixed_accept": 0.0031083333333333336,
+      "fixed_correct": 0.0,
+      "full_symbol": 0.5296305555555555,
+      "full_exact": 0.0046,
+      "full_gain": 1.1872294829865695,
+      "full_accept": 0.910025,
+      "full_correct": 0.90985,
+      "oracle_symbol": 0.581711111111111,
+      "oracle_exact": 0.005158333333333333,
+      "oracle_gain": 1.3067513027451663,
+      "oracle_accept": 1.0,
+      "oracle_correct": 1.0,
+      "vs_raw_gain": {
+        "avg": 0.9362231721704419,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.9299088962761618,
+        "passed": true
+      },
+      "vs_raw_exact": {
+        "avg": 0.0020583333333333335,
+        "work_wins": 11,
+        "draw_wins": 20,
+        "min_delete": 0.0018035714285714287,
+        "passed": false
+      },
+      "vs_fixed_gain": {
+        "avg": 1.186898941583048,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 1.1807496438164156,
+        "passed": true
+      },
+      "vs_fixed_exact": {
+        "avg": 0.0046,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.004330357142857143,
+        "passed": false
+      }
+    },
+    "wrong": {
+      "raw_symbol": 0.07535833333333342,
+      "raw_exact": 0.0,
+      "raw_gain": -0.16144590549274224,
+      "raw_accept": 1.0,
+      "fixed_symbol": 0.0,
+      "fixed_exact": 0.0,
+      "fixed_gain": -2.777763356638483e-05,
+      "fixed_accept": 0.00016666666666666666,
+      "full_symbol": 0.0001111111111111111,
+      "full_exact": 0.0,
+      "full_gain": -0.00010841991657028791,
+      "full_accept": 0.0006666666666666666,
+      "vs_raw_gain": {
+        "avg": 0.16133748557617195,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.16103254000060072,
+        "passed": true
+      },
+      "vs_raw_exact": {
+        "avg": 0.0,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": 0.0,
+        "passed": false
+      },
+      "vs_fixed_gain": {
+        "avg": -8.064228300390307e-05,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -8.640244607561044e-05,
+        "passed": false
+      },
+      "vs_fixed_exact": {
+        "avg": 0.0,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": 0.0,
+        "passed": false
+      }
+    },
+    "mixed": {
+      "raw_symbol": 0.4447250000000001,
+      "raw_exact": 0.19138333333333332,
+      "raw_gain": 1.035388799871196,
+      "raw_accept": 1.0,
+      "raw_correct": 0.5,
+      "fixed_symbol": 0.7841180555555555,
+      "fixed_exact": 0.348125,
+      "fixed_gain": 2.037038735488948,
+      "fixed_accept": 0.9123083333333334,
+      "fixed_correct": 0.9123083333333334,
+      "full_symbol": 0.7837819444444443,
+      "full_exact": 0.3480583333333333,
+      "full_gain": 2.036402089372971,
+      "full_accept": 0.911875,
+      "full_correct": 0.911875,
+      "oracle_symbol": 0.8589166666666661,
+      "oracle_exact": 0.3812583333333333,
+      "oracle_gain": 2.2337643596670635,
+      "oracle_accept": 1.0,
+      "oracle_correct": 1.0,
+      "vs_raw_gain": {
+        "avg": 1.0010132895017751,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.9951022454835282,
+        "passed": true
+      },
+      "vs_raw_exact": {
+        "avg": 0.156675,
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.15414285714285714,
+        "passed": true
+      },
+      "vs_fixed_gain": {
+        "avg": -0.00063664611597668,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.0006821208385464428,
+        "passed": false
+      },
+      "vs_fixed_exact": {
+        "avg": -6.666666666666667e-05,
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -7.142857142857143e-05,
+        "passed": false
+      }
+    }
+  }
+}

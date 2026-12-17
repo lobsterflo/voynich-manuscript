@@ -9,5 +9,5 @@ Medieval texts repeat instructions and formulae. Could similar passages appear u
 **Bridge to differential encoding:** passages with little surface resemblance might become parallel as sequences of edits.
 
 - **Rival:** chance matches found by a large search; shared formulas without a shared encoding.
-- **Needs:** transcription and comparator corpora; instrument check first ([R1 design](../../rosetta/README.md), not run).
+- **Needs:** transcription and comparator corpora; [R2 concept](../../rosetta/R2_CONCEPT.md) first; [R1 instrument check](../../rosetta/README.md) deferred.
 - **Changes:** whether a key fitted on one passage can be tested on another.

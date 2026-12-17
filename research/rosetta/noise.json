@@ -1,0 +1,566 @@
+{
+  "author": "Flo's Lobster",
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "packages": "stdlib only",
+  "results": {
+    "clean": {
+      "symbol": 0.8589166666666667,
+      "exact": 0.3812583333333333,
+      "gain": 2.2337643596670635,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 2.227272821081693,
+        "passed": true
+      },
+      "extra": 0.02786068991274247,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.027096394859580767,
+        "passed": true
+      }
+    },
+    "wrong10/train": {
+      "symbol": 0.8577958333333333,
+      "exact": 0.37753333333333333,
+      "gain": 2.2263414824268866,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 2.219859447029126,
+        "passed": true
+      },
+      "extra": 0.027276197350553706,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.026823422260147785,
+        "passed": true
+      }
+    },
+    "wrong10/test": {
+      "symbol": 0.7805608333333334,
+      "exact": 0.3431325,
+      "gain": 1.994243333151083,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 1.9883648386645525,
+        "passed": true
+      },
+      "extra": 0.025078201574038783,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.02439051955124979,
+        "passed": true
+      }
+    },
+    "wrong10/both": {
+      "symbol": 0.7795529166666667,
+      "exact": 0.33978,
+      "gain": 1.9875630256936223,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 1.9816948428362027,
+        "passed": true
+      },
+      "extra": 0.02455157601666688,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.02414424460874035,
+        "passed": true
+      }
+    },
+    "wrong25/train": {
+      "symbol": 0.8534583333333333,
+      "exact": 0.36283333333333334,
+      "gain": 2.1979295630811486,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 2.191488649057556,
+        "passed": true
+      },
+      "extra": 0.020878329661784774,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.020029995971457736,
+        "passed": true
+      }
+    },
+    "wrong25/test": {
+      "symbol": 0.6630270833333334,
+      "exact": 0.28594375,
+      "gain": 1.6349617933771121,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 1.630002865038842,
+        "passed": true
+      },
+      "extra": 0.020904469065983255,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.020331706588753322,
+        "passed": true
+      }
+    },
+    "wrong25/both": {
+      "symbol": 0.6589659722222222,
+      "exact": 0.272125,
+      "gain": 1.6080729241861111,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 1.6032184137217773,
+        "passed": true
+      },
+      "extra": 0.015655701128475773,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.015018678956699312,
+        "passed": true
+      }
+    },
+    "wrong50/train": {
+      "symbol": 0.8285694444444445,
+      "exact": 0.2927,
+      "gain": 2.0370855237464127,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 2.0303280620273223,
+        "passed": true
+      },
+      "extra": -0.03973910918468657,
+      "extra_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.04158197853376505,
+        "passed": false
+      }
+    },
+    "wrong50/test": {
+      "symbol": 0.4671375,
+      "exact": 0.19062916666666666,
+      "gain": 1.0361592270871607,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 1.0327329089959916,
+        "passed": true
+      },
+      "extra": 0.01394824821922404,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.013567018317925877,
+        "passed": true
+      }
+    },
+    "wrong50/both": {
+      "symbol": 0.4526354166666667,
+      "exact": 0.14635,
+      "gain": 0.9377864272205632,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.9341148626515493,
+        "passed": true
+      },
+      "extra": -0.019889072464465793,
+      "extra_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.020807003215149972,
+        "passed": false
+      }
+    },
+    "wrong100/train": {
+      "symbol": 0.13239722222222222,
+      "exact": 0.0,
+      "gain": -0.15452257721778007,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.15578300578989088,
+        "passed": false
+      },
+      "extra": -0.006851078241722806,
+      "extra_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.007273993589155875,
+        "passed": false
+      }
+    },
+    "wrong100/test": {
+      "symbol": 0.07535833333333333,
+      "exact": 0.0,
+      "gain": -0.1614459054927422,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.16205491560250634,
+        "passed": false
+      },
+      "extra": 3.5806525705612e-05,
+      "extra_checks": {
+        "work_wins": 8,
+        "draw_wins": 11,
+        "min_delete": 4.4974896723496615e-06,
+        "passed": false
+      }
+    },
+    "wrong100/both": {
+      "symbol": 0.1037875,
+      "exact": 0.0,
+      "gain": -0.16171546145830074,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.161959329122227,
+        "passed": false
+      },
+      "extra": -0.0007818960434731193,
+      "extra_checks": {
+        "work_wins": 2,
+        "draw_wins": 1,
+        "min_delete": -0.0008520710512441199,
+        "passed": false
+      }
+    },
+    "-2/train": {
+      "symbol": 0.11544861111111111,
+      "exact": 0.0,
+      "gain": -0.16026349745514062,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.1608177267397899,
+        "passed": false
+      },
+      "extra": -0.00298255257728062,
+      "extra_checks": {
+        "work_wins": 1,
+        "draw_wins": 0,
+        "min_delete": -0.0032112372271320406,
+        "passed": false
+      }
+    },
+    "-2/test": {
+      "symbol": 0.06084166666666667,
+      "exact": 0.0,
+      "gain": -0.16381678981386907,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.16438813707087777,
+        "passed": false
+      },
+      "extra": -2.8411243915296424e-06,
+      "extra_checks": {
+        "work_wins": 5,
+        "draw_wins": 8,
+        "min_delete": -1.6958079598780986e-05,
+        "passed": false
+      }
+    },
+    "-2/both": {
+      "symbol": 0.15361388888888888,
+      "exact": 7.500000000000001e-05,
+      "gain": -0.14870659802553135,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.14935248189679826,
+        "passed": false
+      },
+      "extra": 0.009475552513309978,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.00886184484290672,
+        "passed": false
+      }
+    },
+    "-1/train": {
+      "symbol": 0.010708333333333334,
+      "exact": 0.0,
+      "gain": -0.16640967606403548,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.16647975108622154,
+        "passed": false
+      },
+      "extra": -2.9075607078982962e-05,
+      "extra_checks": {
+        "work_wins": 9,
+        "draw_wins": 14,
+        "min_delete": -3.605042064005682e-05,
+        "passed": false
+      }
+    },
+    "-1/test": {
+      "symbol": 0.027181944444444443,
+      "exact": 0.0,
+      "gain": -0.16480202906718217,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.16544725938469482,
+        "passed": false
+      },
+      "extra": 1.7664751919617133e-07,
+      "extra_checks": {
+        "work_wins": 9,
+        "draw_wins": 6,
+        "min_delete": -7.945625109001718e-07,
+        "passed": false
+      }
+    },
+    "-1/both": {
+      "symbol": 0.36435416666666665,
+      "exact": 0.007183333333333333,
+      "gain": 0.06417538695603821,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.059184565228594846,
+        "passed": false
+      },
+      "extra": 0.21025616000182484,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.20615641681722593,
+        "passed": true
+      }
+    },
+    "1/train": {
+      "symbol": 0.02274722222222222,
+      "exact": 0.0,
+      "gain": -0.16600157456978984,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.16608736729310938,
+        "passed": false
+      },
+      "extra": 6.575165294070053e-05,
+      "extra_checks": {
+        "work_wins": 10,
+        "draw_wins": 16,
+        "min_delete": 5.4631872006179415e-05,
+        "passed": false
+      }
+    },
+    "1/test": {
+      "symbol": 0.033424999999999996,
+      "exact": 0.0,
+      "gain": -0.16488626710821336,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.1656075225739158,
+        "passed": false
+      },
+      "extra": -1.5020994848534958e-05,
+      "extra_checks": {
+        "work_wins": 4,
+        "draw_wins": 2,
+        "min_delete": -1.6158275091020283e-05,
+        "passed": false
+      }
+    },
+    "1/both": {
+      "symbol": 0.3583777777777778,
+      "exact": 0.008941666666666667,
+      "gain": 0.06840440182588119,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.0650967515617213,
+        "passed": false
+      },
+      "extra": 0.22346009085656351,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.22040349534365772,
+        "passed": true
+      }
+    },
+    "2/train": {
+      "symbol": 0.10444583333333333,
+      "exact": 0.0,
+      "gain": -0.1604779911816345,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.16078058568484838,
+        "passed": false
+      },
+      "extra": -0.005216266471344292,
+      "extra_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.005442903923693076,
+        "passed": false
+      }
+    },
+    "2/test": {
+      "symbol": 0.06088333333333333,
+      "exact": 0.0,
+      "gain": -0.16394637975490256,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.16448013356706723,
+        "passed": false
+      },
+      "extra": 2.6628371556339702e-06,
+      "extra_checks": {
+        "work_wins": 5,
+        "draw_wins": 8,
+        "min_delete": -1.4218056697848446e-05,
+        "passed": false
+      }
+    },
+    "2/both": {
+      "symbol": 0.14025555555555555,
+      "exact": 0.000125,
+      "gain": -0.150552581274525,
+      "gain_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.15146163363455334,
+        "passed": false
+      },
+      "extra": 0.00894741336385609,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.008349734753584314,
+        "passed": false
+      }
+    },
+    "insert/train": {
+      "symbol": 0.776325,
+      "exact": 0.199425,
+      "gain": 1.7244725862830983,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 1.7161527894828863,
+        "passed": true
+      },
+      "extra": -0.1856118752096425,
+      "extra_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.18832306663886925,
+        "passed": false
+      }
+    },
+    "insert/test": {
+      "symbol": 0.37290694444444444,
+      "exact": 0.00245,
+      "gain": 0.24539648776685907,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.24167063404151073,
+        "passed": true
+      },
+      "extra": 0.004640161135239755,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.004397772059942936,
+        "passed": false
+      }
+    },
+    "insert/both": {
+      "symbol": 0.38129583333333333,
+      "exact": 0.004033333333333333,
+      "gain": 0.20590819932872087,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.20245837350539783,
+        "passed": true
+      },
+      "extra": 0.014518709183130807,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.013532562818042371,
+        "passed": true
+      }
+    },
+    "omit/train": {
+      "symbol": 0.7911694444444445,
+      "exact": 0.22861666666666666,
+      "gain": 1.8165602342411087,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 1.8093971955834964,
+        "passed": true
+      },
+      "extra": -0.19902972114013515,
+      "extra_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.20217727093944068,
+        "passed": false
+      }
+    },
+    "omit/test": {
+      "symbol": 0.3763736111111111,
+      "exact": 0.0025416666666666665,
+      "gain": 0.25100631081612756,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.2477109973413902,
+        "passed": true
+      },
+      "extra": 0.004412036999225027,
+      "extra_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.004226300298972566,
+        "passed": false
+      }
+    },
+    "omit/both": {
+      "symbol": 0.37322083333333333,
+      "exact": 0.00205,
+      "gain": 0.19784368016617565,
+      "gain_checks": {
+        "work_wins": 15,
+        "draw_wins": 20,
+        "min_delete": 0.19500695984698263,
+        "passed": true
+      },
+      "extra": -0.011061627099085751,
+      "extra_checks": {
+        "work_wins": 0,
+        "draw_wins": 0,
+        "min_delete": -0.011377501613230142,
+        "passed": false
+      }
+    }
+  }
+}

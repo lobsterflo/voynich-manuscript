@@ -1,0 +1,610 @@
+{
+  "author": "Flo's Lobster",
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "packages": "stdlib only",
+  "means": {
+    "local": 3.2818292972433643,
+    "two": 2.118384067302481,
+    "pooled": 3.3969525108067393,
+    "literal": 3.4471140613398163,
+    "oracle": 0.48858557898565785,
+    "displaced": 3.3852724886570646,
+    "hard": 2.9096817700415794
+  },
+  "comparison": {
+    "local": {
+      "gain": 1.163445229940883,
+      "wins": 15,
+      "min_delete": 1.1063435873352485,
+      "worst": 0.4321522095334869
+    },
+    "two": {
+      "gain": 0.0,
+      "wins": 0,
+      "min_delete": 0.0,
+      "worst": 0.0
+    },
+    "pooled": {
+      "gain": 1.278568443504258,
+      "wins": 15,
+      "min_delete": 1.2202060653850861,
+      "worst": 0.495121783688806
+    },
+    "literal": {
+      "gain": 1.328729994037335,
+      "wins": 15,
+      "min_delete": 1.2715300328030832,
+      "worst": 0.5945450231741427
+    },
+    "oracle": {
+      "gain": -1.6297984883168235,
+      "wins": 0,
+      "min_delete": -1.6940341542814714,
+      "worst": -2.386247133825115
+    },
+    "displaced": {
+      "gain": 1.2668884213545835,
+      "wins": 15,
+      "min_delete": 1.2093170433327416,
+      "worst": 0.5583221626902777
+    },
+    "hard": {
+      "gain": 0.7912977027390978,
+      "wins": 15,
+      "min_delete": 0.7715158313723122,
+      "worst": 0.4988351102451696
+    }
+  },
+  "totals": {
+    "letters": {
+      "two": 26125,
+      "pooled": 10208,
+      "literal": 1144,
+      "oracle": 36000,
+      "displaced": 5244
+    },
+    "blocks": {
+      "two": 1024,
+      "pooled": 2,
+      "literal": 0,
+      "oracle": 6000,
+      "displaced": 46
+    },
+    "audit": {
+      "changed": 14,
+      "gained": 0,
+      "lost": 14,
+      "block_flips": 1,
+      "old_letters": 26139,
+      "old_blocks": 1025
+    }
+  },
+  "folds": [
+    {
+      "loss": {
+        "local": 3.2646564981785513,
+        "two": 2.3018688566046053,
+        "pooled": 3.2566059452983933,
+        "literal": 3.431309304680642,
+        "oracle": 0.4885841277124961,
+        "displaced": 3.392098755046383,
+        "hard": 3.142606124440253
+      },
+      "letters": {
+        "two": 1675,
+        "pooled": 977,
+        "literal": 75,
+        "oracle": 2400,
+        "displaced": 316
+      },
+      "blocks": {
+        "two": 34,
+        "pooled": 2,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 0
+      },
+      "singleton": 10,
+      "identical": 10,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1675,
+        "old_blocks": 34
+      }
+    },
+    {
+      "loss": {
+        "local": 3.344171970522792,
+        "two": 2.5320902717860845,
+        "pooled": 3.469963642321644,
+        "literal": 3.506286580875407,
+        "oracle": 0.48858478012377865,
+        "displaced": 3.461697860687788,
+        "hard": 3.2677734767269553
+      },
+      "letters": {
+        "two": 1536,
+        "pooled": 639,
+        "literal": 71,
+        "oracle": 2400,
+        "displaced": 326
+      },
+      "blocks": {
+        "two": 29,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 3
+      },
+      "singleton": 9,
+      "identical": 11,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1536,
+        "old_blocks": 29
+      }
+    },
+    {
+      "loss": {
+        "local": 3.3091777756738368,
+        "two": 2.3359359267072604,
+        "pooled": 3.437696100085859,
+        "literal": 3.4758381470081976,
+        "oracle": 0.4885848658575332,
+        "displaced": 3.420884091011734,
+        "hard": 3.1218911354241246
+      },
+      "letters": {
+        "two": 1679,
+        "pooled": 658,
+        "literal": 59,
+        "oracle": 2400,
+        "displaced": 347
+      },
+      "blocks": {
+        "two": 44,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 1
+      },
+      "singleton": 16,
+      "identical": 18,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1679,
+        "old_blocks": 44
+      }
+    },
+    {
+      "loss": {
+        "local": 3.4304517157149643,
+        "two": 2.8097263532824335,
+        "pooled": 3.569842221267469,
+        "literal": 3.58632557722159,
+        "oracle": 0.4885887032417136,
+        "displaced": 3.5453915423359694,
+        "hard": 3.5018630267503656
+      },
+      "letters": {
+        "two": 1407,
+        "pooled": 462,
+        "literal": 128,
+        "oracle": 2400,
+        "displaced": 332
+      },
+      "blocks": {
+        "two": 12,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 0
+      },
+      "singleton": 8,
+      "identical": 8,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1407,
+        "old_blocks": 12
+      }
+    },
+    {
+      "loss": {
+        "local": 3.2752450438496057,
+        "two": 1.9888399077435777,
+        "pooled": 3.3950686355891277,
+        "literal": 3.4419000713872294,
+        "oracle": 0.488586616197621,
+        "displaced": 3.3488951515411016,
+        "hard": 2.9057562657451657
+      },
+      "letters": {
+        "two": 1822,
+        "pooled": 705,
+        "literal": 78,
+        "oracle": 2400,
+        "displaced": 395
+      },
+      "blocks": {
+        "two": 67,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 5
+      },
+      "singleton": 12,
+      "identical": 14,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1822,
+        "old_blocks": 67
+      }
+    },
+    {
+      "loss": {
+        "local": 3.161071649597096,
+        "two": 1.8788169890645725,
+        "pooled": 3.298282025107461,
+        "literal": 3.3277312504673158,
+        "oracle": 0.48858190387908657,
+        "displaced": 3.264465706042603,
+        "hard": 2.8088128920841555
+      },
+      "letters": {
+        "two": 1861,
+        "pooled": 687,
+        "literal": 93,
+        "oracle": 2400,
+        "displaced": 351
+      },
+      "blocks": {
+        "two": 67,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 2
+      },
+      "singleton": 13,
+      "identical": 15,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1861,
+        "old_blocks": 67
+      }
+    },
+    {
+      "loss": {
+        "local": 3.1794141785776833,
+        "two": 1.7538438187140297,
+        "pooled": 3.3200985170287276,
+        "literal": 3.3460685753942037,
+        "oracle": 0.4885871540012467,
+        "displaced": 3.245740029565943,
+        "hard": 2.5429399749864645
+      },
+      "letters": {
+        "two": 1920,
+        "pooled": 634,
+        "literal": 72,
+        "oracle": 2400,
+        "displaced": 403
+      },
+      "blocks": {
+        "two": 106,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 7
+      },
+      "singleton": 22,
+      "identical": 22,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1920,
+        "old_blocks": 106
+      }
+    },
+    {
+      "loss": {
+        "local": 3.2666992944921334,
+        "two": 2.561990743007046,
+        "pooled": 3.3736613347114326,
+        "literal": 3.4333520618027364,
+        "oracle": 0.4885853553186889,
+        "displaced": 3.378793344942577,
+        "hard": 3.286431009969927
+      },
+      "letters": {
+        "two": 1552,
+        "pooled": 762,
+        "literal": 68,
+        "oracle": 2400,
+        "displaced": 321
+      },
+      "blocks": {
+        "two": 19,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 4
+      },
+      "singleton": 13,
+      "identical": 13,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1552,
+        "old_blocks": 19
+      }
+    },
+    {
+      "loss": {
+        "local": 3.4235473336567916,
+        "two": 1.9267498434687733,
+        "pooled": 3.5435119108581286,
+        "literal": 3.5901872750082884,
+        "oracle": 0.4885869669584975,
+        "displaced": 3.5424445965286897,
+        "hard": 2.9949937453428714
+      },
+      "letters": {
+        "two": 1849,
+        "pooled": 664,
+        "literal": 69,
+        "oracle": 2400,
+        "displaced": 313
+      },
+      "blocks": {
+        "two": 71,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 2
+      },
+      "singleton": 11,
+      "identical": 11,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1849,
+        "old_blocks": 71
+      }
+    },
+    {
+      "loss": {
+        "local": 3.224304120091711,
+        "two": 1.3340755682244292,
+        "pooled": 3.3559307818145854,
+        "literal": 3.3909621913100794,
+        "oracle": 0.4885821193213597,
+        "displaced": 3.303302906973437,
+        "hard": 2.1785906441364378
+      },
+      "letters": {
+        "two": 2093,
+        "pooled": 660,
+        "literal": 82,
+        "oracle": 2400,
+        "displaced": 387
+      },
+      "blocks": {
+        "two": 163,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 10
+      },
+      "singleton": 14,
+      "identical": 14,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 2093,
+        "old_blocks": 163
+      }
+    },
+    {
+      "loss": {
+        "local": 3.3069838348293064,
+        "two": 2.8748316252958195,
+        "pooled": 3.3699534089846255,
+        "literal": 3.469376648469962,
+        "oracle": 0.4885844914707044,
+        "displaced": 3.433153787986097,
+        "hard": 3.373666735540989
+      },
+      "letters": {
+        "two": 1317,
+        "pooled": 778,
+        "literal": 73,
+        "oracle": 2400,
+        "displaced": 329
+      },
+      "blocks": {
+        "two": 10,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 0
+      },
+      "singleton": 16,
+      "identical": 21,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1317,
+        "old_blocks": 10
+      }
+    },
+    {
+      "loss": {
+        "local": 3.212789584225307,
+        "two": 1.7696013261141241,
+        "pooled": 3.350849300650093,
+        "literal": 3.379451901511224,
+        "oracle": 0.4885858255868121,
+        "displaced": 3.2972963636236803,
+        "hard": 2.6218128497956847
+      },
+      "letters": {
+        "two": 1914,
+        "pooled": 657,
+        "literal": 67,
+        "oracle": 2400,
+        "displaced": 340
+      },
+      "blocks": {
+        "two": 98,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 5
+      },
+      "singleton": 19,
+      "identical": 19,
+      "audit": {
+        "changed": 14,
+        "gained": 0,
+        "lost": 14,
+        "block_flips": 1,
+        "old_letters": 1928,
+        "old_blocks": 99
+      }
+    },
+    {
+      "loss": {
+        "local": 3.1819544871798793,
+        "two": 1.219086260760112,
+        "pooled": 3.3147279979327737,
+        "literal": 3.3486157120769717,
+        "oracle": 0.48858709594835725,
+        "displaced": 3.2919739744204835,
+        "hard": 1.8707707458256668
+      },
+      "letters": {
+        "two": 2133,
+        "pooled": 660,
+        "literal": 67,
+        "oracle": 2400,
+        "displaced": 363
+      },
+      "blocks": {
+        "two": 191,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 2
+      },
+      "singleton": 12,
+      "identical": 13,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 2133,
+        "old_blocks": 191
+      }
+    },
+    {
+      "loss": {
+        "local": 3.2659868723270984,
+        "two": 1.7266242525848008,
+        "pooled": 3.39551517373048,
+        "literal": 3.4317094508624475,
+        "oracle": 0.4885871012719224,
+        "displaced": 3.3520546617072067,
+        "hard": 2.569801714709318
+      },
+      "letters": {
+        "two": 1929,
+        "pooled": 672,
+        "literal": 79,
+        "oracle": 2400,
+        "displaced": 358
+      },
+      "blocks": {
+        "two": 102,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 5
+      },
+      "singleton": 19,
+      "identical": 20,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1929,
+        "old_blocks": 102
+      }
+    },
+    {
+      "loss": {
+        "local": 3.3809850997337096,
+        "two": 2.761679266179552,
+        "pooled": 3.502580666720287,
+        "literal": 3.5475961720209472,
+        "oracle": 0.4885865778950494,
+        "displaced": 3.5008945574422774,
+        "hard": 3.4575162091453095
+      },
+      "letters": {
+        "two": 1438,
+        "pooled": 593,
+        "literal": 63,
+        "oracle": 2400,
+        "displaced": 363
+      },
+      "blocks": {
+        "two": 11,
+        "pooled": 0,
+        "literal": 0,
+        "oracle": 400,
+        "displaced": 0
+      },
+      "singleton": 13,
+      "identical": 14,
+      "audit": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "block_flips": 0,
+        "old_letters": 1438,
+        "old_blocks": 11
+      }
+    }
+  ]
+}
