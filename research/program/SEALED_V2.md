@@ -7,4 +7,5 @@ One fresh draw, before scoring: use the pinned `seal.strata()` group language as
 ## First application
 
 PR 17: can another folio predict the masked interior? Adopt [the reviewed design](../rosetta/PREVIEW.md) at `9059ce8`, replacing only V1 custody and filtering with V2. Use the same `preview.py` analysis, settings, decision gates and outputs. As in `battery.skeletons`, skip empty records before page lookup; they have no components. New files: this decision, V2 filter, `rosetta/preview_v2.py`, aggregate JSON and report; update index links. No retuning or example inspection.
+
 V2 SHA-256: `c792a796455c18c33f74de8dc703b595ecc264f2f90cb2a7d59748310c4b9508`. Both copies verified. Metadata encodes unlabelled as UNKNOWN; the initial label check stopped before sampling. One draw only.

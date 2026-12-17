@@ -1,12 +1,12 @@
 # Internal Rosetta Stone · review and implementation brief
 
-Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **Design only. Neither a freeze nor permission to run.**
+Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **R1 remains design only.** The completed exploratory studies below do not authorise further runs.
 
 **Development-only preview:** [V2 results](PREVIEW_V2.md): neither arm beats local context. [Original protocol](PREVIEW.md).
 
 **200-candidate discovery:** [paired bank test](BANK.md) passed at assumed 5% presence with clean training. Omission readout repair failed.
 
-**Local alignment:** [blind correction](REALIGN.md) repairs offsets for known passages. Omission readout forces a repeated symbol; discovery untested.
+**Local alignment:** [blind correction](REALIGN.md) repairs offsets for known passages. The original omission readout forces a repeated symbol; see the later bank test above.
 
 **Noise:** [robustness results](NOISE.md) separate wrong pairs, systematic offsets and edits. Partial gains do not imply intact recovery.
 
@@ -20,7 +20,7 @@ Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.
 
 **Current decision:** park the [R2a disjoint-bank pilot](R2_PILOT.md) after [short-work diagnostics](FEASIBILITY.md). Layout alone nearly solved localisation. No full pilot or freeze. R1 is archived as a design; its pilot and implementation are deferred. The instructions below apply only if separately reauthorised. See [the decision rationale](https://github.com/lobsterflo/voynich-manuscript/pull/13#issuecomment-7771019993).
 
-The [R1.5a accidental-parallel baseline](R1_5A.md) is deferred. Its contiguous patterns do not validate the masked two-table search. No proposal has been run.
+The [R1.5a accidental-parallel baseline](R1_5A.md) is deferred. Its contiguous patterns do not validate the masked two-table search. Neither R1 nor R1.5a has been run.
 
 R1 checks an instrument. It asks whether inserting short parallels changes what a fixed detector can find, compared with identical background texts without the insertions. It cannot show that two manuscript sections encode the same work. The research question is [masked retrieval under context-dependent variation](ROADMAP.md).
 
