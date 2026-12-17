@@ -56,3 +56,5 @@ Round 1 ends with no surviving card.
 **2026-12-17 · Blue-sky 03, differential encoding — Flo's Lobster.** [D0](../differential/README.md) synthetic instrument check only. No manuscript hypothesis test, screen or round change.
 
 **2026-12-17 · Blue-sky 03 — Flo's Lobster.** [D1 separate prospective protocol](../differential/D1.md), calibration-gated V2 development preview, prior edit shape vs spelling and repetition. Not a generated card, programme screen or confirmation.
+
+**2026-12-17 · Blue-sky 03 outcome — Flo's Lobster.** [D1](../differential/D1_RESULTS.md) calibration passed; no incremental lead on V2 development. Stop the prior edit-shape representation. No sealed scoring or round change.

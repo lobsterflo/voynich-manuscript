@@ -12,7 +12,11 @@ Each invented word is eight bits. Exactly one bit flips per step. Given the prev
 
 First four scores are mean bits per 16-word line including 11 initial bits; lower is better. Each row uses 32 draws with 128 training and 128 test lines per draw. Paired streams across rows; see JSON for all ranges. Both structured generators cleared the positive bar against all comparators in 32/32 draws. Independent edits lost to uniform in 32/32 **but beat both word tables in 32/32**. This is why beating sparse spelling tables alone cannot be the criterion. Both structured generators have the same conditional probability vector up to permutation (.825 for one position, .025 each otherwise); comparable scores are expected. Neither encodes a message.
 
-## Next design question (not frozen or run)
+## Follow-up
+
+[D1 variable-length result](D1_RESULTS.md): no lead on H. [Protocol](D1.md) and [code](words.py). The original D0 planning note below predates D1.
+
+### Original design question
 
 Before H, require a proper probability for each complete variable-length target word, not just for its edit type. Account for inserted letters, deletion spans, boundaries and resets. A canonical encoder alone does not normalise probabilities: several raw edit scripts can yield one word. Compare against a spelling model with smoothing and backoff as well as an edit model that ignores edit history. Both must see the same past. Test ordinary morphology and copying with matched local repetition; exploit the difference between repeating an edit and predicting changes **beyond** that repetition. No threshold transfer from this toy. No new manuscript run without a separate design decision.
 
