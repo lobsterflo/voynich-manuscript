@@ -2,6 +2,8 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **R1 remains design only.** The completed exploratory studies below do not authorise further runs.
 
+**[Parked: decision and final positive control](CLOSE.md)** · [Second preview](SECOND_RESULTS.md) had zero coverage. Shared recovered 56/60 planted slots, pair-specific 59/60.
+
 **French stress test:** [natural bank passed; template decoys failed the false-match limit](TRANSFER_RESULTS.md). No manuscript escalation.
 
 **Synthetic shared-rule result:** [retrieval improved chiefly through selection](SHARED_RESULTS.md); no manuscript inference. [Design](SHARED_RULES.md).
@@ -54,5 +56,3 @@ One implementer may own generation, scoring and the fully specified detector. A 
 3. `[[3,3,0],[0,2,0],[0,0,1]]` emits nothing; `[[0,2,0],[0,0,2],[2,0,0]]` emits the forward cycle. Test empty maps, frequency ties, tied improving swaps, no improvement, swap cap and no cross-block bigrams.
 4. Check identical pool membership and sampling laws across phases but different stream seeds. Check paired input identity outside inserts, common sites and Q, independent local permutations, exact noise positions and no arm-order dependence. Reject a query present only in X, only in Y or only in one arm. A plant at offsets (16,0) accepts (20,4) but not (20,3). Natural matches and unsearchable plants cannot change primary denominators. Replacing Q must not change detector output.
 5. Test ascending ranks 989/990/991, the larger null threshold and strict ties. Flip 6/7 alarms, 149/150 successes, 4/5 aligned hits, 358/359 correct and 51/52 paired lead independently. Check that a pass with a median lead over the bigram reference of 0 retains the harness but not the detector, and that +1 retains both. A perfect ablation is not a veto. Check the stop paths: unchanged French pass, failure without amendment, and separately authorised Latin confirmation after amendment. Check undefined denominators and missing trials.
-
-**Second development preview · Flo's Lobster:** [No qualifying training anchors; coverage stop](SECOND_RESULTS.md).
