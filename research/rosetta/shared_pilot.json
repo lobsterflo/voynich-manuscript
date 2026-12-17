@@ -1,0 +1,749 @@
+{
+ "author": "Flo's Lobster",
+ "mode": "pilot",
+ "numpy": "2.4.6",
+ "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+ "python": "3.12.3",
+ "script": "3e2ddc326691f8d5f374e8cf402bdd89db1767b0d5cc5913139109a298a18d95",
+ "seed": "da9f16014a367f273b8a9d001a706c92ab9631874ace35cdb655726133c0db4d",
+ "worlds": {
+  "shared": [
+   {
+    "16": {
+     "bits": {
+      "confidence": 35.94829878964198,
+      "direct": 9.508559354780772,
+      "entropy": 12.138007153602162,
+      "identity": 303.18262901198653,
+      "local": 293.28000411158155,
+      "pair": 263.4315224204994,
+      "readout": 9.508556256904365,
+      "replacement": 363.7867019362987,
+      "reverse": 9.508077058165744,
+      "selection": 217.97466737395303,
+      "wrong_key": 293.28000411158155
+     },
+     "counts": {
+      "identity": {
+       "abstain": 510,
+       "correct": 1,
+       "false": 1,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 509,
+       "correct": 2,
+       "false": 1,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 497,
+       "correct": 15,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 18,
+     "qualifies": true,
+     "recovered": true,
+     "score": true
+    },
+    "32": {
+     "bits": {
+      "confidence": 2.434326564637706e-07,
+      "direct": 0.0003871875895817624,
+      "entropy": 0.003698070318965553,
+      "identity": 335.281760200702,
+      "local": 332.4069155372491,
+      "pair": 0.0003874310222373208,
+      "readout": 0.0003871875895817624,
+      "replacement": 663.454119261008,
+      "reverse": 0.0003871875895814422,
+      "selection": 0.0,
+      "wrong_key": 288.4409906340035
+     },
+     "counts": {
+      "identity": {
+       "abstain": 511,
+       "correct": 1,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 494,
+       "correct": 18,
+       "false": 0,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 494,
+       "correct": 18,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 504,
+       "correct": 8,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 18,
+     "qualifies": false,
+     "recovered": true,
+     "score": false
+    }
+   },
+   {
+    "16": {
+     "bits": {
+      "confidence": 11.143324272900076,
+      "direct": 4.653981816555118,
+      "entropy": 9.837448468045194,
+      "identity": 122.37289271435307,
+      "local": 111.48039407957691,
+      "pair": 60.196327672909,
+      "readout": 4.653804173577703,
+      "replacement": 163.69189901863888,
+      "reverse": 4.573641864458856,
+      "selection": 44.399199226431215,
+      "wrong_key": 111.48039407957691
+     },
+     "counts": {
+      "identity": {
+       "abstain": 511,
+       "correct": 0,
+       "false": 1,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 508,
+       "correct": 3,
+       "false": 0,
+       "wrong": 1
+      },
+      "shared": {
+       "abstain": 505,
+       "correct": 7,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 11,
+     "qualifies": true,
+     "recovered": true,
+     "score": true
+    },
+    "32": {
+     "bits": {
+      "confidence": 5.094251256628038e-08,
+      "direct": 1.2208560018182085e-05,
+      "entropy": 0.00016690838823194237,
+      "identity": 163.2107054038534,
+      "local": 172.91908877109296,
+      "pair": 1.2259502531192194e-05,
+      "readout": 1.2208560018182085e-05,
+      "replacement": 364.60621297554786,
+      "reverse": 1.2208560018182085e-05,
+      "selection": 0.0,
+      "wrong_key": 168.05641419150206
+     },
+     "counts": {
+      "identity": {
+       "abstain": 510,
+       "correct": 2,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 501,
+       "correct": 11,
+       "false": 0,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 501,
+       "correct": 11,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 507,
+       "correct": 5,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 11,
+     "qualifies": false,
+     "recovered": true,
+     "score": false
+    }
+   },
+   {
+    "16": {
+     "bits": {
+      "confidence": 15.556547878995941,
+      "direct": 10.863532897747719,
+      "entropy": 20.1613245556296,
+      "identity": 268.57185841527854,
+      "local": 268.57185841527854,
+      "pair": 131.77166699494904,
+      "readout": 10.86342090711949,
+      "replacement": 400.3887423880568,
+      "reverse": 10.850822253416958,
+      "selection": 105.3516982088336,
+      "wrong_key": 257.4120082064505
+     },
+     "counts": {
+      "identity": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 502,
+       "correct": 9,
+       "false": 1,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 496,
+       "correct": 16,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 507,
+       "correct": 5,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 22,
+     "qualifies": true,
+     "recovered": true,
+     "score": true
+    },
+    "32": {
+     "bits": {
+      "confidence": 3.259758293706726e-06,
+      "direct": -0.0003101014602017372,
+      "entropy": 0.007554422178031819,
+      "identity": 387.67913699157583,
+      "local": 387.67913699157583,
+      "pair": -0.00030684170190801215,
+      "readout": -0.0003101014602020575,
+      "replacement": 800.9396539824492,
+      "reverse": -0.00031010146020237785,
+      "selection": 0.0,
+      "wrong_key": 350.75392499639236
+     },
+     "counts": {
+      "identity": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 490,
+       "correct": 22,
+       "false": 0,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 490,
+       "correct": 22,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 504,
+       "correct": 8,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 22,
+     "qualifies": false,
+     "recovered": true,
+     "score": false
+    }
+   },
+   {
+    "16": {
+     "bits": {
+      "confidence": 20.58022555398526,
+      "direct": 7.606818833948807,
+      "entropy": 16.26181928359704,
+      "identity": 306.9125729211971,
+      "local": 297.284063535893,
+      "pair": 149.01142308517993,
+      "readout": 7.606747597665655,
+      "replacement": 434.3839156455057,
+      "reverse": 7.6029735239101175,
+      "selection": 120.824449933529,
+      "wrong_key": 281.6486810623092
+     },
+     "counts": {
+      "identity": {
+       "abstain": 510,
+       "correct": 1,
+       "false": 1,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 503,
+       "correct": 9,
+       "false": 0,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 495,
+       "correct": 17,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 510,
+       "correct": 2,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 20,
+     "qualifies": true,
+     "recovered": true,
+     "score": true
+    },
+    "32": {
+     "bits": {
+      "confidence": 1.4607912382421546e-07,
+      "direct": 1.999589544483349e-05,
+      "entropy": 0.0002798650241114236,
+      "identity": 354.0657463485945,
+      "local": 354.0657463485945,
+      "pair": 2.0141974567902218e-05,
+      "readout": 1.999589544483349e-05,
+      "replacement": 794.954406452617,
+      "reverse": 1.999589544451315e-05,
+      "selection": 0.0,
+      "wrong_key": 303.715820819657
+     },
+     "counts": {
+      "identity": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 492,
+       "correct": 20,
+       "false": 0,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 492,
+       "correct": 20,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 504,
+       "correct": 8,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 20,
+     "qualifies": false,
+     "recovered": true,
+     "score": false
+    }
+   },
+   {
+    "16": {
+     "bits": {
+      "confidence": 23.700382795410434,
+      "direct": 7.444198247645496,
+      "entropy": 24.267817474025115,
+      "identity": 360.5102607021054,
+      "local": 360.5102607021054,
+      "pair": 208.1817245319602,
+      "readout": 7.444055643393711,
+      "replacement": 506.8363552165525,
+      "reverse": 7.4397478986378625,
+      "selection": 177.03728609315607,
+      "wrong_key": 321.0140444631929
+     },
+     "counts": {
+      "identity": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 502,
+       "correct": 9,
+       "false": 1,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 491,
+       "correct": 20,
+       "false": 1,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 510,
+       "correct": 2,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 27,
+     "qualifies": true,
+     "recovered": true,
+     "score": true
+    },
+    "32": {
+     "bits": {
+      "confidence": 3.21490906242102e-06,
+      "direct": 1.947551487016764e-05,
+      "entropy": 0.0002727177593714689,
+      "identity": 500.6710018409611,
+      "local": 501.59901325398846,
+      "pair": 2.2690423933569724e-05,
+      "readout": 1.947551487016764e-05,
+      "replacement": 1034.0453414106175,
+      "reverse": 1.94755148698473e-05,
+      "selection": 0.0,
+      "wrong_key": 436.24307310395125
+     },
+     "counts": {
+      "identity": {
+       "abstain": 509,
+       "correct": 3,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 485,
+       "correct": 27,
+       "false": 0,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 485,
+       "correct": 27,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 501,
+       "correct": 11,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 27,
+     "qualifies": false,
+     "recovered": true,
+     "score": false
+    }
+   },
+   {
+    "16": {
+     "bits": {
+      "confidence": 13.977750494588872,
+      "direct": 7.928486210318685,
+      "entropy": 17.643362013513656,
+      "identity": 291.44831835226114,
+      "local": 291.44831835226114,
+      "pair": 88.79450387442621,
+      "readout": 7.929303157858571,
+      "replacement": 442.7137102075074,
+      "reverse": 8.090829966869865,
+      "selection": 66.88745022197877,
+      "wrong_key": 291.44831835226114
+     },
+     "counts": {
+      "identity": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 499,
+       "correct": 12,
+       "false": 1,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 495,
+       "correct": 17,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 21,
+     "qualifies": true,
+     "recovered": true,
+     "score": true
+    },
+    "32": {
+     "bits": {
+      "confidence": 3.11685922509457e-06,
+      "direct": 0.0003696997143443214,
+      "entropy": 0.003460890335481259,
+      "identity": 354.27689945863733,
+      "local": 364.89516173981997,
+      "pair": 0.000372816573569242,
+      "readout": 0.0003696997143440011,
+      "replacement": 788.5740230500483,
+      "reverse": 0.0003696997143446417,
+      "selection": 0.0,
+      "wrong_key": 364.89516173981997
+     },
+     "counts": {
+      "identity": {
+       "abstain": 511,
+       "correct": 1,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 491,
+       "correct": 21,
+       "false": 0,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 491,
+       "correct": 21,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 21,
+     "qualifies": false,
+     "recovered": true,
+     "score": false
+    }
+   },
+   {
+    "16": {
+     "bits": {
+      "confidence": 35.45812264853758,
+      "direct": 10.437470618164118,
+      "entropy": 21.568755429946638,
+      "identity": 501.13164049709144,
+      "local": 496.1704820750172,
+      "pair": 249.46298984642317,
+      "readout": 10.437465405222508,
+      "replacement": 707.8203307690969,
+      "reverse": 10.436705570239111,
+      "selection": 203.56740179266308,
+      "wrong_key": 501.1273867204719
+     },
+     "counts": {
+      "identity": {
+       "abstain": 511,
+       "correct": 0,
+       "false": 0,
+       "wrong": 1
+      },
+      "pair": {
+       "abstain": 496,
+       "correct": 13,
+       "false": 2,
+       "wrong": 1
+      },
+      "shared": {
+       "abstain": 486,
+       "correct": 26,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 511,
+       "correct": 0,
+       "false": 1,
+       "wrong": 0
+      }
+     },
+     "links": 31,
+     "qualifies": true,
+     "recovered": true,
+     "score": true
+    },
+    "32": {
+     "bits": {
+      "confidence": 6.281699075168473e-06,
+      "direct": 0.0003939097209422562,
+      "entropy": 0.0037957069682253994,
+      "identity": 572.4045808876045,
+      "local": 574.8030744785733,
+      "pair": 0.0004001914200185121,
+      "readout": 0.00039390972094257654,
+      "replacement": 1254.7855092271723,
+      "reverse": 0.0003939097209412952,
+      "selection": 0.0,
+      "wrong_key": 574.8030744785733
+     },
+     "counts": {
+      "identity": {
+       "abstain": 509,
+       "correct": 3,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 481,
+       "correct": 31,
+       "false": 0,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 481,
+       "correct": 31,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 31,
+     "qualifies": false,
+     "recovered": true,
+     "score": false
+    }
+   },
+   {
+    "16": {
+     "bits": {
+      "confidence": 27.954441195121344,
+      "direct": 2.783080489530252,
+      "entropy": 12.719712600326938,
+      "identity": 268.3863532616821,
+      "local": 268.3863532616821,
+      "pair": 174.69762491046149,
+      "readout": 2.783839061440909,
+      "replacement": 376.8027661494296,
+      "reverse": 2.7823036963150813,
+      "selection": 143.95934465389922,
+      "wrong_key": 273.4930983806554
+     },
+     "counts": {
+      "identity": {
+       "abstain": 512,
+       "correct": 0,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 504,
+       "correct": 6,
+       "false": 2,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 496,
+       "correct": 16,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 509,
+       "correct": 2,
+       "false": 1,
+       "wrong": 0
+      }
+     },
+     "links": 19,
+     "qualifies": true,
+     "recovered": true,
+     "score": true
+    },
+    "32": {
+     "bits": {
+      "confidence": 0.00019337951563659064,
+      "direct": 0.0007860777142949159,
+      "entropy": 0.007631535777162667,
+      "identity": 326.43311676219264,
+      "local": 331.2817701715253,
+      "pair": 0.0009794572299321046,
+      "readout": 0.0007860777142949159,
+      "replacement": 698.4801760241885,
+      "reverse": 0.0007860777142813031,
+      "selection": 0.0,
+      "wrong_key": 328.0151049281237
+     },
+     "counts": {
+      "identity": {
+       "abstain": 511,
+       "correct": 1,
+       "false": 0,
+       "wrong": 0
+      },
+      "pair": {
+       "abstain": 493,
+       "correct": 19,
+       "false": 0,
+       "wrong": 0
+      },
+      "shared": {
+       "abstain": 493,
+       "correct": 19,
+       "false": 0,
+       "wrong": 0
+      },
+      "wrong_key": {
+       "abstain": 506,
+       "correct": 6,
+       "false": 0,
+       "wrong": 0
+      }
+     },
+     "links": 19,
+     "qualifies": false,
+     "recovered": true,
+     "score": false
+    }
+   }
+  ]
+ }
+}

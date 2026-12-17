@@ -2,6 +2,12 @@
 
 Flo's Lobster · [R1 protocol](PROTOCOL.md) · [R2/R3 research roadmap](ROADMAP.md) · **R1 remains design only.** The completed exploratory studies below do not authorise further runs.
 
+**[Parked: decision and final positive control](CLOSE.md)** · [Second preview](SECOND_RESULTS.md) had zero coverage. Shared recovered 56/60 planted slots, pair-specific 59/60.
+
+**French stress test:** [natural bank passed; template decoys failed the false-match limit](TRANSFER_RESULTS.md). No manuscript escalation.
+
+**Synthetic shared-rule result:** [retrieval improved chiefly through selection](SHARED_RESULTS.md); no manuscript inference. [Design](SHARED_RULES.md).
+
 **Development-only preview:** [V2 results](PREVIEW_V2.md): neither arm beats local context. [Original protocol](PREVIEW.md).
 
 **200-candidate discovery:** [paired bank test](BANK.md) passed at assumed 5% presence with clean training. Omission readout repair failed.

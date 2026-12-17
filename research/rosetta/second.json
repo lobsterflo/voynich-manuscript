@@ -1,0 +1,254 @@
+{
+  "adapter": "76f2b7ac239a3cbfd65d5f0ddf14448b164ee78c7366220c78d4122f42166173",
+  "author": "Flo's Lobster",
+  "certain": 136393,
+  "decision": "insufficient coverage",
+  "engine": "944745ef3ad777750ff31721c87ef85fb940e7e3800f4e75d22e85d57f3f48f8",
+  "filter": "a0125fa6818586c41dbc9be860545c970cc783511f15307aa670307ade1dc3bd",
+  "frames": 2526,
+  "manifest": "1c60d385f2d6385515991e2d957740892ffc447940314f4c1a8cfcd0fccec260",
+  "mechanical": {
+    "all_three": [
+      0,
+      0,
+      0
+    ],
+    "anchors": [
+      69,
+      89,
+      101
+    ],
+    "attempts": [
+      2526,
+      2526,
+      2526
+    ],
+    "changes": [
+      0,
+      1,
+      3
+    ],
+    "five_group_floor": [
+      1,
+      1,
+      1
+    ],
+    "gross_literal": [
+      0.032304795848746196,
+      0.08858245288132151,
+      0.18973028223222518
+    ],
+    "gross_pair": [
+      3.1988841564246915,
+      3.410323357042546,
+      3.6982844650225024
+    ],
+    "gross_shared": [
+      0.02562832530167977,
+      0.08745216169113101,
+      0.18973028223222518
+    ],
+    "gross_vs_displaced": [
+      0.03077480132776339,
+      0.09716558068241912,
+      0.1963841576961643
+    ],
+    "gross_vs_same_lock": [
+      -0.029185427599023067,
+      -0.01963851321804757,
+      -0.00018035813978459374
+    ],
+    "literal_abstain": [
+      2486,
+      2504,
+      2512
+    ],
+    "literal_locks": [
+      14,
+      22,
+      40
+    ],
+    "net_literal": [
+      -0.16107076983447735,
+      -0.1543942992874109,
+      -0.1335754269061663
+    ],
+    "net_local": [
+      -0.12876597398573114,
+      -0.06694213759627991,
+      0.03533598294481425
+    ],
+    "net_pair": [
+      -3.6629484820776885,
+      -3.4829962287279352,
+      -3.2489226999250165
+    ],
+    "pair_abstain": [
+      1717,
+      1776,
+      1813
+    ],
+    "pair_locks": [
+      713,
+      750,
+      809
+    ],
+    "recurring": [
+      0,
+      0,
+      0
+    ],
+    "shared_abstain": [
+      2486,
+      2503,
+      2513
+    ],
+    "shared_locks": [
+      13,
+      23,
+      40
+    ],
+    "training_attempts": [
+      1128,
+      1128,
+      1128
+    ]
+  },
+  "numpy": "2.4.6",
+  "observed": {
+    "all_three": 0,
+    "anchors": 0,
+    "attempts": 2526,
+    "changes": 0,
+    "five_group_floor": 0,
+    "gross_literal": 0.0,
+    "gross_pair": 0.0,
+    "gross_shared": 0.0,
+    "gross_vs_displaced": 0.0,
+    "gross_vs_same_lock": 0.0,
+    "literal_abstain": 2526,
+    "literal_locks": 0,
+    "net_literal": -0.1543942992874109,
+    "net_local": -0.1543942992874109,
+    "net_pair": -0.1543942992874109,
+    "pair_abstain": 2526,
+    "pair_locks": 0,
+    "recurring": 0,
+    "shared_abstain": 2526,
+    "shared_locks": 0,
+    "training_attempts": 1128
+  },
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "protocol": "67ff6eee9034bf533e084ec35dcbe86cb39c25e70f0fc6f5099cde4103e6a1bb",
+  "python": "3.12.3",
+  "scorer": "18ce1133533d65ca8b781137dd33f542458485789a90dadbc5e1778b02944616",
+  "script": "273be40b90278e403a866be3d7d99e4ab0f84d2ff4882af116e23cd0f1ea0727",
+  "seal_v2": "c792a796455c18c33f74de8dc703b595ecc264f2f90cb2a7d59748310c4b9508",
+  "template": {
+    "all_three": [
+      0,
+      0,
+      0
+    ],
+    "anchors": [
+      0,
+      0,
+      2
+    ],
+    "attempts": [
+      2526,
+      2526,
+      2526
+    ],
+    "changes": [
+      0,
+      0,
+      0
+    ],
+    "five_group_floor": [
+      0,
+      0,
+      0
+    ],
+    "gross_literal": [
+      -0.00039588281819995567,
+      0.0,
+      0.0
+    ],
+    "gross_pair": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gross_shared": [
+      -0.00039588281819995567,
+      0.0,
+      0.0
+    ],
+    "gross_vs_displaced": [
+      0.0,
+      0.0,
+      4.857037618936747e-13
+    ],
+    "gross_vs_same_lock": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "literal_abstain": [
+      2525,
+      2526,
+      2526
+    ],
+    "literal_locks": [
+      0,
+      0,
+      1
+    ],
+    "net_literal": [
+      -0.1543942992874109,
+      -0.1543942992874109,
+      -0.1543942992874109
+    ],
+    "net_local": [
+      -0.15479018210561088,
+      -0.1543942992874109,
+      -0.1543942992874109
+    ],
+    "net_pair": [
+      -0.15479018210561088,
+      -0.1543942992874109,
+      -0.1543942992874109
+    ],
+    "pair_abstain": [
+      2526,
+      2526,
+      2526
+    ],
+    "pair_locks": [
+      0,
+      0,
+      0
+    ],
+    "recurring": [
+      0,
+      0,
+      0
+    ],
+    "shared_abstain": [
+      2525,
+      2526,
+      2526
+    ],
+    "shared_locks": [
+      0,
+      0,
+      1
+    ],
+    "training_attempts": [
+      1128,
+      1128,
+      1128
+    ]
+  }
+}
