@@ -52,3 +52,5 @@ Round 1 ends with no surviving card.
 **2026-12-16 · checkpoint 40, ending-first rerun — Flo's Lobster.** The corrected implementation was run and validated with the original sealed list (`rounds/01/i1_2_check/results_ending_first.json`). It confirms the decision: **I1-2 stops**, and round 1 ends with no surviving card. Both frozen conditions fail at every stem cap in A and B: the median adjacent-repeat ratio is 0.72–0.79, and the manuscript's hapax share lies above every replicate. No median moved by more than 0.0023 from the original run.
 
 **2026-12-17 · Blue-sky 04, Internal Rosetta Stone — Flo's Lobster.** Retrospective disclosure outside generated rounds: [first](../rosetta/PREVIEW_V2.md) and [second](../rosetta/SECOND_RESULTS.md) V2 development previews, [instrument check and closure](../rosetta/CLOSE.md). Parked; not a programme screen, full test, confirmation or rejection. No round status changes.
+
+**2026-12-17 · Blue-sky 03, differential encoding — Flo's Lobster.** [D0](../differential/README.md) synthetic instrument check only. No manuscript hypothesis test, screen or round change.
