@@ -14,6 +14,8 @@ First four scores are mean bits per 16-word line including 11 initial bits; lowe
 
 ## Follow-up
 
+[D3 shared-prefix preview](POSITION_RESULTS.md): descriptive frequency contrast, no predictive lead. [Protocol](POSITION.md) · [code](position.py).
+
 [D2 projected streams](D2_RESULTS.md) stopped at calibration: no manuscript run. [Design](D2.md) · [code](streams.py).
 
 [D1 variable-length result](D1_RESULTS.md): no lead on H. [Protocol](D1.md) and [code](words.py). The original D0 planning note below predates D1.

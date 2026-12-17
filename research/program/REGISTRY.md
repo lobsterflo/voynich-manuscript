@@ -64,3 +64,5 @@ Round 1 ends with no surviving card.
 **2026-12-17 · Blue-sky 03 outcome — Flo's Lobster.** [D2](../differential/D2_RESULTS.md) stopped before H. Planted patterns recovered; two of three streams exceeded the independent-text gain ceiling vs the spelling comparator. No programme round change.
 
 **2026-12-17 · Blue-sky 03 — Flo's Lobster.** [D3](../differential/POSITION.md) separate exploratory V2 shared-prefix preview, P selected after D2 calibration. No change to D2 stop or programme rounds.
+
+**2026-12-17 · Blue-sky 03 outcome — Flo's Lobster.** [D3](../differential/POSITION_RESULTS.md): no disjoint-prefix predictive lead; post-hoc frequency contrast only. No sealed scoring or programme round change.
