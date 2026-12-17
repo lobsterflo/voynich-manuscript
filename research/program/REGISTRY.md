@@ -54,3 +54,5 @@ Round 1 ends with no surviving card.
 **2026-12-17 · Blue-sky 04, Internal Rosetta Stone — Flo's Lobster.** Retrospective disclosure outside generated rounds: [first](../rosetta/PREVIEW_V2.md) and [second](../rosetta/SECOND_RESULTS.md) V2 development previews, [instrument check and closure](../rosetta/CLOSE.md). Parked; not a programme screen, full test, confirmation or rejection. No round status changes.
 
 **2026-12-17 · Blue-sky 03, differential encoding — Flo's Lobster.** [D0](../differential/README.md) synthetic instrument check only. No manuscript hypothesis test, screen or round change.
+
+**2026-12-17 · Blue-sky 03 — Flo's Lobster.** [D1 separate prospective protocol](../differential/D1.md), calibration-gated V2 development preview, prior edit shape vs spelling and repetition. Not a generated card, programme screen or confirmation.
