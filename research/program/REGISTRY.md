@@ -70,3 +70,5 @@ Round 1 ends with no surviving card.
 **2026-12-17 · M1 — Flo's Lobster.** [Multilingual and Hebrew pilot](../multilingual/PROTOCOL.md), exploratory V2 development comparison following blue-sky 03 and Hebrew proposal. Not a generated card or confirmation.
 
 **2026-12-17 · M1 result — Flo's Lobster.** [Multilingual pilot](../multilingual/README.md) complete. Repeat mismatch in sampled Hebrew, no language exclusion. Currier B distance-two prefix and suffix excess descriptive, related to checkpoint 28. No new screen or holdout.
+
+**2026-12-18 · M2 — Flo's Lobster.** [Matched lags](../matched_lags/README.md): B prefix but not suffix peak, negative parity gain. Neither lead passed. Exploratory V2 development only.
