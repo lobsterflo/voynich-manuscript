@@ -1,0 +1,300 @@
+{
+  "alc": {
+    "licence": "CC BY-SA 4.0",
+    "sha256": "6600b39f7264ed136659e36bccef6ffa88faef49177baaa02a17f5bf74df70f1",
+    "url": "https://zenodo.org/records/21065898/files/alcorpus_0.4.0.zip?download=1"
+  },
+  "arabic": [
+    {
+      "edition": "Ibn Sīnā (Avicenna), al-Qānūn fī l-Ṭibb, ed. Institute of History of Medicine and Medical Research, 5 vols (New Delhi, 1981–89).",
+      "mark_counts": {
+        "abbreviation": 1601,
+        "brackets": 7785,
+        "hyphen": 0,
+        "parentheses": 148
+      },
+      "member": "alcorpus_0.4.0/Avic_Canon_ar.xml",
+      "normalised_sha256": "57cb569ac5e54f0d2844c909a31a9504c254b794998b4b521a8cc19423da9f85",
+      "sha256": "014e2f398f5de417a7d692471eb3f34682d754d6c0d44e6ddb76ccf369010b96",
+      "title": "The Canon of Medicine",
+      "tokens": 684518,
+      "units": 2961
+    },
+    {
+      "edition": "Ibn Rušd (Averroes), Kitāb al-Kulliyyāt fī l-ṭibb, ed. José M. Fórneas Besteiro and Camilo Álvarez de Morales, vol. 1 (Madrid, 1987).",
+      "mark_counts": {
+        "abbreviation": 0,
+        "brackets": 2,
+        "hyphen": 0,
+        "parentheses": 0
+      },
+      "member": "alcorpus_0.4.0/Aver_Colliget_ar.xml",
+      "normalised_sha256": "d87dc204c98564afcb3f925c3c7a3fc51e76d90abd22c21061c4a353bfecbc61",
+      "sha256": "876ec8801c079c395ac860314bc0983419404b578799eb4db81c03d9f5ff50da",
+      "title": "Generalities of Medicine",
+      "tokens": 126763,
+      "units": 53
+    },
+    {
+      "edition": "al-Ġazālī (Algazel), Maqāṣid al-falāsifa, ed. Muḥyī ad-Dīn Ṣ. al-Kurdī (Cairo, 1936).",
+      "mark_counts": {
+        "abbreviation": 14,
+        "brackets": 0,
+        "hyphen": 0,
+        "parentheses": 1202
+      },
+      "member": "alcorpus_0.4.0/Gazali_Maqasid_ar.xml",
+      "normalised_sha256": "3a00e9f836318d63f9f5bf5795c8f6d392acace081a345d71f019ba1ec836278",
+      "sha256": "750fedf670dc52768ff533f4c00b66bd6288dcb091846eca218e66eb79a3afb5",
+      "title": "The Aims of the Philosophers",
+      "tokens": 56081,
+      "units": 436
+    },
+    {
+      "edition": "Ibn al-Hayṯam (Alhazen), Kitāb al-Manāẓir, Books I–II–III: On Direct Vision, ed. Abdelhamid I. Sabra (Kuwait, 1983).",
+      "mark_counts": {
+        "abbreviation": 0,
+        "brackets": 4,
+        "hyphen": 0,
+        "parentheses": 10
+      },
+      "member": "alcorpus_0.4.0/Alhaz_Opt_ar.xml",
+      "normalised_sha256": "7db2bfb9ca027571ef87ea0e3529c3e59750518aa976a4cbe165315317cef0e4",
+      "sha256": "83b353dee55c7273e72ffdfc8f94dc071eb9ab4fed0c4aea620390a17045c6d0",
+      "title": "Optics",
+      "tokens": 135558,
+      "units": 1166
+    },
+    {
+      "edition": "Abū l-Qāsim Ḫalaf al-Zahrāwī (Albucasis), On Surgery and Instruments, ed. Geoffrey L. Lewis and Martin S. Spink (London, 1973).",
+      "mark_counts": {
+        "abbreviation": 0,
+        "brackets": 14,
+        "hyphen": 0,
+        "parentheses": 4
+      },
+      "member": "alcorpus_0.4.0/Albucasis_Chirurgia_ar.xml",
+      "normalised_sha256": "dbe459c80820cbe739263618fedac407fbada26b6253afbe65e86f77259d0ab5",
+      "sha256": "7efc2848c2af119984c46efa663676192014ebe18fe03962152f1d5c7538d4eb",
+      "title": "Surgery",
+      "tokens": 58396,
+      "units": 194
+    }
+  ],
+  "author": "Flo's Lobster",
+  "hebrew": [
+    {
+      "edition": "Wikisource Mishneh Torah",
+      "licence": "CC-BY-SA",
+      "mark_counts": {
+        "abbreviation": 857,
+        "brackets": 0,
+        "hyphen": 0,
+        "parentheses": 0
+      },
+      "normalised_sha256": "3c325ec0918ae339bac9baac595ca68e49f307f41ea03bf26a996a2706b2d374",
+      "ref": "Mishneh Torah, Sanctification of the New Month",
+      "source": "http://he.wikisource.org/wiki/%D7%A8%D7%9E%D7%91%22%D7%9D_%D7%94%D7%9C%D7%9B%D7%95%D7%AA_%D7%A7%D7%99%D7%93%D7%95%D7%A9_%D7%94%D7%97%D7%95%D7%93%D7%A9_%D7%90",
+      "text_sha256": "03b45ca6d528839e7dab7cf2fe9014184b421ed264d2b4282fab81b3b996b57c",
+      "tokens": 15420,
+      "units": 235,
+      "url": "https://www.sefaria.org/api/v3/texts/Mishneh_Torah%2C_Sanctification_of_the_New_Month?version=hebrew%7CWikisource%20Mishneh%20Torah&return_format=text_only"
+    },
+    {
+      "edition": "Sefaria Vocalized Edition",
+      "licence": "CC0",
+      "mark_counts": {
+        "abbreviation": 3195,
+        "brackets": 666,
+        "hyphen": 10,
+        "parentheses": 10064
+      },
+      "normalised_sha256": "c0004b7d7de0b7265341096c56cac1ccd1f6e08b8a005cb453db16bf67dbd173",
+      "ref": "Sefer HaChinukh",
+      "source": "https://www.sefaria.org/",
+      "text_sha256": "13e591f770fe2dd6ca56d5002427fe50d84b84205fb3288b3c8b1627d62ed664",
+      "tokens": 240432,
+      "units": 2662,
+      "url": "https://www.sefaria.org/api/v3/texts/Sefer_HaChinukh?version=hebrew%7CSefaria%20Vocalized%20Edition&return_format=text_only"
+    },
+    {
+      "edition": "Sefaria Vocalized Edition",
+      "licence": "CC0",
+      "mark_counts": {
+        "abbreviation": 2076,
+        "brackets": 92,
+        "hyphen": 38,
+        "parentheses": 1768
+      },
+      "normalised_sha256": "d4394f2d1944700181082873a8b6e8a95331f5b91e4ba1e071ef9d2445cf189e",
+      "ref": "Sha'arei Teshuvah",
+      "source": "https://www.sefaria.org/",
+      "text_sha256": "50d5be9c88a07f26ff851341bc7ef0fb1f117b42051f1390a6b3461b61529ba5",
+      "tokens": 39408,
+      "units": 339,
+      "url": "https://www.sefaria.org/api/v3/texts/Shaarei_Teshuvah?version=hebrew%7CSefaria%20Vocalized%20Edition&return_format=text_only"
+    },
+    {
+      "edition": "Orchot Tzadikim -- Vocalized",
+      "licence": "CC-BY-SA",
+      "mark_counts": {
+        "abbreviation": 2266,
+        "brackets": 26,
+        "hyphen": 55,
+        "parentheses": 2268
+      },
+      "normalised_sha256": "e9a12d001c743a0c7848ec083f6bae9f967d86089056dfd02dfdb0fc9919d878",
+      "ref": "Orchot Tzadikim",
+      "source": "http://he.wikisource.org/wiki/%D7%90%D7%95%D7%A8%D7%97%D7%95%D7%AA_%D7%A6%D7%93%D7%99%D7%A7%D7%99%D7%9D",
+      "text_sha256": "a97f681411f0c9a1fcabb34b99722f1b011fabaf9ba7c9f89458b0155d1fefa4",
+      "tokens": 60411,
+      "units": 840,
+      "url": "https://www.sefaria.org/api/v3/texts/Orchot_Tzadikim?version=hebrew%7COrchot%20Tzadikim%20--%20Vocalized&return_format=text_only"
+    },
+    {
+      "edition": "Orach Chaim, Vilna, 1923",
+      "licence": "Public Domain",
+      "mark_counts": {
+        "abbreviation": 13642,
+        "brackets": 10,
+        "hyphen": 1,
+        "parentheses": 446
+      },
+      "normalised_sha256": "78efef18252e989a2e7594b15173aa282eb75be97be0d453e17099e147b811d3",
+      "ref": "Tur, Orach Chayim",
+      "source": "https://www.nli.org.il/he/books/NNL_ALEPH001935970",
+      "text_sha256": "08a29425692d41eceedfdf59abd6d338327d964d3a8f8b07c0c13f260bf59d22",
+      "tokens": 177735,
+      "units": 697,
+      "url": "https://www.sefaria.org/api/v3/texts/Tur%2C_Orach_Chaim?version=hebrew%7COrach%20Chaim%2C%20Vilna%2C%201923&return_format=text_only"
+    },
+    {
+      "edition": "Sefer Ha-'ikkarim",
+      "licence": "CC-BY",
+      "mark_counts": {
+        "abbreviation": 321,
+        "brackets": 0,
+        "hyphen": 0,
+        "parentheses": 0
+      },
+      "normalised_sha256": "db1a1d40758b5981c9154223e06e3f49cc00046ffe25ec72fd160b617508c6ea",
+      "ref": "Sefer HaIkkarim, Maamar 1",
+      "source": "https://www.nli.org.il/he/books/NNL_ALEPH001187491",
+      "text_sha256": "2337a4f7bde374667c284649b847a17fec32aa15eb836c434188c6588390c853",
+      "tokens": 21708,
+      "units": 194,
+      "url": "https://www.sefaria.org/api/v3/texts/Sefer_HaIkkarim%2C_Maamar_1?version=hebrew%7CSefer%20Ha-%27ikkarim&return_format=text_only"
+    }
+  ],
+  "other": {
+    "french": {
+      "audit_sha256": "99e7300a41f2e066ce20a91b6203738f7f2f7df4f1dcf4ee7f15e560c8684fb0",
+      "ids": [
+        "froissart1",
+        "beauma1",
+        "CoutHector1",
+        "melusine",
+        "oresme"
+      ],
+      "sha256": "bbea49c641f10d9779188f5f5593e8c5b990a7a3507d2a11481e8aabca3832a2",
+      "tokens": [
+        216556,
+        142545,
+        138059,
+        124324,
+        118160
+      ]
+    },
+    "german_ref": {
+      "audit_sha256": "11514c3433146e387df121c14af82ee90b93b0999ef6612a42d4d93013c19421",
+      "ids": [
+        "F019",
+        "F131",
+        "F281",
+        "F205",
+        "F206"
+      ],
+      "sha256": "3959d825561df933f4527c9ed87c6e1995b893005066bb93bb033e0b694df764",
+      "tokens": [
+        33396,
+        28690,
+        25219,
+        25133,
+        24747
+      ]
+    },
+    "german_rem": {
+      "audit_sha256": "cb605db14b918a903799dd0308ced935e4886f77def0e5d7448a3b78b63cadbe",
+      "ids": [
+        "M541H",
+        "M121Y",
+        "M545",
+        "M205P",
+        "M008"
+      ],
+      "sha256": "f5ad78a740c1a2f4a64c02e5d5d0ce9d0b5d369d117c280a8df213941d5eb7e7",
+      "tokens": [
+        89298,
+        77329,
+        49851,
+        44103,
+        32702
+      ]
+    },
+    "italian_wikisource": {
+      "audit_sha256": "4e5c415e5c0fbccff39bf8fe2ca1e1f4d42a63315fba052ce0f37fa7e9da1e30",
+      "ids": [
+        "decameron",
+        "trecentonovelle",
+        "masuccio_novellino",
+        "alberti_famiglia",
+        "convivio"
+      ],
+      "sha256": "0eeb7c2ca4110fbd4e9da9653e4200dd3725e9b94c5f32359155f1fbb5eb9b11",
+      "tokens": [
+        267222,
+        186320,
+        133830,
+        119185,
+        71304
+      ]
+    },
+    "latin_alc": {
+      "audit_sha256": "f86d87aa09b58c46ab014d5219b09201dd241aa2a9e71f9716abf4bb4e9b779e",
+      "ids": [
+        "Avic_Canon_la",
+        "Aver_Colliget_la",
+        "Gazali_Maqasid_la",
+        "Alhaz_Opt_la",
+        "Albucasis_Chirurgia_la"
+      ],
+      "sha256": "183cf44fb5c2419a0c1b869a0b766d7a0c6bd271b0ccea17c5427167fb61acbe",
+      "tokens": [
+        960798,
+        154961,
+        59361,
+        245127,
+        78180
+      ]
+    },
+    "occitan_cometa": {
+      "audit_sha256": "a21bbf00fb87bbc0502f2b566b9e7e909c0ade230a06da0fd964a79c88aaf166",
+      "ids": [
+        "Français_1049",
+        "BmT-2884",
+        "Français_25425",
+        "Français_13509",
+        "Additional_10323"
+      ],
+      "sha256": "2ae011b0c3457a1a8f589959c196202dfde998b5e849679bc36a80a534bbb220",
+      "tokens": [
+        128810,
+        124948,
+        80906,
+        62363,
+        53255
+      ]
+    }
+  },
+  "unicode": "15.0.0"
+}
