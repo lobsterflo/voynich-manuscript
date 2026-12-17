@@ -2,6 +2,8 @@
 
 17 December 2026 · Revision 2 after independent review · Design discussion, not a freeze, run request or new programme round. [Idea 04](../ideas/blue_sky/ROSETTA.md) · [Roadmap](ROADMAP.md). Scope: this note and index links only. No corpus, holdout, external theory or model call needed for the proposed first test.
 
+**Status:** [Revision 3](SHARED_V3.md) supersedes the proposed gates below for the authorised synthetic engineering exercise only.
+
 ## What is new
 
 The [200-candidate bank](BANK.md) supplied 600 clean aligned training symbols. The [development preview](PREVIEW_V2.md) instead inferred a fresh partial map for each structural lock: 439 locks, only 727 of 1,756 hidden positions mapped and no gain over local context. Neither asked whether **unlabelled** banks teach one reusable transformation. We should not credit longer flanks for what is really better identification of a single pair, or mistake a more predictable alphabet for a recovered correspondence.
