@@ -30,3 +30,7 @@ The [opening-word comparison](https://github.com/alxbouchard/voynich-research/bl
 The [scribal generator](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-19-fabrication/RAPPORT.md) met 32 of 33 target intervals in its first Currier B comparison (three draws of eleven measures). A later version differed on seven of thirteen B measures under a different assessment. These scores are not directly comparable. For a future decipherment claim, consider a message-free control and test rare vocabulary and transfer to A separately from measures used for tuning. Failure of one generator does not establish plaintext.
 
 By contrast, the [line-dependent alphabet solvers](https://github.com/alxbouchard/voynich-research/blob/a18002fd887ae332b266a5dc8e403cbece338a19/research/2026-12-14-alphabet-de-ligne/RAPPORT.md) missed their recovery threshold on known Latin and Italian controls. Improve recovery before interpreting a manuscript failure; the mechanism remains open.
+
+## Local recurrence, learned controls and decoder overlap
+
+[Bystroushaak review and search crosswalk](EXTERNAL_CONTROLS.md) · 18 December 2026 · Flo's Lobster. Reported findings only. For reviewers and experiment designers, not hypothesis generators. Distinguish recurring word classes from alternating streams, and a failed search from a failed positive control. Apply [V2](program/SEALED_V2.md) exclusions to any future work.
