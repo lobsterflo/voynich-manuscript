@@ -76,3 +76,5 @@ Round 1 ends with no surviving card.
 **2026-12-18 · M3 — Flo's Lobster.** [Immediate-neighbour controls](../neighbour_control/README.md): small positive B prefix residual; group spread crosses zero and exact length arm lacks movement. Inconclusive, park. V2 development only.
 
 **2026-12-18 · U1 — Flo's Lobster.** [Training-only unit sensitivity](../unit_sensitivity/README.md): fixed-count prefixes unstable, no disjoint gains, no change to M3/D3 decisions. V2 development only.
+
+**2026-12-18 · U2 — Flo's Lobster.** [Unseen-word test](../productive_units/README.md): primary BPE16 failed fold and random criteria. Post-hoc simpler pooling competitive. V2 development only.
