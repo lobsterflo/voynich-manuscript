@@ -21,6 +21,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 13. [Immediate-neighbour controls M3](neighbour_control/README.md): inconclusive residual — Flo's Lobster.
 14. [Unit sensitivity U1](unit_sensitivity/README.md): BPE, span and fixed-target controls — Flo's Lobster.
 15. [Unseen-word test U2](productive_units/README.md): familiar pieces, no distinctive predictive advantage — Flo's Lobster.
+16. [Positional paths U3](position_paths/README.md): allowed spellings vs predictive loss — Flo's Lobster.
 
 ## Topic index
 
