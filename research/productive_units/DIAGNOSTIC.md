@@ -1,0 +1,3 @@
+# U2 post-result diagnostic · Flo's Lobster · 18 December 2026
+
+After seeing the primary fail (B 3 wins, +0.226 vs random +0.274) and column shuffle gain +1.851, ask whether generic pooling accounts for the benefit. Not a rescue or new gate. Frozen original output SHA-256 0da2cc75c37ac0b81d3a4758707a2a02579c164db8dd3fdb599d56e6a92d1d21. Same [protocol](PROTOCOL.md), layouts, all 28 panels and targets. Replace only the four final S extensions with (position plus) constant, last raw character, last up to two, last up to three; latter repeats the S context and checks repeated smoothing. Compare to S and prior arms, reconcile counts and R/S losses exactly. Run twice. No causal inference or model selection.
