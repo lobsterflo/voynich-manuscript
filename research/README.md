@@ -19,6 +19,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 11. [Multilingual pilot M1](multilingual/README.md): Hebrew, Arabic, matched Latin with and without vowels and historical European comparisons; [source inventory](multilingual/SOURCES.md).
 12. [Matched lags M2](matched_lags/README.md): prefix peak but no consistent alternation — Flo's Lobster.
 13. [Immediate-neighbour controls M3](neighbour_control/README.md): inconclusive residual — Flo's Lobster.
+14. [Unit sensitivity U1](unit_sensitivity/README.md): BPE, span and fixed-target controls — Flo's Lobster.
 
 ## Topic index
 
