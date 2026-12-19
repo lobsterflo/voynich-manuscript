@@ -82,7 +82,19 @@ U1's own fixed arms size part of the effect: grouping ch and sh alone shortens B
 
 **The remaining route:** published word boxes (the Voynichese dataset) registered to the scans, so that words can be related to drawn objects on the same page.
 
-**Before any design:** a maintainer decision on using another project's word-box data as input. (The maintainer confirmed #29's external-upload permission as written.) Also bring PyMuPDF into the locked environment: V0 imported it from the user's own site-packages.
+**Suggested order** (19 December 2026, the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990)):
+- use the boxes first for issue #9 (does line-opening avoidance follow physical alignment?) and for follow-up 2 in [FOLLOW_UPS.md](FOLLOW_UPS.md) (which word does the next line echo?). Both become feasible without annotators, and both test the line mechanics that the strategy's main cipher candidate relies on;
+- before any label work, count V2-safe label support by referent domain from the transcription metadata, and run a power analysis with planted cribs on those counts.
+
+**Decided 19 December 2026:** the maintainer approved using the Voynichese word boxes as data input ([AGENTS.md](../../AGENTS.md)), on these conditions:
+- apply the V2 exclusions before opening any page-level file;
+- register the boxes against the Yale scans automatically, and abstain wherever they don't line up;
+- use their text only to align words with H, skipping disagreements;
+- once a study uses the archive, store the exact file in Git under the [CONTRIBUTING.md](../../CONTRIBUTING.md) rule.
+
+The maintainer also confirmed #29's external-upload permission as written.
+
+**Before any design:** bring PyMuPDF into the locked environment; V0 imported it from the user's own site-packages.
 
 ### 6. Programme roadmap proposed in #31 (not adopted)
 
@@ -101,6 +113,53 @@ It also proposes pausing further keyless whole-word probes and holding round 2.
 - whether calibration statistics such as C1 (direction 1) count as part of Priority 1B;
 - a runtime estimate for the solver.
 
+### 7. A recoverability ladder before any composite cipher
+
+**Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
+
+**Idea:** test the key-recovery solver on synthetic ciphers of increasing difficulty, at the manuscript's stratum sizes (about 11k and 23k tokens) and with 2% transcription noise:
+1. monoalphabetic substitution;
+2. homophonic substitution;
+3. verbose substitution;
+4. re-cut letter streams (Architecture 2, issue #16);
+5. verbose substitution with productive framing (Architecture 1).
+
+A failure on a higher rung only means something if the lower rungs pass. The resulting curve shows how much camouflage text-only recovery survives at this scale, and whether Priority 1 can succeed at all.
+
+**To settle first:** the solver family, the accuracy measures, decoys (G9, column shuffles, wrong languages) and a runtime estimate for each rung.
+
+### 8. A genre-matched French plaintext corpus
+
+**Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
+
+**Idea:** the French texts used so far are chronicles, customary law and prose. Find licensed medical, herbal, astronomical or recipe prose in medieval French and use it as the primary plaintext for Study 3.5 and the recovery ladder, with Latin as the main alternative. Running the strategy's Priority 3 genre check first would produce this corpus.
+
+**To settle first:** availability and licences, and how to match sample sizes.
+
+### 9. Currier A and B as a built-in test of the main cipher candidate
+
+**Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
+
+**Idea:** require any Study 3.5 family to fit A and B with one core mapping and two sets of framing parameters, as one cipher written with two scribal habits (L28–L30). If it needs two core mappings, the explanation weakens.
+
+**To settle first:** which parameters count as core and which as framing, fixed before fitting.
+
+### 10. A round 2 brief limited to framing mechanisms
+
+**Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
+
+**Idea:** instead of holding round 2 entirely, ask the programme's informed generators for concrete, hand-operable ways a fifteenth-century writer could add habitual prefixes, closers and line-openers. These would feed Study 3.5's list of families from independent sources. The generators stay blind to the strategy document and this backlog.
+
+**To settle first:** the brief's wording, so that it doesn't leak results beyond the ledger.
+
+### 11. Decide now what the held-out folios are for
+
+**Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
+
+**Idea:** reserve the V2 holdout for one decisive, preregistered test. For example, a key recovered on development folios must produce plaintext on held-out folios that beats the decoy distribution by a margin fixed in advance.
+
+**To settle first:** the measure, the margin and the decoys. The maintainer authorises any holdout scoring.
+
 ## Proposed method standards
 
 These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING.md](../../CONTRIBUTING.md), not rules yet.
@@ -113,6 +172,9 @@ These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING
 - **D. A stopping rule for post-hoc chains.** An observation noticed after inspection gets one exploratory follow-up. Further follow-ups happen only if the effect grows, or replicates on an independent transcription. The chain D3 → M1 → M2 → M3 → U1 spent five studies on an effect that ledger L16–L17 had already recorded. Under M3's strictest control it came to about ten word pairs.
 - **E. Say in advance what an uninformative control does to a decision.** M3's protocol required positive residuals "in all four informative arms", but its check treats an arm that moves too few words as failing the lead. Here the outcome was the same either way. A protocol should state whether such an arm blocks a lead or is set aside ([#24 review](https://github.com/lobsterflo/voynich-manuscript/pull/24#issuecomment-7872426960)).
 - **F. Treat external results by scribal hand like section results.** [AGENTS.md](../../AGENTS.md) bars external page-, section- and quire-level results from designing, tuning or screening tests. External results broken down by scribal hand are the same kind of subgroup. The [external controls note](../EXTERNAL_CONTROLS.md) cites hand-level results for a retrospective comparison only, which is fine, but the rule should name hands explicitly ([#23 review](https://github.com/lobsterflo/voynich-manuscript/pull/23#issuecomment-7872506918)).
+- **G. Equal flexibility in forward benchmarks.** Before scoring a composite generator family, freeze its parameter space and record its size. Fit on fit-set statistics only, and judge on held-out ones. Give message-free rivals the same number of adjustable parameters. Success shows only that a family *could* produce the text (the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990)).
+- **H. Measure a solver's false discoveries.** Run any decipherment solver identically on decoys (learned message-free output, shuffles, wrong languages), and report its false-discovery rate alongside its accuracy. A recovery counts only if it beats the decoy distribution (the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990)).
+- **I. Budget compute before freezing.** On one laptop, give each benchmark a configuration cap and each solver run a runtime estimate before the protocol is frozen (the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990)).
 
 ## Tracked as issues
 

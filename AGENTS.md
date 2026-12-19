@@ -19,6 +19,8 @@ The project deliberately keeps its hypotheses independent of other people's Voyn
 
 It is never a source of hypotheses, readings, sign values or keys.
 
+**Data from other projects is a different matter** (maintainer decision, 19 December 2026). Transcriptions and geometric data from other projects, such as the H and ZL transcriptions and the Voynichese word boxes, may be used as data inputs. This is subject to their licences, the V2 exclusions and automatic quality checks. Their interpretations, such as identified plants or proposed meanings, may not be used.
+
 **Hypothesis generators read no external work.** This covers the generator agents of the hypothesis program ([`research/PROGRAM.md`](research/PROGRAM.md)) and any agent asked to propose mechanisms. They do not read [external prior work](research/PRIOR_WORK.md), and they do not use the web.
 
 ## Checking for precedent (designers, critics, reviewers)
