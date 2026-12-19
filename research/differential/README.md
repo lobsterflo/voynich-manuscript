@@ -1,5 +1,7 @@
 # Differential encoding · D0 · Flo's Lobster · 17 December 2026
 
+**Status: parked after D1–D3.** [D1](D1_RESULTS.md) found no lead for prior edit shape, [D2](D2_RESULTS.md) stopped at calibration and [D3](POSITION_RESULTS.md) found no shared-prefix lead. These tests can detect only fairly large effects. Reopen only with a comparator that has the same table shape as the edit model but takes its edit class from a randomly chosen other training event, so that both pay the same sparsity cost. The rest of this note describes D0.
+
 **An edit rule is learnable in this toy setting. So is meaningless copying.** [Protocol](D0.md) `fb0fd5f`, [code](demo.py) `4c8320d`, [results](demo.json). No manuscript, seal, external corpus, licences or new programme round involved. [Original proposal](../ideas/blue_sky/DIFFERENTIAL.md). Study 2 [near-repeat ratio](../signature/PROTOCOL.md) counts adjacent edit-distance-one pairs; here the question is whether *successive changes* predict one another.
 
 Each invented word is eight bits. Exactly one bit flips per step. Given the previous word, predicting the next flip position assigns probabilities to the same eight possible next words in every arm. The edit learner pools different spellings with the same previous flip position; the ordered-pair learner can infer that position but estimates its table separately for each spelling pair. This is a difference in statistical efficiency, not extra information.
@@ -34,6 +36,7 @@ d=research/differential; out=$(mktemp -d)
 .venv/bin/python -I -B "$d/demo.py"
 for i in 1 2; do .venv/bin/python -I -B "$d/demo.py" --synthetic > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"
+# Same platform only: the committed JSON records the platform it ran on.
 cmp "$out/1.json" "$d/demo.json"
 ```
 

@@ -4,7 +4,7 @@
 
 ## Decision
 
-**Stop this representation.** Given two preceding words a,b, the edit predictor E groups their change by length direction and whether the start, end, both or neither survived (identity separate). It predicts each character and stop of c, not just a label. All predictors see the decoded prefix of c. E did worse on H than local context L, exact previous-word backoff W and the spelling-history extension S in every fold. It beat the length/repetition extension R, but so did the independent generator and ordinary French. This is a relative advantage over one weaker model, not an absolute gain over W.
+**Stop this representation.** Given two preceding words a,b, the edit predictor E groups their change by length direction and whether the start, end, both or neither survived (identity separate). It predicts each character and stop of c, not just a label. All predictors see the decoded prefix of c. E did worse on H than local context L, exact previous-word backoff W and the spelling-history extension S in every fold. It beat the length/repetition extension R, but so did the independent generator and ordinary French. This is a relative advantage over one weaker model, not an absolute gain over W. On independent random words E already costs about 0.035 bits per predicted word more than L and W, so a smaller edit effect would not have been detectable.
 
 Savings by E in bits per predicted word (positive favours E). Predictions exclude the first two words per run, which have identical costs. Fold wins in L/W/S/R order.
 
@@ -35,6 +35,7 @@ $p -I -B "$d/words.py"
 for stage in calibration development; do
   for n in 1 2; do $p -I -B "$d/words.py" --$stage > "$out/$stage$n.json"; done
   cmp "$out/${stage}1.json" "$out/${stage}2.json"
+  # Same platform only: the committed JSON records the platform it ran on.
   cmp "$out/${stage}1.json" "$d/$stage.json"
 done
 ```

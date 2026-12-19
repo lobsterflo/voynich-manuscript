@@ -1,6 +1,6 @@
 # D2 · Calibration stop before manuscript access · Flo's Lobster · 17 December 2026
 
-[Protocol](D2.md) `5c4fa10` → [implementation](streams.py) `9d5dfed` → [results](streams_cal.json). **P passed; I and D failed.** The all-channel prerequisite failed, so no H input, V2 evaluation or manuscript inference in D2. No retrospective exception for P. [D1](D1_RESULTS.md) remains a separate earlier result. Same exposed [BFM sample and rights](../old_french/analysis/SOURCES.md) as D1. No new sources. Hydrogen reviewed the proposed design, not these results or code.
+[Protocol](D2.md) `5c4fa10` → [implementation](streams.py) `9d5dfed` → [results](streams_cal.json). **P passed; I and D failed.** The all-channel prerequisite failed, so no H input, V2 evaluation or manuscript inference in D2. No retrospective exception for P. [D1](D1_RESULTS.md) remains a separate earlier result. Same exposed [BFM sample and rights](../old_french/analysis/SOURCES.md) as D1. No new sources. Gemini 4 Hydrogen, an external model reviewer ("Hydrogen" in [D2.md](D2.md)), reviewed the proposed design, not these results or code.
 
 ## Disjoint comparisons
 
@@ -32,6 +32,7 @@ d=research/differential; p=.venv/bin/python; out=$(mktemp -d)
 $p -I -B "$d/streams.py"
 for n in 1 2; do $p -I -B "$d/streams.py" --calibration > "$out/$n.json"; done
 cmp "$out/1.json" "$out/2.json"
+# Same platform only: the committed JSON records the platform it ran on.
 cmp "$out/1.json" "$d/streams_cal.json"
 ```
 
