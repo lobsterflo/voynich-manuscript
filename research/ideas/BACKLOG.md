@@ -101,8 +101,8 @@ The maintainer also confirmed #29's external-upload permission as written.
 **Source:** [#31](https://github.com/lobsterflo/voynich-manuscript/pull/31), `research/STRATEGY.md`, open for maintainer review; revised on 19 December 2026 to incorporate both [#31 review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872765461) [threads](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
 **Proposal (revised 8-step sequence):**
-- **Step 0:** ledger addendum for `#20`–`#29` ([#32](https://github.com/lobsterflo/voynich-manuscript/issues/32)), `#35` report fixes, one `ZL 3b` Currier B lag-2 check (direction 2), and preregistering the single confirmatory role of V2 held-out folios (direction 11).
-- **Steps 1–3 (parallel):** (1) formulaic/recipe genre check and a licensed genre-matched French/Latin corpus (direction 8); (2) a 5-rung synthetic recoverability ladder (`11k`/`23k` tokens, `2%` noise, including Architecture 2 `#16`) with decoy false-discovery controls and per-rung laptop runtime sizing (direction 7, standards H–I); (3) locking PyMuPDF, automated V2-safe `voynichese_data.zip` scan registration under the 19 December `AGENTS.md` decision, and physical line-alignment tests (`#9` and Follow-Up 2; direction 5).
+- **Step 0:** ledger addendum for `#20`–`#29` ([#32](https://github.com/lobsterflo/voynich-manuscript/issues/32)), `#35` report fixes, recomputing every target value on V2 development groups, and preregistering the single confirmatory role of V2 held-out folios (direction 11).
+- **Steps 1–3 (parallel):** (1) formulaic/recipe genre check and a licensed genre-matched French corpus, with genre-matched texts for the comparison languages where available (direction 8); (2) a 5-rung synthetic recoverability ladder (`11k`/`23k` tokens, `2%` noise, including Architecture 2 `#16`) with decoy false-discovery controls and per-rung laptop runtime sizing (direction 7, standards H–I); (3) locking PyMuPDF, automated V2-safe `voynichese_data.zip` scan registration under the 19 December `AGENTS.md` decision, and physical line-alignment tests (`#9` and Follow-Up 2; direction 5).
 - **Steps 4–5:** narrow Round 2 framing brief (direction 10) + parameter-disciplined `Study 3.5` composite benchmark (`PLAN.md` `F1` + productive framing, shared Currier A/B core, equal-parameter `G9`/`N2`, scored with `C1` and matched `U2` calibration stats; directions 1 & 9, standard G), followed by calibrated solver runs on surviving families and V2 development prose.
 - **Steps 6–7:** V2-safe domain label-support count and planted-crib power gate first, pre-frozen French/comparator label expectations (`PLAN.md` Study 5), and a single preregistered V2 holdout confirmation.
 
@@ -110,7 +110,8 @@ It also pauses standalone keyless whole-word surface probes (with the `C1`/`U2` 
 
 **To settle first:**
 - whether the maintainer adopts the roadmap (or selected steps of it);
-- per-rung runtime estimates on the laptop before freezing solver protocols.
+- per-rung runtime estimates on the laptop before freezing solver protocols;
+- the to-dos marked in `STRATEGY.md`: porting the target statistics to V2, finding genre-matched texts for the comparison languages, what happens if the solver fails Rungs 1–3, and a judge presentation that cannot reveal folio membership.
 
 ### 7. A recoverability ladder before any composite cipher
 
@@ -131,7 +132,7 @@ A failure on a higher rung only means something if the lower rungs pass. The res
 
 **Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
-**Idea:** the French texts used so far are chronicles, customary law and prose. Find licensed medical, herbal, astronomical or recipe prose in medieval French and use it as the primary plaintext for Study 3.5 and the recovery ladder, with Latin as the main alternative. Running the strategy's Priority 3 genre check first would produce this corpus.
+**Idea:** the French texts used so far are chronicles, customary law and prose. Find licensed medical, herbal, astronomical or recipe prose in medieval French and use it as the primary plaintext for Study 3.5 and the recovery ladder, with every comparison language in the M1 panel (Latin, vowel-reduced Latin, Italian, Occitan, two German corpora, Hebrew and Arabic) as comparators on equal footing. Running the strategy's Priority 3 genre check first would produce this corpus.
 
 **To settle first:** availability and licences, and how to match sample sizes.
 
