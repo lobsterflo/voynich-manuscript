@@ -45,7 +45,7 @@ The score does not change under a consistent relabelling of letters.
 
 ### 2. Re-check the Currier B distance-two pattern on ZL before any more control work
 
-**Sources:** M1, M2, M3 ([#24](https://github.com/lobsterflo/voynich-manuscript/pull/24), open).
+**Sources:** [M1](../multilingual/README.md), [M2](../matched_lags/README.md) and [M3](../neighbour_control/README.md); the [#24 review](https://github.com/lobsterflo/voynich-manuscript/pull/24#issuecomment-7872426960).
 
 **The pattern:** in B, adjacent words share three-component endings more often than shuffled text does, and three-component beginnings less often (M2: 168 beginnings observed against 189.6 expected). Beginnings then recur two words apart (207 against 190.5). M3 found the residual inconclusive and recommended an independent transcription check rather than more control tuning.
 
@@ -87,8 +87,9 @@ These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING
   - D1–D3 ([#20 review](https://github.com/lobsterflo/voynich-manuscript/pull/20#issuecomment-7868777465)): rival models ranked by table sparsity, even on random words.
   - U2's post-hoc diagnostic: a generic position × previous-letter table beat the learned blocks.
 - **B. Two scales for cross-language contrasts.** Report percentage-point excess and observed ÷ expected, with base rates, and flag comparisons where reference expectations are small. M1 and M2 claimed that B exceeds every comparator; that holds in percentage points but not as a ratio ([#21](https://github.com/lobsterflo/voynich-manuscript/pull/21#issuecomment-7869625484), [#22](https://github.com/lobsterflo/voynich-manuscript/pull/22#issuecomment-7872318915) reviews).
-- **C. Uncertainty on every headline contrast,** not only on some of the statistics in a table. M1 gave spreads for repeats and bigram gain but none for the edge excesses that motivated M2 and M3.
+- **C. Uncertainty on every headline contrast,** not only on some of the statistics in a table. M1 gave spreads for repeats and bigram gain but none for the edge excesses that motivated M2 and M3. Prefer ranges that recompute the expectation in each resample. M3's group-resampling range keeps the expectation fixed and so understates uncertainty somewhat ([#24 review](https://github.com/lobsterflo/voynich-manuscript/pull/24#issuecomment-7872426960)).
 - **D. A stopping rule for post-hoc chains.** An observation noticed after inspection gets one exploratory follow-up. Further follow-ups happen only if the effect grows, or replicates on an independent transcription. The chain D3 → M1 → M2 → M3 → U1 spent five studies on an effect that ledger L16–L17 had already recorded. Under M3's strictest control it came to about ten word pairs.
+- **E. Say in advance what an uninformative control does to a decision.** M3's protocol required positive residuals "in all four informative arms", but its check treats an arm that moves too few words as failing the lead. Here the outcome was the same either way. A protocol should state whether such an arm blocks a lead or is set aside ([#24 review](https://github.com/lobsterflo/voynich-manuscript/pull/24#issuecomment-7872426960)).
 
 ## Tracked as issues
 
