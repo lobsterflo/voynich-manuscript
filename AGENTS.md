@@ -2,6 +2,8 @@
 
 Follow [CONTRIBUTING.md](CONTRIBUTING.md) and the [research map](research/README.md). Check the relevant local studies and open work before designing a new test.
 
+From 19 December 2026 the maintainer permits external model uploads of shareable study materials. Retain all privacy, licensing, blinding and holdout safeguards. For V0 and subsequent image work, see the [prospective protocol amendment](research/visual_feasibility/EXTERNAL_REVIEW.md).
+
 ## Independence comes first
 
 The project deliberately keeps its hypotheses independent of other people's Voynich theories (the maintainer's instruction of 2026-12-07). External work is consulted for two purposes only:
