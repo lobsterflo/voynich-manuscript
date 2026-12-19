@@ -96,11 +96,11 @@ The maintainer also confirmed #29's external-upload permission as written.
 
 **Before any design:** bring PyMuPDF into the locked environment; V0 imported it from the user's own site-packages.
 
-### 6. Programme roadmap proposed in #31 (not adopted)
+### 6. Programme roadmap from #31 (adopted 19 December 2026)
 
-**Source:** [#31](https://github.com/lobsterflo/voynich-manuscript/pull/31), `research/STRATEGY.md`, open for maintainer review; revised on 19 December 2026 to incorporate both [#31 review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872765461) [threads](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
+**Source:** [#31](https://github.com/lobsterflo/voynich-manuscript/pull/31), `research/STRATEGY.md`, adopted by the maintainer on 19 December 2026 after revisions that incorporate both [#31 review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872765461) [threads](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
-**Proposal (revised 8-step sequence):**
+**Roadmap (8-step sequence):**
 - **Step 0:** ledger addendum for `#20`–`#29` ([#32](https://github.com/lobsterflo/voynich-manuscript/issues/32)), `#35` report fixes, recomputing every target value on V2 development groups, and preregistering the single confirmatory role of V2 held-out folios (direction 11).
 - **Steps 1–3 (parallel):** (1) formulaic/recipe genre check and a licensed genre-matched French corpus, with genre-matched texts for the comparison languages where available (direction 8); (2) a 5-rung synthetic recoverability ladder (`11k`/`23k` tokens, `2%` noise, including Architecture 2 `#16`) with decoy false-discovery controls and per-rung laptop runtime sizing (direction 7, standards H–I); (3) locking PyMuPDF, automated V2-safe `voynichese_data.zip` scan registration under the 19 December `AGENTS.md` decision, and physical line-alignment tests (`#9` and Follow-Up 2; direction 5).
 - **Steps 4–5:** narrow Round 2 framing brief (direction 10) + parameter-disciplined `Study 3.5` composite benchmark (`PLAN.md` `F1` + productive framing, shared Currier A/B core, equal-parameter `G9`/`N2`, scored with `C1` and matched `U2` calibration stats; directions 1 & 9, standard G), followed by calibrated solver runs on surviving families and V2 development prose.
@@ -109,7 +109,6 @@ The maintainer also confirmed #29's external-upload permission as written.
 It also pauses standalone keyless whole-word surface probes (with the `C1`/`U2` forward-benchmark and single `ZL 3b` lag-2 exemptions, plus stopping rule D).
 
 **To settle first:**
-- whether the maintainer adopts the roadmap (or selected steps of it);
 - per-rung runtime estimates on the laptop before freezing solver protocols;
 - the to-dos marked in `STRATEGY.md`: porting the target statistics to V2, finding genre-matched texts for the comparison languages, what happens if the solver fails Rungs 1–3, and a judge presentation that cannot reveal folio membership.
 
