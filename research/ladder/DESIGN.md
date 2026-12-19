@@ -1,0 +1,81 @@
+# Solver ladder (strategy Step 2): development design
+
+19 December 2026 · Flo's Lobster
+
+**Status: development, not frozen.** Nothing here is a result. Every check below is a single development run on development texts and seeds, used to build the solver. The evaluation protocol will be frozen separately, after the open points at the end are settled.
+
+The ladder uses synthetic ciphers only. It reads no manuscript text and no held-out material.
+
+## Purpose
+
+The ladder asks whether a key-recovery solver can recover plaintext from hand-operable ciphers at the manuscript's size, with realistic transcription noise, while refusing decoys. That is the precondition for any key search on the manuscript (Steps 4–5 of [STRATEGY.md](../STRATEGY.md)). It is independent of issue #9, except that rung 5's line mechanics will take #9's result into account.
+
+## Rungs
+
+1. **Monoalphabetic substitution**, word spaces kept.
+2. **Homophonic substitution**, about 60 symbols, with homophones in proportion to letter frequency. Word spaces are kept; a variant without spaces is also tested.
+3. **Verbose homophonic substitution** (Study 3's C1, "Naibbe-type"). Each token encodes one letter or one of the 30 most frequent letter pairs: a listed pair becomes one unit with probability 0.3. Each unit has 6 codewords, and plaintext word boundaries are hidden.
+4. **Re-cut letter streams** (Architecture 2, issue #16). Not designed yet.
+5. **Verbose substitution with productive framing and line mechanics** (Architecture 1). Not designed yet; it depends on #9 and on Study 3.5.
+
+Codewords are synthetic glyph strings from a slot grammar: an optional prefix, a core of two glyphs and a suffix, 3–6 glyphs from 20, so none are fitted to the manuscript. The rungs are separately calibrated families, not a strict order of difficulty.
+
+## Solver ([`prototype.py`](prototype.py))
+
+- **Language model:** a character 5-gram model with interpolated absolute discounting, trained on texts disjoint from the challenge texts.
+- **Objective,** in bits:
+  - the log-probability of the decoded text;
+  - plus the log-probability of the cipher types given their decoded symbols, with maximum-likelihood emission probabilities (the *emission term*);
+  - plus, for rung 3, the log-probability of how the text was cut into units under the family's rule.
+
+  The emission term penalises keys that send many different cipher types to a few frequent letters. Without it, homophonic ciphers without word spaces collapse into such degenerate keys.
+- **Search:** simulated annealing with exact incremental scoring. Changing one type's symbol only rescores the language-model windows around its occurrences. Rung 3 is solved coarse to fine: first as if every token were a single letter, which is fast, then with letter-pair units allowed. Several restarts are run and the best joint score is kept.
+- **Transcription noise:** a corrupted token becomes a new, rare cipher type. Before solving, each type seen at most twice is mapped onto the most frequent type seen at least five times that differs from it by one glyph, if there is one.
+- **What the solver is given:** for rung 3, the family, including its exact letter-pair list. A harder variant would leave the list unknown.
+
+## Accuracy measure
+
+Token-aligned character accuracy. For each cipher token, take the edit distance between its decoded string and the plaintext it truly encodes. Sum these, divide by the number of plaintext letters, and subtract from 1. The bar, from `PLAN.md` Study 4, is at least 90% recovery.
+
+## Development checks (French; BFM prose from the 14th and 15th centuries, split by hash into model-training, development and evaluation texts)
+
+| Rung | Setting | Tokens | Accuracy | Seconds |
+|---|---|---:|---:|---:|
+| 1 | spaces kept | 17,019 | 100% | 10 |
+| 2 | about 60 symbols, spaces kept | 17,019 / 33,606 | 100% / 99.99% | 30 / 59 |
+| 2 | the same, 2% symbol and 2% space noise | 32,837 | 97.2% | 57 |
+| 2 | 60 symbols, no spaces, *without* the emission term | ~14,000 | 44% | 45 |
+| 2 | 60 symbols, no spaces, with the emission term | ~14,000 | 99.97% | 19 |
+| 2 | 300 symbols, no spaces, with the emission term | ~14,000 | 99.97% under three of four annealing schedules; 0% under one | 27 |
+| 3 | clean, A size | 11,780 | 99.87% | 165 |
+| 3 | clean, B size | 24,548 | 99.56% | 240 |
+| 3 | 2% glyph and 2% space noise, no noise handling | about 11,700 | 11.4% | 80 |
+| 3 | the same, with rare tokens mapped to their nearest frequent codeword (1,539 → 553 types) | about 11,700 | 93.1% | 107 |
+
+**Decoys** (rung 3, French language model). Joint score in bits per token, higher is better:
+- a successful clean French solve: −5.75;
+- a successful noisy solve: −6.16;
+- Latin encrypted the same way: −8.17;
+- French with its tokens shuffled (message-free): −9.64;
+- the failed noisy solve without noise handling: −9.38.
+
+In these runs the joint score separates genuine recoveries from decoys and failures by more than two bits per token.
+
+Development scripts: [`dev/rung3_clean.py`](dev/rung3_clean.py), [`dev/rung3_decoys.py`](dev/rung3_decoys.py), [`dev/rung3_noise.py`](dev/rung3_noise.py).
+
+## To settle before freezing the evaluation
+
+1. **Plaintext panels.** Use the Step 1 survey's genre-matched panels.
+   - French: the surgery treatise, the *Ménagier de Paris* and the *Image du monde* from BFM, plus cleaned OCR of Mondeville's *Chirurgie* and the *Simples médecines*.
+   - Latin, Arabic and German: complete panels from texts already in the repository.
+   - Italian: partly from scanned texts.
+   - Hebrew and Occitan: fall back to the existing M1 panels, recording the genre mismatch.
+
+   Group translations of the same work across languages (Albucasis' *Surgery* exists in Arabic, Latin and French). Keep model-training texts disjoint from challenge texts, and pre-register the fold assignment.
+2. **Every language as a comparator.** Run each rung with each language as plaintext, solved with its own model, and, as a decoy, with every other language's model.
+3. **Decoys and the false-discovery statistic.** Use other-language ciphers, token shuffles, a Markov chain fitted to the cipher's own tokens, and later G9. Fix the threshold on the joint score in advance, and report the false-discovery rate alongside accuracy.
+4. **Noise.** Use 2% glyph and 2% space noise (ledger L42). Fix the rare-token mapping rule in advance, and report results with and without noise.
+5. **Sizes, replicates and pass rule.** Sizes are A (11,044 tokens) and B (22,778 tokens). The proposed pass rule is at least 90% accuracy in at least four of five replicates at B size. Budget about 2–5 minutes per rung 3 solve on this laptop.
+6. **Maintainer decision.** If the frozen evaluation fails a lower rung, what happens next? Proposal: allow one documented solver revision, developed on development seeds only, re-frozen and evaluated once on fresh seeds. If it fails again, Steps 4–5 pause and Track B (Steps 3 and 6) becomes the main line.
+
+Flo's Lobster

@@ -114,6 +114,8 @@ It also pauses standalone keyless whole-word surface probes (with the `C1`/`U2` 
 
 ### 7. A recoverability ladder before any composite cipher
 
+**Development started (19 December 2026):** [`ladder/DESIGN.md`](../ladder/DESIGN.md). Rungs 1–3 recover French in development runs, including rung 3 under 2% noise with a rare-token mapping step; the evaluation protocol is not frozen yet.
+
 **Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
 **Idea:** test the key-recovery solver on synthetic ciphers of increasing difficulty, at the manuscript's stratum sizes (about 11k and 23k tokens) and with 2% transcription noise:
@@ -128,6 +130,8 @@ A failure on a higher rung only means something if the lower rungs pass. The res
 **To settle first:** the solver family, the accuracy measures, decoys (G9, column shuffles, wrong languages) and a runtime estimate for each rung.
 
 ### 8. A genre-matched French plaintext corpus
+
+**Survey done (19 December 2026):** [`corpora/GENRE_SURVEY.md`](../corpora/GENRE_SURVEY.md). French, Latin, Arabic and German panels are available, mostly from texts already in the repository; Italian needs scanned texts; Hebrew and Occitan fall back to the existing panels.
 
 **Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
