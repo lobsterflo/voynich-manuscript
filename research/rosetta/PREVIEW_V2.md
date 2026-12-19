@@ -25,13 +25,14 @@ Real literal lock rate (10.03%) lies inside the fragment range, although its gai
 
 ## Reproduction
 
-Use the locked environment in CONTRIBUTING.md and verified V2 primary, never redraw. From repository root on Linux:
+Use the locked environment in CONTRIBUTING.md and the tracked V2 exclusion installed via `v2.py --install` (audited non-use, never redraw). From repository root on Linux:
 
 ```bash
 set -eu
 umask 077
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 out=$(mktemp -d)
+.venv/bin/python -I -B research/program/v2.py --install
 .venv/bin/python -I -B research/rosetta/preview_v2.py
 for f in preview repeat; do
   (ulimit -c 0; ulimit -v 2097152; ulimit -t 600; .venv/bin/python -I -B research/rosetta/preview_v2.py --development > "$out/$f.json")

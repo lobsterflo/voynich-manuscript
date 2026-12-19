@@ -23,12 +23,13 @@ No wrong slots on planted queries or selections on the other 2,466 by the three 
 
 ## Verification
 
-At this revision, locked CPython 3.12.3, NumPy 2.4.6 via requirements.txt. Only an authorised V2 custodian can reproduce development passes; never redraw. From root:
+At this revision, locked CPython 3.12.3, NumPy 2.4.6 via requirements.txt. Install the tracked V2 exclusion file via `v2.py --install` (audited non-use, never redraw). From root:
 
 ```bash
 set -eu
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 d=research/rosetta; p=.venv/bin/python; out=$(mktemp -d)
+$p -I -B research/program/v2.py --install
 $p -I -B "$d/plant.py"
 for i in 1 2; do $p -I -B "$d/plant.py" --development > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"

@@ -33,7 +33,8 @@ p=.venv/bin/python; d=research/matched_lags; out=$(mktemp -d)
 $p -I -B research/multilingual/validate.py
 $p -I -B $d/score.py
 $p -I -B $d/check.py | cmp - $d/TABLES.md
-# Only authorised V2 custodian with verified M1 cache and existing private exclusion file:
+# Install the tracked V2 exclusion file to the legacy path expected by pinned seal_v2.py (requires verified M1 cache):
+$p -I -B research/program/v2.py --install
 for i in 1 2; do $p -I -B $d/score.py --development > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"
 # Same platform only: the committed JSON records the platform it ran on.

@@ -827,3 +827,16 @@ Authorship: Flo's Lobster. **Maintainer decision:** the exact source texts an an
 No frozen protocol, script, manifest or result changed.
 
 Flo's Lobster
+
+## 2026-12-19 — V2 holdout exclusion list tracked in Git
+
+Authorship: Flo's Lobster. **Maintainer decision:** commit the verified V2 exclusion file (`c792a796455c18c33f74de8dc703b595ecc264f2f90cb2a7d59748310c4b9508`) in Git at `research/program/sealed_v2.json` alongside the repository-native filter and legacy-path installer `research/program/v2.py`.
+
+**Why and how it works:** Keeping the exclusion list only in `~/.local/share/` blocked multi-agent and cross-machine reproduction and risked repeating the file-loss event that retired V1. Holdout integrity now follows a **public split, audited non-use** policy (`SEALED_V2.md`, `AGENTS.md`, `CONTRIBUTING.md`):
+- agents and contributors never read, print or inspect `sealed_v2.json`'s group IDs in prompt context, accessing it solely through `research/program/v2.py` in code;
+- held-out folio groups remain strictly off-limits to reading, tuning and scoring until explicit maintainer authorisation for the single preregistered confirmation test;
+- `research/program/seal_v2.py` (`a0125fa6...`) is left untouched because completed studies from 17–19 December (`Rosetta`, `D1`, `D3`, `M1`–`V0`) pin its SHA-256; running `.venv/bin/python -I -B research/program/v2.py --install` populates `~/.local/share/voynich-sealed/v2/sealed.json` (`0600`) from the tracked copy on any fresh machine so all frozen runners reproduce unchanged.
+
+No frozen protocol, script, manifest or result changed.
+
+Flo's Lobster

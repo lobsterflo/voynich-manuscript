@@ -19,12 +19,13 @@ On 2,526 queries (505,200 candidate comparisons per search method) shared, liter
 
 ## Reproduction
 
-Authorised V2 custodian only; private exclusion required, never redraw. From repository root with locked CPython 3.12.3 and requirements.txt:
+Install the tracked V2 exclusion file via `v2.py --install` (audited non-use, never redraw). From repository root with locked CPython 3.12.3 and requirements.txt:
 
 ```bash
 set -eu
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 d=research/rosetta; out=$(mktemp -d)
+.venv/bin/python -I -B research/program/v2.py --install
 .venv/bin/python -I -B "$d/second.py"
 for i in 1 2; do .venv/bin/python -I -B "$d/second.py" --development > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"

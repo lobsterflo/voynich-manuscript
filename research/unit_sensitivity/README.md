@@ -41,7 +41,8 @@ p=.venv/bin/python; d=research/unit_sensitivity; out=$(mktemp -d)
 $p -I -B research/neighbour_control/check.py | cmp - research/neighbour_control/TABLES.md
 $p -I -B $d/probe.py
 $p -I -B $d/check.py | cmp - $d/TABLES.md
-# Authorised V2 custodian only with existing exclusion file and verified source cache:
+# Install the tracked V2 exclusion file to the legacy path expected by pinned seal_v2.py (requires verified M1 cache):
+$p -I -B research/program/v2.py --install
 for i in 1 2; do $p -I -B $d/probe.py --development > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"; cmp "$out/1.json" $d/results.json
 ```

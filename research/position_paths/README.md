@@ -47,7 +47,8 @@ p=.venv/bin/python; d=research/position_paths; out=$(mktemp -d)
 $p -I -B research/productive_units/check.py | cmp - research/productive_units/TABLES.md
 $p -I -B $d/paths_u3.py
 $p -I -B $d/check.py | cmp - $d/TABLES.md
-# Authorised V2 custodian only; existing verified exclusion file and caches required:
+# Install the tracked V2 exclusion file to the legacy path expected by pinned seal_v2.py (requires verified M1 cache):
+$p -I -B research/program/v2.py --install
 for i in 1 2; do $p -I -B $d/paths_u3.py --development > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"; cmp "$out/1.json" $d/results.json
 ```

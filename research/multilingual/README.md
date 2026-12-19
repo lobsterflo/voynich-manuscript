@@ -56,7 +56,8 @@ mkdir -p ../research-notes/multilingual
 cp "$d"/sources/alc.zip "$d"/sources/book*.json ../research-notes/multilingual/
 $p -I -B "$d/sources.py"
 # Alternative: re-fetch from the providers (network) with "$p -I -B $d/sources.py --fetch"; it stops on any mismatch.
-# Authorised V2 custodian only; never recreate or substitute private inputs:
+# Install the tracked V2 exclusion file to the legacy path expected by pinned seal_v2.py (audited non-use; never redraw):
+$p -I -B research/program/v2.py --install
 for i in 1 2; do $p -I -B "$d/run.py" --development > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"
 # Same platform only: the committed JSON records the platform it ran on.

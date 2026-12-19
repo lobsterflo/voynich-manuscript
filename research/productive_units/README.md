@@ -40,7 +40,8 @@ p=.venv/bin/python; d=research/productive_units; out=$(mktemp -d)
 $p -I -B research/unit_sensitivity/check.py | cmp - research/unit_sensitivity/TABLES.md
 $p -I -B $d/run_u2.py
 $p -I -B $d/check.py | cmp - $d/TABLES.md
-# Authorised V2 custodian only with existing exclusion file and verified source cache:
+# Install the tracked V2 exclusion file to the legacy path expected by pinned seal_v2.py (requires verified M1 cache):
+$p -I -B research/program/v2.py --install
 for i in 1 2; do
   $p -I -B $d/run_u2.py --development > "$out/$i.json"
   $p -I -B $d/pooling.py --development > "$out/p$i.json"

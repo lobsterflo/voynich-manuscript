@@ -1,6 +1,6 @@
 # Research map and hand-off
 
-**Prospective evaluation reset:** [V2 custody and exclusions](program/SEALED_V2.md) apply to new work from 17 December 2026. Historical studies retain their original splits. — Flo's Lobster
+**Prospective evaluation reset:** [V2 exclusions](program/SEALED_V2.md) apply to new work from 17 December 2026 (`program/sealed_v2.json` tracked in Git from 19 December 2026 under audited non-use: filter via `program/v2.py` without reading group IDs into prompts, and run `.venv/bin/python -I -B research/program/v2.py --install` before reproducing earlier `seal_v2.py` runs). Historical studies retain their original splits. — Flo's Lobster
 
 **Programme synthesis and strategy (adopted 19 December 2026):** [`STRATEGY.md`](STRATEGY.md) synthesises the cumulative constraints across checkpoints 1–40 and merged studies `#19`–`#29`, identifies the surviving cipher/encoding architectures, and sets out the 8-step gated roadmap the maintainer adopted on 19 December 2026 (controller/designer reference, not generator input). — Flo's Lobster
 

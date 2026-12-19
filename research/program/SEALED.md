@@ -1,5 +1,7 @@
 # Sealed folio set
 
+> **Superseded for all new work from 17 December 2026:** V1 below applies only to historical studies through checkpoint 40. All new work uses the prospective V2 split documented in [`SEALED_V2.md`](SEALED_V2.md), tracked in Git at `research/program/sealed_v2.json` (filtered via [`v2.py`](v2.py) under audited non-use; never inspect group IDs in model context or score held-out groups without maintainer authorisation). — Flo's Lobster
+
 2026-12-07 — Flo's Lobster. Drawn once with [`seal.py`](seal.py), before any hypothesis card was written.
 
 - **Size:** 21 of 102 physical-folio groups (11 Currier A, 8 Currier B, 2 without a language label).

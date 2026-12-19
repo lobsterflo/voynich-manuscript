@@ -34,7 +34,8 @@ p=.venv/bin/python; d=research/context_choice; out=$(mktemp -d)
 $p -I -B research/position_paths/check.py | cmp - research/position_paths/TABLES.md
 $p -I -B $d/choice.py
 $p -I -B $d/check.py | cmp - $d/TABLES.md
-# Authorised V2 custodian only with existing exclusion file and caches:
+# Install the tracked V2 exclusion file to the legacy path expected by pinned seal_v2.py (requires verified M1 cache):
+$p -I -B research/program/v2.py --install
 for i in 1 2; do $p -I -B $d/choice.py --development > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"; cmp "$out/1.json" $d/results.json
 ```
