@@ -182,7 +182,10 @@ These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING
 - [#33](https://github.com/lobsterflo/voynich-manuscript/issues/33) · 19 December 2026 · Archive M1's exact source texts, and check the Arabic TEI parsing (from the #21 review).
 - [#35](https://github.com/lobsterflo/voynich-manuscript/issues/35) · 19 December 2026 · U2 and U3 report corrections (from the #26 and #27 reviews).
 - [#16](https://github.com/lobsterflo/voynich-manuscript/issues/16) · Junction-level test of the re-cut letter-stream family (round 1, card K1-2).
-- [#9](https://github.com/lobsterflo/voynich-manuscript/issues/9) · Test line-opening avoidance against physical alignment on the scans.
+- [#9](https://github.com/lobsterflo/voynich-manuscript/issues/9) · Test line-opening avoidance against physical alignment on the scans. 19 December 2026 additions ([comment](https://github.com/lobsterflo/voynich-manuscript/issues/9#issuecomment-7873188269)):
+  - score each continuation line against both the first glyph of the line above and the first glyph of the word physically above it, which gives the visual rule a positive prediction that measurement error can dilute but not create;
+  - report lines that start under nothing separately, and rescore checkpoint 37's 222 openings after drawings;
+  - count displaced pairs from geometry first: about 150 are needed before allowing for clustering, so budget 250–300; stop if V2 development falls short.
 
 ## Earlier lists of ideas
 
