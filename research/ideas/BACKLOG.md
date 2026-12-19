@@ -37,8 +37,11 @@ The score does not change under a consistent relabelling of letters.
 
 **Idea:** apply Study 3's hand-operable generator families to French and score the output with the same statistic. If French stays near 54% under every plausible family, H's 51.7% constrains the French hypothesis. A family that drops to about 52% becomes a candidate. Include a vowel-dropping family. Removing Latin vowels lowered C1 from 54.1% to 52.3% and raised the M1 repeat ratio, though not to H's level.
 
+**A second candidate statistic** ([U2](../productive_units/README.md), [#26 review](https://github.com/lobsterflo/voynich-manuscript/pull/26#issuecomment-7872643062)): on the B layout, adding learned blocks (BPE50) to U2's position model *hurts* prediction of unseen words in every language panel (−0.22 to −1.53 bits per unseen type) but *helps* both nonsense controls (+0.22, +1.67) and H (+0.37). The split is confounded by alphabet size, EVA's multi-letter glyphs, vocabulary size and fixed smoothing. If it survives matching, score it on the same French cipher outputs.
+
 **To settle first:**
 - matched candidate pools, since the references draw from larger neighbourhoods than H;
+- for the U2 statistic: matched alphabets (EVA glyphs grouped) and matched vocabulary sizes;
 - which Study 3 families qualify;
 - how ties are treated;
 - whether C1 has merged.
