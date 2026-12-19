@@ -58,7 +58,22 @@ This is strategy Step 0's to-do ([STRATEGY.md](../STRATEGY.md)). The manuscript 
 
 ## Reproduction
 
-Locked CPython 3.12.3 and NumPy 2.4.6; the ZL file is needed by checkpoint 37's loader. From the repository root:
+Locked CPython 3.12.3 and NumPy 2.4.6.
+
+**Use the portable runner on a fresh machine.** The frozen `run.py` builds checkpoint 37's loader, which also reads the retired V1 exclusion file (`~/.cache/voynich-sealed/sealed.json`) and the ZL transcription when it starts, although neither is used. On the machine where `results.json` was made, both files existed. The V2 filter replaced the page filter before anything was counted, so the results are valid. Elsewhere `run.py` fails with `FileNotFoundError`. [`run_portable.py`](run_portable.py) replaces only that loader with a V2-only equivalent and needs neither file. Its output is byte-identical to `results.json`, including with an empty home directory. `run.py` stays unchanged because `results.json` records its hash.
+
+```bash
+set -eu
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+p=.venv/bin/python; d=research/targets_v2; out=$(mktemp -d)
+$p -I -B $d/validate.py
+for i in 1 2; do $p -I -B $d/run_portable.py > "$out/$i.json"; done
+cmp "$out/1.json" "$out/2.json"
+# Same platform only: the committed JSON records the platform it ran on.
+cmp "$out/1.json" $d/results.json
+```
+
+The original runner, on a machine that has both files:
 
 ```bash
 set -eu
