@@ -86,7 +86,15 @@ U1's own fixed arms size part of the effect: grouping ch and sh alone shortens B
 - use the boxes first for issue #9 (does line-opening avoidance follow physical alignment?) and for follow-up 2 in [FOLLOW_UPS.md](FOLLOW_UPS.md) (which word does the next line echo?). Both become feasible without annotators, and both test the line mechanics that the strategy's main cipher candidate relies on;
 - before any label work, count V2-safe label support by referent domain from the transcription metadata, and run a power analysis with planted cribs on those counts.
 
-**Before any design:** a maintainer decision on using another project's word-box data as input. (The maintainer confirmed #29's external-upload permission as written.) Also bring PyMuPDF into the locked environment: V0 imported it from the user's own site-packages.
+**Decided 19 December 2026:** the maintainer approved using the Voynichese word boxes as data input ([AGENTS.md](../../AGENTS.md)), on these conditions:
+- apply the V2 exclusions before opening any page-level file;
+- register the boxes against the Yale scans automatically, and abstain wherever they don't line up;
+- use their text only to align words with H, skipping disagreements;
+- once a study uses the archive, store the exact file in Git under the [CONTRIBUTING.md](../../CONTRIBUTING.md) rule.
+
+The maintainer also confirmed #29's external-upload permission as written.
+
+**Before any design:** bring PyMuPDF into the locked environment; V0 imported it from the user's own site-packages.
 
 ### 6. Programme roadmap proposed in #31 (not adopted)
 
