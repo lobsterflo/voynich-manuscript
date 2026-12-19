@@ -76,13 +76,13 @@ U1's own fixed arms size part of the effect: grouping ch and sh alone shortens B
 
 ### 5. Image–text association can only work within a page
 
-**Source:** V0 ([#29](https://github.com/lobsterflo/voynich-manuscript/pull/29), open).
+**Source:** [V0](../visual_feasibility/README.md); the [#29 review](https://github.com/lobsterflo/voynich-manuscript/pull/29#issuecomment-7872713705).
 
 **The finding:** pairing pages across sheets gives at most 15 pairs, where 37 are needed for 80% power.
 
 **The remaining route:** published word boxes (the Voynichese dataset) registered to the scans, so that words can be related to drawn objects on the same page.
 
-**Before any design:** a maintainer decision on using another project's word-box data, and on #29's change to `AGENTS.md`.
+**Before any design:** a maintainer decision on using another project's word-box data as input. (The maintainer confirmed #29's external-upload permission as written.) Also bring PyMuPDF into the locked environment: V0 imported it from the user's own site-packages.
 
 ## Proposed method standards
 
