@@ -2,6 +2,10 @@
 
 Follow [CONTRIBUTING.md](CONTRIBUTING.md) and the [research map](research/README.md). Check the relevant local studies and open work before designing a new test.
 
+## Online research only
+
+Design every Voynich study to run end to end online without recruiting human researchers, annotators or adjudicators. Use existing digital sources and automated checks. When evidence is ambiguous, abstain and report the exclusion rather than relying on manual judgement. This does not waive maintainer approvals or access restrictions.
+
 ## Independence comes first
 
 The project deliberately keeps its hypotheses independent of other people's Voynich theories (the maintainer's instruction of 2026-12-07). External work is consulted for two purposes only:
