@@ -6,14 +6,14 @@
 
 The earlier French comparison used different works, sample sizes and resets. We reproduced the **H** side: 890 of 23,075 adjacent pairs were distinct words with ≥3 matching initial components. The same words shuffled inside their own uninterrupted runs produced **857.2** on average. Shuffling within physical groups while holding each slot's length fixed gave **748.2**. The first preserves very local vocabulary but not length order; the second preserves length order but mixes runs. The large raw cross-language difference does not translate into a comparably large neighbour preference. These two controls cannot separately identify morphology, topic, writing habits or copying.
 
-**Currier B is more interesting one word further back.** Among 15,435 immediate pairs there were 570 long-prefix matches against 562.1 within-run expected. With one word intervening, there were 608 among 13,367 pairs against 496.4 expected (+0.835 percentage points). Length-matched shuffles gave 449.2. Long suffixes at distance two were also elevated: 1,089 vs 975.8 locally and 847.9 length-matched. The excess over within-run shuffling at distance two is larger for B than for any comparator on that layout, for both edges. Arabic has the largest comparator prefix excess (+0.170 points); Italian the largest suffix excess (+0.178). A's prefix excess is greatest at adjacency, +0.540 points, then +0.237 at distance two.
+**Currier B is more interesting one word further back.** Among 15,435 immediate pairs there were 570 long-prefix matches against 562.1 within-run expected. With one word intervening, there were 608 among 13,367 pairs against 496.4 expected (+0.835 percentage points). Length-matched shuffles gave 449.2. Long suffixes at distance two were also elevated: 1,089 vs 975.8 locally and 847.9 length-matched. The excess over within-run shuffling at distance two is larger in percentage points for B than for any comparator on that layout, for both edges: Arabic has the largest comparator prefix excess (+0.170 points) and Italian the largest suffix excess (+0.178). On the observed ÷ expected ratio scale, however, H does not lead, because reference expected base rates are much smaller: H's B lag-2 prefix O/E is 1.225 (3.71% expected base rate) against Arabic 1.250 (0.68%) and Occitan 1.235 (0.19%), and H's suffix O/E is 1.116 (7.30% base rate), below Italian (1.440), French (1.273), Early New High German (1.242) and Latin (1.150, base rates 0.41%–0.77%). A's prefix excess is greatest at adjacency, +0.540 points, then +0.237 at distance two.
 
 | H long-prefix excess over within-run shuffle, percentage points | 1 | 2 | 3 | 4 | 5 |
 |---|---:|---:|---:|---:|---:|
 | A | +0.540 | +0.237 | −0.061 | −0.080 | −0.875 |
 | B | +0.051 | +0.835 | +0.006 | +0.256 | −0.143 |
 
-This extends the [earlier distance-two similarity observation](../line_state/REPORT.md) to particular edges on overlapping material; **not independent replication**. That study's identity criterion did not pass. At longer distances fewer and longer runs contribute. The lag profile is descriptive, not a significance test or evidence of two alternating messages. Before pursuing any interpretation, use the same positions on long enough runs and test whether the effect persists after line-edge and repeated-word controls. The disjoint D3 predictor lost to length/frequency alone on both H strata and every comparator here. Pair similarity and predicting the next pair's similarity are different questions.
+This extends the [earlier distance-two similarity observation](../line_state/REPORT.md) to particular edges on overlapping material; **not independent replication**. That study's identity criterion did not pass. At longer distances fewer and longer runs contribute. The lag profile is descriptive, not a significance test or evidence of two alternating messages. Before pursuing any interpretation, use the same positions on long enough runs and test whether the effect persists after line-edge and repeated-word controls (subsequently tested in [M2](../matched_lags/README.md) and [M3](../neighbour_control/README.md), where the parity and immediate-neighbour leads did not pass and the prefix claim was parked). The disjoint D3 predictor lost to length/frequency alone on both H strata and every comparator here. Pair similarity and predicting the next pair's similarity are different questions.
 
 ## Hebrew: first decision
 
@@ -31,7 +31,7 @@ Five source works per primary panel, each assigned a different test fold. 9,065 
 
 H repeats at roughly the rate its short runs permit; all reference panels suppress immediate repeats. Removing Latin vowels brings the B ratio close to Hebrew's, not H's. A consistent one-to-one word replacement preserves identity and whole-token order. **The sampled Hebrew register is a poor match on immediate repeats for that narrow encoding**, not an exclusion of Hebrew. Folding final letters barely changes this result. Word splitting, mergers or multiple spellings can change the statistic. Anonymous character relabellings preserved all tested pair counts and raw bigram gains.
 
-Word prediction tells a less uniform story. Raw bigram minus unigram gains (bits/token) on A/B: H −0.341/−0.480, Hebrew −0.019/−0.201, Arabic −0.156/−0.282, Latin −0.368/−0.537, reduced Latin −0.481/−0.720. After subtracting shuffled refits, H +0.081/+0.182 and Hebrew +0.190/+0.170: the B values are close on this particular measure. Negative raw gain is possible under sparse histories; it does not mean negative information. See [tables](TABLES.md) for all scores, denominators, both German sets and uncertainty. Differences from historic work reflect new samples, guards, fold construction and resets.
+Word prediction tells a less uniform story. Raw bigram minus unigram gains (bits/token) on A/B: H −0.341/−0.480, Hebrew −0.019/−0.201, Arabic −0.156/−0.282, Latin −0.367/−0.537, reduced Latin −0.481/−0.720. After subtracting shuffled refits, H +0.081/+0.182 and Hebrew +0.190/+0.170: the B values are close on this particular measure. Negative raw gain is possible under sparse histories; it does not mean negative information. See [tables](TABLES.md) for all scores, denominators, both German sets and uncertainty. Differences from historic work reflect new samples, guards, fold construction and resets.
 
 ## Limits and stage boundary
 
@@ -59,6 +59,7 @@ $p -I -B "$d/sources.py"
 # Authorised V2 custodian only; never recreate or substitute private inputs:
 for i in 1 2; do $p -I -B "$d/run.py" --development > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"
+# Same platform only: the committed JSON records the platform it ran on.
 cmp "$out/1.json" "$d/results.json"
 ```
 
