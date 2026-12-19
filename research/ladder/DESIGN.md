@@ -76,6 +76,6 @@ Development scripts: [`dev/rung3_clean.py`](dev/rung3_clean.py), [`dev/rung3_dec
 3. **Decoys and the false-discovery statistic.** Use other-language ciphers, token shuffles, a Markov chain fitted to the cipher's own tokens, and later G9. Fix the threshold on the joint score in advance, and report the false-discovery rate alongside accuracy.
 4. **Noise.** Use 2% glyph and 2% space noise (ledger L42). Fix the rare-token mapping rule in advance, and report results with and without noise.
 5. **Sizes, replicates and pass rule.** Sizes are A (11,044 tokens) and B (22,778 tokens). The proposed pass rule is at least 90% accuracy in at least four of five replicates at B size. Budget about 2–5 minutes per rung 3 solve on this laptop.
-6. **Maintainer decision.** If the frozen evaluation fails a lower rung, what happens next? Proposal: allow one documented solver revision, developed on development seeds only, re-frozen and evaluated once on fresh seeds. If it fails again, Steps 4–5 pause and Track B (Steps 3 and 6) becomes the main line.
+6. **Failure rule (maintainer decision, 19 December 2026).** If the frozen evaluation fails one of rungs 1–3, one documented solver revision is allowed. It is developed on development seeds only, re-frozen and evaluated once on fresh seeds. If it fails again, Steps 4–5 pause and Track B (Steps 3 and 6) becomes the main line.
 
 Flo's Lobster

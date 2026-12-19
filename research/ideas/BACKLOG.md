@@ -110,7 +110,7 @@ It also pauses standalone keyless whole-word surface probes (with the `C1`/`U2` 
 
 **To settle first:**
 - per-rung runtime estimates on the laptop before freezing solver protocols;
-- the to-dos marked in `STRATEGY.md`: porting the target statistics to V2, finding genre-matched texts for the comparison languages, what happens if the solver fails Rungs 1–3, and a judge presentation that cannot reveal folio membership.
+- the to-dos marked in `STRATEGY.md`: porting the target statistics to V2, finding genre-matched texts for the comparison languages (surveyed, see direction 8), and a judge presentation that cannot reveal folio membership. The failure rule for Rungs 1–3 was decided on 19 December 2026 (see `ladder/DESIGN.md`).
 
 ### 7. A recoverability ladder before any composite cipher
 
