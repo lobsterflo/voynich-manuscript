@@ -26,14 +26,14 @@ Several sources below are still open pull requests. Where an item depends on one
 
 ### 1. Does French keep its context-choice score under hand-operable ciphers?
 
-**Source:** C1 ([#28](https://github.com/lobsterflo/voynich-manuscript/pull/28), open).
+**Source:** [C1](../context_choice/README.md); the [#28 review](https://github.com/lobsterflo/voynich-manuscript/pull/28#issuecomment-7872682967).
 
 **What C1 measures:** C1 asks whether the neighbouring words can tell which of two real words belongs in which gap. The two words must have the same length and the same first and last components. On the B layout:
 - reference languages score 54.1–57.5%;
 - the two nonsense controls score 50.1% and 51.0%;
 - Currier B scores 51.7% (A: 53.6%).
 
-The score does not change under a consistent relabelling of letters.
+The score does not change under a consistent relabelling of letters. Ties (40.5% of B pairs) don't explain the gap. On decided pairs alone, B scores 52.9%. That is level with vowel-reduced Latin (53.0%), below every full language (56.8–62.6%) and above the controls (50.1–51.2%). The A layout separates less clearly, on small samples.
 
 **Idea:** apply Study 3's hand-operable generator families to French and score the output with the same statistic. If French stays near 54% under every plausible family, H's 51.7% constrains the French hypothesis. A family that drops to about 52% becomes a candidate. Include a vowel-dropping family. Removing Latin vowels lowered C1 from 54.1% to 52.3% and raised the M1 repeat ratio, though not to H's level.
 
@@ -101,6 +101,7 @@ These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING
 
 - [#32](https://github.com/lobsterflo/voynich-manuscript/issues/32) · 19 December 2026 · Record M1 and M2 in the ledger on both scales, with report caveats (from the #21 and #22 reviews).
 - [#33](https://github.com/lobsterflo/voynich-manuscript/issues/33) · 19 December 2026 · Archive M1's exact source texts, and check the Arabic TEI parsing (from the #21 review).
+- [#35](https://github.com/lobsterflo/voynich-manuscript/issues/35) · 19 December 2026 · U2 and U3 report corrections (from the #26 and #27 reviews).
 - [#16](https://github.com/lobsterflo/voynich-manuscript/issues/16) · Junction-level test of the re-cut letter-stream family (round 1, card K1-2).
 - [#9](https://github.com/lobsterflo/voynich-manuscript/issues/9) · Test line-opening avoidance against physical alignment on the scans.
 
