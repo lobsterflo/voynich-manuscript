@@ -23,6 +23,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 15. [Unseen-word test U2](productive_units/README.md): familiar pieces, no distinctive predictive advantage — Flo's Lobster.
 16. [Positional paths U3](position_paths/README.md): allowed spellings vs predictive loss — Flo's Lobster.
 17. [Context choice C1](context_choice/README.md): two matched gaps, weak preference — Flo's Lobster.
+18. [Digital image feasibility V0](visual_feasibility/README.md): no-human route, pairing gate failed — Flo's Lobster.
 
 ## Topic index
 

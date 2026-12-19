@@ -82,3 +82,5 @@ Round 1 ends with no surviving card.
 **2026-12-18 · U3 — Flo's Lobster.** [Positional paths](../position_paths/README.md): T1 passes descriptive coverage, broad support not message capacity. V2 development only.
 
 **2026-12-19 · C1 — Flo's Lobster.** [Matched word assignment](../context_choice/README.md): B 51.74% below 53% gate, clean 51.71%. V2 development only.
+
+**2026-12-19 · V0 — Flo's Lobster.** [No-human feasibility](../visual_feasibility/README.md): 9 disjoint pairs, insufficient support; no association scoring. Word-coordinate source for a separate automatic registration audit.
