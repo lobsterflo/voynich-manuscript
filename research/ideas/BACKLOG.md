@@ -185,6 +185,7 @@ These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING
   - score each continuation line against both the first glyph of the line above and the first glyph of the word physically above it, which gives the visual rule a positive prediction that measurement error can dilute but not create;
   - report lines that start under nothing separately, and rescore checkpoint 37's 222 openings after drawings;
   - count displaced pairs from geometry first: about 150 are needed before allowing for clustering, so budget 250–300; stop if V2 development falls short.
+  - **Count done (19 December 2026, [`line_alignment/`](../line_alignment/README.md)):** 307 pairs are shifted by at least one glyph width, so the frozen gate says proceed. But only 34 pairs are shifted by at least three widths, and 115 start under nothing. Next: count the pairs whose physical and ordinal references differ, and audit the measurement.
 
 ## Earlier lists of ideas
 

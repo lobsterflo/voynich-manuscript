@@ -1,0 +1,69 @@
+{
+ "alignment": {
+  "aligned_words": 26463,
+  "h_words": 26464,
+  "pages": 155,
+  "pages_without_file": 2
+ },
+ "author": "Flo's Lobster",
+ "displaced_both": {
+  "0.5": 889,
+  "1.0": 307,
+  "2.0": 61,
+  "3.0": 34
+ },
+ "environment": {
+  "numpy": "2.4.6",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.3"
+ },
+ "gate": "proceed",
+ "protocol": "research/line_alignment/PROTOCOL.md",
+ "settings": {
+  "gap": 0.6,
+  "max_dist": 0.34,
+  "thresholds": [
+   0.5,
+   1.0,
+   2.0,
+   3.0
+  ]
+ },
+ "sha256": {
+  "research/line_alignment/PROTOCOL.md": "eac804b8cf123e5078b08f06281148d50087a87353465971d7cc875811f6e582",
+  "research/line_alignment/count.py": "acacef394bdb851043f885fdae9c385019961089f35e7f3d02f5a7c35a890bf5",
+  "research/line_alignment/sources/voynichese_data.zip": "402d99ca8191ae53a4f25912ee0af0a7e6b6d9a3714b2beaf86404a27d5b7ad5",
+  "research/line_openings/run.py": "6a2bdc739252559751f594f95e6673c2093f7d72fd87cb72ecd19085361e43ea",
+  "research/metadata_audit/faces.csv": "8538b4bbc02e0538834c331551bb84bd955c26ad629298f992c23c83ff3f8f32",
+  "research/program/v2.py": "0431bdd5126a2a588adcc41d96db4611eaeb8c200f8335811e394c6486fdb337",
+  "research/results/H_records.jsonl": "2cd55f23e99127cd00bd73aa522ba1a35d51f93f0b2496d38590f13939432080"
+ },
+ "strata": {
+  "A": {
+   "displaced": {
+    "0.5": 295,
+    "1.0": 87,
+    "2.0": 28,
+    "3.0": 20
+   },
+   "eligible_pairs": 1013,
+   "median_abs_shift": 0.3202850936264887,
+   "under_nothing": 29,
+   "usable_pairs": 1000
+  },
+  "B": {
+   "displaced": {
+    "0.5": 594,
+    "1.0": 220,
+    "2.0": 33,
+    "3.0": 14
+   },
+   "eligible_pairs": 1450,
+   "median_abs_shift": 0.4100585166192221,
+   "under_nothing": 86,
+   "usable_pairs": 1448
+  }
+ },
+ "under_nothing_both": 115,
+ "v2_sha256": "c792a796455c18c33f74de8dc703b595ecc264f2f90cb2a7d59748310c4b9508"
+}
