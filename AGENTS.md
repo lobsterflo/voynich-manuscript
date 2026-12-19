@@ -2,6 +2,12 @@
 
 Follow [CONTRIBUTING.md](CONTRIBUTING.md) and the [research map](research/README.md). Check the relevant local studies and open work before designing a new test.
 
+## Automated research with digital sources
+
+Every Voynich study must be feasible remotely from start to finish, using existing digital sources and automated checks without recruiting human researchers, annotators or adjudicators. When evidence is ambiguous, abstain and report the exclusion rather than relying on manual judgement.
+
+Local processing of authorised digital copies is allowed. No step requires unrestricted internet access. Maintainer approvals, privacy rules, access restrictions and role-specific prohibitions on web use still apply.
+
 ## Independence comes first
 
 The project deliberately keeps its hypotheses independent of other people's Voynich theories (the maintainer's instruction of 2026-12-07). External work is consulted for two purposes only:
