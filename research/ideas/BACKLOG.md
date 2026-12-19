@@ -84,6 +84,23 @@ U1's own fixed arms size part of the effect: grouping ch and sh alone shortens B
 
 **Before any design:** a maintainer decision on using another project's word-box data as input. (The maintainer confirmed #29's external-upload permission as written.) Also bring PyMuPDF into the locked environment: V0 imported it from the user's own site-packages.
 
+### 6. Programme roadmap proposed in #31 (not adopted)
+
+**Source:** [#31](https://github.com/lobsterflo/voynich-manuscript/pull/31), `research/STRATEGY.md`, open for maintainer review; suggested changes are in the [#31 review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872765461).
+
+**Proposal:**
+- **Priority 1:** isolate a sub-token payload. Plaintext units would sit in each word's core, with habitual framing glyphs around them. This refines the plan's F1 family. Build a composite forward benchmark ("Study 3.5") and a synthetic known-plaintext recovery gate before any key search on the manuscript.
+- **Priority 2:** label and crib anchors using registered word boxes.
+- **Priority 3:** a bounded check of formulaic and tabular genres.
+
+It also proposes pausing further keyless whole-word probes and holding round 2.
+
+**To settle first:**
+- whether the maintainer adopts the roadmap;
+- the external word-box decision (direction 5);
+- whether calibration statistics such as C1 (direction 1) count as part of Priority 1B;
+- a runtime estimate for the solver.
+
 ## Proposed method standards
 
 These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING.md](../../CONTRIBUTING.md), not rules yet.
