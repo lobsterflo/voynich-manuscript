@@ -54,6 +54,7 @@ Beinecke MS 408 is a richly illustrated medieval codex in an unidentified script
 The analyses so far measure structure in the H transcription (constrained word-internal order, line-position effects, a small word-order signal concentrated at word boundaries) and test literal and simple-substitution readings against medieval French. None has produced a stable sign-to-language mapping or a reading. The research map lists every study, its status and how to validate it.
 
 - [Internal Rosetta Stone: parked](research/rosetta/CLOSE.md). Artificial links recovered; no predictive lead on unmodified text.
+- [Medieval Hebrew, Arabic and multilingual comparison](research/multilingual/README.md) — exploratory, no language identification.
 - [Research map, reproducibility notes and open questions](research/README.md)
 - [Contribution and review guidance](CONTRIBUTING.md)
 
