@@ -1,0 +1,52 @@
+{
+  "aligned": {
+    "faces": 139,
+    "groups": 72
+  },
+  "audit": "b8fe073e7f79f27975cf9a260a6483abd631e9cd571766806b1beb6998f5c1a8",
+  "author": "Flo's Lobster",
+  "candidate": {
+    "faces": 83,
+    "groups": 45
+  },
+  "canvas_count": 213,
+  "catalogue": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309",
+  "ceiling": 15,
+  "design": {
+    "k": 24,
+    "n": 37,
+    "power": 0.8070956916527875
+  },
+  "engine": "944745ef3ad777750ff31721c87ef85fb940e7e3800f4e75d22e85d57f3f48f8",
+  "extraction": "1.27.2.2",
+  "filter": "a0125fa6818586c41dbc9be860545c970cc783511f15307aa670307ade1dc3bd",
+  "herbal": {
+    "faces": 90,
+    "groups": 47
+  },
+  "label_bearing": {
+    "faces": 20,
+    "groups": 16
+  },
+  "manifest": "1c60d385f2d6385515991e2d957740892ffc447940314f4c1a8cfcd0fccec260",
+  "matched": {
+    "pairs": 9,
+    "quires": 7
+  },
+  "mean_green": 0.0769373882247741,
+  "mean_stress_loss": 0.05968742553108644,
+  "median_shift": 0.006866455078125,
+  "numpy": "2.4.6",
+  "pdf": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761",
+  "pdf_pages": 214,
+  "pillow": "13.0.0",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "protocol": "5fa7f24fbf266797e77ccd8539e9e91d0c65a8f0c6f6c0fe1c38ef7e2faaa77c",
+  "python": "3.12.3",
+  "quires": 10,
+  "script": "273be40b90278e403a866be3d7d99e4ab0f84d2ff4882af116e23cd0f1ea0727",
+  "seal_v2": "c792a796455c18c33f74de8dc703b595ecc264f2f90cb2a7d59748310c4b9508",
+  "sheets": 30,
+  "simple_unique": 183,
+  "support": false
+}

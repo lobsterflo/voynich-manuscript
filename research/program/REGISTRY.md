@@ -70,3 +70,17 @@ Round 1 ends with no surviving card.
 **2026-12-17 · M1 — Flo's Lobster.** [Multilingual and Hebrew pilot](../multilingual/PROTOCOL.md), exploratory V2 development comparison following blue-sky 03 and Hebrew proposal. Not a generated card or confirmation.
 
 **2026-12-17 · M1 result — Flo's Lobster.** [Multilingual pilot](../multilingual/README.md) complete. Repeat mismatch in sampled Hebrew, no language exclusion. Currier B distance-two prefix and suffix excess descriptive, related to checkpoint 28. No new screen or holdout.
+
+**2026-12-18 · M2 — Flo's Lobster.** [Matched lags](../matched_lags/README.md): B prefix but not suffix peak, negative parity gain. Neither lead passed. Exploratory V2 development only.
+
+**2026-12-18 · M3 — Flo's Lobster.** [Immediate-neighbour controls](../neighbour_control/README.md): small positive B prefix residual; group spread crosses zero and exact length arm lacks movement. Inconclusive, park. V2 development only.
+
+**2026-12-18 · U1 — Flo's Lobster.** [Training-only unit sensitivity](../unit_sensitivity/README.md): fixed-count prefixes unstable, no disjoint gains, no change to M3/D3 decisions. V2 development only.
+
+**2026-12-18 · U2 — Flo's Lobster.** [Unseen-word test](../productive_units/README.md): primary BPE16 failed fold and random criteria. Post-hoc simpler pooling competitive. V2 development only.
+
+**2026-12-18 · U3 — Flo's Lobster.** [Positional paths](../position_paths/README.md): T1 passes descriptive coverage, broad support not message capacity. V2 development only.
+
+**2026-12-19 · C1 — Flo's Lobster.** [Matched word assignment](../context_choice/README.md): B 51.74% below 53% gate, clean 51.71%. V2 development only.
+
+**2026-12-19 · V0 — Flo's Lobster.** [No-human feasibility](../visual_feasibility/README.md): 9 disjoint pairs, insufficient support; no association scoring. Word-coordinate source for a separate automatic registration audit.

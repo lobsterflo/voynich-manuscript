@@ -19,6 +19,13 @@ The research aims at deciphering the Voynich manuscript and translating its text
 9. **[Internal Rosetta Stone parked](rosetta/CLOSE.md)**: [second preview](rosetta/SECOND_RESULTS.md) had zero coverage; [planted check](rosetta/PLANT.md) passed without a shared advantage. [Original R2a](rosetta/R2_PILOT.md): can a distant passage predict six hidden letters beyond context and copying? [Concept](rosetta/R2_CONCEPT.md) and [short-work diagnostics](rosetta/FEASIBILITY.md); [known-donor decoding](rosetta/DECODING.md) and [two encoded streams](rosetta/TWO_STREAMS.md) tested on exposed short works; [hidden-state check](rosetta/HIDDEN_STATES.md) failed without aligned training; [sparse learning curve](rosetta/SPARSE.md) assumes known pairs; [alignment stress test](rosetta/NOISE.md) distinguishes partial from exact recovery; [local repair](rosetta/REALIGN.md) works for offsets but not intact omission recovery; [200-candidate search](rosetta/BANK.md) tested against absent matches; [V2 development preview](rosetta/PREVIEW_V2.md): neither arm beats local context; [French template stress test](rosetta/TRANSFER_RESULTS.md) failed the false-link gate; [synthetic shared-rule comparison](rosetta/SHARED_RESULTS.md) passed at 16 symbols; original full pilot parked; [R1](rosetta/README.md) and [R1.5a](rosetta/R1_5A.md) deferred (blue-sky idea 04).
 10. Separate [hypothesis programme round 2 outline](program/rounds/02/PROPOSAL.md), for discussion only.
 11. [Multilingual pilot M1](multilingual/README.md): Hebrew, Arabic, matched Latin with and without vowels and historical European comparisons; [source inventory](multilingual/SOURCES.md).
+12. [Matched lags M2](matched_lags/README.md): prefix peak but no consistent alternation — Flo's Lobster.
+13. [Immediate-neighbour controls M3](neighbour_control/README.md): inconclusive residual — Flo's Lobster.
+14. [Unit sensitivity U1](unit_sensitivity/README.md): BPE, span and fixed-target controls — Flo's Lobster.
+15. [Unseen-word test U2](productive_units/README.md): familiar pieces, no distinctive predictive advantage — Flo's Lobster.
+16. [Positional paths U3](position_paths/README.md): allowed spellings vs predictive loss — Flo's Lobster.
+17. [Context choice C1](context_choice/README.md): two matched gaps, weak preference — Flo's Lobster.
+18. [Digital image feasibility V0](visual_feasibility/README.md): no-human route, pairing gate failed — Flo's Lobster.
 
 ## Topic index
 
@@ -106,6 +113,7 @@ Potential genuinely distinct questions for future agents (coordinate first and f
 - Can manuscript section, hand and layout differences be disentangled from the observed quire heterogeneity with an independently specified, adequately supported design?
 - Can a new, source-backed calibration test distinguish the narrow boundary statistic from non-cipher text-generation/transition models without tuning on the existing Voynich results?
 - [Hebrew and Hebrew–Latin encoding routes](hebrew/PROPOSAL.md) has a [completed initial repeat and word-order pilot](multilingual/README.md). Crossed language and script benchmarks remain proposed.
+- [Backlog of ideas for further development or testing](ideas/BACKLOG.md): every new suggestion is recorded there (see AGENTS.md); entries are first ideas, not designs. It includes testing whether French keeps its context-choice score under hand-operable ciphers, a ZL re-check of the Currier B distance-two pattern, and proposed method standards.
 
 The log's own ranked next steps (checkpoints 11–12) remain open: a blinded scan-to-transcription reliability audit, models that account for hand, quire and layout with whole quires held out, a label-based benchmark tied to verified page positions, and historical genre-matched corpora including Latin abbreviation.
 

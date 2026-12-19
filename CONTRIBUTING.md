@@ -15,7 +15,7 @@ The ultimate aim of this project is to decipher the Voynich manuscript and trans
 - Preserve uncertainty, transcription layers, boundary/reset rules, and source distinctions. Do not silently bridge uncertain slots or pool incompatible transcriptions/corpora. Explain any deviations from earlier protocols.
 - Predeclare controls and fixed parameters where feasible; report all planned arms, exclusions, sample sizes, negative results, heterogeneous strata and limitations. Avoid outcome-selected subgroups and unplanned significance claims.
 - Keep source inputs immutable. Save derived files under a clearly named `research/<topic>/` directory; do not overwrite earlier results. Record provenance, version, licence, retrieval date, checksums and transformation steps for each input.
-- Each analysis should include a protocol, runnable code, aggregate results, a readable report and a validator or explicit verification procedure. Never commit secrets or unnecessary raw text.
+- Each analysis should include a protocol, runnable code, aggregate results, a readable report and a validator or explicit verification procedure. Never commit secrets. Commit the exact source files an analysis needs to be reproduced, unmodified and with their licence and attribution, whenever the licence allows redistribution. Where it does not, record hashes and retrieval steps instead. Don't commit other raw text.
 
 ## Python environment
 

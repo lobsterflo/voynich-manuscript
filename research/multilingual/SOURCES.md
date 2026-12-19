@@ -1,6 +1,6 @@
 # Multilingual input inventory · Flo's Lobster · 17 December 2026
 
-[Manifest](sources.json) · [importer](sources.py). Unicode script ranges, not an ASCII transliteration. New raw material cached **outside Git**, no redistribution of texts. Source licences remain with providers; not covered by repository MIT. Accessed 17 December 2026. Re-fetch exact versions with `sources.py --fetch`; reject content or licence changes, never silently substitute. SHA-256 for Sefaria covers the exact nested text JSON (UTF-8, no ASCII escaping, compact separators), not mutable API metadata. Archive and individual TEI hashes, normalised fingerprints, marker counts, edition links and work IDs in manifest. No claimed witness dates or manuscript-level diplomatic accuracy.
+[Manifest](sources.json) · [importer](sources.py). Unicode script ranges, not an ASCII transliteration. The exact source files are stored unmodified in [`sources/`](sources/), with provenance, licences and hashes in [`sources/LICENSE.md`](sources/LICENSE.md). Source licences remain with the providers and are not covered by the repository's MIT licence. Accessed 17 December 2026; the stored copies were retrieved on 19 December 2026 and verified against this manifest. **This reverses the original decision to keep the texts outside Git and not redistribute them** (maintainer decision, 19 December 2026), so that M1 stays reproducible if a provider revises a text. `sources.py --fetch` can still re-fetch the files from the providers; it rejects content or licence changes and never silently substitutes. SHA-256 for Sefaria covers the exact nested text JSON (UTF-8, no ASCII escaping, compact separators), not mutable API metadata. Archive and individual TEI hashes, normalised fingerprints, marker counts, edition links and work IDs in manifest. No claimed witness dates or manuscript-level diplomatic accuracy.
 
 ## Hebrew
 
@@ -24,3 +24,12 @@ Existing [BFM French](../old_french/analysis/SOURCES.md) and [other sources](../
 ## Changes and limitations
 
 Read Sefaria nested text in logical order; strip combining marks but keep vowel letters and positional finals. Preserve source offsets via `normalise` (unit, start, end in extracted part). Hebrew internal quotation/abbreviation marks between letters join; maqaf separates. Arabic uses TEI body paragraphs; omit headings outside paragraphs, notes, figures, marked additions, deletions, gaps and sic, retain corr. Breaks separate unless `break=no`. Remove tatweel and combining marks, keep written alif/hamza variants. No root inference, expansion or reversal. Split on non-native characters, flatten within work for relayout. Count punctuation markers as audit hints only, not resolved restorations. Introductory headings, editorial references, embedded quotations or table-like material may survive; a small opening sample was compared to the retrieved editions, not a specialist collation. Exact source units available for review; no hand repairs. The existing Latin-script snapshot uses its own [normalisation](../corpora/README.md). These are comparison registers, not a language ranking.
+
+## TEI paired elements
+
+The importer's `paragraph()` blanks `sic` and keeps `corr`. It would keep both halves of other TEI pairs, such as `abbr`/`expan` or `orig`/`reg`, which would duplicate text. A check of the five Arabic works on 19 December 2026 ([#33](https://github.com/lobsterflo/voynich-manuscript/issues/33)) found inside body paragraphs:
+- five `choice` elements, all `sic` with `corr`, in *Alhaz_Opt*;
+- one further `sic` outside a `choice`;
+- one `add` in *Avic_Canon*.
+
+There were no `abbr`, `expan`, `orig`, `reg`, `app`, `rdg` or `lem` elements. The importer handles all of these as the protocol specifies, so no text is duplicated and M1's counts are unaffected.
