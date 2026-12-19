@@ -32,6 +32,21 @@ A shift of one or two glyph widths usually leaves the same word above the new li
 
 So the full study's first step should be to count pairs whose physical and ordinal references differ, and to check that number against the power estimate (about 150 before clustering). The frozen gate measured displacement alone, which overstates the usable sample. The measurement audit proposed on #9 (registration against the Yale scans, plus precision in glyph widths) also remains to be done.
 
+## Post-hoc supplement: which pairs can decide #9?
+
+Prompted by the [#47 review](https://github.com/lobsterflo/voynich-manuscript/pull/47); computed after the gate and labelled post hoc. It does not change the frozen gate. Two changes from `count.py` ([code](supplement_review.py), [output](supplement_review.json)):
+- the 19 boxes on development pages with zero width or height are dropped;
+- paragraph-opening pairs (first line with the first continuation line) are counted apart from continuation pairs. Checkpoint 37 scores only continuation lines.
+
+The new count is the informative cell: pairs where the upper line's box spanning the lower line's left edge is *not* the upper line's first box. There the physical and ordinal references differ. It uses box identity only.
+
+| Line pairs, A and B together | Usable | Shifted ≥ 1 glyph | Shifted ≥ 3 glyphs | Start under nothing | Physical ≠ ordinal reference |
+|---|---:|---:|---:|---:|---:|
+| Paragraph-opening pairs | 549 | 113 | 6 | 11 | 0 |
+| Continuation pairs | 1,895 | 194 | 28 | 104 | 2 |
+
+**Reading:** 113 of the 307 shifted pairs are paragraph-opening pairs. Among continuation lines, only 2 start under a different word than the line above's first word. Even shifts of three glyph widths usually stay under that first word, because first words are long. So a visual-versus-sequence test on this material rests almost entirely on the roughly 104 continuation lines that start under nothing. That is short of the roughly 150 pairs needed before allowing for clustering ([#9](https://github.com/lobsterflo/voynich-manuscript/issues/9#issuecomment-7873188269)). Unless a different design can use other evidence, scan-registration work for #9 is not worth starting. The other evidence could be checkpoint 37's 222 openings after drawings, or interior words displaced around drawings ([`ideas/FOLLOW_UPS.md`](../ideas/FOLLOW_UPS.md) §2).
+
 ## Reproduction
 
 Locked CPython 3.12.3 and NumPy 2.4.6. From the repository root:
