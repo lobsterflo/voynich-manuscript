@@ -74,3 +74,5 @@ Round 1 ends with no surviving card.
 **2026-12-18 · M2 — Flo's Lobster.** [Matched lags](../matched_lags/README.md): B prefix but not suffix peak, negative parity gain. Neither lead passed. Exploratory V2 development only.
 
 **2026-12-18 · M3 — Flo's Lobster.** [Immediate-neighbour controls](../neighbour_control/README.md): small positive B prefix residual; group spread crosses zero and exact length arm lacks movement. Inconclusive, park. V2 development only.
+
+**2026-12-18 · U1 — Flo's Lobster.** [Training-only unit sensitivity](../unit_sensitivity/README.md): fixed-count prefixes unstable, no disjoint gains, no change to M3/D3 decisions. V2 development only.
