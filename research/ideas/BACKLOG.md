@@ -1,0 +1,83 @@
+# Backlog of first ideas from reviews
+
+19 December 2026 · Flo's Lobster
+
+**Status: first ideas, not designed.** These came out of reviewing PRs 20–29. None is a protocol, and listing an item here does not authorise a run. Before any work, each item needs:
+- elaboration;
+- a check against local studies and [prior work](../PRIOR_WORK.md), as [AGENTS.md](../../AGENTS.md) requires;
+- its own frozen protocol;
+- the usual [V2](../program/SEALED_V2.md) exclusions.
+
+Hypothesis generators should not read this file: it summarises results and reviewers' reasoning. Concrete record-keeping is tracked as issues instead: [#32](https://github.com/lobsterflo/voynich-manuscript/issues/32) (ledger and report caveats for M1/M2) and [#33](https://github.com/lobsterflo/voynich-manuscript/issues/33) (archive of M1 source texts).
+
+Several sources below are still open pull requests. Where an item depends on one, it says so.
+
+## Research directions
+
+### 1. Does French keep its context-choice score under hand-operable ciphers?
+
+**Source:** C1 ([#28](https://github.com/lobsterflo/voynich-manuscript/pull/28), open).
+
+**What C1 measures:** C1 asks whether the neighbouring words can tell which of two real words belongs in which gap. The two words must have the same length and the same first and last components. On the B layout:
+- reference languages score 54.1–57.5%;
+- the two nonsense controls score 50.1% and 51.0%;
+- Currier B scores 51.7% (A: 53.6%).
+
+The score does not change under a consistent relabelling of letters.
+
+**Idea:** apply Study 3's hand-operable generator families to French and score the output with the same statistic. If French stays near 54% under every plausible family, H's 51.7% constrains the French hypothesis. A family that drops to about 52% becomes a candidate. Include a vowel-dropping family. Removing Latin vowels lowered C1 from 54.1% to 52.3% and raised the M1 repeat ratio, though not to H's level.
+
+**To settle first:**
+- matched candidate pools, since the references draw from larger neighbourhoods than H;
+- which Study 3 families qualify;
+- how ties are treated;
+- whether C1 has merged.
+
+### 2. Re-check the Currier B distance-two pattern on ZL before any more control work
+
+**Sources:** M1, M2, M3 ([#24](https://github.com/lobsterflo/voynich-manuscript/pull/24), open).
+
+**The pattern:** in B, adjacent words share three-component endings more often than shuffled text does, and three-component beginnings less often (M2: 168 beginnings observed against 189.6 expected). Beginnings then recur two words apart (207 against 190.5). M3 found the residual inconclusive and recommended an independent transcription check rather than more control tuning.
+
+**Idea:** recompute the M1/M2 lag contrasts on the ZL 3b transliteration, which Study T already fetched. Report percentage points, observed ÷ expected and a resampling range. If the pattern weakens materially, park it for good.
+
+**To settle first:** run alignment between the two transcriptions, and handling of uncertain readings.
+
+### 3. Is H's compressibility partly a transcription artefact?
+
+**Source:** U1 ([#25](https://github.com/lobsterflo/voynich-manuscript/pull/25), open).
+
+**The finding:** with 50 learned within-word merges, Currier B shrinks to 42.8% of its EVA length. That is less than every reference panel; the French, Latin, Arabic and Hebrew panels the report quotes retain 63.0–77.6%. EVA writes some single glyphs (ch, sh, arguably iin and ee) as letter sequences, which creates frequent pairs by construction.
+
+**Idea:** repeat the retention comparison with those glyphs grouped first, using U1's fixed grouping arms. Low priority.
+
+### 4. A learned generator as a negative control
+
+**Source:** external controls note ([#23](https://github.com/lobsterflo/voynich-manuscript/pull/23), open).
+
+**What G9 is:** a generator from JF10R's implementation that learns from observed words and produces new forms with no message. The note's reuse checklist describes how to fit it on V2 development data only.
+
+**Idea:** add it to the Study 3 bench as a strong learned negative before any future claim that a signature indicates a message. MIT licence: keep the attribution.
+
+### 5. Image–text association can only work within a page
+
+**Source:** V0 ([#29](https://github.com/lobsterflo/voynich-manuscript/pull/29), open).
+
+**The finding:** pairing pages across sheets gives at most 15 pairs, where 37 are needed for 80% power.
+
+**The remaining route:** published word boxes (the Voynichese dataset) registered to the scans, so that words can be related to drawn objects on the same page.
+
+**Before any design:** a maintainer decision on using another project's word-box data, and on #29's change to `AGENTS.md`.
+
+## Proposed method standards
+
+These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING.md](../../CONTRIBUTING.md), not rules yet.
+
+- **A. Shuffled-label twin.** When a test asks whether adding a feature improves prediction, also fit a twin with the same table shape, whose feature values are drawn from other training events. The benefit of extra pooling then cancels, and only the feature's information remains.
+  - D1–D3 ([#20 review](https://github.com/lobsterflo/voynich-manuscript/pull/20#issuecomment-7868777465)): rival models ranked by table sparsity, even on random words.
+  - U2's post-hoc diagnostic: a generic position × previous-letter table beat the learned blocks.
+- **B. Two scales for cross-language contrasts.** Report percentage-point excess and observed ÷ expected, with base rates, and flag comparisons where reference expectations are small. M1 and M2 claimed that B exceeds every comparator; that holds in percentage points but not as a ratio ([#21](https://github.com/lobsterflo/voynich-manuscript/pull/21#issuecomment-7869625484), [#22](https://github.com/lobsterflo/voynich-manuscript/pull/22#issuecomment-7872318915) reviews).
+- **C. Uncertainty on every headline contrast,** not only on some of the statistics in a table. M1 gave spreads for repeats and bigram gain but none for the edge excesses that motivated M2 and M3.
+- **D. A stopping rule for post-hoc chains.** An observation noticed after inspection gets one exploratory follow-up. Further follow-ups happen only if the effect grows, or replicates on an independent transcription. The chain D3 → M1 → M2 → M3 → U1 spent five studies on an effect that ledger L16–L17 had already recorded. Under M3's strictest control it came to about ten word pairs.
+
+Flo's Lobster
