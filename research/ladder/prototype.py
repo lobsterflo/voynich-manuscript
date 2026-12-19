@@ -244,18 +244,19 @@ class FastSolver:
         table, pw = self.lm.table, self.pow
         movable = np.array([t for t in range(len(self.types)) if t not in self.fixed and len(self.windows[t])])
         cdf = np.cumsum(self.prior)
-        # temperature from the median size of random moves
+        em = Emission(key, self.counts, self.V, [t for t in range(len(self.types)) if t not in self.fixed]) if emission else None
+        # temperature from the median size of random moves, on the same joint objective the search uses
         probe = []
         for _ in range(200):
             t = int(movable[rng.randrange(len(movable))]); W = self.windows[t]
             new = int(np.searchsorted(cdf, rng.random()))
             old_s = table[d[W] @ pw].sum(); pos = self.c == t
             d[pos] = new; new_s = table[d[W] @ pw].sum(); d[pos] = key[t]
-            probe.append(abs(float(new_s - old_s)))
+            dj = float(new_s - old_s) + (em.delta(t, int(key[t]), new) if em else 0.0)
+            probe.append(abs(dj))
         t0 = max(1e-6, t_scale * float(np.median(probe)))
         self.t0 = t0
         occ = [np.nonzero(self.c == t)[0] for t in range(len(self.types))]
-        em = Emission(key, self.counts, self.V, [t for t in range(len(self.types)) if t not in self.fixed]) if emission else None
         if em:
             cur += em.total()
         best, best_key = cur, key.copy()
@@ -366,15 +367,15 @@ class VerboseSolver:
         cur = float(self.f(uu, np.arange(4, 4 + self.N)).sum())
         cdf = np.cumsum(self.prior)
         movable = [t for t in range(self.T) if len(self.aff[t])]
-        probe = []
+        em = Emission(key, self.counts, len(self.units), range(self.T)) if emission else None
+        probe = []  # on the same joint objective the search uses
         for _ in range(200):
             t = movable[rng.randrange(len(movable))]; m = self.aff[t]; o = self.occ[t]
             new = int(np.searchsorted(cdf, rng.random()))
             b = self.f(uu, m).sum(); uu[o] = new; a = self.f(uu, m).sum(); uu[o] = key[t]
-            probe.append(abs(float(a - b)))
+            probe.append(abs(float(a - b) + (em.delta(t, int(key[t]), new) if em else 0.0)))
         t0 = max(1e-6, t_scale * float(np.median(probe)))
         self.t0 = t0
-        em = Emission(key, self.counts, len(self.units), range(self.T)) if emission else None
         if em:
             cur += em.total()
         best, best_key = cur, key.copy()
@@ -402,6 +403,28 @@ class VerboseSolver:
         return best_key, best
 
 
+def stream_accuracy(decoded, truth, band=200):
+    """1 - edit distance between the concatenated decoded and true letter streams / true length.
+    Banded dynamic programme (|i - j| <= band + length difference); exact when the optimal
+    alignment stays inside the band, which holds for near-aligned streams."""
+    a, b = ''.join(decoded), ''.join(truth)
+    n, m = len(a), len(b)
+    if m == 0:
+        return 1.0
+    w = band + abs(n - m)
+    INF = n + m + 1
+    prev = {j: j for j in range(0, min(m, w) + 1)}
+    for i in range(1, n + 1):
+        cur = {}
+        for j in range(max(0, i - w), min(m, i + w) + 1):
+            best = prev.get(j, INF) + 1
+            if j > 0:
+                best = min(best, cur.get(j - 1, INF) + 1, prev.get(j - 1, INF) + (a[i - 1] != b[j - 1]))
+            cur[j] = best
+        prev = cur
+    return 1 - prev.get(m, INF) / m
+
+
 def lev(a, b):
     if a == b:
         return 0
@@ -415,6 +438,27 @@ def lev(a, b):
 
 
 # ---------------------------------------------------------------- development run
+
+def merge_rare(tokens, rare_max=2, common_min=5):
+    """Noise handling, applied identically to every challenge and decoy: relabel each type seen at
+    most rare_max times as the most frequent type seen at least common_min times that is one glyph
+    edit away, if any. Returns (tokens, number of relabelled types, number of types before)."""
+    cnt = Counter(tokens)
+    common = sorted((t for t, c in cnt.items() if c >= common_min), key=lambda t: (-cnt[t], t))
+    bylen = {}
+    for t in common:
+        bylen.setdefault(len(t), []).append(t)
+    repl = {}
+    for t, c in cnt.items():
+        if c > rare_max:
+            continue
+        for L in (len(t) - 1, len(t), len(t) + 1):
+            hit = next((u for u in bylen.get(L, []) if lev(t, u) == 1), None)
+            if hit is not None:
+                repl[t] = hit
+                break
+    return [repl.get(t, t) for t in tokens], len(repl), len(cnt)
+
 
 def segment(words, bset, p, rng):
     """Cut words into units with the verbose family's rule: a listed bigram is one unit with
@@ -482,7 +526,7 @@ def dev2(rung, n_words, seed, iters, eps=0.0, restarts=3, salt='ladder-dev-v0', 
     n = len(fs.c)
     return dict(t0=round(fs.t0, 2), t_scale=t_scale, t_ratio=t_ratio, rung=rung, words=n_words, tokens=len(toks), types=len(fs.types), eps=eps, iters=iters,
                 restarts=restarts, seconds=round(secs, 1), accuracy=round(acc, 4),
-                bits_per_token=round(-best[1] / n, 4), true_bits_per_token=round(-lm.score(true_key[fs.c]) / n, 4))
+                lm_bits_per_token=round(-lm.score(best[0][fs.c]) / n, 4), true_lm_bits_per_token=round(-lm.score(true_key[fs.c]) / n, 4))
 
 
 if __name__ == '__main__':
