@@ -1,14 +1,24 @@
-# Backlog of first ideas from reviews
+# Backlog of ideas for further development or testing
 
-19 December 2026 · Flo's Lobster
+Started 19 December 2026 · Flo's Lobster
 
-**Status: first ideas, not designed.** These came out of reviewing PRs 20–29. None is a protocol, and listing an item here does not authorise a run. Before any work, each item needs:
+**Every new suggestion or idea for further development or testing is added here** when it comes up, whether it comes from a study, a review or a discussion. This is required by [AGENTS.md](../../AGENTS.md#recording-new-ideas). Items that are also tracked elsewhere, as an issue or in a report, are still listed, with a link.
+
+**Status of every entry: first idea, not designed.** None is a protocol, and listing an item here does not authorise a run. Before any work, each item needs:
 - elaboration;
-- a check against local studies and [prior work](../PRIOR_WORK.md), as [AGENTS.md](../../AGENTS.md) requires;
+- a check against local studies and [prior work](../PRIOR_WORK.md);
 - its own frozen protocol;
 - the usual [V2](../program/SEALED_V2.md) exclusions.
 
-Hypothesis generators should not read this file: it summarises results and reviewers' reasoning. Concrete record-keeping is tracked as issues instead: [#32](https://github.com/lobsterflo/voynich-manuscript/issues/32) (ledger and report caveats for M1/M2) and [#33](https://github.com/lobsterflo/voynich-manuscript/issues/33) (archive of M1 source texts).
+Hypothesis generators should not read this file, because it summarises results and reviewers' reasoning.
+
+**Adding an entry:** add it under the right heading and give:
+- the date;
+- the source, with a link to the study, review comment, issue or PR;
+- the idea in a few sentences;
+- what would need settling before a design.
+
+Keep earlier entries; mark them done, dropped or superseded rather than deleting them.
 
 Several sources below are still open pull requests. Where an item depends on one, it says so.
 
@@ -79,5 +89,19 @@ These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING
 - **B. Two scales for cross-language contrasts.** Report percentage-point excess and observed ÷ expected, with base rates, and flag comparisons where reference expectations are small. M1 and M2 claimed that B exceeds every comparator; that holds in percentage points but not as a ratio ([#21](https://github.com/lobsterflo/voynich-manuscript/pull/21#issuecomment-7869625484), [#22](https://github.com/lobsterflo/voynich-manuscript/pull/22#issuecomment-7872318915) reviews).
 - **C. Uncertainty on every headline contrast,** not only on some of the statistics in a table. M1 gave spreads for repeats and bigram gain but none for the edge excesses that motivated M2 and M3.
 - **D. A stopping rule for post-hoc chains.** An observation noticed after inspection gets one exploratory follow-up. Further follow-ups happen only if the effect grows, or replicates on an independent transcription. The chain D3 → M1 → M2 → M3 → U1 spent five studies on an effect that ledger L16–L17 had already recorded. Under M3's strictest control it came to about ten word pairs.
+
+## Tracked as issues
+
+- [#32](https://github.com/lobsterflo/voynich-manuscript/issues/32) · 19 December 2026 · Record M1 and M2 in the ledger on both scales, with report caveats (from the #21 and #22 reviews).
+- [#33](https://github.com/lobsterflo/voynich-manuscript/issues/33) · 19 December 2026 · Archive M1's exact source texts, and check the Arabic TEI parsing (from the #21 review).
+- [#16](https://github.com/lobsterflo/voynich-manuscript/issues/16) · Junction-level test of the re-cut letter-stream family (round 1, card K1-2).
+- [#9](https://github.com/lobsterflo/voynich-manuscript/issues/9) · Test line-opening avoidance against physical alignment on the scans.
+
+## Earlier lists of ideas
+
+These predate this backlog and remain valid; new ideas go here instead.
+- [Five follow-up proposals](FOLLOW_UPS.md) (7 December 2026).
+- [Blue-sky research directions](blue_sky/README.md).
+- [Hypothesis programme round 2 outline](../program/rounds/02/PROPOSAL.md).
 
 Flo's Lobster

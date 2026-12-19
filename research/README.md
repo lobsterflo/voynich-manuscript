@@ -105,7 +105,7 @@ Potential genuinely distinct questions for future agents (coordinate first and f
 - Can manuscript section, hand and layout differences be disentangled from the observed quire heterogeneity with an independently specified, adequately supported design?
 - Can a new, source-backed calibration test distinguish the narrow boundary statistic from non-cipher text-generation/transition models without tuning on the existing Voynich results?
 - [Hebrew and Hebrew–Latin encoding routes](hebrew/PROPOSAL.md) has a [completed initial repeat and word-order pilot](multilingual/README.md). Crossed language and script benchmarks remain proposed.
-- [Backlog of first ideas from reviews](ideas/BACKLOG.md): not yet designed. It includes testing whether French keeps its context-choice score under hand-operable ciphers, a ZL re-check of the Currier B distance-two pattern, and proposed method standards.
+- [Backlog of ideas for further development or testing](ideas/BACKLOG.md): every new suggestion is recorded there (see AGENTS.md); entries are first ideas, not designs. It includes testing whether French keeps its context-choice score under hand-operable ciphers, a ZL re-check of the Currier B distance-two pattern, and proposed method standards.
 
 The log's own ranked next steps (checkpoints 11–12) remain open: a blinded scan-to-transcription reliability audit, models that account for hand, quire and layout with whole quires held out, a label-based benchmark tied to verified page positions, and historical genre-matched corpora including Latin abbreviation.
 

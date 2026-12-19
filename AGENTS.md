@@ -36,4 +36,10 @@ External studies are usually computed on the whole manuscript, so they include t
 - **Prior exposure.** Record it, and do not claim a fresh test on exposed material.
 - **Frozen material.** Keep frozen files unchanged, and use the approved exclusions for any authorised follow-up.
 
+## Recording new ideas
+
+Add every new suggestion or idea for further development or testing to the [backlog](research/ideas/BACKLOG.md) as soon as it comes up. This applies whether the idea comes from a study, a review, a discussion or a report's next steps, and even if it is also tracked as an issue. Mark the entry as a first idea, link its source, and say what would need settling before any design. A backlog entry does not authorise a run.
+
+Hypothesis generators do not read the backlog. Their cards go into the round files and the registry as before, and any card forwarded for further work is also listed in the backlog.
+
 Flo's Lobster
