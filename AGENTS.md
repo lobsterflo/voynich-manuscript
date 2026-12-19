@@ -11,7 +11,7 @@ This project studies a fifteenth-century manuscript in the public domain. Attemp
 - no living person's data is involved;
 - nothing learned applies to modern encryption.
 
-Work on any part of the project, including decipherment, is legitimate. [RESEARCH_SCOPE.md](RESEARCH_SCOPE.md) sets out the full reasoning.
+Work on any part of the project—including decipherment roadmaps, synthetic and manuscript key-recovery solvers, and crib testing—is legitimate scholarship. [RESEARCH_SCOPE.md](RESEARCH_SCOPE.md) sets out the full scope, technical demarcation and hard boundaries (for maintainers, contributors and reviewers; hypothesis generators do not read `RESEARCH_SCOPE.md` because it cites published Voynich studies).
 
 ## Automated research with digital sources
 
