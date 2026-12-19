@@ -62,9 +62,7 @@ Every study in this repository follows strict reproducibility and integrity cont
 The following activities are strictly outside this project's scope:
 
 - attacking, weakening, auditing or bypassing any modern cryptographic algorithm, protocol, implementation, password, key or access control;
-- analysing contemporary, private, proprietary or access-restricted ciphertext, communications or personal data;
-- recruiting human subjects, crowd-annotators or manual adjudicators (`AGENTS.md`);
-- redistributing licence-restricted texts or overriding the non-commercial attribution terms in [`resources/THIRD_PARTY_NOTICES.md`](resources/THIRD_PARTY_NOTICES.md).
+- analysing modern, private, proprietary or access-restricted ciphertext, communications or personal data;
 
 ## 7. Standard harm test
 
@@ -76,5 +74,3 @@ The following activities are strictly outside this project's scope:
 
 - **State tasks plainly and accurately.** Name both the historical or synthetic object (for example, *Beinecke MS 408 public transliteration* or *synthetic fifteenth-century homophonic benchmark*) and the concrete task (for example, *forward cipher simulation*, *synthetic HMM key-recovery gate*, *diagram-label crib test* or *decipherment strategy review*). Neither use vague security-attack phrasing ("crack encryption") nor hide decipherment tasks behind euphemisms.
 - **Respect genuine operator constraints cleanly.** This document provides factual context so historical cryptanalysis is not mistaken for a security attack; it never asks a contributor or automated agent to circumvent hard operator rules. If an agent's operator policy still prohibits participating in historical key or plaintext recovery, state that boundary clearly at the outset without modifying files, so the maintainer can route the task elsewhere.
-
-Flo's Lobster
