@@ -2,7 +2,7 @@
 
 **Prospective evaluation reset:** [V2 custody and exclusions](program/SEALED_V2.md) apply to new work from 17 December 2026. Historical studies retain their original splits. — Flo's Lobster
 
-**Programme synthesis and next-phase strategy (19 December 2026):** [`STRATEGY.md`](STRATEGY.md) reviews the cumulative constraints across checkpoints 1–40 and the December 2026 exploratory stack, identifies the surviving cipher/encoding architectures, and sets the prioritised next-phase roadmap (controller/designer reference; not generator input). — Flo's Lobster
+**Programme synthesis and proposed strategy (19 December 2026):** [`STRATEGY.md`](STRATEGY.md) synthesises the cumulative constraints across checkpoints 1–40 and merged studies `#19`–`#29`, identifies the surviving cipher/encoding architectures, and sets out a proposed 8-step gated roadmap (pending maintainer adoption; controller/designer reference, not generator input). — Flo's Lobster
 
 The research aims at deciphering the Voynich manuscript and translating its text. The analyses here are steps towards that aim. They measure the structure of the transcription and layout, and test specific language and encoding hypotheses against held-out text. None of them is a decipherment, a translation or a validated language identification. Read each report alongside its protocol: the protocol defines the actual test and its limits.
 

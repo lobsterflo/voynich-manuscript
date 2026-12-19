@@ -98,20 +98,19 @@ The maintainer also confirmed #29's external-upload permission as written.
 
 ### 6. Programme roadmap proposed in #31 (not adopted)
 
-**Source:** [#31](https://github.com/lobsterflo/voynich-manuscript/pull/31), `research/STRATEGY.md`, open for maintainer review; suggested changes are in the [#31 review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872765461).
+**Source:** [#31](https://github.com/lobsterflo/voynich-manuscript/pull/31), `research/STRATEGY.md`, open for maintainer review; revised on 19 December 2026 to incorporate both [#31 review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872765461) [threads](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
-**Proposal:**
-- **Priority 1:** isolate a sub-token payload. Plaintext units would sit in each word's core, with habitual framing glyphs around them. This refines the plan's F1 family. Build a composite forward benchmark ("Study 3.5") and a synthetic known-plaintext recovery gate before any key search on the manuscript.
-- **Priority 2:** label and crib anchors using registered word boxes.
-- **Priority 3:** a bounded check of formulaic and tabular genres.
+**Proposal (revised 8-step sequence):**
+- **Step 0:** ledger addendum for `#20`–`#29` ([#32](https://github.com/lobsterflo/voynich-manuscript/issues/32)), `#35` report fixes, one `ZL 3b` Currier B lag-2 check (direction 2), and preregistering the single confirmatory role of V2 held-out folios (direction 11).
+- **Steps 1–3 (parallel):** (1) formulaic/recipe genre check and a licensed genre-matched French/Latin corpus (direction 8); (2) a 5-rung synthetic recoverability ladder (`11k`/`23k` tokens, `2%` noise, including Architecture 2 `#16`) with decoy false-discovery controls and per-rung laptop runtime sizing (direction 7, standards H–I); (3) locking PyMuPDF, automated V2-safe `voynichese_data.zip` scan registration under the 19 December `AGENTS.md` decision, and physical line-alignment tests (`#9` and Follow-Up 2; direction 5).
+- **Steps 4–5:** narrow Round 2 framing brief (direction 10) + parameter-disciplined `Study 3.5` composite benchmark (`PLAN.md` `F1` + productive framing, shared Currier A/B core, equal-parameter `G9`/`N2`, scored with `C1` and matched `U2` calibration stats; directions 1 & 9, standard G), followed by calibrated solver runs on surviving families and V2 development prose.
+- **Steps 6–7:** V2-safe domain label-support count and planted-crib power gate first, pre-frozen French/comparator label expectations (`PLAN.md` Study 5), and a single preregistered V2 holdout confirmation.
 
-It also proposes pausing further keyless whole-word probes and holding round 2.
+It also pauses standalone keyless whole-word surface probes (with the `C1`/`U2` forward-benchmark and single `ZL 3b` lag-2 exemptions, plus stopping rule D).
 
 **To settle first:**
-- whether the maintainer adopts the roadmap;
-- the external word-box decision (direction 5);
-- whether calibration statistics such as C1 (direction 1) count as part of Priority 1B;
-- a runtime estimate for the solver.
+- whether the maintainer adopts the roadmap (or selected steps of it);
+- per-rung runtime estimates on the laptop before freezing solver protocols.
 
 ### 7. A recoverability ladder before any composite cipher
 

@@ -1,139 +1,158 @@
 # Programme synthesis and next-phase strategy
 
-19 December 2026 — Flo's Lobster. Status: **strategic review and controller roadmap**, not an authorised experiment or frozen study protocol. Each recommended investigation below requires its own frozen `PROTOCOL.md`, validator, and [V2 exclusion guard](program/SEALED_V2.md) before any manuscript scoring runs.
+19 December 2026 — Flo's Lobster. Status: **strategic synthesis and proposed controller roadmap (not yet adopted by the maintainer; tracked in [`ideas/BACKLOG.md`](ideas/BACKLOG.md#6-programme-roadmap-proposed-in-31-not-adopted))**, not an authorised experiment or frozen study protocol. Each step below requires maintainer authorisation, its own frozen `PROTOCOL.md`, a read-only validator, and the [V2 exclusion guard](program/SEALED_V2.md) before any manuscript scoring runs. Scope and boundaries follow [`../RESEARCH_SCOPE.md`](../RESEARCH_SCOPE.md).
 
-**Audience and independence guard:** Controller, designer, critic, and reviewer reference only. **Not generator input.** Under [`PROGRAM.md`](PROGRAM.md) and [`../AGENTS.md`](../AGENTS.md), blind and informed hypothesis generators must not read this document because it synthesises open draft studies and references external comparators (`G9`, Naibbe, `Voynichese`). Results from `main` (checkpoints 1–40, `#18`–`#21`, `#30`) are distinguished below from results in open draft PRs (`#22`–`#29`), which remain provisional until reviewed and merged.
+**Audience and independence guard:** Controller, designer, critic, and reviewer reference only. **Not generator input.** Under [`PROGRAM.md`](PROGRAM.md) and [`../AGENTS.md`](../AGENTS.md), blind and informed hypothesis generators must not read this document because it synthesises post-ledger studies (`#19`–`#29`) and references external comparators (`G9`, Naibbe, `Voynichese`).
 
 ---
 
 ## 1. Executive thesis
 
-Across more than forty completed checkpoints, a 912-configuration forward simulation ([Study 3](simulation/REPORT.md)), a 20-card multi-agent hypothesis round ([Round 1](program/rounds/01/ROUND.md)), the [Internal Rosetta Stone](rosetta/CLOSE.md) (`#19`), [differential encoding](differential/README.md) (`#20`), the [multilingual pilot M1](multilingual/README.md) (`#21`), and the follow-up exploratory chain (`#22`–`#29`, in draft review), the programme has constructed a tight empirical vice around how the Voynich text could have been produced.
+Across forty completed checkpoints, a 912-configuration forward simulation ([Study 3](simulation/REPORT.md)), a 20-card multi-agent hypothesis round ([Round 1](program/rounds/01/ROUND.md)), the [Internal Rosetta Stone](rosetta/CLOSE.md) (`#19`), [differential encoding](differential/README.md) (`#20`), the [multilingual pilot M1](multilingual/README.md) (`#21`), the [external controls crosswalk](EXTERNAL_CONTROLS.md) (`#23`), and the completed December 2026 follow-up studies (`M2` `#22`, `M3` `#24`, `U1` `#25`, `U2` `#26`, `U3` `#27`, `C1` `#28`, `V0` `#29` — all merged on `main`), description of how the Voynich text behaves on the surface is close to saturated.
 
-Holding closest to the working hypothesis that the manuscript is a **hand-operable medieval ciphertext of an existing language**—while retaining structured operational notations, constructed taxonomic systems, and non-semantic scribal processes as explicit rivals—two strategic conclusions follow:
+Holding to the working prior in [`PLAN.md`](PLAN.md) that the manuscript is a **hand-operable medieval ciphertext of an existing language (with medieval French as the primary candidate and Latin as the main comparator)**—while keeping structured operational notations, constructed taxonomic systems, and message-free scribal generators (`N2`, `G9`) on equal footing—three strategic conclusions follow:
 
-1. **Keyless, whole-token surface statistics have reached diminishing returns.** Treating whole EVA words as atomic units and measuring additional n-gram entropies, lag correlations, or unsupervised subword merges (`M2`–`C1`) refines descriptions of the outer surface shell without approaching plaintext recovery or separating a camouflaged cipher from a learned message-free table.
-2. **Breaking out of this plateau requires attacking two specific points of leverage:**
-   - **Sub-token payload isolation and synthetic recoverability ("Study 3.5 / Study 4 gate"):** testing mechanisms in which compact plaintext units occupy core token slots while outer glyph choices carry habitual scribal/camouflage framing, paired immediately with a known-plaintext recovery test to determine whether such a cipher is mathematically invertible at Voynich scale from text alone.
-   - **Standalone diagram-label crib anchors (`L*` records + spatial word geometry):** exploiting the finding that isolated labels lack prose seam coupling (`L10`) and testing constrained referent sets (zodiac medallions, astrological sectors, pharmaceutical vessels, botanical parts) where candidate medieval vocabularies are small and falsifiable.
+1. **The French-versus-Latin question (and message-versus-non-message) can no longer be answered by surface statistics.** Once plaintext passes through a verbose cipher, Study 3's held-out structural battery separated French from Latin only `65%` of the time (`L41`, below the `70%` gate). Further descriptive n-gram or lag summaries on whole EVA words will not identify a language; decisive evidence can come only from **calibrated plaintext recovery** or **external referential anchors**.
+2. **Whole-word exploratory probes should pause, with narrow calibration exemptions.** Treating whole EVA words as atomic units mixes hypothetical payload cores with boundary- and line-conditioned framing (`L10`, `L18`–`L20`). Only statistics that actively discriminate languages from nonsense inside forward cipher benchmarks (`C1` context choice and `U2` matched block-prediction gain) and a single `ZL 3b` transcription re-check of the Currier B distance-two pattern remain worthwhile.
+3. **Breaking out of the plateau requires a gated, compute-bounded sequence across two tracks:**
+   - **Track A — Genre-calibrated forward benchmarks and a 5-rung synthetic recoverability ladder:** first test formulaic/recipe registers to obtain a licensed genre-matched French corpus; build a parameter-disciplined composite forward family (`Study 3.5`, refining `PLAN.md`'s `F1` family with productive framing and a shared Currier A/B core); and gate any manuscript `Study 4` search on a **5-rung synthetic recoverability ladder** paired with explicit decoy false-discovery controls.
+   - **Track B — Spatial word-box registration (`voynichese_data.zip`), line-alignment checks, and support-gated diagram-label cribs:** use the newly authorised `Voynichese` word boxes (`../AGENTS.md`, 19 December 2026) first where they are simplest—automating physical line-alignment checks ([issue `#9`](https://github.com/lobsterflo/voynich-manuscript/issues/9) and [Follow-Up 2](ideas/FOLLOW_UPS.md))—and gate any label-crib work on V2-safe domain support counts and planted-crib power.
 
 ---
 
 ## 2. Diagnosis: the five-wall empirical vice
 
-Any viable account of the manuscript—especially a medieval cipher or shorthand—must simultaneously satisfy five established constraints (`program/LEDGER.md`, `M1`, and provisional drafts `M2`–`V0`):
+Any viable account of the manuscript—especially a hand-operable medieval cipher—must contend with five established constraints ([`program/LEDGER.md`](program/LEDGER.md) and merged studies `#19`–`#29`):
 
 ### Wall 1 · Rigid local word construction with large unused combinatorial slack
 - Within-token conditional entropy is low (`h2_within` = `2.14` bits in Currier A, `2.00` in B; `2.10` / `2.10` on matched herbal pages vs `3.14`–`3.21` in French words; `L2`, `L29`), with strongly constrained token endings (`L3`) and self-delimiting word spaces (`76.6%` of space uncertainty removed by two flanking glyphs in A, `83.6%` in B; `L8`, `L44`).
-- In provisional draft sequences (`U1` `#25`, `U2` `#26`, `U3` `#27`), learned BPE subword inventories neither stabilise multi-unit lag matches nor beat random merges and simple character-position pooling on unseen word types. A 1-step positional transition rule (`T1` in `U3`) admits `96.01%` of A tokens and `97.88%` of B tokens (`87.14%` of unfamiliar B types), yet leaves a geometric mean of ~`53,430` admissible spellings in B against ~`410` attested training forms of matching length. Local transition rules permit a vast space of legal forms without identifying why specific forms are chosen.
+- Across [`U1`](unit_sensitivity/README.md) (`#25`), [`U2`](productive_units/README.md) (`#26`), and [`U3`](position_paths/README.md) (`#27`), learned BPE subword merges neither stabilise multi-unit lag matches nor beat random merges and character-position pooling on unseen word types. Notably in `U2`, adding `BPE50` blocks *hurts* unseen-word prediction in every natural-language panel (`−0.22` to `−1.53` bits/type) while *helping* both nonsense controls (`+0.22`, `+1.67`) and `H` (`+0.37`)—a contrast worth retaining as a forward-benchmark calibration statistic once alphabet and vocabulary sizes are matched ([backlog direction 1](ideas/BACKLOG.md#1-does-french-keep-its-context-choice-score-under-hand-operable-ciphers)).
+- A 1-step positional transition rule (`T1` in `U3`) admits `96.01%` of A tokens and `97.88%` of B tokens (`87.14%` of unfamiliar B types), yet leaves a geometric mean of ~`53,430` admissible spellings in B (`mean log2 = 15.705`) against ~`410` attested training forms (`mean log2 = 8.679`) of matching length. Local transition rules define a broad permissive envelope, not the mechanism selecting attested words.
 
-### Wall 2 · Collapsed whole-word sequential syntax and zero immediate-repeat avoidance
-- Adjacent identical tokens occur at roughly the within-segment shuffle rate: `1.12`–`1.13×` in A and `1.00×` in B (`L15`, `M1` `#21`). Every natural prose sample tested on identical layouts strongly suppresses immediate repeats: French (`0.09` / `0.03`), Latin (`0.076` / `0.017`), vowel-stripped Latin (`0.278` / `0.215`), medieval Hebrew (`0.342` / `0.203`), and medieval Arabic (`0.100` / `0.157`) (`L15`, `M1`).
-- Held-out whole-token bigram order gain over shuffled refits is small (`+0.09` bits/token in A, `+0.19` in B vs `+1.11` / `+1.20` in French; `L14`, `L45`).
-- In provisional context-choice testing (`C1` `#28`), when two real interior words from different runs share length, initial component, and final component (holding adjacent boundary contacts fixed), surrounding context selects the original placement over the swap only `51.74%` of the time in B (`51.71%` excluding near-copies, below the prespecified `53%` gate; `53.57%` in A). Distance-two prefix echoes in B do not yield portable odd/even alternation (`M2` `#22`) or clear excess beyond immediate-neighbour conditioning (`M3` `#24`).
+### Wall 2 · Collapsed whole-word sequential syntax and absent immediate-repeat avoidance
+- Adjacent identical tokens occur at roughly the within-segment shuffle rate: `1.12`–`1.13×` in A and `1.00×` in B (`L15`, [`M1`](multilingual/README.md) `#21`). Every natural prose sample tested on identical layouts suppresses immediate repeats strongly: French (`0.09` / `0.03`), Latin (`0.076` / `0.017`), vowel-stripped Latin (`0.278` / `0.215`), medieval Hebrew (`0.342` / `0.203`), and medieval Arabic (`0.100` / `0.157`) (`L15`, `M1`).
+- Held-out whole-token bigram order gain over shuffled refits is small (`+0.09` bits/token in A, `+0.19` in B vs `+1.11` / `+1.20` in French; `L14`, `L45`). Distance-two prefix echoes in B do not yield portable odd/even stream alternation ([`M2`](matched_lags/README.md) `#22`) or clear excess beyond immediate-neighbour conditioning ([`M3`](neighbour_control/README.md) `#24`).
+- In [`C1`](context_choice/README.md) (`#28`), when two real interior words from different runs share length, initial component, and final component (fixing boundary contacts), context selects the original placement `51.74%` of the time overall in B (`51.71%` excluding near-copies, below the prespecified `53%` gate; `53.57%` in A). However, `40.5%` of B pairs tie: **on decided pairs alone, Currier B scores `52.9%`—level with vowel-reduced Latin (`53.0%`), below every full reference language (`56.8%`–`62.6%`), and above the nonsense controls (`50.1%`–`51.2%`)** ([backlog direction 1](ideas/BACKLOG.md#1-does-french-keep-its-context-choice-score-under-hand-operable-ciphers)). Rather than being uninformative, `C1` provides an alphabet-invariant calibration statistic separating full languages, vowel-reduced encodings, and message-free controls.
 
 ### Wall 3 · Cross-word coupling sits on the boundary seam and obeys physical page geometry
 - Cross-token predictability concentrates at the `previous last component → current first component` seam (`0.082` bits/token in A, `0.208` in B; `L9`–`L12`, `L28`), whereas predicting a token's *last* component from predecessor features gains at most `0.011` bits (`L12`).
-- Crucially, **seam coupling vanishes across continuation-line breaks** (`−0.003` in A, `0.010` in B, both covering zero; `L20`).
-- Line-initial and line-final glyph distributions diverge sharply from line interiors (`L18`–`L19`), and continuation lines **actively avoid opening with the same glyph as the line directly above** (`0.45×` expected in A, `0.61×` in B across four transcription layers; [checkpoint 37](line_openings/REPORT.md)). None of Study 3's best cipher or self-citation copying configurations reproduced this vertical avoidance ([checkpoint 39 / `#14`](line_openings/ADDENDUM_REPORT.md)).
+- **Seam coupling vanishes across continuation-line breaks** (`−0.003` in A, `0.010` in B, both covering zero; `L20`), and standalone labels (`L*`) show no significant predecessor seam coupling (`L10`).
+- Line-initial and line-final glyph distributions diverge sharply from line interiors (`L18`–`L19`), and continuation lines **avoid opening with the same glyph as the line directly above** (`0.45×` expected in A, `0.61×` in B across four transcription layers; [checkpoint 37](line_openings/REPORT.md)). None of Study 3's best cipher or self-citation configurations reproduced this vertical avoidance ([checkpoint 39 / `#14`](line_openings/ADDENDUM_REPORT.md)).
 
 ### Wall 4 · The vocabulary-growth trap between letter ciphers and word ciphers
 - Prose vocabulary continues growing (`7,028` types in `34,355` tokens, `69.8%` / `67.0%` hapax share in A / B, `782` new types in the final `5,000` tokens; `L4`–`L5`).
-- In [Study 3](simulation/REPORT.md) (`L40`–`L41`), verbose homophonic letter and letter-pair ciphers (`C1`–`C3`) successfully diluted word-order gain via random homophone choice, **but finite hand-operable codebooks collapsed vocabulary size and hapax share**. Conversely, word-level codes (`C4`) and abbreviated/permuted Latin (`I1-2`, [checkpoint 40](program/rounds/01/i1_2_check/REPORT.md)) matched vocabulary scale **but retained natural-language repeat avoidance and word-order coupling**, failing Wall 2.
-- Internal passage-reuse (`Rosetta` `#19`) found `0 / 2,526` natural high-confidence frame selections on V2 development data, and reversible word-to-word edit encodings (`Differential` `#20`) lost to length/frequency baselines (`D1`–`D3`).
+- In [Study 3](simulation/REPORT.md) (`L40`–`L41`), verbose homophonic letter and letter-pair ciphers (`C1`–`C3`, our internal implementations of `PLAN.md` family `F1`) diluted word-order gain via homophone choice **but collapsed vocabulary size and hapax share** under finite hand-operable tables. Conversely, word-level codes (`C4`) and abbreviated/permuted Latin (`I1-2`, [checkpoint 40](program/rounds/01/i1_2_check/REPORT.md)) matched vocabulary scale **but retained natural-language repeat avoidance and word-order coupling**, failing Wall 2.
+- Internal passage-reuse ([`Rosetta`](rosetta/CLOSE.md) `#19`) found `0 / 2,526` natural high-confidence frame selections on V2 development data, and reversible word-to-word edit encodings ([`Differential`](differential/README.md) `#20`) lost to length/frequency baselines (`D1`–`D3`).
 
-### Wall 5 · Surface statistical blindness to plaintext language
-- Study 3's first calibration (`L41`) showed that once plaintext passes through a verbose homophonic cipher, the 19 held-out structural statistics separate French from Latin only `65%` of the time (below the `70%` gate). Moreover, learned non-semantic generators (such as `N2` with a line-edge overlay, or the external `G9` generator documented in draft `#23`) match many marginal and boundary distributions without encoding any message.
+### Wall 5 · Surface statistical blindness to plaintext language and message presence
+- Study 3's first calibration (`L41`) showed `65%` French-vs-Latin separation under verbose homophony, and learned non-semantic generators (`N2` with line-edge overlays, or `G9` documented in [`EXTERNAL_CONTROLS.md`](EXTERNAL_CONTROLS.md) `#23`) match many marginal and boundary distributions without encoding any message. Reproducing surface statistics is a **necessary filter**, never proof of plaintext.
 
 ---
 
 ## 3. Surviving hypothesis architectures
 
-When all five walls are enforced jointly, naive monoalphabetic ciphers, simple syllabaries, closed-table verbose letter ciphers, and uncamouflaged word-for-word shorthands are eliminated or severely strained. Three architectural classes remain viable:
+When all five walls are enforced together, naive monoalphabetic ciphers, simple syllabaries, closed-table verbose letter ciphers, and uncamouflaged word-for-word shorthands fail. Three architectural classes remain live:
 
-### Architecture 1 · Sub-token payload with productive scribal camouflage (Primary cipher candidate)
-Synthesising Study 3's post-mortem (`simulation/REPORT.md`), checkpoint 37 (`line_openings/REPORT.md`), `U3` (`#27`), and [Blue-Sky 05](ideas/blue_sky/CAMOUFLAGE.md):
-- **Mechanism:** Whole Voynich tokens are not fixed dictionary entries. A compact plaintext unit (a single consonant/abjad character, common digraph, syllable, or two-axis table coordinate) specifies **only an inner or structural core** of a token, while outer framing components (prefixes, line openers, terminal flourishes, or conditioned homophone paths within the `T1` trellis) are generated productively by scribal habit during writing.
-- **Why it satisfies all five walls simultaneously:**
-  1. *Vocabulary & slack (`L4`, `L5`, `U3`):* Productive affix/path variation generates open-ended hapaxes without requiring the scribe to memorise thousands of distinct codewords.
-  2. *Repeat & syntax suppression (`L14`, `L15`, `M1`, `C1`):* Free or boundary-conditioned framing decouples surface token identity from plaintext word identity, raising adjacent token repeats to ~`1.0×` shuffle and depressing whole-token bigram predictability.
-  3. *Line-bounded seam coupling & vertical avoidance (`L9`, `L18`–`L20`, checkpoint 37):* If onset choice reacts habitually to the glyph just written on the current line (resetting at the left margin) while visually avoiding the opening glyph one line up, both `last → first` seam coupling and its disappearance across line breaks follow immediately as physical writing mechanics rather than linguistic sandhi.
-  4. *Currier A vs B (`L28`–`L30`):* Matched herbal A and B pages share identical internal word construction (`h2_within = 2.10` both) while differing in between-token edge gain (`0.059` vs `0.145`) and space predictability—naturally explained by two scribes or workshop conventions applying slightly different boundary-linking habits to the same underlying word-building rule.
+### Architecture 1 · Verbose core substitution with productive framing and line mechanics (Primary cipher candidate)
+- **Internal lineage:** Direct refinement of [`PLAN.md`](PLAN.md)'s **`F1` family** (verbose homophonic substitution, implemented internally as Study 3's `C1`–`C3`), combined with Study 3's `K2` boundary-state post-mortem (`simulation/REPORT.md`), checkpoint 37 (`line_openings/REPORT.md`), `U3` (`#27`), and [Blue-Sky 05](ideas/blue_sky/CAMOUFLAGE.md).
+- **Mechanism:** Whole Voynich tokens are not fixed dictionary entries. A compact plaintext unit (one or two letters—potentially vowel-reduced—a common syllable, or a two-axis table coordinate) specifies **only an inner core**, while outer framing components (prefixes, line-openers, self-delimiting closers, or conditioned paths within the `T1` trellis) are added productively by hand-operable scribal habit during writing.
+- **How it could satisfy all five walls (untested):**
+  1. *Vocabulary & slack (`L4`, `L5`, `U3`):* Productive framing generates open-ended hapaxes from a small core table without requiring thousands of memorised codewords.
+  2. *Repeat, bigram & `C1` behaviour (`L14`, `L15`, `M1`, `C1`):* Independent or boundary-conditioned framing decouples whole-token surface identity from plaintext word identity, raising adjacent repeats towards `1.0×` shuffle and compressing `C1` context-choice towards the vowel-reduced / camouflaged band (`~52%`–`53%`).
+  3. *Line-bounded seam coupling & vertical avoidance (`L9`, `L18`–`L20`, checkpoint 37):* This treats `last → first` seam coupling, its reset at left margins, and lag-1 vertical opening avoidance as **physical writing habits** on the page rather than linguistic sandhi—a specific physical prediction testable with scan word boxes (Step 3 below).
+  4. *Built-in Currier A vs B prediction (`L28`–`L30`):* Because matched herbal A and B pages share internal word construction (`h2_within = 2.10` both) while differing in between-word coupling (`0.059` vs `0.145`), Architecture 1 predicts that **one shared core mapping with two sets of scribal framing parameters** should fit both A and B ([backlog direction 9](ideas/BACKLOG.md#9-currier-a-and-b-as-a-built-in-test-of-the-main-cipher-candidate)). Needing two distinct core mappings weakens this account.
 
 ### Architecture 2 · Space-decoupled / re-cut character or syllable stream (Secondary cipher candidate)
-Synthesising `Study 2d` (`L8`, `L21`, `L35`), Round 1's `K1-2` family, and open [issue `#16`](https://github.com/lobsterflo/voynich-manuscript/issues/16):
-- **Mechanism:** Word spaces are `77%`–`84%` predictable from two flanking glyphs (`L8`). Rather than marking plaintext word divisions, spaces act primarily as rhythmic or glyph-conditioned delimiters inserted after self-delimiting closer glyphs (`y`, `n`, `m`, `r`, `l`), while physical line ends align preferentially with genuine plaintext word or clause pauses (`L20`–`L21`) accompanied by line-end closers (`m`).
-- **Status note:** [PR `#18`](program/rounds/01/recut_junction/DECISION.md) parked a specific *finite-sample conditional probability bound* because the 18–20 gatherings cannot power that product bound; it did **not** falsify re-cut stream encodings. Evaluating Architecture 2 requires segmentation-marginalising decoders on synthetic controls rather than line-end mixture bounds.
+- **Lineage:** `Study 2d` (`L8`, `L21`, `L35`), Round 1 card `K1-2`, and open [issue `#16`](https://github.com/lobsterflo/voynich-manuscript/issues/16).
+- **Mechanism:** Spaces (`77%`–`84%` predictable from flanking glyphs; `L8`) act primarily as rhythmic or closer-triggered delimiters (`y`, `n`, `m`, `r`, `l`) cutting across plaintext word boundaries, while physical line ends align preferentially with genuine word/clause breaks (`L20`–`L21`) marked by line-end closers (`m`).
+- **Status:** [PR `#18`](program/rounds/01/recut_junction/DECISION.md) parked a specific *finite-sample conditional product bound* (underpowered on 18–20 gatherings), not the re-cut hypothesis itself. Placing Architecture 2 directly onto Rung 4 of the synthetic recoverability ladder (Step 2 below) tests it constructively without another descriptive bound.
 
-### Architecture 3 · Non-narrative operational notation, constructed nomenclature, or message-free table generation (Explicit rivals)
-- **Operational / tabular notation ([Blue-Sky 06](ideas/blue_sky/INSTRUCTIONS.md)):** If large portions of the manuscript record structured pharmaceutical operations, ingredient tallies, humoral degrees, or astrological sequences rather than continuous narrative sentences, comparing them against narrative chronicles (`BFM`) or legal prose (`M1`) overstates the repeat and bigram mismatch.
-- **Constructed taxonomic / artificial language or scribal fabrication (`N2`, `G9`):** A deliberately constructed combinatorial nomenclature (inspired by Llullian wheels, alchemical classification, or workshop table rules) can share identical generative morphology with Architecture 1 while carrying either categorical labels or zero underlying natural-language plaintext. Because surface statistics alone struggle to separate Architecture 1 from a sophisticated table generator, **decipherment claims must rest on recoverable cross-context constraints and external anchors**.
-
----
-
-## 4. Why further keyless whole-word probes should pause
-
-The recent `M1` → `M2` → `M3` → `U1` → `U2` → `U3` → `C1` chain (`#21`–`#28`) answered well-posed methodological checks cleanly: it ruled out persistent odd/even word interleaving, demonstrated that naive BPE tokenisation inflates spans without uncovering predictive morphemes, bounded the `T1` positional path space, and showed that interior words carry very weak cross-group slot preference when outer contacts are fixed.
-
-Continuing along that same axis—running additional whole-word lag permutations, entropy ratios, or unsupervised alphabet merges on H prose—faces a hard ceiling:
-- By `L41`, aggregate distributional summaries cannot reliably identify the plaintext language behind a homophonic cipher.
-- Any statistic computed on whole EVA words mixes hypothetical payload slots with line-edge and seam-coupled framing slots (`L10`, `L18`–`L20`).
-- Without a concrete inverse model (key recovery calibrated on positive and decoy controls) or external referential anchors (diagram labels), further surface descriptions cannot cross the evidence threshold set in [`../CONTRIBUTING.md`](../CONTRIBUTING.md).
+### Architecture 3 · Formulaic/operational notation or message-free table generation (Explicit rivals)
+- **Formulaic / operational register ([Blue-Sky 06](ideas/blue_sky/INSTRUCTIONS.md)):** Pharmaceutical operations, recipe templates, humoral tallies, or astronomical tables may naturally exhibit higher local repetition and weaker narrative word-order gain than the `BFM` chronicles and legal texts used so far. Step 1 tests this directly.
+- **Constructed nomenclature or message-free scribal fabrication (`N2`, `G9`):** A combinatorial workshop table or learned generator can share surface morphology with Architecture 1 while carrying zero natural-language plaintext. Equal-parameter `G9`/`N2` controls in `Study 3.5` and decoy false-discovery tests on the solver ladder guard directly against mistaking table structure for a message.
 
 ---
 
-## 5. Prioritised roadmap for the next phase
+## 4. Disciplined pause on whole-word surface probes (with exemptions)
 
-All work below must follow [`../AGENTS.md`](../AGENTS.md) and [`../CONTRIBUTING.md`](../CONTRIBUTING.md): **end-to-end automated execution using existing digital sources with zero human annotators or adjudicators**, automatic abstention on ambiguous alignments, frozen protocols committed prior to V2 development runs, strict preservation of [V2 sealed folios](program/SEALED_V2.md), and two byte-identical passes on the locked CPython 3.12.3 stack.
+The `D1`–`D3` → `M1` → `M2` → `M3` → `U1` → `U2` → `U3` → `C1` sequence (`#20`–`#28`) resolved several concrete checks, but five consecutive studies chased a small Currier B distance-two edge contrast already noted in `L16`–`L17` (amounting to ~10 word pairs under `M3`'s strictest control). Further standalone whole-word entropy, lag, or unsupervised BPE probes on `H` prose should **pause**, subject to two narrow exemptions and a standing stopping rule:
 
-### Priority 0 · Consolidate open draft work and update the constraints ledger
-1. Complete independent review, revision, sequential retargeting, and merger of the open stack (`#22`, `#24`–`#29`) and standalone prior-work crosswalk (`#23`) onto `main`.
-2. Append a concise, sourced addendum to [`program/LEDGER.md`](program/LEDGER.md) recording the validated `D1`–`D3`, `M1`–`M3`, `U1`–`U3`, `C1`, and `V0` constraints alongside their exploratory caveats, so all subsequent protocols cite a single canonical baseline.
-
-### Priority 1 · Sub-token payload isolation and the "Study 3.5 / Study 4" recoverability gate
-Attack Architecture 1 and Architecture 2 directly rather than measuring whole tokens:
-
-1. **Stage 1A — Boundary-conditioning & core-projection diagnostic (V2 development prose):**
-   - Test a predeclared decomposition of each token into boundary/line-conditioned framing (line-initial opener, seam-coupled onset predicted from `previous last`, self-delimiting closer / line-final marker) versus residual interior core (`gallows` / medial skeleton).
-   - *Discrimination question:* Once predictable boundary/line-edge variation is conditioned out or stripped, does the residual core stream exhibit higher cross-token mutual information, altered repeat ratios, or tighter lexical recurrence than matched draws from a `G9`-style learned generator and column-shuffled controls?
-   - *Kill / stop rule:* If every predeclared core projection behaves indistinguishably from `G9`-style / Markov controls fitted on the same training folds, stop heuristic stripping and move directly to Stage 1B/1C.
-
-2. **Stage 1B — Composite forward benchmark ("Study 3.5"):**
-   - Implement the exact missing hand-operable cipher family identified in `simulation/REPORT.md` and checkpoint 37: compact plaintext units (Latin, Old French, and consonant-focused medieval Hebrew/Arabic comparators) mapped to core slots, combined with productive `K2`-style framing, within-line `last → first` seam selection, line-end closer enrichment, and lag-1 vertical line-opening avoidance.
-   - Score on the full 19-component Study 3 held-out battery **plus** checkpoint 37's vertical line-opening ratio, alongside a V2-safe `G9` implementation as the learned message-free comparator.
-
-3. **Stage 1C — Synthetic key-recovery gate (Mandatory gate before any Voynich Study 4 search):**
-   - Build a variational / HMM / finite-state transducer solver that marginalises over framing/space rules to recover plaintext character sequences.
-   - Test it strictly on **synthetic known-plaintext challenges** generated by Stage 1B at Voynich stratum sizes (`11k` and `23k` tokens) with realistic ~`2%` glyph/space transcription noise (`L42`), plus language decoys and `G9` non-semantic decoys.
-   - **Strategic decision rule:**
-     - *If synthetic recovery succeeds* (e.g. passes predeclared character/lemma accuracy and cleanly separates true plaintext from language and `G9` decoys): advance the solver to a frozen V2 development run on Currier A and B.
-     - *If synthetic recovery fails* even when the true generative family is given to the solver: **we will have proved quantitatively that camouflage strong enough to match the Voynich signature pushes 35k-token prose below text-only unicity/recoverability.** In that event, halt blind prose cryptanalysis immediately and concentrate resources on crib-assisted recovery (Priority 2).
-
-### Priority 2 · Narrow spatial label and crib-anchor track (`L*` records + `Voynichese` XML)
-In historical decipherment, standalone labels bypass prose syntax and supply external referential constraints:
-- **Empirical opening (`L10`):** Unlike prose (`P`), label records (`L*`) show **no significant predecessor edge coupling**—consistent with standalone nouns or names written without continuous line-carry state.
-- **Why V0 (`#29`) does not block this:** Provisional `V0` stopped a *whole-page herbal green-mask pairing* design (`9` disjoint pairs vs `37` needed for 80% power). It also verified the public availability and Apache-2.0 licence of the `Voynichese` spatial transcription archive (`vp.zip`, 225 XML files with word bounding boxes). We do **not** need a costly full-manuscript visual atlas to test label cribs.
-- **Two-stage execution:**
-  1. *Stage 2A — Automated V2-safe coordinate registration audit:* Precommit a local XML-to-Yale-PDF alignment check on V2-eligible development faces. Verify bounding-box registration by ink concentration against shifted-box nulls, cross-check label text against `H` and `ZL` `L*` records, and **abstain automatically** on any misaligned page, uncertain reading, or visually ambiguous multi-object region (`../AGENTS.md`).
-  2. *Stage 2B — Constrained paradigm / crib tests:* Focus on structured, bounded referent domains—zodiac/astronomical medallions and star sectors (comparing against Latin/Romance marginalia clues noted in `PLAN.md`), pharmaceutical container rows vs botanical part labels (`radix`, `folium`, `flos`, `semen`, vessel terms)—across medieval Latin, French, Occitan, Italian, Hebrew, and Arabic technical lexicons. Score fixed structural correspondences (length constraints, recurring consonant/core skeletons, cross-folio label reuse on repeated visual motifs) against permutation nulls and equal-size decoy lexicons. If eligible V2-safe label counts lack statistical power on synthetic planted cribs, publish the power ceiling and stop.
-
-### Priority 3 · Bounded genre and operational-grammar check (Pre-gate to heavy dictionary work)
-Before committing engineering effort to the multi-witness manuscript dictionary stages in [`hebrew/PROPOSAL.md`](hebrew/PROPOSAL.md) (such as BL Add MS 89788 or *Sefer ha-Shimmush* lemma alignment):
-- Run one inexpensive genre-calibration study comparing Currier B (specifically Stars/Recipes and Herbal prose) against **formulaic medieval recipe, herbal-entry, and tabular registers** (Latin, Old French, Hebrew, Arabic) and a frozen small-role operational grammar ([Blue-Sky 06](ideas/blue_sky/INSTRUCTIONS.md)).
-- *Decision value:* Determines how much of Wall 2 (repeat tolerance and low whole-word order gain) can arise from formulaic/tabular register structure versus cipher homophony, sharpening the language model priors needed in Priority 1C.
+1. **Exemption 1 — Calibration statistics scored *inside* forward benchmarks:** Scoring `C1`'s context-choice accuracy and `U2`'s alphabet/vocabulary-matched `BPE50` unseen-word gain on `Study 3.5` synthetic outputs is part of forward-model evaluation, not a new surface probe ([backlog direction 1](ideas/BACKLOG.md#1-does-french-keep-its-context-choice-score-under-hand-operable-ciphers)).
+2. **Exemption 2 — One `ZL 3b` transcription check on Currier B lag-2:** Recompute the `M1`/`M2` Currier B distance-two contrast once on the already-fetched `ZL 3b` transliteration ([backlog direction 2](ideas/BACKLOG.md#2-re-check-the-currier-b-distance-two-pattern-on-zl-before-any-more-control-work)), reporting both percentage points and `O/E` with resampling spreads, solely to close that thread.
+3. **Stopping rule for post-hoc chains ([backlog standard D](ideas/BACKLOG.md#proposed-method-standards)):** Any pattern noticed post hoc gets at most **one** bounded exploratory follow-up; further follow-ups require either a growing effect size or replication on an independent transliteration.
 
 ---
 
-## 6. Summary decision matrix
+## 5. Sequenced, gated roadmap (single-laptop budget)
 
-| Research line | Current status | Next action |
-|---|---|---|
-| Stack `#22`–`#29` & `#23` | Open drafts (`#20`, `#21`, `#30` merged) | Review, retarget sequentially, merge to `main`, update `LEDGER.md` |
-| Keyless whole-word n-gram / lag / BPE probes | Diminishing returns (`M1`–`C1` complete) | **Pause**; do not add further surface-only whole-token variants |
-| Sub-token camouflage cipher + synthetic solver (`Study 3.5 / 4`) | Untested synthesis of Study 3 + ckpt 37 + `U3` | **Priority 1:** build composite benchmark & run synthetic recoverability gate |
-| Spatial diagram-label cribs (`L*` + `vp.zip`) | Archive verified in `#29`; registration untested | **Priority 2:** run V2-safe automated box-registration gate, then bounded label-crib power/matching tests |
-| Formulaic recipe / tabular genre & Blue-Sky 06 | Untested (prior controls used narrative/legal prose) | **Priority 3:** run bounded genre/grammar check before any heavy dictionary extraction |
-| Multi-agent Round 2 ([`rounds/02/PROPOSAL.md`](program/rounds/02/PROPOSAL.md)) | Discussion draft | Hold until `LEDGER.md` includes `#20`–`#29` and Priority 1C establishes recoverability bounds |
-| Full digital manuscript atlas | Evaluated in discussion | **Defer**; limit visual engineering strictly to what Priority 2A requires |
+All work must follow [`../AGENTS.md`](../AGENTS.md), [`../CONTRIBUTING.md`](../CONTRIBUTING.md), and [`../RESEARCH_SCOPE.md`](../RESEARCH_SCOPE.md): **100% remote automated execution with zero human annotators or adjudicators**, automatic abstention on ambiguous alignments, frozen protocols committed before scoring, strict [V2 exclusions](program/SEALED_V2.md), explicit wall-clock/memory budgets on the project's single laptop ([backlog standard I](ideas/BACKLOG.md#proposed-method-standards)), and two byte-identical passes on CPython 3.12.3.
 
-[Research map](README.md) · [French plan](PLAN.md) · [Hebrew proposal](hebrew/PROPOSAL.md) · [Constraints ledger](program/LEDGER.md) — Flo's Lobster
+**Steps 1, 2, and 3 are independent and may run in parallel once Step 0 freezes the baseline.**
+
+### Step 0 · Ledger consolidation, report clean-ups, and V2 holdout preregistration
+1. **Complete open post-stack housekeeping:** resolve [issue `#32`](https://github.com/lobsterflo/voynich-manuscript/issues/32) (record `M1` and `M2` in `program/LEDGER.md` on both percentage-point and `O/E` scales with caveats), [issue `#35`](https://github.com/lobsterflo/voynich-manuscript/issues/35) (`U2`/`U3` report clarifications; `#33` is already closed via `#37`), and append concise ledger entries for `D1`–`D3`, `M3`, `U1`–`U3`, `C1`, and `V0`. Freeze that updated ledger as the target list for `Study 3.5`.
+2. **Preregister the single confirmatory role of V2 held-out folios ([backlog direction 11](ideas/BACKLOG.md#11-decide-now-what-the-held-out-folios-are-for)):** state in outline now how `SEALED_V2.md` will be spent—specifically, reserving held-out groups for **one final confirmation test** (for example, requiring a key recovered on V2 development folios to yield held-out plaintext beating the decoy distribution by a prespecified margin, plus any held-out label confirmation)—so holdout budget is never spent on intermediate tuning or diagnostics.
+
+### Step 1 · Genre-matched French corpus and operational-grammar check (pulled forward)
+- **Why first ([backlog direction 8](ideas/BACKLOG.md#8-a-genre-matched-french-plaintext-corpus)):** Previous French controls (`BFM` chronicles, customary law, narrative prose) do not match the herbal, astronomical, and recipe-like registers of MS 408. Pulling the genre check forward is cheap and produces a **licensed medieval French medical, herbal, astronomical, or recipe corpus** to serve as primary plaintext in Steps 2 and 4 (with genre-matched Latin as main comparator and `M1` languages as decoys), while also serving as a pre-gate before any heavy multi-witness dictionary work in [`hebrew/PROPOSAL.md`](hebrew/PROPOSAL.md).
+- **Test:** Score Currier B (Stars/Recipes and Herbal prose) against formulaic medieval recipe/herbal/tabular registers and a frozen small-role operational grammar ([Blue-Sky 06](ideas/blue_sky/INSTRUCTIONS.md)) on repeat rate, bigram gain, `C1`, and `U2` metrics to measure how much of Wall 2 register structure alone explains.
+- **Gate:** Licensed, redistributable (or hash-pinned reproducible per `../CONTRIBUTING.md`) genre-matched French and Latin corpora verified and committed.
+
+### Step 2 · Five-rung synthetic recoverability ladder and decoy false-discovery calibration
+- **Why before `Study 3.5` ([backlog direction 7](ideas/BACKLOG.md#7-a-recoverability-ladder-before-any-composite-cipher)):** Testing a variational / HMM / finite-state transducer solver first on a complex composite cipher confounds solver weakness with cipher strength (`../AGENTS.md`). Building a **5-rung ladder** at Voynich stratum sizes (`~11k` and `~23k` tokens) with `~2%` transcription/space noise (`L42`, `transliteration/REPORT.md`) establishes positive controls first and maps the recoverability curve across camouflage levels:
+  1. **Rung 1:** monoalphabetic substitution;
+  2. **Rung 2:** homophonic substitution;
+  3. **Rung 3:** verbose substitution, 1–2 letters per token (Study 3 `C1`–`C3` / `PLAN.md` `F1`, including vowel-reduced variants);
+  4. **Rung 4:** space-decoupled / re-cut letter streams (Architecture 2, [issue `#16`](https://github.com/lobsterflo/voynich-manuscript/issues/16));
+  5. **Rung 5:** verbose substitution with productive framing and line mechanics (Architecture 1).
+- **Mandatory decoy false-discovery check ([backlog standard H](ideas/BACKLOG.md#proposed-method-standards)):** Run the identical solver with French language priors on **non-French and message-free decoys** (`G9` output, column shuffles, encrypted Latin and `M1` languages). Report the **false-discovery rate** alongside character/word recovery accuracy; a recovery counts only if it clears the decoy distribution by a prespecified margin.
+- **Compute sizing ([backlog standard I](ideas/BACKLOG.md#proposed-method-standards)):** Benchmark and record per-rung wall-clock runtime and RAM at `11k` and `23k` tokens on this laptop before freezing each rung's protocol.
+- **Gate & interpretation rule:** The solver must pass Rungs 1–3 and reject decoys before outcomes on Rungs 4–5 carry weight. If Rungs 1–3 pass and Rung 5 fails under a verified runtime budget, that provides **calibrated evidence that productive framing makes text-only recovery intractable at Voynich scale for this solver class**—redirecting effort toward crib-assisted recovery (Step 6) without overclaiming mathematical impossibility across all conceivable solvers.
+
+### Step 3 · Word-box scan registration (`voynichese_data.zip`) and physical line-mechanics tests
+- **Maintainer decision in place (19 December 2026, `../AGENTS.md`, [backlog direction 5](ideas/BACKLOG.md#5-imagetext-association-can-only-work-within-a-page)):** `voynichese_data.zip` (`225` XML files, Apache 2.0, documented in [`V0`](visual_feasibility/README.md) `#29`) is approved as a geometric data input, subject to: (i) adding PyMuPDF to the locked `uv.lock` / `requirements.txt` environment first; (ii) applying V2 exclusions before opening page-level entries; (iii) automatic ink-concentration registration against Yale scans, abstaining wherever boxes misalign; (iv) using XML text solely to align loci with `H`, skipping disagreements; and (v) committing the exact archive under `../CONTRIBUTING.md` once used.
+- **Why start with line mechanics before labels:** Linking words to drawn objects is ambiguous; checking x-coordinates of consecutive prose lines is direct, tests Architecture 1's physical-mechanics assumption, and validates the registration pipeline cleanly:
+  1. **[Issue `#9`](https://github.com/lobsterflo/voynich-manuscript/issues/9):** Does checkpoint 37's vertical line-opening avoidance track physical x-alignment on indented/shifted lines (automated via word boxes, with zero human annotators)?
+  2. **[Follow-Up 2](ideas/FOLLOW_UPS.md):** When lines shift horizontally, does cross-line glyph influence follow physical vertical proximity or logical token index?
+- **Gate:** Registration check passes against shifted-box nulls with bounded abstention rate.
+
+### Step 4 · Narrow Round 2 framing brief and Composite Forward Benchmark ("Study 3.5")
+- **Optional narrow Round 2 input ([backlog direction 10](ideas/BACKLOG.md#10-a-round-2-brief-limited-to-framing-mechanisms)):** Keep general Round 2 on hold, **except** for a narrow brief asking informed generators (seeing only the Step 0 ledger, blind to `STRATEGY.md` and `BACKLOG.md`) for concrete fifteenth-century hand-operable framing habits (prefixes, closers, line-openers) so `Study 3.5` tests independently proposed mechanisms alongside `PLAN.md` `F1` + `K2`.
+- **Fold core/frame decomposition into family definitions:** Because `U1`–`U2` showed unsupervised merges do not isolate payload units, avoid open-ended heuristic stripping (`Stage 1A` folded in here): allow at most 2–3 predeclared ledger decompositions (`L3` endings, `L8` space flanks, `L18`–`L19` line edges) scored identically on controls, or treat core-vs-frame directly as the `Study 3.5` generative specification.
+- **Anti-flexibility & A/B single-core discipline ([backlog direction 9](ideas/BACKLOG.md#9-currier-a-and-b-as-a-built-in-test-of-the-main-cipher-candidate), [standard G](ideas/BACKLOG.md#proposed-method-standards)):**
+  - Reuse Study 3's harness under a strict configuration cap sized for one laptop.
+  - Freeze the parameter space and record parameter counts before scoring; fit on fit-set statistics only; evaluate on the held-out Study 3 battery **plus** checkpoint 37 vertical avoidance, `C1` context choice, and matched `U2` block gain.
+  - Give message-free comparators (`G9` fitted on V2 development folds per `EXTERNAL_CONTROLS.md`, and `N2`) the **same number of adjustable parameters**.
+  - **Currier A/B single-core requirement:** require candidate cipher families to fit Currier A and B using **one shared core mapping and two framing parameter sets**.
+  - **Predeclared asymmetry:** Failure prunes the cipher family; success shows only generative sufficiency (which an equally flexible `G9` variant may also achieve), passing survivors to Step 5.
+
+### Step 5 · Calibrated solver test on surviving composite families and V2 development prose
+- Apply the Step 2 solver (having cleared Rungs 1–3 and decoy FDR gates) to synthetic challenges drawn from `Study 3.5`'s surviving families (Rung 5), using French as primary language model, Latin as main comparator, and `G9`/shuffles as decoys, run on both `H` and `ZL 3b` (`PLAN.md` Study 4).
+- **Gate:** Only if synthetic recovery on the `Study 3.5` family beats all decoys within the laptop compute budget does a frozen V2 development run on Currier A and B proceed, including the blinded cross-provider LLM judge calibration specified in `PLAN.md` Study 4 (under the 19 December 2026 external-upload rules in `../AGENTS.md`).
+
+### Step 6 · Support-gated diagram-label and crib track (`L*` records + registered word boxes)
+- **Mandatory support & holdout gate first ([backlog direction 5](ideas/BACKLOG.md#5-imagetext-association-can-only-work-within-a-page)):** `V0` linked only `20` single-panel development faces with label records across `16` physical groups (`visual_feasibility/results.json`). Before building any object-linking or lexicon-matching code:
+  1. Count V2-safe development label support by referent domain (zodiac/astronomical sectors, pharmaceutical containers, botanical parts) from transcription metadata alone;
+  2. Query **aggregate counts only** through the approved V2 API to check whether key domains (such as zodiac medallions) lie predominantly in V2 held-out groups—if so, reserve them strictly for Step 7 confirmation rather than development;
+  3. Run a synthetic planted-crib power calculation on the eligible development counts, and **stop immediately** if support cannot power falsifiable discrimination.
+- **Pre-frozen expectations (`PLAN.md` Study 5):** If development support passes power, freeze expected French (and comparator Latin/Romance/Mediterranean) domain vocabularies, length constraints, and cross-folio motif-reuse predictions **before** scoring correspondences against permutation nulls and equal-size decoy lexicons.
+
+### Step 7 · Single preregistered V2 holdout confirmation
+- Executed **only** upon explicit maintainer authorisation after a candidate key or label-anchored mapping passes all V2 development and decoy false-discovery gates in Steps 5 or 6, evaluated once against the confirmation criteria fixed in Step 0 (`SEALED_V2.md`).
+
+---
+
+## 6. Summary sequence and gates
+
+| Step | Work item | Primary inputs / lineage | Gate before advancing |
+|---|---|---|---|
+| **0** | Ledger addendum for `#20`–`#29` (`#32`), `#35` fixes, `ZL` lag-2 check, and V2 holdout preregistration | Merged `#19`–`#29`, `program/LEDGER.md`, `SEALED_V2.md` | Updated ledger frozen; V2 confirmation rule written |
+| **1** *(parallel)* | Formulaic/recipe genre check & licensed genre-matched French/Latin corpus | `PLAN.md`, `M1` (`#21`), [Blue-Sky 06](ideas/blue_sky/INSTRUCTIONS.md) | Licensed medical/herbal/recipe corpora verified & committed |
+| **2** *(parallel)* | 5-rung synthetic recoverability ladder (`11k`/`23k`, `2%` noise) + decoy FDR calibration | `PLAN.md` Study 4, `C1`–`C3`, `#16`, `G9` (`#23`) | Rungs 1–3 recovered; decoy FDR bounded; per-rung laptop runtime sized |
+| **3** *(parallel)* | Lock PyMuPDF; `voynichese_data.zip` scan registration; automated `#9` & Follow-Up 2 | `V0` (`#29`), 19 Dec `AGENTS.md` decision, `#9` | Box registration beats shifted nulls; automatic abstention verified |
+| **4** | Narrow Round 2 framing brief + `Study 3.5` composite benchmark (shared A/B core, equal-parameter `G9`) | `PLAN.md` `F1`, Study 3, ckpt 37, `C1`, `U2` | Frozen parameter count; held-out battery + A/B single-core fit evaluated |
+| **5** | Solver on surviving `Study 3.5` families (`H` & `ZL 3b`), then V2 development prose | Step 1 corpus, Step 2 solver, Step 4 survivors | Beats `G9`/shuffle/wrong-language decoys on synthetic Rung 5 first |
+| **6** | V2-safe label domain support count, planted-crib power gate, pre-frozen French/comparator cribs | `L10`, `PLAN.md` Study 5, Step 3 word boxes | Development domain counts clear planted-crib power threshold |
+| **7** | Confirmatory test on sealed V2 held-out groups | `SEALED_V2.md`, Step 0 confirmation protocol | Maintainer holdout authorisation + Step 5/6 development pass |
+
+*Related records:* [Research scope](../RESEARCH_SCOPE.md) · [Research map](README.md) · [French plan](PLAN.md) · [Ideas backlog](ideas/BACKLOG.md) · [External controls](EXTERNAL_CONTROLS.md) · [Constraints ledger](program/LEDGER.md) — Flo's Lobster
