@@ -55,15 +55,17 @@ The score does not change under a consistent relabelling of letters.
 
 ### 3. Is H's compressibility partly a transcription artefact?
 
-**Source:** U1 ([#25](https://github.com/lobsterflo/voynich-manuscript/pull/25), open).
+**Source:** [U1](../unit_sensitivity/README.md); the [#25 review](https://github.com/lobsterflo/voynich-manuscript/pull/25#issuecomment-7872613304).
 
 **The finding:** with 50 learned within-word merges, Currier B shrinks to 42.8% of its EVA length. That is less than every reference panel; the French, Latin, Arabic and Hebrew panels the report quotes retain 63.0–77.6%. EVA writes some single glyphs (ch, sh, arguably iin and ee) as letter sequences, which creates frequent pairs by construction.
 
-**Idea:** repeat the retention comparison with those glyphs grouped first, using U1's fixed grouping arms. Low priority.
+U1's own fixed arms size part of the effect: grouping ch and sh alone shortens B to 92.2% of its EVA length, and the extended grouping (cth, ckh, cph, cfh, iin, ch, sh, in, ee) to 82.3%. Relative to that grouped baseline, BPE50's 42.8% is roughly 52%: still below every reference, but the gap shrinks from 20–35 points to about 11–26. This is arithmetic only.
+
+**Idea:** run the learned merges on the grouped text and compare retention directly. Low priority.
 
 ### 4. A learned generator as a negative control
 
-**Source:** external controls note ([#23](https://github.com/lobsterflo/voynich-manuscript/pull/23), open).
+**Source:** [external controls note](../EXTERNAL_CONTROLS.md) (#23).
 
 **What G9 is:** a generator from JF10R's implementation that learns from observed words and produces new forms with no message. The note's reuse checklist describes how to fit it on V2 development data only.
 
@@ -90,6 +92,7 @@ These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING
 - **C. Uncertainty on every headline contrast,** not only on some of the statistics in a table. M1 gave spreads for repeats and bigram gain but none for the edge excesses that motivated M2 and M3. Prefer ranges that recompute the expectation in each resample. M3's group-resampling range keeps the expectation fixed and so understates uncertainty somewhat ([#24 review](https://github.com/lobsterflo/voynich-manuscript/pull/24#issuecomment-7872426960)).
 - **D. A stopping rule for post-hoc chains.** An observation noticed after inspection gets one exploratory follow-up. Further follow-ups happen only if the effect grows, or replicates on an independent transcription. The chain D3 → M1 → M2 → M3 → U1 spent five studies on an effect that ledger L16–L17 had already recorded. Under M3's strictest control it came to about ten word pairs.
 - **E. Say in advance what an uninformative control does to a decision.** M3's protocol required positive residuals "in all four informative arms", but its check treats an arm that moves too few words as failing the lead. Here the outcome was the same either way. A protocol should state whether such an arm blocks a lead or is set aside ([#24 review](https://github.com/lobsterflo/voynich-manuscript/pull/24#issuecomment-7872426960)).
+- **F. Treat external results by scribal hand like section results.** [AGENTS.md](../../AGENTS.md) bars external page-, section- and quire-level results from designing, tuning or screening tests. External results broken down by scribal hand are the same kind of subgroup. The [external controls note](../EXTERNAL_CONTROLS.md) cites hand-level results for a retrospective comparison only, which is fine, but the rule should name hands explicitly ([#23 review](https://github.com/lobsterflo/voynich-manuscript/pull/23#issuecomment-7872506918)).
 
 ## Tracked as issues
 
