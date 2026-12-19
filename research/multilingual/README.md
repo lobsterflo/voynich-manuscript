@@ -41,7 +41,7 @@ These are small, heterogeneous convenience panels. Fixed-score bootstrap ranges 
 
 ## Reproduction
 
-Use the locked CPython 3.12.3 environment with requirements.txt and NumPy 2.4.6. Standard library Unicode version pinned by manifest. The default cache is `../research-notes/multilingual/` relative to the repository root, not tracked. Raw source texts are not in Git. From the repository root:
+Use the locked CPython 3.12.3 environment with requirements.txt and NumPy 2.4.6. Standard library Unicode version pinned by manifest. The source texts are tracked in [`sources/`](sources/) ([provenance and licences](sources/LICENSE.md)); before 19 December 2026 they were kept outside Git. The frozen importer reads them from `../research-notes/multilingual/`, relative to the repository root, so copy them there first. From the repository root:
 
 ```bash
 set -eu
@@ -51,13 +51,15 @@ $p -I -B "$d/validate.py"
 $p -I -B "$d/validate.py" --tables | sed '${/^$/d;}' > "$out/tables.md"
 cmp "$out/tables.md" "$d/TABLES.md"
 $p -I -B "$d/run.py"
-# First-time public source retrieval if required (network); stop on any revision mismatch:
-$p -I -B "$d/sources.py" --fetch
+# Copy the tracked source texts to where the frozen importer reads them, then verify them against the manifest:
+mkdir -p ../research-notes/multilingual
+cp "$d"/sources/alc.zip "$d"/sources/book*.json ../research-notes/multilingual/
 $p -I -B "$d/sources.py"
+# Alternative: re-fetch from the providers (network) with "$p -I -B $d/sources.py --fetch"; it stops on any mismatch.
 # Authorised V2 custodian only; never recreate or substitute private inputs:
 for i in 1 2; do $p -I -B "$d/run.py" --development > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"
 cmp "$out/1.json" "$d/results.json"
 ```
 
-Inventory inspected from the same URLs as the fetch helper; source reader checks edition, hashes and counts. Use an archived byte-equivalent edition on upstream drift. Fixtures, D3 count reconciliation, relabelling, 25 panels and 125 distance rows checked. Two same-platform processes produced SHA-256 `1d6c137741b080d67de0b50535d028c48d01e381060cbed9a9188c40ec2bb877`; repeated execution is not independent replication. Compare counts and source hashes exactly across platforms and floats within 1e−8 excluding platform metadata. `script` identifies preview_v2.py, `adapter` run.py. No previous study regenerated.
+Inventory inspected from the same URLs as the fetch helper; source reader checks edition, hashes and counts. If a provider revises a text, use the tracked copies in `sources/`. Fixtures, D3 count reconciliation, relabelling, 25 panels and 125 distance rows checked. Two same-platform processes produced SHA-256 `1d6c137741b080d67de0b50535d028c48d01e381060cbed9a9188c40ec2bb877`; repeated execution is not independent replication. Compare counts and source hashes exactly across platforms and floats within 1e−8 excluding platform metadata. `script` identifies preview_v2.py, `adapter` run.py. No previous study regenerated.
