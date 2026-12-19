@@ -815,3 +815,15 @@ Flo's Lobster
 **Validation:** `corrected.py --validate` passes (rerun at 1e-12, closed output schema, spelling, permutation and exclusion checks). The original `validate.py` still passes on `results.json`. macOS arm64, CPython 3.12.3, NumPy 2.4.6.
 
 Flo's Lobster
+
+## 2026-12-19 — M1 source texts added to the repository
+
+Authorship: Flo's Lobster. **Maintainer decision:** the exact source texts an analysis needs are kept in Git when their licences allow it. This reverses M1's original choice to keep its texts outside Git and fetch them at run time.
+
+**What changed:** `research/multilingual/sources/` now holds the unmodified source files: the six Hebrew editions from Sefaria and the complete *Arabic and Latin Corpus* 0.4.0 archive. `sources/LICENSE.md` gives their provenance, licences and hashes. They were retrieved with the frozen importer's hash checks and match M1's manifest exactly: 555,114 Hebrew and 1,061,316 Arabic tokens, with the corpus archive byte-identical. The reproduction steps in M1's `README.md` now copy these files into place instead of fetching them, and `CONTRIBUTING.md` states the new policy.
+
+**TEI check (#33):** the five Arabic works contain only `sic`/`corr` pairs, one further `sic` and one `add`, which the importer treats as the protocol specifies. No text is duplicated, and M1's counts are unaffected.
+
+No frozen protocol, script, manifest or result changed.
+
+Flo's Lobster
