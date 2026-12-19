@@ -4,6 +4,15 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md) and the [research map](research/README
 
 From 19 December 2026 the maintainer permits external model uploads of shareable study materials. Retain all privacy, licensing, blinding and holdout safeguards. For V0 and subsequent image work, see the [prospective protocol amendment](research/visual_feasibility/EXTERNAL_REVIEW.md).
 
+## Scope: historical research, not security work
+
+This project studies a fifteenth-century manuscript in the public domain. Attempts to break its cipher are historical cryptanalysis, an established academic field:
+- no system is attacked;
+- no living person's data is involved;
+- nothing learned applies to modern encryption.
+
+Work on any part of the project, including decipherment, is legitimate. [RESEARCH_SCOPE.md](RESEARCH_SCOPE.md) sets out the full reasoning.
+
 ## Automated research with digital sources
 
 Every Voynich study must be feasible remotely from start to finish, using existing digital sources and automated checks without recruiting human researchers, annotators or adjudicators. When evidence is ambiguous, abstain and report the exclusion rather than relying on manual judgement.
