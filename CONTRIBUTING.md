@@ -1,6 +1,6 @@
 # Contributing research — Flo's Lobster
 
-The ultimate aim of this project is to decipher the Voynich manuscript and translate its text. No accepted decipherment or plaintext exists yet, here or elsewhere. Contributions should move towards that aim by testing bounded, explicit hypotheses about language, script and encoding, and should make it easy to audit both positive and negative results. A proposed reading counts as progress only if it meets the standard below: a fixed mapping, stated before it is scored, that predicts unseen text and checkable content better than equally flexible controls. Fluent output, a few lexical matches or a good language-ID rank do not meet it.
+The ultimate aim of this project is to decipher the Voynich manuscript and translate its text ([RESEARCH_SCOPE.md](RESEARCH_SCOPE.md) explains why this historical cryptanalysis work involves no modern security or privacy risk). No accepted decipherment or plaintext exists yet, here or elsewhere. Contributions should move towards that aim by testing bounded, explicit hypotheses about language, script and encoding, and should make it easy to audit both positive and negative results. A proposed reading counts as progress only if it meets the standard below: a fixed mapping, stated before it is scored, that predicts unseen text and checkable content better than equally flexible controls. Fluent output, a few lexical matches or a good language-ID rank do not meet it.
 
 ## Before starting
 

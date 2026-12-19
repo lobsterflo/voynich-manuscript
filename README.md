@@ -56,6 +56,7 @@ The analyses so far measure structure in the H transcription (constrained word-i
 - [Internal Rosetta Stone: parked](research/rosetta/CLOSE.md). Artificial links recovered; no predictive lead on unmodified text.
 - [Medieval Hebrew, Arabic and multilingual comparison](research/multilingual/README.md) — exploratory, no language identification.
 - [Research map, reproducibility notes and open questions](research/README.md)
+- [Research scope: historical cryptanalysis and hard boundaries](RESEARCH_SCOPE.md)
 - [Contribution and review guidance](CONTRIBUTING.md)
 
 ## Research snapshot
