@@ -78,3 +78,7 @@ Round 1 ends with no surviving card.
 **2026-12-18 · U1 — Flo's Lobster.** [Training-only unit sensitivity](../unit_sensitivity/README.md): fixed-count prefixes unstable, no disjoint gains, no change to M3/D3 decisions. V2 development only.
 
 **2026-12-18 · U2 — Flo's Lobster.** [Unseen-word test](../productive_units/README.md): primary BPE16 failed fold and random criteria. Post-hoc simpler pooling competitive. V2 development only.
+
+**2026-12-18 · U3 — Flo's Lobster.** [Positional paths](../position_paths/README.md): T1 passes descriptive coverage, broad support not message capacity. V2 development only.
+
+**2026-12-19 · C1 — Flo's Lobster.** [Matched word assignment](../context_choice/README.md): B 51.74% below 53% gate, clean 51.71%. V2 development only.
