@@ -1,0 +1,1924 @@
+{
+  "author": "Flo's Lobster",
+  "engine": "944745ef3ad777750ff31721c87ef85fb940e7e3800f4e75d22e85d57f3f48f8",
+  "filter": "a0125fa6818586c41dbc9be860545c970cc783511f15307aa670307ade1dc3bd",
+  "manifest": "1c60d385f2d6385515991e2d957740892ffc447940314f4c1a8cfcd0fccec260",
+  "numpy": "2.4.6",
+  "panels": {
+    "A": {
+      "H": {
+        "scores": {
+          "R": {
+            "token_bits": 39040.66590263574,
+            "type_bits": 37149.09097088025
+          },
+          "S": {
+            "token_bits": 36556.058151426594,
+            "type_bits": 34842.24090879651,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 278,
+            "last": 236,
+            "middle": 242,
+            "roles": 415,
+            "token_bits": 35862.383427548164,
+            "training": 110244,
+            "triples": 423,
+            "type_bits": 34209.8769423448,
+            "units": 27978,
+            "wins": 5
+          },
+          "bpe50": {
+            "first": 547,
+            "last": 525,
+            "middle": 389,
+            "roles": 969,
+            "token_bits": 35936.61225018416,
+            "training": 80331,
+            "triples": 991,
+            "type_bits": 34276.353441663596,
+            "units": 20237,
+            "wins": 5
+          },
+          "rand16": {
+            "first": 233,
+            "last": 224,
+            "middle": 171,
+            "roles": 447,
+            "token_bits": 36206.44105090678,
+            "training": 109576,
+            "triples": 455,
+            "type_bits": 34554.707577970126,
+            "units": 27681,
+            "wins": 5
+          },
+          "rand50": {
+            "first": 397,
+            "last": 377,
+            "middle": 230,
+            "roles": 844,
+            "token_bits": 36211.81431261951,
+            "training": 80070,
+            "triples": 902,
+            "type_bits": 34543.67891141207,
+            "units": 20159,
+            "wins": 3
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 4338,
+          "tokens": 2231,
+          "types": 2096,
+          "unknown": 1
+        }
+      },
+      "arabic": {
+        "scores": {
+          "R": {
+            "token_bits": 92531.78953393175,
+            "type_bits": 67432.00551615428
+          },
+          "S": {
+            "token_bits": 90360.72665883579,
+            "type_bits": 65995.11967325187,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 80,
+            "last": 59,
+            "middle": 54,
+            "roles": 335,
+            "token_bits": 93478.42985259504,
+            "training": 132037,
+            "triples": 342,
+            "type_bits": 68249.67302642239,
+            "units": 33235,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 118,
+            "last": 85,
+            "middle": 65,
+            "roles": 524,
+            "token_bits": 93808.80502058037,
+            "training": 116337,
+            "triples": 539,
+            "type_bits": 68352.54819856794,
+            "units": 30035,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 74,
+            "last": 59,
+            "middle": 43,
+            "roles": 363,
+            "token_bits": 93501.42110579369,
+            "training": 131757,
+            "triples": 390,
+            "type_bits": 68231.05365742976,
+            "units": 33154,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 118,
+            "last": 71,
+            "middle": 53,
+            "roles": 550,
+            "token_bits": 93898.54906782293,
+            "training": 116101,
+            "triples": 606,
+            "type_bits": 68403.90381882782,
+            "units": 29583,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 4466,
+          "tokens": 4132,
+          "types": 2976,
+          "unknown": 0
+        }
+      },
+      "columns": {
+        "scores": {
+          "R": {
+            "token_bits": 125553.44451785901,
+            "type_bits": 123211.3092878391
+          },
+          "S": {
+            "token_bits": 117567.16113576047,
+            "type_bits": 115445.18372133121,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 506,
+            "last": 466,
+            "middle": 498,
+            "roles": 704,
+            "token_bits": 106975.32826960504,
+            "training": 146122,
+            "triples": 711,
+            "type_bits": 105107.34673390797,
+            "units": 36831,
+            "wins": 5
+          },
+          "bpe50": {
+            "first": 1044,
+            "last": 1067,
+            "middle": 1029,
+            "roles": 1728,
+            "token_bits": 108150.37195763104,
+            "training": 120308,
+            "triples": 1749,
+            "type_bits": 106244.15971588356,
+            "units": 30302,
+            "wins": 5
+          },
+          "rand16": {
+            "first": 486,
+            "last": 474,
+            "middle": 513,
+            "roles": 837,
+            "token_bits": 107370.58429646296,
+            "training": 144925,
+            "triples": 854,
+            "type_bits": 105506.31137701635,
+            "units": 36219,
+            "wins": 5
+          },
+          "rand50": {
+            "first": 846,
+            "last": 825,
+            "middle": 876,
+            "roles": 1671,
+            "token_bits": 109220.66961101406,
+            "training": 120005,
+            "triples": 1713,
+            "type_bits": 107300.14101649469,
+            "units": 30236,
+            "wins": 5
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 7534,
+          "tokens": 5895,
+          "types": 5738,
+          "unknown": 1
+        }
+      },
+      "french": {
+        "scores": {
+          "R": {
+            "token_bits": 62079.303053661555,
+            "type_bits": 42276.30489470069
+          },
+          "S": {
+            "token_bits": 59545.82877427211,
+            "type_bits": 40648.30074873379,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 37,
+            "last": 34,
+            "middle": 19,
+            "roles": 157,
+            "token_bits": 60642.634162774746,
+            "training": 121949,
+            "triples": 177,
+            "type_bits": 41262.95887819838,
+            "units": 30597,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 46,
+            "last": 44,
+            "middle": 31,
+            "roles": 264,
+            "token_bits": 60156.56402805442,
+            "training": 98304,
+            "triples": 296,
+            "type_bits": 40991.423452006486,
+            "units": 24797,
+            "wins": 1
+          },
+          "rand16": {
+            "first": 37,
+            "last": 34,
+            "middle": 12,
+            "roles": 154,
+            "token_bits": 60944.005291033296,
+            "training": 121575,
+            "triples": 178,
+            "type_bits": 41547.32062000911,
+            "units": 30349,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 61,
+            "last": 52,
+            "middle": 27,
+            "roles": 271,
+            "token_bits": 60739.90751440573,
+            "training": 98071,
+            "triples": 333,
+            "type_bits": 41462.017850713266,
+            "units": 25055,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 2898,
+          "tokens": 2735,
+          "types": 1799,
+          "unknown": 4
+        }
+      },
+      "german_ref": {
+        "scores": {
+          "R": {
+            "token_bits": 91015.58839971761,
+            "type_bits": 57168.91050772732
+          },
+          "S": {
+            "token_bits": 89361.26849191898,
+            "type_bits": 56029.5284540748,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 56,
+            "last": 67,
+            "middle": 27,
+            "roles": 200,
+            "token_bits": 91985.88957615863,
+            "training": 134362,
+            "triples": 219,
+            "type_bits": 57152.713885402154,
+            "units": 34288,
+            "wins": 1
+          },
+          "bpe50": {
+            "first": 66,
+            "last": 120,
+            "middle": 63,
+            "roles": 375,
+            "token_bits": 92094.98874277771,
+            "training": 110390,
+            "triples": 415,
+            "type_bits": 57244.662499104685,
+            "units": 28306,
+            "wins": 1
+          },
+          "rand16": {
+            "first": 65,
+            "last": 78,
+            "middle": 42,
+            "roles": 274,
+            "token_bits": 92043.11362151236,
+            "training": 133254,
+            "triples": 304,
+            "type_bits": 57399.29504025937,
+            "units": 33671,
+            "wins": 1
+          },
+          "rand50": {
+            "first": 61,
+            "last": 96,
+            "middle": 51,
+            "roles": 405,
+            "token_bits": 92185.58149907776,
+            "training": 110318,
+            "triples": 471,
+            "type_bits": 57485.93796526079,
+            "units": 28880,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 3216,
+          "tokens": 3953,
+          "types": 2342,
+          "unknown": 2
+        }
+      },
+      "german_rem": {
+        "scores": {
+          "R": {
+            "token_bits": 73043.38397378693,
+            "type_bits": 54350.018774170225
+          },
+          "S": {
+            "token_bits": 71879.56630407515,
+            "type_bits": 52877.15251777348,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 92,
+            "last": 103,
+            "middle": 51,
+            "roles": 248,
+            "token_bits": 74650.00809251415,
+            "training": 118112,
+            "triples": 265,
+            "type_bits": 54587.96244660887,
+            "units": 30159,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 127,
+            "last": 181,
+            "middle": 84,
+            "roles": 511,
+            "token_bits": 74420.40057902319,
+            "training": 96793,
+            "triples": 561,
+            "type_bits": 54382.16623690239,
+            "units": 24639,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 85,
+            "last": 89,
+            "middle": 44,
+            "roles": 288,
+            "token_bits": 73964.53367744488,
+            "training": 117636,
+            "triples": 325,
+            "type_bits": 54302.1651649301,
+            "units": 29658,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 109,
+            "last": 110,
+            "middle": 60,
+            "roles": 462,
+            "token_bits": 74053.44051174207,
+            "training": 96664,
+            "triples": 548,
+            "type_bits": 54310.47551957397,
+            "units": 24787,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 3678,
+          "tokens": 3350,
+          "types": 2375,
+          "unknown": 0
+        }
+      },
+      "hebrew": {
+        "scores": {
+          "R": {
+            "token_bits": 85341.42127464189,
+            "type_bits": 61385.53232773565
+          },
+          "S": {
+            "token_bits": 84950.16868158968,
+            "type_bits": 61056.02176538929,
+            "wins": 3
+          },
+          "bpe16": {
+            "first": 183,
+            "last": 203,
+            "middle": 174,
+            "roles": 502,
+            "token_bits": 85312.28667115145,
+            "training": 127286,
+            "triples": 511,
+            "type_bits": 61416.53375907199,
+            "units": 32093,
+            "wins": 2
+          },
+          "bpe50": {
+            "first": 230,
+            "last": 221,
+            "middle": 156,
+            "roles": 759,
+            "token_bits": 85757.4706911766,
+            "training": 109911,
+            "triples": 774,
+            "type_bits": 61880.909236895764,
+            "units": 28326,
+            "wins": 1
+          },
+          "rand16": {
+            "first": 186,
+            "last": 144,
+            "middle": 155,
+            "roles": 540,
+            "token_bits": 85895.37514369814,
+            "training": 127014,
+            "triples": 551,
+            "type_bits": 61763.26649857217,
+            "units": 31904,
+            "wins": 1
+          },
+          "rand50": {
+            "first": 239,
+            "last": 202,
+            "middle": 157,
+            "roles": 840,
+            "token_bits": 86603.12417145465,
+            "training": 109719,
+            "triples": 885,
+            "type_bits": 62178.52028936966,
+            "units": 27998,
+            "wins": 1
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 4560,
+          "tokens": 4281,
+          "types": 3005,
+          "unknown": 0
+        }
+      },
+      "hebrew_alt": {
+        "scores": {
+          "R": {
+            "token_bits": 89341.63341269198,
+            "type_bits": 63469.848868872374
+          },
+          "S": {
+            "token_bits": 88783.08625326773,
+            "type_bits": 62958.10507878807,
+            "wins": 4
+          },
+          "bpe16": {
+            "first": 187,
+            "last": 178,
+            "middle": 167,
+            "roles": 504,
+            "token_bits": 89227.28170401709,
+            "training": 127553,
+            "triples": 513,
+            "type_bits": 63211.037302545235,
+            "units": 32107,
+            "wins": 2
+          },
+          "bpe50": {
+            "first": 221,
+            "last": 215,
+            "middle": 172,
+            "roles": 771,
+            "token_bits": 89798.01585682693,
+            "training": 110481,
+            "triples": 791,
+            "type_bits": 63793.27300978576,
+            "units": 28404,
+            "wins": 1
+          },
+          "rand16": {
+            "first": 168,
+            "last": 159,
+            "middle": 144,
+            "roles": 509,
+            "token_bits": 89293.80492892933,
+            "training": 127314,
+            "triples": 531,
+            "type_bits": 63269.51580405306,
+            "units": 32131,
+            "wins": 2
+          },
+          "rand50": {
+            "first": 225,
+            "last": 202,
+            "middle": 143,
+            "roles": 829,
+            "token_bits": 90009.92209657938,
+            "training": 110232,
+            "triples": 875,
+            "type_bits": 63734.691449303195,
+            "units": 28009,
+            "wins": 1
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 4622,
+          "tokens": 4448,
+          "types": 3076,
+          "unknown": 0
+        }
+      },
+      "hebrew_fold": {
+        "scores": {
+          "R": {
+            "token_bits": 82143.7388879462,
+            "type_bits": 59051.71617164842
+          },
+          "S": {
+            "token_bits": 82696.25077500794,
+            "type_bits": 59378.420274647724,
+            "wins": 2
+          },
+          "bpe16": {
+            "first": 183,
+            "last": 197,
+            "middle": 187,
+            "roles": 505,
+            "token_bits": 84394.47145929586,
+            "training": 126292,
+            "triples": 510,
+            "type_bits": 60752.901739048844,
+            "units": 32003,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 257,
+            "last": 228,
+            "middle": 186,
+            "roles": 819,
+            "token_bits": 84804.66018986203,
+            "training": 108471,
+            "triples": 832,
+            "type_bits": 61078.53144573723,
+            "units": 27849,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 197,
+            "last": 156,
+            "middle": 162,
+            "roles": 568,
+            "token_bits": 84931.4876254037,
+            "training": 125843,
+            "triples": 582,
+            "type_bits": 61022.45048251699,
+            "units": 31686,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 226,
+            "last": 206,
+            "middle": 162,
+            "roles": 877,
+            "token_bits": 85596.22417154837,
+            "training": 108365,
+            "triples": 920,
+            "type_bits": 61382.1548115623,
+            "units": 27723,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 4560,
+          "tokens": 4275,
+          "types": 3003,
+          "unknown": 0
+        }
+      },
+      "italian_wikisource": {
+        "scores": {
+          "R": {
+            "token_bits": 58610.49364109632,
+            "type_bits": 47992.00752184469
+          },
+          "S": {
+            "token_bits": 55270.398408359026,
+            "type_bits": 45344.94891691934,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 18,
+            "last": 16,
+            "middle": 6,
+            "roles": 68,
+            "token_bits": 56321.98877869257,
+            "training": 138633,
+            "triples": 75,
+            "type_bits": 46324.884963317025,
+            "units": 34772,
+            "wins": 1
+          },
+          "bpe50": {
+            "first": 38,
+            "last": 47,
+            "middle": 14,
+            "roles": 216,
+            "token_bits": 56215.36492279016,
+            "training": 109527,
+            "triples": 231,
+            "type_bits": 46133.523161339945,
+            "units": 27693,
+            "wins": 1
+          },
+          "rand16": {
+            "first": 19,
+            "last": 17,
+            "middle": 9,
+            "roles": 110,
+            "token_bits": 56744.130277394455,
+            "training": 137892,
+            "triples": 128,
+            "type_bits": 46519.31935237198,
+            "units": 34335,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 40,
+            "last": 43,
+            "middle": 11,
+            "roles": 223,
+            "token_bits": 56085.93941373441,
+            "training": 108955,
+            "triples": 279,
+            "type_bits": 46007.992551707815,
+            "units": 27569,
+            "wins": 1
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 3686,
+          "tokens": 2537,
+          "types": 2039,
+          "unknown": 6
+        }
+      },
+      "latin_alc": {
+        "scores": {
+          "R": {
+            "token_bits": 86147.3267220563,
+            "type_bits": 63844.81868921385
+          },
+          "S": {
+            "token_bits": 82214.22602839477,
+            "type_bits": 60828.304613220054,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 36,
+            "last": 33,
+            "middle": 18,
+            "roles": 148,
+            "token_bits": 87979.56650196572,
+            "training": 159212,
+            "triples": 157,
+            "type_bits": 64756.037084042364,
+            "units": 40319,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 49,
+            "last": 69,
+            "middle": 18,
+            "roles": 261,
+            "token_bits": 88031.75227600243,
+            "training": 128752,
+            "triples": 282,
+            "type_bits": 64812.548538513525,
+            "units": 33139,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 41,
+            "last": 44,
+            "middle": 15,
+            "roles": 155,
+            "token_bits": 87580.8803652169,
+            "training": 158605,
+            "triples": 191,
+            "type_bits": 64651.03022331466,
+            "units": 40367,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 49,
+            "last": 67,
+            "middle": 18,
+            "roles": 262,
+            "token_bits": 87021.71853139573,
+            "training": 128587,
+            "triples": 315,
+            "type_bits": 64267.07149815206,
+            "units": 33119,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 3990,
+          "tokens": 3648,
+          "types": 2609,
+          "unknown": 0
+        }
+      },
+      "latin_reduced": {
+        "scores": {
+          "R": {
+            "token_bits": 39770.32350057449,
+            "type_bits": 28738.759017195174
+          },
+          "S": {
+            "token_bits": 40240.992337843454,
+            "type_bits": 28930.1862434059,
+            "wins": 2
+          },
+          "bpe16": {
+            "first": 248,
+            "last": 258,
+            "middle": 201,
+            "roles": 502,
+            "token_bits": 41058.663758162074,
+            "training": 86102,
+            "triples": 507,
+            "type_bits": 29331.056172483375,
+            "units": 21935,
+            "wins": 1
+          },
+          "bpe50": {
+            "first": 188,
+            "last": 227,
+            "middle": 158,
+            "roles": 639,
+            "token_bits": 41301.877861388435,
+            "training": 71684,
+            "triples": 665,
+            "type_bits": 29550.531817601048,
+            "units": 18552,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 216,
+            "last": 201,
+            "middle": 199,
+            "roles": 489,
+            "token_bits": 41198.48406397492,
+            "training": 85503,
+            "triples": 511,
+            "type_bits": 29474.610900336087,
+            "units": 21726,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 169,
+            "last": 182,
+            "middle": 150,
+            "roles": 590,
+            "token_bits": 41272.864200352764,
+            "training": 71494,
+            "triples": 658,
+            "type_bits": 29621.18590474735,
+            "units": 18374,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 8910,
+          "all_types": 3106,
+          "tokens": 2397,
+          "types": 1692,
+          "unknown": 0
+        }
+      },
+      "machine": {
+        "scores": {
+          "R": {
+            "token_bits": 23459.752926457804,
+            "type_bits": 18882.40370164373
+          },
+          "S": {
+            "token_bits": 19399.76255611428,
+            "type_bits": 15612.65514523783,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 12,
+            "last": 11,
+            "middle": 5,
+            "roles": 12,
+            "token_bits": 18973.78261248842,
+            "training": 179673,
+            "triples": 12,
+            "type_bits": 15275.543485864395,
+            "units": 45346,
+            "wins": 5
+          },
+          "bpe50": {
+            "first": 641,
+            "last": 636,
+            "middle": 625,
+            "roles": 641,
+            "token_bits": 19011.228811188335,
+            "training": 125709,
+            "triples": 641,
+            "type_bits": 15303.868208267155,
+            "units": 31566,
+            "wins": 5
+          },
+          "rand16": {
+            "first": 15,
+            "last": 17,
+            "middle": 9,
+            "roles": 22,
+            "token_bits": 18989.094039844378,
+            "training": 178890,
+            "triples": 22,
+            "type_bits": 15288.82922303039,
+            "units": 44666,
+            "wins": 5
+          },
+          "rand50": {
+            "first": 517,
+            "last": 509,
+            "middle": 411,
+            "roles": 578,
+            "token_bits": 19117.069840140375,
+            "training": 125472,
+            "triples": 580,
+            "type_bits": 15388.366944015434,
+            "units": 31472,
+            "wins": 5
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 7249,
+          "tokens": 1575,
+          "types": 1268,
+          "unknown": 0
+        }
+      },
+      "occitan_cometa": {
+        "scores": {
+          "R": {
+            "token_bits": 61926.599102476626,
+            "type_bits": 49942.209338864865
+          },
+          "S": {
+            "token_bits": 60601.15879426413,
+            "type_bits": 48757.22989886296,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 86,
+            "last": 87,
+            "middle": 56,
+            "roles": 261,
+            "token_bits": 61634.96218640859,
+            "training": 117181,
+            "triples": 275,
+            "type_bits": 49691.70588862856,
+            "units": 29738,
+            "wins": 1
+          },
+          "bpe50": {
+            "first": 83,
+            "last": 132,
+            "middle": 43,
+            "roles": 396,
+            "token_bits": 61842.324793581865,
+            "training": 97323,
+            "triples": 431,
+            "type_bits": 49867.09801991191,
+            "units": 24889,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 73,
+            "last": 90,
+            "middle": 33,
+            "roles": 258,
+            "token_bits": 62309.32643358509,
+            "training": 116585,
+            "triples": 287,
+            "type_bits": 50250.016189659604,
+            "units": 29280,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 81,
+            "last": 134,
+            "middle": 26,
+            "roles": 431,
+            "token_bits": 62220.80954386977,
+            "training": 97189,
+            "triples": 490,
+            "type_bits": 50230.204093847846,
+            "units": 24619,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 9065,
+          "all_types": 3766,
+          "tokens": 2903,
+          "types": 2299,
+          "unknown": 3
+        }
+      }
+    },
+    "B": {
+      "H": {
+        "scores": {
+          "R": {
+            "token_bits": 55081.74984086986,
+            "type_bits": 52258.41667482098
+          },
+          "S": {
+            "token_bits": 51248.47932092709,
+            "type_bits": 48689.06704635977,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 356,
+            "last": 343,
+            "middle": 346,
+            "roles": 532,
+            "token_bits": 50533.637860256524,
+            "training": 209591,
+            "triples": 543,
+            "type_bits": 48050.7390318395,
+            "units": 52479,
+            "wins": 3
+          },
+          "bpe50": {
+            "first": 824,
+            "last": 886,
+            "middle": 629,
+            "roles": 1256,
+            "token_bits": 50099.87791006071,
+            "training": 153278,
+            "triples": 1276,
+            "type_bits": 47637.24618802584,
+            "units": 38501,
+            "wins": 5
+          },
+          "rand16": {
+            "first": 341,
+            "last": 317,
+            "middle": 261,
+            "roles": 547,
+            "token_bits": 50383.13494350111,
+            "training": 208601,
+            "triples": 567,
+            "type_bits": 47914.69920535825,
+            "units": 53376,
+            "wins": 4
+          },
+          "rand50": {
+            "first": 666,
+            "last": 585,
+            "middle": 404,
+            "roles": 1142,
+            "token_bits": 50692.07264754467,
+            "training": 152947,
+            "triples": 1198,
+            "type_bits": 48214.394025792004,
+            "units": 38631,
+            "wins": 3
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 6339,
+          "tokens": 3014,
+          "types": 2823,
+          "unknown": 0
+        }
+      },
+      "arabic": {
+        "scores": {
+          "R": {
+            "token_bits": 158437.8748632416,
+            "type_bits": 98143.00440227325
+          },
+          "S": {
+            "token_bits": 156151.36242906042,
+            "type_bits": 96881.47110706387,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 177,
+            "last": 142,
+            "middle": 113,
+            "roles": 536,
+            "token_bits": 163079.4611023838,
+            "training": 249073,
+            "triples": 544,
+            "type_bits": 100238.86677654041,
+            "units": 63206,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 262,
+            "last": 164,
+            "middle": 153,
+            "roles": 811,
+            "token_bits": 163342.37868823233,
+            "training": 219527,
+            "triples": 828,
+            "type_bits": 100616.92759955634,
+            "units": 56469,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 180,
+            "last": 144,
+            "middle": 122,
+            "roles": 579,
+            "token_bits": 162380.38875654532,
+            "training": 248420,
+            "triples": 594,
+            "type_bits": 99928.70558848386,
+            "units": 63296,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 257,
+            "last": 190,
+            "middle": 171,
+            "roles": 900,
+            "token_bits": 162495.25543038183,
+            "training": 218853,
+            "triples": 962,
+            "type_bits": 100421.44194890528,
+            "units": 56357,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 6501,
+          "tokens": 7198,
+          "types": 4294,
+          "unknown": 0
+        }
+      },
+      "columns": {
+        "scores": {
+          "R": {
+            "token_bits": 228181.44160749146,
+            "type_bits": 223294.74181570805
+          },
+          "S": {
+            "token_bits": 209737.50787468688,
+            "type_bits": 205384.26410420306,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 736,
+            "last": 694,
+            "middle": 744,
+            "roles": 907,
+            "token_bits": 190173.3059628788,
+            "training": 289064,
+            "triples": 925,
+            "type_bits": 186233.90388831217,
+            "units": 72476,
+            "wins": 5
+          },
+          "bpe50": {
+            "first": 2172,
+            "last": 2101,
+            "middle": 2053,
+            "roles": 2814,
+            "token_bits": 192116.3371961224,
+            "training": 237897,
+            "triples": 2831,
+            "type_bits": 188114.51571320964,
+            "units": 59616,
+            "wins": 5
+          },
+          "rand16": {
+            "first": 863,
+            "last": 761,
+            "middle": 878,
+            "roles": 1164,
+            "token_bits": 190868.1554557292,
+            "training": 287794,
+            "triples": 1179,
+            "type_bits": 186937.99777435075,
+            "units": 72059,
+            "wins": 5
+          },
+          "rand50": {
+            "first": 1943,
+            "last": 1658,
+            "middle": 1861,
+            "roles": 2942,
+            "token_bits": 193488.43839872675,
+            "training": 237586,
+            "triples": 2971,
+            "type_bits": 189486.37713242028,
+            "units": 59555,
+            "wins": 5
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 14408,
+          "tokens": 10650,
+          "types": 10346,
+          "unknown": 0
+        }
+      },
+      "french": {
+        "scores": {
+          "R": {
+            "token_bits": 111936.65649311272,
+            "type_bits": 58427.004755427246
+          },
+          "S": {
+            "token_bits": 109434.19677079427,
+            "type_bits": 56510.40341793412,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 48,
+            "last": 50,
+            "middle": 29,
+            "roles": 162,
+            "token_bits": 110385.80509710494,
+            "training": 229179,
+            "triples": 183,
+            "type_bits": 57074.68810744002,
+            "units": 57649,
+            "wins": 1
+          },
+          "bpe50": {
+            "first": 71,
+            "last": 96,
+            "middle": 58,
+            "roles": 349,
+            "token_bits": 111290.03162334576,
+            "training": 183612,
+            "triples": 381,
+            "type_bits": 57216.1318626167,
+            "units": 46583,
+            "wins": 1
+          },
+          "rand16": {
+            "first": 53,
+            "last": 65,
+            "middle": 27,
+            "roles": 201,
+            "token_bits": 110573.7882438628,
+            "training": 227740,
+            "triples": 224,
+            "type_bits": 57342.46342574768,
+            "units": 57626,
+            "wins": 1
+          },
+          "rand50": {
+            "first": 82,
+            "last": 78,
+            "middle": 33,
+            "roles": 332,
+            "token_bits": 111727.90012513063,
+            "training": 183183,
+            "triples": 395,
+            "type_bits": 57781.89480674031,
+            "units": 47280,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 3794,
+          "tokens": 4744,
+          "types": 2368,
+          "unknown": 6
+        }
+      },
+      "german_ref": {
+        "scores": {
+          "R": {
+            "token_bits": 183267.4666885987,
+            "type_bits": 86403.78235876384
+          },
+          "S": {
+            "token_bits": 183247.384538578,
+            "type_bits": 85314.88215529743,
+            "wins": 4
+          },
+          "bpe16": {
+            "first": 84,
+            "last": 95,
+            "middle": 53,
+            "roles": 239,
+            "token_bits": 187449.27495286212,
+            "training": 256503,
+            "triples": 257,
+            "type_bits": 85971.11898992286,
+            "units": 65292,
+            "wins": 2
+          },
+          "bpe50": {
+            "first": 122,
+            "last": 165,
+            "middle": 99,
+            "roles": 495,
+            "token_bits": 189605.01672550238,
+            "training": 209734,
+            "triples": 531,
+            "type_bits": 86632.91744528076,
+            "units": 54537,
+            "wins": 1
+          },
+          "rand16": {
+            "first": 93,
+            "last": 71,
+            "middle": 43,
+            "roles": 293,
+            "token_bits": 187964.23493956964,
+            "training": 255307,
+            "triples": 323,
+            "type_bits": 86270.21924782818,
+            "units": 65743,
+            "wins": 1
+          },
+          "rand50": {
+            "first": 119,
+            "last": 125,
+            "middle": 72,
+            "roles": 521,
+            "token_bits": 190256.82389641463,
+            "training": 209430,
+            "triples": 586,
+            "type_bits": 87548.88838618678,
+            "units": 54687,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 4466,
+          "tokens": 7796,
+          "types": 3355,
+          "unknown": 0
+        }
+      },
+      "german_rem": {
+        "scores": {
+          "R": {
+            "token_bits": 124078.95349705266,
+            "type_bits": 78888.41682428008
+          },
+          "S": {
+            "token_bits": 122325.00801332807,
+            "type_bits": 77339.77596213589,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 161,
+            "last": 164,
+            "middle": 113,
+            "roles": 379,
+            "token_bits": 125017.26997895337,
+            "training": 228624,
+            "triples": 398,
+            "type_bits": 78724.47313394053,
+            "units": 58560,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 251,
+            "last": 247,
+            "middle": 163,
+            "roles": 729,
+            "token_bits": 125663.30311447584,
+            "training": 187897,
+            "triples": 752,
+            "type_bits": 79176.55832190935,
+            "units": 48084,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 178,
+            "last": 161,
+            "middle": 91,
+            "roles": 432,
+            "token_bits": 123525.67986490398,
+            "training": 227680,
+            "triples": 479,
+            "type_bits": 78775.09057753361,
+            "units": 56675,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 237,
+            "last": 215,
+            "middle": 115,
+            "roles": 748,
+            "token_bits": 126087.1948951559,
+            "training": 187592,
+            "triples": 814,
+            "type_bits": 79499.48026182376,
+            "units": 47997,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 5456,
+          "tokens": 5639,
+          "types": 3453,
+          "unknown": 0
+        }
+      },
+      "hebrew": {
+        "scores": {
+          "R": {
+            "token_bits": 154180.71696128676,
+            "type_bits": 97440.42800796412
+          },
+          "S": {
+            "token_bits": 154806.0183806381,
+            "type_bits": 97460.59368577486,
+            "wins": 2
+          },
+          "bpe16": {
+            "first": 336,
+            "last": 336,
+            "middle": 287,
+            "roles": 734,
+            "token_bits": 155172.99773317316,
+            "training": 245534,
+            "triples": 737,
+            "type_bits": 97488.35322907609,
+            "units": 62026,
+            "wins": 2
+          },
+          "bpe50": {
+            "first": 515,
+            "last": 399,
+            "middle": 329,
+            "roles": 1165,
+            "token_bits": 157083.07557902584,
+            "training": 213296,
+            "triples": 1175,
+            "type_bits": 98826.585166901,
+            "units": 54373,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 377,
+            "last": 302,
+            "middle": 285,
+            "roles": 821,
+            "token_bits": 156033.50205824323,
+            "training": 244738,
+            "triples": 836,
+            "type_bits": 98101.00202429075,
+            "units": 61515,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 502,
+            "last": 386,
+            "middle": 329,
+            "roles": 1267,
+            "token_bits": 156920.60799493338,
+            "training": 213016,
+            "triples": 1305,
+            "type_bits": 98927.75630495546,
+            "units": 54281,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 7382,
+          "tokens": 7659,
+          "types": 4679,
+          "unknown": 0
+        }
+      },
+      "hebrew_alt": {
+        "scores": {
+          "R": {
+            "token_bits": 155189.81940733118,
+            "type_bits": 99962.51141403217
+          },
+          "S": {
+            "token_bits": 156048.6418816191,
+            "type_bits": 100037.66507898949,
+            "wins": 2
+          },
+          "bpe16": {
+            "first": 354,
+            "last": 343,
+            "middle": 292,
+            "roles": 751,
+            "token_bits": 155991.57455041978,
+            "training": 246901,
+            "triples": 757,
+            "type_bits": 99823.43458133287,
+            "units": 62321,
+            "wins": 3
+          },
+          "bpe50": {
+            "first": 511,
+            "last": 450,
+            "middle": 348,
+            "roles": 1208,
+            "token_bits": 157686.11849846953,
+            "training": 215148,
+            "triples": 1222,
+            "type_bits": 101098.6011192761,
+            "units": 55073,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 375,
+            "last": 323,
+            "middle": 286,
+            "roles": 873,
+            "token_bits": 156993.49950519085,
+            "training": 246507,
+            "triples": 893,
+            "type_bits": 100483.24259070771,
+            "units": 61775,
+            "wins": 2
+          },
+          "rand50": {
+            "first": 464,
+            "last": 428,
+            "middle": 321,
+            "roles": 1281,
+            "token_bits": 158493.66547660145,
+            "training": 214916,
+            "triples": 1340,
+            "type_bits": 101646.71253367435,
+            "units": 54662,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 7550,
+          "tokens": 7698,
+          "types": 4802,
+          "unknown": 0
+        }
+      },
+      "hebrew_fold": {
+        "scores": {
+          "R": {
+            "token_bits": 148006.90384108736,
+            "type_bits": 93517.7827874147
+          },
+          "S": {
+            "token_bits": 150408.12736290405,
+            "type_bits": 94591.4181575329,
+            "wins": 2
+          },
+          "bpe16": {
+            "first": 346,
+            "last": 312,
+            "middle": 312,
+            "roles": 753,
+            "token_bits": 154174.43773950473,
+            "training": 242637,
+            "triples": 755,
+            "type_bits": 96730.82951745517,
+            "units": 61177,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 535,
+            "last": 380,
+            "middle": 387,
+            "roles": 1202,
+            "token_bits": 155182.11769190602,
+            "training": 210165,
+            "triples": 1209,
+            "type_bits": 97445.39667338876,
+            "units": 53772,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 376,
+            "last": 304,
+            "middle": 290,
+            "roles": 845,
+            "token_bits": 154623.5760106575,
+            "training": 242190,
+            "triples": 864,
+            "type_bits": 97085.24423645248,
+            "units": 60724,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 510,
+            "last": 395,
+            "middle": 325,
+            "roles": 1317,
+            "token_bits": 155087.61239469273,
+            "training": 209325,
+            "triples": 1359,
+            "type_bits": 97613.16881405619,
+            "units": 53441,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 7380,
+          "tokens": 7656,
+          "types": 4676,
+          "unknown": 0
+        }
+      },
+      "italian_wikisource": {
+        "scores": {
+          "R": {
+            "token_bits": 94308.10379499647,
+            "type_bits": 70348.6698203294
+          },
+          "S": {
+            "token_bits": 88840.45192818955,
+            "type_bits": 66244.5450132432,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 39,
+            "last": 38,
+            "middle": 26,
+            "roles": 127,
+            "token_bits": 91988.02526020573,
+            "training": 262939,
+            "triples": 138,
+            "type_bits": 68861.02878992612,
+            "units": 66065,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 86,
+            "last": 129,
+            "middle": 35,
+            "roles": 360,
+            "token_bits": 91814.11386353993,
+            "training": 207014,
+            "triples": 381,
+            "type_bits": 68670.38251570052,
+            "units": 52063,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 47,
+            "last": 46,
+            "middle": 23,
+            "roles": 153,
+            "token_bits": 92168.95411827978,
+            "training": 261732,
+            "triples": 175,
+            "type_bits": 69143.30194447239,
+            "units": 65469,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 76,
+            "last": 90,
+            "middle": 22,
+            "roles": 360,
+            "token_bits": 91615.5066655731,
+            "training": 206646,
+            "triples": 411,
+            "type_bits": 68486.9373613711,
+            "units": 51950,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 5670,
+          "tokens": 4008,
+          "types": 2962,
+          "unknown": 4
+        }
+      },
+      "latin_alc": {
+        "scores": {
+          "R": {
+            "token_bits": 149526.26158221427,
+            "type_bits": 81633.02993049414
+          },
+          "S": {
+            "token_bits": 144063.54776084202,
+            "type_bits": 78492.89876118011,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 62,
+            "last": 61,
+            "middle": 32,
+            "roles": 210,
+            "token_bits": 155623.18996929008,
+            "training": 298832,
+            "triples": 217,
+            "type_bits": 84132.05186175904,
+            "units": 75060,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 81,
+            "last": 89,
+            "middle": 77,
+            "roles": 384,
+            "token_bits": 153646.8539764372,
+            "training": 240860,
+            "triples": 403,
+            "type_bits": 83558.24956556974,
+            "units": 62031,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 69,
+            "last": 59,
+            "middle": 29,
+            "roles": 199,
+            "token_bits": 154608.71001059143,
+            "training": 298176,
+            "triples": 215,
+            "type_bits": 84154.25176570898,
+            "units": 75262,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 88,
+            "last": 105,
+            "middle": 25,
+            "roles": 370,
+            "token_bits": 153273.45480321223,
+            "training": 239923,
+            "triples": 421,
+            "type_bits": 83484.57215213138,
+            "units": 61665,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 5291,
+          "tokens": 6141,
+          "types": 3306,
+          "unknown": 0
+        }
+      },
+      "latin_reduced": {
+        "scores": {
+          "R": {
+            "token_bits": 63587.45290762999,
+            "type_bits": 32995.482359898415
+          },
+          "S": {
+            "token_bits": 64426.87869376475,
+            "type_bits": 33556.64829682593,
+            "wins": 1
+          },
+          "bpe16": {
+            "first": 302,
+            "last": 289,
+            "middle": 258,
+            "roles": 558,
+            "token_bits": 66233.58156816196,
+            "training": 160454,
+            "triples": 571,
+            "type_bits": 34060.100905773994,
+            "units": 40472,
+            "wins": 0
+          },
+          "bpe50": {
+            "first": 283,
+            "last": 287,
+            "middle": 203,
+            "roles": 720,
+            "token_bits": 66177.74962168837,
+            "training": 134115,
+            "triples": 743,
+            "type_bits": 34180.44858375104,
+            "units": 34608,
+            "wins": 0
+          },
+          "rand16": {
+            "first": 256,
+            "last": 252,
+            "middle": 202,
+            "roles": 556,
+            "token_bits": 66500.46526797044,
+            "training": 159199,
+            "triples": 586,
+            "type_bits": 34290.52812988324,
+            "units": 39583,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 255,
+            "last": 262,
+            "middle": 182,
+            "roles": 686,
+            "token_bits": 66525.01145328769,
+            "training": 133889,
+            "triples": 771,
+            "type_bits": 34519.32590603891,
+            "units": 34196,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17291,
+          "all_types": 3742,
+          "tokens": 3556,
+          "types": 1842,
+          "unknown": 0
+        }
+      },
+      "machine": {
+        "scores": {
+          "R": {
+            "token_bits": 9348.907037694913,
+            "type_bits": 5974.330533326044
+          },
+          "S": {
+            "token_bits": 7725.11813976155,
+            "type_bits": 4936.4783529370225,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 4,
+            "last": 4,
+            "middle": 2,
+            "roles": 4,
+            "token_bits": 7569.326182519145,
+            "training": 348929,
+            "triples": 4,
+            "type_bits": 4837.3863408517645,
+            "units": 87848,
+            "wins": 5
+          },
+          "bpe50": {
+            "first": 256,
+            "last": 256,
+            "middle": 256,
+            "roles": 256,
+            "token_bits": 7586.66758285978,
+            "training": 240686,
+            "triples": 256,
+            "type_bits": 4847.926914952947,
+            "units": 59671,
+            "wins": 5
+          },
+          "rand16": {
+            "first": 4,
+            "last": 6,
+            "middle": 5,
+            "roles": 8,
+            "token_bits": 7573.961910904959,
+            "training": 346925,
+            "triples": 9,
+            "type_bits": 4840.370073915076,
+            "units": 86575,
+            "wins": 5
+          },
+          "rand50": {
+            "first": 194,
+            "last": 190,
+            "middle": 158,
+            "roles": 211,
+            "token_bits": 7621.836595251458,
+            "training": 239845,
+            "triples": 211,
+            "type_bits": 4870.871603280615,
+            "units": 59453,
+            "wins": 5
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 11517,
+          "tokens": 629,
+          "types": 402,
+          "unknown": 0
+        }
+      },
+      "occitan_cometa": {
+        "scores": {
+          "R": {
+            "token_bits": 95611.48578647911,
+            "type_bits": 72471.37861600005
+          },
+          "S": {
+            "token_bits": 92672.45295865329,
+            "type_bits": 70214.3300933728,
+            "wins": 5
+          },
+          "bpe16": {
+            "first": 139,
+            "last": 153,
+            "middle": 83,
+            "roles": 327,
+            "token_bits": 94001.00063712288,
+            "training": 223590,
+            "triples": 340,
+            "type_bits": 70675.58330517709,
+            "units": 56311,
+            "wins": 1
+          },
+          "bpe50": {
+            "first": 167,
+            "last": 206,
+            "middle": 103,
+            "roles": 576,
+            "token_bits": 94337.57494644384,
+            "training": 186000,
+            "triples": 598,
+            "type_bits": 71190.04540159238,
+            "units": 47091,
+            "wins": 1
+          },
+          "rand16": {
+            "first": 134,
+            "last": 161,
+            "middle": 67,
+            "roles": 351,
+            "token_bits": 95048.21108523419,
+            "training": 222733,
+            "triples": 375,
+            "type_bits": 71519.67349976962,
+            "units": 55954,
+            "wins": 0
+          },
+          "rand50": {
+            "first": 163,
+            "last": 206,
+            "middle": 63,
+            "roles": 607,
+            "token_bits": 95141.77630600188,
+            "training": 185599,
+            "triples": 669,
+            "type_bits": 71757.21507925805,
+            "units": 46941,
+            "wins": 0
+          }
+        },
+        "sizes": {
+          "all_tokens": 17544,
+          "all_types": 5760,
+          "tokens": 4496,
+          "types": 3271,
+          "unknown": 0
+        }
+      }
+    }
+  },
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "protocol": "3ff46c514734a5e5770ebffb623a18a62bea8b5e8d3b6578ab33c28858b02dde",
+  "python": "3.12.3",
+  "scorer": "75d02f8a5df7e216d28aa07b6ba95bd570a70937b78db67df4ab385a9adf20fd",
+  "script": "273be40b90278e403a866be3d7d99e4ab0f84d2ff4882af116e23cd0f1ea0727",
+  "seal_v2": "c792a796455c18c33f74de8dc703b595ecc264f2f90cb2a7d59748310c4b9508",
+  "u1": "e250df9dd9f0f1f5352a4f8f126b4974f5ef67c2f61bc0336c533758b97741d8"
+}
