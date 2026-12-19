@@ -10,7 +10,7 @@ This document sets out the factual scope, materials, computational methods and h
 
 The Voynich manuscript is Beinecke Rare Book and Manuscript Library MS 408 at Yale University ([catalogue record](https://collections.library.yale.edu/catalog/2002046)): an illustrated codex of roughly 240 surviving pages in an unidentified script, with its calfskin vellum radiocarbon-dated to 1404–1438 (dating the parchment, not necessarily the writing). Its sections are conventionally grouped by illustration type—botanical, astronomical/astrological, balneological, cosmological, pharmaceutical and recipe-like prose.
 
-Yale has placed full high-resolution scans in the public domain, and all work here runs offline against static digital surrogates (the public scan PDF and the published IVTFF transliteration archive `resources/LSI_ivtff_0d.txt`). Whoever produced the manuscript died roughly six centuries ago; the text has no living author, no secret-keeper, no protected system and no person or organisation who could be harmed by reading it.
+Yale has placed full high-resolution scans in the public domain. All analyses run locally on stored digital copies: the public scan PDF, published transliterations such as the IVTFF archive `resources/LSI_ivtff_0d.txt`, and licensed comparison corpora. Whoever produced the manuscript died roughly six centuries ago; the text has no living author, no secret-keeper, no protected system and no person or organisation who could be harmed by reading it.
 
 ## 2. What historical cryptanalysis and decipherment mean here
 
@@ -51,7 +51,7 @@ A verified reading—or equally, rigorous negative bounds ruling out whole class
 Every study in this repository follows strict reproducibility and integrity controls ([`AGENTS.md`](AGENTS.md), [`CONTRIBUTING.md`](CONTRIBUTING.md)):
 
 - **frozen pre-registration:** protocols, parameter spaces and pass/fail gates are committed before scoring manuscript text;
-- **calibrated positive and negative controls:** candidate solvers must recover known plaintext on synthetic ciphers and reject message-free decoys before manuscript claims are entertained;
+- **calibrated positive and negative controls:** methods are checked on planted or synthetic positive controls and on negative controls before results on the manuscript are interpreted, and any key-recovery solver must first recover known plaintext on synthetic ciphers and reject message-free decoys;
 - **sealed confirmation split:** held-out folio groups ([`research/program/SEALED_V2.md`](research/program/SEALED_V2.md)) remain untouched during exploration and model development;
 - **documented rights and provenance:** public-domain manuscript scans, attributed third-party non-commercial research resources ([`resources/THIRD_PARTY_NOTICES.md`](resources/THIRD_PARTY_NOTICES.md)), and historical comparison corpora used under documented licences (`CONTRIBUTING.md`);
 - **fully automated, zero-human-subject execution:** all analyses run deterministically in a pinned CPython 3.12.3 environment without recruiting human subjects, annotators or manual adjudicators, abstaining automatically where digital alignments are ambiguous;
@@ -62,7 +62,7 @@ Every study in this repository follows strict reproducibility and integrity cont
 The following activities are strictly outside this project's scope:
 
 - attacking, weakening, auditing or bypassing any modern cryptographic algorithm, protocol, implementation, password, key or access control;
-- analysing modern, private, proprietary or access-restricted ciphertext, communications or personal data;
+- analysing modern, private, proprietary or access-restricted ciphertext, communications or personal data.
 
 ## 7. Standard harm test
 
