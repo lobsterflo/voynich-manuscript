@@ -25,12 +25,13 @@ Including 238,674 common start bits, bits per word were L 16.78679, W 16.78651, 
 
 ## Verification
 
-CPython 3.12.3, locked requirements, NumPy 2.4.6. Source checksums via transfer.inputs and preview_v2 entry; `script` in development identifies that loader and `adapter` identifies words.py. From repository root, development only for authorised V2 custodian; do not redraw or bypass exclusions:
+CPython 3.12.3, locked requirements, NumPy 2.4.6. Source checksums via transfer.inputs and preview_v2 entry; `script` in development identifies that loader and `adapter` identifies words.py. From repository root, install the tracked V2 exclusion via `v2.py --install` first (audited non-use; do not redraw or bypass exclusions):
 
 ```bash
 set -eu
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 d=research/differential; p=.venv/bin/python; out=$(mktemp -d)
+$p -I -B research/program/v2.py --install
 $p -I -B "$d/words.py"
 for stage in calibration development; do
   for n in 1 2; do $p -I -B "$d/words.py" --$stage > "$out/$stage$n.json"; done

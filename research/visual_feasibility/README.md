@@ -28,7 +28,8 @@ $p -I -B $d/audit.py
 # First time only: retrieve the entire public catalogue, not selected folios
 mkdir -p ../research-notes/visual-audit
 test -f ../research-notes/visual-audit/manifest.json || curl -fLsS https://collections.library.yale.edu/manifests/2002046 -o ../research-notes/visual-audit/manifest.json
-# Authorised V2 custodian only; existing private exclusion file required
+# Install the tracked V2 exclusion file to the legacy path expected by pinned seal_v2.py (audited non-use):
+$p -I -B research/program/v2.py --install
 for i in 1 2; do $p -I -B $d/audit.py --development > "$out/$i.json"; done
 cmp "$out/1.json" "$out/2.json"; cmp "$out/1.json" $d/results.json
 ```

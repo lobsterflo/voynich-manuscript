@@ -41,11 +41,12 @@ No threshold changes or downstream interpretation as message, language or deciph
 
 ## Reproduction
 
-Locked CPython 3.12.3, NumPy 2.4.6, repository root. First command checks benchmarks only. Development requires the authorised private V2 exclusion, never redraw.
+Locked CPython 3.12.3, NumPy 2.4.6, repository root. First command checks benchmarks only. Install the tracked V2 exclusion via `v2.py --install` before running `--development` (audited non-use, never redraw).
 
 ```bash
 set -eu
 d=research/differential; p=.venv/bin/python; out=$(mktemp -d)
+$p -I -B research/program/v2.py --install
 $p -I -B "$d/position.py"
 for n in 1 2; do $p -I -B "$d/position.py" --development > "$out/$n.json"; done
 cmp "$out/1.json" "$out/2.json"

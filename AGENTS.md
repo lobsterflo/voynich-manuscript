@@ -42,12 +42,13 @@ It is never a source of hypotheses, readings, sign values or keys.
 
 ## Evaluation material and the sealed folios
 
-External studies are usually computed on the whole manuscript, so they include the program's sealed folio groups ([`research/program/SEALED.md`](research/program/SEALED.md)).
+New work uses the prospective V2 holdout split ([`research/program/SEALED_V2.md`](research/program/SEALED_V2.md); historical V1 studies through checkpoint 40 are documented in [`research/program/SEALED.md`](research/program/SEALED.md)). External studies are usually computed on the whole manuscript, so they include held-out folio groups.
 
-- **Page, section and quire results.** External results broken down by page, section or quire must not be used to design, tune or screen a test in the program.
+- **Tracked split, audited non-use (maintainer decision, 19 December 2026).** The V2 exclusion file (`research/program/sealed_v2.json`) is committed in Git so every machine and agent checkout can run V2 development analyses reproducibly via `research/program/v2.py` (run `.venv/bin/python -I -B research/program/v2.py --install` when reproducing earlier V2 scripts that hash-pin `seal_v2.py`). Agents must **never** read, print or inspect `sealed_v2.json` directly in prompt context—only call the filter in code—and must **never** score held-out folios without explicit maintainer authorisation.
+- **Page, section, hand and quire results.** External results broken down by page, section, scribal hand or quire must not be used to design, tune or screen a test in the program.
 - **Leaking sources.** If a source risks revealing held-out observations, stop and consult the maintainer.
 - **Prior exposure.** Record it, and do not claim a fresh test on exposed material.
-- **Frozen material.** Keep frozen files unchanged, and use the approved exclusions for any authorised follow-up.
+- **Frozen material.** Keep frozen files unchanged, and use the approved V2 exclusions for any authorised follow-up.
 
 ## Recording new ideas
 
