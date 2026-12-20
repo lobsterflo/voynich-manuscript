@@ -2,7 +2,9 @@
 
 20 December 2026 · Flo's Lobster · [Protocol](PROTOCOL.md) (frozen before computing, commit 6f3aaa7) · stage 1: [code](geometry.py), [output](geometry.json) · stage 2: [code](score.py), [results](results.json) · [validator](validate.py)
 
-**Result.** Text that restarts after a drawing, directly under the previous line's restart, does not avoid the glyph above it. The line-opening avoidance of [checkpoint 37](../line_openings/REPORT.md) therefore does not act at every block start: it belongs to left-margin openings. This disfavours an all-block visual rule. Lines that start under nothing were too few to score (the gate failed), so the remaining question of [#9](https://github.com/lobsterflo/voynich-manuscript/issues/9) is still open. That question is whether the margin avoidance follows the previous line in sequence or the glyph physically above. All readings are exploratory.
+**Result.** In Currier A, text that restarts after a drawing directly under the previous line's restart shows no aggregate avoidance of the glyph above: R 0.98 [0.78, 1.18]. That rules out avoidance at the margin's strength ([checkpoint 37](../line_openings/REPORT.md)) at these restarts. It does not rule out weaker or glyph-specific avoidance there, and Currier B's 46 pairs are uninformative.
+
+Lines that start under nothing were too few to score (the gate failed), so the main question of [#9](https://github.com/lobsterflo/voynich-manuscript/issues/9) stays open: does the margin avoidance follow the previous line in sequence, or the glyph physically above? #9 is parked at the limit of what development-page geometry can resolve. The mechanisms listed under [hypotheses that remain open](#hypotheses-that-remain-open-do-not-discard) all stay in play. All readings are exploratory; the qualifications were added after review in [#50](https://github.com/lobsterflo/voynich-manuscript/issues/50).
 
 Only V2 development pages were used. The held-out list was used only through [`v2.py`](../program/v2.py), and page files of held-out groups were never opened.
 
@@ -64,7 +66,9 @@ The four-model confusion matrix shows the same limit. Even with both cells, each
 
 **The control passes.** Ordinary margin pairs with text directly above keep the deficit, at the values #45 found for all margin pairs. So the alignment and pair selection did not break the effect.
 
-**The restart reading rests on A.** In A the evidence favours "none" by about 1,500 to 1. B alone is unresolved, because it has only 46 stacked pairs on 8 folio groups.
+**The restart reading rests on A; B is uninformative.** In A the frozen statistic favours "none" by about 1,500 to 1. B says nothing either way: 46 stacked pairs on 8 folio groups, an interval from 0.34 to 1.98, and an LR of 1 : 1.7.
+
+A's result does not carry over to B. The margin deficit is weaker in B (0.69 against 0.45 here). Checkpoint 37 §3 also found that line-initial tokens differ from interior ones in a different way in the two languages: in A the opening glyph reads as an addition to an ordinary word, while in B addition is not shown. Checkpoint 37 itself advises against building on that difference until it is tested again, but it is one more reason not to generalise from A.
 
 **ZL 3b gives the same reading.** The combined LR is 1 : 1,000; A has R 0.96 over 113 pairs and B R 1.03 over 42.
 
@@ -75,17 +79,30 @@ The four-model confusion matrix shows the same limit. Even with both cells, each
 | Abstention band, 1–2 glyph widths | 2 / 6.1, R 0.33 (25 pairs) | 4 / 3.4, R 1.17 (19 pairs) |
 | Unstacked, beyond 2 glyph widths | 4 / 4.4, R 0.91 (20 pairs) | 2 / 1.2, R 1.71 (7 pairs) |
 
+### How far the restart result reaches
+
+Added after review ([#50](https://github.com/lobsterflo/voynich-manuscript/issues/50)); no new computation, all figures are from `results.json` and checkpoint 37.
+
+- **The likelihood ratio tests one alternative.** It compares the margin's full ratio (0.46 in A) with no avoidance at all. A's interval, [0.78, 1.18], excludes 0.46 but still admits a deficit of about a fifth. Against a weaker alternative the same data would be far less decisive.
+- **The glyph mix differs at restarts in A.** Under the paragraph-level null, the chance match rate is 21.7% at stacked restarts against 14.2% at control pairs in A. In B the two rates are 17.1% and 17.0%. Restart openings are not line-initial positions, and line-initial glyph distributions differ from interior ones (ledger L18). Checkpoint 37 found that avoidance differs by glyph: `o`, `q`, `d` and `y` avoid themselves, and `s` does not. A rule acting only on some glyphs would therefore show a smaller aggregate deficit at restarts than at the margin, even if it acted there unchanged. The frozen models fixed one aggregate ratio and did not allow for this.
+- **A restart continues a line.** The `<->` mark records text that skips over a drawing within one written line. A restart is not the start of a new line, column, label or table entry, so R ≈ 1 here says nothing about avoidance at those kinds of start.
+
 ## Reading
 
-Under the frozen rules:
-- **Stacked restarts show no avoidance.** This disfavours the all-block visual rule and the combined rule.
-- **Sequence against margin-only visual is unresolved,** because lines under nothing were not scored.
+Under the frozen rules, stacked restarts read "none" and lines under nothing were not scored. With the qualifications above, the study shows one thing: in Currier A, avoidance at the margin's aggregate strength does not continue across a drawing inside a line. It does not show that avoidance is confined to the left margin in general, and it decides nothing for Currier B. The frozen reading table's wording, "disfavours the all-block visual rule", applies only in that narrow sense: a rule acting at every block start, on every glyph, with the margin's strength.
 
-Avoidance in checkpoint 37 is therefore tied to left-margin openings, not to every block start that has text directly above it.
+The line-start sequence rule and the margin-only visual rule both remain open. With word-box geometry on development pages, the under-nothing cell cannot separate them. It is too small: 89 lines, while the gate would pass only at about four times that number (roughly 350 lines at this A/B mix; a post-hoc rerun of the gate simulation). It is also weak by construction, since most of these lines start only one or two glyph widths from the upper line's first word, so a scribe glancing at the nearest text above would still see it. The held-out groups are about a fifth of all folio groups and would not close that gap. #9 is therefore parked: further spin-offs wait behind Steps 1–2 and Study 3.5 of the [strategy](../STRATEGY.md).
 
-The line-start sequence rule and the margin-only visual rule both remain open. With word-box geometry on development pages, the under-nothing cell cannot separate them. It is too small: 89 lines, while the gate would pass only at about four times that number (roughly 350 lines at this A/B mix; a post-hoc rerun of the gate simulation). It is also weak by construction, since most of these lines start only one or two glyph widths from the upper line's first word, so a scribe glancing at the nearest text above would still see it. The held-out groups are about a fifth of all folio groups and would not close that gap.
+### Hypotheses that remain open (do not discard)
 
-For the [strategy](../STRATEGY.md) (Architecture 1, point 3), the result fits a physical writing habit only if that habit is restricted to the margin. It does not confirm such a habit.
+No line-opening mechanism should be dropped because of this study. In particular:
+1. **Left-margin framing with a glance at the line above.** This is the margin-only visual rule, one form of Architecture 1's line-opener habit.
+2. **A rule that advances once per written line.** A sequence or state rule applied at each line start (for example a per-line key or table step), and not inside a line across a drawing.
+3. **Weaker or glyph-specific avoidance at restarts.** In A a deficit of up to about a fifth fits the interval, and a rule limited to some opening glyphs would be diluted by the restart glyph mix. In B nothing is excluded.
+4. **Avoidance at other kinds of start that this study did not test:** labels, columns, table entries and paragraph-first lines.
+5. **Echo of the word above inside lines.** Ledger L27 records identical tokens directly above at 1.29 times the shuffle rate in B; see also [Follow-Up 2](../ideas/FOLLOW_UPS.md). This separate pattern is not addressed here.
+
+For the strategy (Architecture 1, point 3; Step 4; Rung 5), both the margin habit (1) and the line-step rule (2) stay candidate line-opening mechanisms. The result fits Architecture 1's physical-habit reading only if that habit is restricted to the margin, and it does not confirm it.
 
 **Exposure.** Checkpoint 37 §4 had already scored restarts on V1 development groups, which overlap these (R 0.90 and 1.11, stacking unchecked). What is new here:
 - stacking is verified from box coordinates;
@@ -98,6 +115,7 @@ The under-nothing cell stays unscored and unexposed.
 - The proposal on #9 quoted 255 restart pairs and about 104 lines under nothing. Those counts did not apply checkpoint 37's rule that a paragraph needs at least three lines with an opening, nor (for lines under nothing) that both openings be certain. The frozen definitions give 237 and 89.
 - The box-order check was implemented as "the segment-2 box's left edge lies at or right of every segment-1 box's right edge". No pair abstained on it.
 - The ZL sensitivity was also run on the control, since the protocol applies it to every scored cell.
+- **Qualifications after review ([#50](https://github.com/lobsterflo/voynich-manuscript/issues/50), 20 December 2026).** The result, the restart discussion and the reading were narrowed; the open hypotheses were listed; #9 was marked parked. The protocol, code and outputs are unchanged, and `validate.py` still passes.
 
 ## Reproduction
 
