@@ -1,0 +1,245 @@
+{
+ "alignment": {
+  "aligned_words": 26444,
+  "degenerate_boxes": 19,
+  "h_words": 26464,
+  "pages": 155,
+  "pages_without_file": 2
+ },
+ "author": "Flo's Lobster",
+ "cells": {
+  "control": {
+   "A": {
+    "folio_groups": 42,
+    "pairs": 748,
+    "sum_m2_over_sum_m": 22.863636363636363
+   },
+   "B": {
+    "folio_groups": 32,
+    "pairs": 843,
+    "sum_m2_over_sum_m": 36.44958481613286
+   }
+  },
+  "restart": {
+   "A": {
+    "folio_groups": 27,
+    "pairs": 118,
+    "sum_m2_over_sum_m": 6.3559322033898304
+   },
+   "B": {
+    "folio_groups": 8,
+    "pairs": 46,
+    "sum_m2_over_sum_m": 12.565217391304348
+   }
+  },
+  "under": {
+   "A": {
+    "folio_groups": 13,
+    "pairs": 17,
+    "sum_m2_over_sum_m": 1.588235294117647
+   },
+   "B": {
+    "folio_groups": 22,
+    "pairs": 72,
+    "sum_m2_over_sum_m": 5.277777777777778
+   }
+  }
+ },
+ "chance_rates": {
+  "A": {
+   "margin": 0.14301567106910618,
+   "restart": 0.223535457348407
+  },
+  "B": {
+   "margin": 0.16690691220433432,
+   "restart": 0.18518646012621917
+  }
+ },
+ "confusion_matrix": {
+  "all_block_visual": {
+   "all_block_visual": 0.27495,
+   "line_start_sequence": 0.0001,
+   "looser_or_combined": 0.0158,
+   "margin_only_visual": 0.00175,
+   "unresolved": 0.7074
+  },
+  "line_start_sequence": {
+   "all_block_visual": 0.00015,
+   "line_start_sequence": 0.26095,
+   "looser_or_combined": 0.00205,
+   "margin_only_visual": 0.00985,
+   "unresolved": 0.727
+  },
+  "looser_or_combined": {
+   "all_block_visual": 0.00975,
+   "line_start_sequence": 0.00175,
+   "looser_or_combined": 0.2678,
+   "margin_only_visual": 0.0001,
+   "unresolved": 0.7206
+  },
+  "margin_only_visual": {
+   "all_block_visual": 0.00175,
+   "line_start_sequence": 0.01645,
+   "looser_or_combined": 0.0001,
+   "margin_only_visual": 0.27725,
+   "unresolved": 0.70445
+  }
+ },
+ "counts": {
+  "A": {
+   "primary": {
+    "control": 748,
+    "eligible": 786,
+    "shifted_not_under": 17,
+    "under_nothing": 17,
+    "unplaced": 4,
+    "vertical_abstain": 0
+   },
+   "restart": {
+    "band_abstain": 25,
+    "eligible": 165,
+    "order_abstain": 0,
+    "stacked": 118,
+    "unplaced": 2,
+    "unstacked": 20,
+    "vertical_abstain": 0
+   }
+  },
+  "B": {
+   "primary": {
+    "control": 843,
+    "eligible": 976,
+    "shifted_not_under": 61,
+    "under_nothing": 72,
+    "unplaced": 0,
+    "vertical_abstain": 0
+   },
+   "restart": {
+    "band_abstain": 19,
+    "eligible": 72,
+    "order_abstain": 0,
+    "stacked": 46,
+    "unplaced": 0,
+    "unstacked": 7,
+    "vertical_abstain": 0
+   }
+  }
+ },
+ "design_effect": {
+  "A": {
+   "deff": 1.0,
+   "raw": 0.9780494173875585,
+   "se_binom": 0.13400934519549737,
+   "se_boot": 0.13253039259322286
+  },
+  "B": {
+   "deff": 1.1236561811452674,
+   "raw": 1.1236561811452674,
+   "se_binom": 0.09027580939914678,
+   "se_boot": 0.09569475029090918
+  }
+ },
+ "environment": {
+  "numpy": "2.4.6",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.3"
+ },
+ "gate": {
+  "control": {
+   "p_correct_if_avoidance": 1.0,
+   "p_correct_if_none": 0.9999,
+   "passes": true
+  },
+  "restart": {
+   "p_correct_if_avoidance": 0.9005,
+   "p_correct_if_none": 0.8945,
+   "passes": true
+  },
+  "under": {
+   "p_correct_if_avoidance": 0.29335,
+   "p_correct_if_none": 0.3067,
+   "passes": false
+  }
+ },
+ "histograms": {
+  "A": {
+   "restart_abs_delta": {
+    "0.0-0.5": 90,
+    "0.5-1.0": 28,
+    "1.0-1.5": 15,
+    "1.5-2.0": 10,
+    "2.0-2.5": 7,
+    "2.5-3.0": 5,
+    "3.0-3.5": 2,
+    "3.5-4.0": 1,
+    "4.0-inf": 5
+   },
+   "under_gap": {
+    "0.0-0.5": 0,
+    "0.5-1.0": 0,
+    "1.0-1.5": 10,
+    "1.5-2.0": 3,
+    "2.0-2.5": 0,
+    "2.5-3.0": 1,
+    "3.0-3.5": 0,
+    "3.5-4.0": 0,
+    "4.0-inf": 3
+   }
+  },
+  "B": {
+   "restart_abs_delta": {
+    "0.0-0.5": 27,
+    "0.5-1.0": 19,
+    "1.0-1.5": 11,
+    "1.5-2.0": 8,
+    "2.0-2.5": 2,
+    "2.5-3.0": 1,
+    "3.0-3.5": 1,
+    "3.5-4.0": 1,
+    "4.0-inf": 2
+   },
+   "under_gap": {
+    "0.0-0.5": 0,
+    "0.5-1.0": 0,
+    "1.0-1.5": 43,
+    "1.5-2.0": 14,
+    "2.0-2.5": 7,
+    "2.5-3.0": 3,
+    "3.0-3.5": 1,
+    "3.5-4.0": 0,
+    "4.0-inf": 4
+   }
+  }
+ },
+ "matches_computed": false,
+ "protocol": "research/line_alignment_cells/PROTOCOL.md",
+ "scored_cells": [
+  "restart",
+  "control"
+ ],
+ "settings": {
+  "abstain": 2.0,
+  "effect_r": {
+   "A": 0.4625909896425369,
+   "B": 0.6691174523205414
+  },
+  "lr": 10.0,
+  "power": 0.8,
+  "seed": 20261220,
+  "sims": 20000,
+  "stack": 1.0
+ },
+ "sha256": {
+  "research/line_alignment/count.py": "acacef394bdb851043f885fdae9c385019961089f35e7f3d02f5a7c35a890bf5",
+  "research/line_alignment/sources/voynichese_data.zip": "402d99ca8191ae53a4f25912ee0af0a7e6b6d9a3714b2beaf86404a27d5b7ad5",
+  "research/line_alignment_cells/PROTOCOL.md": "9e280fd62b952c7fd0a33ec6a1bb8813859fe501699bd51366ba385cfe41322b",
+  "research/line_alignment_cells/geometry.py": "44d0935b5163f599a0fd9dab01c843662335a069055827130ae911edf9bfc4c7",
+  "research/line_openings/results.json": "1c60d385f2d6385515991e2d957740892ffc447940314f4c1a8cfcd0fccec260",
+  "research/line_openings/run.py": "6a2bdc739252559751f594f95e6673c2093f7d72fd87cb72ecd19085361e43ea",
+  "research/metadata_audit/faces.csv": "8538b4bbc02e0538834c331551bb84bd955c26ad629298f992c23c83ff3f8f32",
+  "research/program/v2.py": "0431bdd5126a2a588adcc41d96db4611eaeb8c200f8335811e394c6486fdb337",
+  "research/results/H_records.jsonl": "2cd55f23e99127cd00bd73aa522ba1a35d51f93f0b2496d38590f13939432080"
+ },
+ "stage": "geometry",
+ "v2_sha256": "c792a796455c18c33f74de8dc703b595ecc264f2f90cb2a7d59748310c4b9508"
+}
