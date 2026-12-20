@@ -8,7 +8,7 @@ The ladder uses synthetic ciphers only. It reads no manuscript text and no held-
 
 ## Purpose
 
-The ladder asks whether a key-recovery solver can recover plaintext from hand-operable ciphers at the manuscript's size, with realistic transcription noise, while refusing decoys. That is the precondition for any key search on the manuscript (Steps 4–5 of [STRATEGY.md](../STRATEGY.md)). It is independent of issue #9, except that rung 5's line mechanics will take #9's result into account.
+The ladder asks whether a key-recovery solver can recover plaintext from hand-operable ciphers at the manuscript's size, with realistic transcription noise, while refusing decoys. That is the precondition for any key search on the manuscript (Steps 4–5 of [STRATEGY.md](../STRATEGY.md)). It is independent of issue #9, which is parked; rung 5 carries both line-opening mechanisms instead (see below).
 
 ## Rungs
 
