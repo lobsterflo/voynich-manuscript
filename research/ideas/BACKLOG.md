@@ -48,6 +48,8 @@ The score does not change under a consistent relabelling of letters. Ties (40.5%
 
 ### 2. Re-check the Currier B distance-two pattern on ZL before any more control work
 
+**Done (19 December 2026):** [`zl_lag2/`](../zl_lag2/README.md). The lag-2 excess holds on ZL (+0.74 points against +0.83 on H; range +0.47 to +1.00), so the pattern is not parked. It stays descriptive, with no further follow-ups unless a new question arises.
+
 **Sources:** [M1](../multilingual/README.md), [M2](../matched_lags/README.md) and [M3](../neighbour_control/README.md); the [#24 review](https://github.com/lobsterflo/voynich-manuscript/pull/24#issuecomment-7872426960).
 
 **The pattern:** in B, adjacent words share three-component endings more often than shuffled text does, and three-component beginnings less often (M2: 168 beginnings observed against 189.6 expected). Beginnings then recur two words apart (207 against 190.5). M3 found the residual inconclusive and recommended an independent transcription check rather than more control tuning.
