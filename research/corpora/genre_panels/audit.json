@@ -1,0 +1,373 @@
+{
+ "author": "Flo's Lobster",
+ "panels": {
+  "arabic": {
+   "alphabet": "ءآأؤإئابةتثجحخدذرزسشصضطظعغفقكلمنهوىي",
+   "alphabet_size": 36,
+   "works": [
+    {
+     "group": "abenguefit_simples",
+     "id": "Abeng_SimplMed_ar",
+     "letters": 310758,
+     "sha256": "c8baadc9c63a6aec5fa17789b35f6ea6c3b20b6ba8fe8f824d8ca695eb4f2586",
+     "words": 71761
+    },
+    {
+     "group": "albucasis_surgery",
+     "id": "Albucasis_Chirurgia_ar",
+     "letters": 241899,
+     "sha256": "dbe459c80820cbe739263618fedac407fbada26b6253afbe65e86f77259d0ab5",
+     "words": 58396
+    },
+    {
+     "group": "rhazes_almansor",
+     "id": "Rhaz_Alman_ar",
+     "letters": 416010,
+     "sha256": "57d58dad46f24a352b59b20d9facb93d978677ea97c1cd648d7155135aeaa5f4",
+     "words": 94651
+    },
+    {
+     "group": "albategni_stars",
+     "id": "Albat_Stellarum_ar",
+     "letters": 286592,
+     "sha256": "f47d0d367a26681c948f005980c4edc60a74318901d2d4b31f73f61136bb4bdc",
+     "words": 70435
+    },
+    {
+     "group": "albumasar_intro",
+     "id": "Albu_Intro_ar",
+     "letters": 412634,
+     "sha256": "2324bbdf2c161b312c3a5268f2ff056ef047181677418ef80e9a5dec704f1b1e",
+     "words": 92192
+    }
+   ]
+  },
+  "french": {
+   "alphabet": "abcdefghijklmnopqrstuvwxyz",
+   "alphabet_size": 26,
+   "works": [
+    {
+     "group": "albucasis_surgery",
+     "id": "ChirAlbT",
+     "letters": 314856,
+     "sha256": "4ea96bbb93e09be1dc8575728f176ccb19168fe05c5576c098acef4a5eda5b04",
+     "words": 81321
+    },
+    {
+     "group": "image_du_monde",
+     "id": "ImMondePrK",
+     "letters": 179858,
+     "sha256": "f50b57e2d4b6b8230f90157e348bc4a504f3a14a00af979525e3f8cd9ed09177",
+     "words": 45393
+    },
+    {
+     "group": "menagier_viandier",
+     "id": "menagier",
+     "letters": 467597,
+     "sha256": "1a3390ef752826e13a11884032f2a1a48b70164651b40af5227fa99cb2c8129f",
+     "words": 109820
+    },
+    {
+     "group": "menagier_viandier",
+     "id": "viandier",
+     "letters": 65085,
+     "sha256": "f88f8a029aff94dc7730134cde097d85bf5e208e8333a02ad4a9e8a1fcc32fcf",
+     "words": 13656
+    }
+   ]
+  },
+  "german_enhg": {
+   "alphabet": "abcdefghijklmnopqrstuvwxyz",
+   "alphabet_size": 26,
+   "works": [
+    {
+     "group": "gart_der_gesundheit",
+     "id": "F205",
+     "letters": 124400,
+     "sha256": "6500418fc7dc88db2d052c2d856049af5cd6495efa0d4679cb4bdbc4afbd4b67",
+     "words": 25133
+    },
+    {
+     "group": "ulmer_wundarznei",
+     "id": "F120",
+     "letters": 88771,
+     "sha256": "b4ae186b0e50a61f340ed0f9b9d60f811fbff88e3df3e2db2aa155679df621bf",
+     "words": 20521
+    },
+    {
+     "group": "brunschwig_cirurgia",
+     "id": "F073",
+     "letters": 98327,
+     "sha256": "5622eb977f53146df09c3f6f7a627fe625c476c3d8d6394e48aef8be52461e11",
+     "words": 21073
+    },
+    {
+     "group": "iatromath_hausbuch",
+     "id": "F116",
+     "letters": 104166,
+     "sha256": "23a68ee3cefe945f3c3a9de953e7d13c8f52e55999d74881d0c3c3aa1a779dd6",
+     "words": 23341
+    },
+    {
+     "group": "megenberg_buch_der_natur",
+     "id": "F001",
+     "letters": 77108,
+     "sha256": "239a77bfdff955794bfcc3cb21d31f114f4db7fc2798008147c06ec6f2c03c1c",
+     "words": 17108
+    }
+   ]
+  },
+  "german_mhg": {
+   "alphabet": "abcdefghijklmnopqrstuvwxyz",
+   "alphabet_size": 26,
+   "works": [
+    {
+     "group": "rem_M541H",
+     "id": "M541H",
+     "letters": 337563,
+     "sha256": "b548728ea633c790531e41b327515c7816c66a5fade39db4e0602369ed5bb627",
+     "words": 89298
+    },
+    {
+     "group": "rem_M121Y",
+     "id": "M121Y",
+     "letters": 324407,
+     "sha256": "5d62f6ece553bda02ecf0ac1500714acb9c307ee5de94e03d231530a8a29a996",
+     "words": 77329
+    },
+    {
+     "group": "rem_M545",
+     "id": "M545",
+     "letters": 225828,
+     "sha256": "15715da69e719d900202dbd7a672ed7fe8fad9fbd658df28053b955512290cd3",
+     "words": 49851
+    },
+    {
+     "group": "rem_M205P",
+     "id": "M205P",
+     "letters": 192073,
+     "sha256": "eeb4282fa0a4b3a5ce4605baf5dfc43a3d30b9a22904c5531278b1a1d63a49cb",
+     "words": 44103
+    },
+    {
+     "group": "rem_M008",
+     "id": "M008",
+     "letters": 131743,
+     "sha256": "93800b0f68bb960d3408c40917b426a741166ffe749d2d579123b929ef8f6bba",
+     "words": 32702
+    }
+   ]
+  },
+  "hebrew": {
+   "alphabet": "אבגדהוזחטיךכלםמןנסעףפץצקרשת",
+   "alphabet_size": 27,
+   "works": [
+    {
+     "group": "he_mishneh_torah_new_month",
+     "id": "he0",
+     "letters": 61906,
+     "sha256": "3c325ec0918ae339bac9baac595ca68e49f307f41ea03bf26a996a2706b2d374",
+     "words": 15420
+    },
+    {
+     "group": "he_sefer_hachinukh",
+     "id": "he1",
+     "letters": 951189,
+     "sha256": "c0004b7d7de0b7265341096c56cac1ccd1f6e08b8a005cb453db16bf67dbd173",
+     "words": 240432
+    },
+    {
+     "group": "he_shaarei_teshuvah",
+     "id": "he2",
+     "letters": 153926,
+     "sha256": "d4394f2d1944700181082873a8b6e8a95331f5b91e4ba1e071ef9d2445cf189e",
+     "words": 39408
+    },
+    {
+     "group": "he_tur_orach_chaim",
+     "id": "he4",
+     "letters": 721258,
+     "sha256": "78efef18252e989a2e7594b15173aa282eb75be97be0d453e17099e147b811d3",
+     "words": 177735
+    },
+    {
+     "group": "he_sefer_haikkarim",
+     "id": "he5",
+     "letters": 89586,
+     "sha256": "db1a1d40758b5981c9154223e06e3f49cc00046ffe25ec72fd160b617508c6ea",
+     "words": 21708
+    }
+   ]
+  },
+  "italian": {
+   "alphabet": "abcdefghijlmnopqrstuvxyz",
+   "alphabet_size": 24,
+   "works": [
+    {
+     "group": "cennini_arte",
+     "id": "cennini_libro_arte",
+     "letters": 165916,
+     "sha256": "29a505452e2d4139d3a68a5ac234957f1135f50e23ec7290a7523086d0b85934",
+     "words": 38653
+    },
+    {
+     "group": "ficino_pestilenza",
+     "id": "ficino_consiglio",
+     "letters": 51184,
+     "sha256": "7e8ccdb45cc5dfae637c943be4da47262110050391878e32e4bbed0e71000b23",
+     "words": 9549
+    },
+    {
+     "group": "ricette_cucina",
+     "id": "ricette_cucina",
+     "letters": 39099,
+     "sha256": "905e3de78c17199b4e8f742a00e249f3a2e8732b90be3d3dd8632e2f6ffccc68",
+     "words": 9345
+    },
+    {
+     "group": "alberti_pittura",
+     "id": "alberti_pittura",
+     "letters": 80715,
+     "sha256": "9dc9402bbe321a81c06ddd6bf26396974cfa69c54475655ffd0303d17ba40ba9",
+     "words": 16768
+    }
+   ]
+  },
+  "latin": {
+   "alphabet": "abcdefghijklmnopqrstuvwxyz",
+   "alphabet_size": 26,
+   "works": [
+    {
+     "group": "abenguefit_simples",
+     "id": "Abeng_SimplMed_la",
+     "letters": 1043861,
+     "sha256": "61132e020863bbff71b945329cda03d138210b3b65ef585f5b03dfd440dfc249",
+     "words": 198143
+    },
+    {
+     "group": "albucasis_surgery",
+     "id": "Albucasis_Chirurgia_la",
+     "letters": 404109,
+     "sha256": "6910735fddba201aafb49cc30312e36f38572ed3ef32e2e05e952eff2f03b3fa",
+     "words": 78180
+    },
+    {
+     "group": "rhazes_almansor",
+     "id": "Rhaz_Alman_B_la",
+     "letters": 806462,
+     "sha256": "57d05f15fd998bcee86b40c59811a0b832d97a1ccb8b8e881454ab717ce37455",
+     "words": 147320
+    },
+    {
+     "group": "albategni_stars",
+     "id": "Albat_Stellarum_la",
+     "letters": 410076,
+     "sha256": "7ea3f6189c1f3f3c116b1ce13e307822fbfdc7ab5e1f36f2722731c9da5411c5",
+     "words": 75346
+    },
+    {
+     "group": "albumasar_intro",
+     "id": "Albu_Intro_JS_la",
+     "letters": 610399,
+     "sha256": "15f9ecbcaddc12bba421d8725bd740c8a2ca2ff0fd23168e46968316a46f06a9",
+     "words": 111323
+    }
+   ]
+  },
+  "latin_reduced": {
+   "alphabet": "bcdfghjklmnpqrstvwxz",
+   "alphabet_size": 20,
+   "works": [
+    {
+     "group": "abenguefit_simples",
+     "id": "Abeng_SimplMed_la",
+     "letters": 564549,
+     "sha256": "9851326e137a67fd73f77df653e22cf537dc5b1c5744f49c9dc946ee8eba02fa",
+     "words": 194577
+    },
+    {
+     "group": "albucasis_surgery",
+     "id": "Albucasis_Chirurgia_la",
+     "letters": 216706,
+     "sha256": "a7bbe332f202228192fd6f2f1ea929c3ccde6bb66ce4e48c5714b8cad203b956",
+     "words": 76836
+    },
+    {
+     "group": "rhazes_almansor",
+     "id": "Rhaz_Alman_B_la",
+     "letters": 440523,
+     "sha256": "635fa60d79cbd65ed447110cec15513a3d6cbdca9faa5403a613f1ffbe7aae60",
+     "words": 145159
+    },
+    {
+     "group": "albategni_stars",
+     "id": "Albat_Stellarum_la",
+     "letters": 222199,
+     "sha256": "d7ea42d69e6cdb867948ed31f724957657dcef12f6b37e587749ed323ee6a6bb",
+     "words": 73998
+    },
+    {
+     "group": "albumasar_intro",
+     "id": "Albu_Intro_JS_la",
+     "letters": 330558,
+     "sha256": "e33a6678b823457d6d137824c036ef106b686233b448e2a65452e8dd5569697e",
+     "words": 109197
+    }
+   ]
+  },
+  "occitan": {
+   "alphabet": "abcdefghijklmnopqrstuvxyz",
+   "alphabet_size": 25,
+   "works": [
+    {
+     "group": "cometa_Français_1049",
+     "id": "Français_1049",
+     "letters": 515219,
+     "sha256": "1833f129bc76334aded24f3d71771fa5b1a34a454661db9cbabf18a55d5e763f",
+     "words": 128810
+    },
+    {
+     "group": "cometa_BmT-2884",
+     "id": "BmT-2884",
+     "letters": 527862,
+     "sha256": "5e1d3c011bdd66e9d1096bfee99f04a3150d5cd3347e3b7f7bfbac6c382e103f",
+     "words": 124948
+    },
+    {
+     "group": "cometa_Français_25425",
+     "id": "Français_25425",
+     "letters": 320278,
+     "sha256": "6c7c831d8e4d39798e23e36c1c36a34652ef2d7e7e48212d8bc3588109c80292",
+     "words": 80906
+    },
+    {
+     "group": "cometa_Français_13509",
+     "id": "Français_13509",
+     "letters": 255138,
+     "sha256": "003725378e65ce0068fb440df04677d576c85d5d89b4c08ddd359f668911dc3c",
+     "words": 62363
+    },
+    {
+     "group": "cometa_Additional_10323",
+     "id": "Additional_10323",
+     "letters": 215199,
+     "sha256": "bd2a860a2a6839561b5dfafb65bab04b427869b0d83a4478ab6748c61ca05031",
+     "words": 53255
+    }
+   ]
+  }
+ },
+ "sources_sha256": {
+  "research/corpora/german_ref/words.json.gz": "3959d825561df933f4527c9ed87c6e1995b893005066bb93bb033e0b694df764",
+  "research/corpora/german_rem/words.json.gz": "f5ad78a740c1a2f4a64c02e5d5d0ce9d0b5d369d117c280a8df213941d5eb7e7",
+  "research/corpora/italian_wikisource/words.json.gz": "0eeb7c2ca4110fbd4e9da9653e4200dd3725e9b94c5f32359155f1fbb5eb9b11",
+  "research/corpora/latin_alc/words.json.gz": "183cf44fb5c2419a0c1b869a0b766d7a0c6bd271b0ccea17c5427167fb61acbe",
+  "research/corpora/normalize.py": "3d0cca46f608116d28e5452f4259d984475426420e070a79e0267fa92ada8235",
+  "research/corpora/occitan_cometa/words.json.gz": "2ae011b0c3457a1a8f589959c196202dfde998b5e849679bc36a80a534bbb220",
+  "research/multilingual/sources.py": "93757b7500f11d13c72d76859d80bf4d617eb3d55231ce0b5ff16e4e92b5e863",
+  "research/multilingual/sources/alc.zip": "6600b39f7264ed136659e36bccef6ffa88faef49177baaa02a17f5bf74df70f1",
+  "research/old_french/analysis/corpus_words.json.gz": "bbea49c641f10d9779188f5f5593e8c5b990a7a3507d2a11481e8aabca3832a2"
+ },
+ "viandier_excluded_runs": 0,
+ "viandier_sha256": "a4d7ee13a38b0c17118e04ba8277baa77ff0b80530b36626f998ad5be88b67df"
+}
