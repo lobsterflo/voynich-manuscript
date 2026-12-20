@@ -26,6 +26,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 16. [Positional paths U3](position_paths/README.md): allowed spellings vs predictive loss — Flo's Lobster.
 17. [Context choice C1](context_choice/README.md): two matched gaps, weak preference — Flo's Lobster.
 18. [Digital image feasibility V0](visual_feasibility/README.md): no-human route, pairing gate failed — Flo's Lobster.
+19. [Study 3.5 targets on V2 development groups](targets_v2/README.md): Study 3 and checkpoint 37 values recomputed with unchanged estimators (strategy Step 0) — Flo's Lobster.
 
 ## Topic index
 
