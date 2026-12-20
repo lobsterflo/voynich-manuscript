@@ -16,7 +16,7 @@ The ladder asks whether a key-recovery solver can recover plaintext from hand-op
 2. **Homophonic substitution**, about 60 symbols, with homophones in proportion to letter frequency. Word spaces are kept; a variant without spaces is also tested.
 3. **Verbose homophonic substitution** (Study 3's C1, "Naibbe-type"). Each token encodes one letter or one of the 30 most frequent letter pairs: a listed pair becomes one unit with probability 0.3. Each unit has 6 codewords, and plaintext word boundaries are hidden.
 4. **Re-cut letter streams** (Architecture 2, issue #16). Not designed yet.
-5. **Verbose substitution with productive framing and line mechanics** (Architecture 1). Not designed yet; it depends on #9 and on Study 3.5.
+5. **Verbose substitution with productive framing and line mechanics** (Architecture 1). Not designed yet; it depends on Study 3.5. It does not wait for #9, which is parked without separating the two line-opening mechanisms ([#50](https://github.com/lobsterflo/voynich-manuscript/issues/50)). Rung 5 is therefore built in two variants: a left-margin habit of glancing at the line above, and a sequence or state rule that advances once per written line.
 
 Codewords are synthetic glyph strings from a slot grammar: an optional prefix, a core of two glyphs and a suffix, 3–6 glyphs from 20, so none are fitted to the manuscript. The rungs are separately calibrated families, not a strict order of difficulty.
 
