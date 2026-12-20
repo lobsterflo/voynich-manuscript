@@ -32,7 +32,8 @@ REDUCED = set('aeiouy')  # M1's vowel-reduced Latin: remove a, e, i, o, u, y; ke
 # (work id, group). Order is the panel order.
 PANELS = {
     'french': [('ChirAlbT', 'albucasis_surgery'), ('ImMondePrK', 'image_du_monde'),
-               ('menagier', 'menagier_viandier'), ('viandier', 'menagier_viandier')],
+               ('menagier', 'menagier_viandier'), ('viandier', 'menagier_viandier'),
+               ('phares', 'phares_astrologues'), ('hlanc', 'lancaster_seyntz_medicines')],
     'latin': [('Abeng_SimplMed_la', 'abenguefit_simples'), ('Albucasis_Chirurgia_la', 'albucasis_surgery'),
               ('Rhaz_Alman_B_la', 'rhazes_almansor'), ('Albat_Stellarum_la', 'albategni_stars'),
               ('Albu_Intro_JS_la', 'albumasar_intro')],

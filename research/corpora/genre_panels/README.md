@@ -10,7 +10,7 @@ The loader rebuilds every word list deterministically from sources already in th
 
 | Language | Works (words) | Alphabet | Genre match |
 |---|---|---:|---|
-| **French** | *Chirurgie* of Albucasis, `ChirAlbT` (81,321); *Image du monde*, `ImMondePrK` (45,393); *Ménagier de Paris* (109,820); *Viandier* (13,656) | 26 | surgery, cosmography, household and recipes |
+| **French** | *Chirurgie* of Albucasis, `ChirAlbT` (81,321); *Image du monde*, `ImMondePrK` (45,393); *Ménagier de Paris* (109,820); *Viandier* (13,656); Simon de Phares, *Recueil des plus célèbres astrologues*, `phares` (115,514); Henry of Lancaster, *Livre de seyntz medicines*, `hlanc` (77,989) | 26 | surgery, cosmography, household and recipes; partial for the last two: a biographical compendium of astrologers (BFM: history) and a devotional allegory built on medical vocabulary (BFM: religious) |
 | Latin | Abenguefit, *Simple medicines* (198,143); Albucasis, *Surgery* (78,180); Rhazes, *Almansor* (147,320); Albategni, *De stellarum* (75,346); Albumasar, *Introductorium* (111,323) | 26 | medicine, herbal simples, astronomy, astrology |
 | Latin, vowels removed | the same works without a, e, i, o, u, y (M1's rule) | 20 | as Latin |
 | Arabic | the same five works in Arabic | 36 | as Latin |
@@ -28,11 +28,11 @@ Any split between language-model training and challenge text must keep groups ap
 - Albucasis' *Surgery* in French, Latin and Arabic;
 - Abenguefit, Rhazes, Albategni and Albumasar in Latin and Arabic.
 
-Related works share a group within a language: the *Ménagier* and the *Viandier*. French therefore has three groups and Italian four; every other panel has five.
+Related works share a group within a language: the *Ménagier* and the *Viandier*. French therefore has five groups from six works, Italian four, and every other panel five.
 
 ## Departures from the survey
 
-- **French OCR texts deferred.** Mondeville's *Chirurgie* and the *Livre des simples médecines* are not included, because both need OCR cleaning of a 19th- or 20th-century edition with interleaved apparatus. The *Viandier* (Project Gutenberg #26567, a proofread transcription of an early print) is used instead, as the survey's reserve. The French panel has four works in three groups. The simples text is the most herbal of the candidates, so adding it later is worth the cleaning effort.
+- **French OCR texts deferred.** Mondeville's *Chirurgie* and the *Livre des simples médecines* are not included, because both need OCR cleaning of a 19th- or 20th-century edition with interleaved apparatus. The *Viandier* (Project Gutenberg #26567, a proofread transcription of an early print) is used instead, as the survey's reserve. *Phares* (15th century) and *Lancaster* (1354, Anglo-Norman) were added from the BFM after review ([#52](https://github.com/lobsterflo/voynich-manuscript/issues/52)), so that French, the primary language, has one group per replicate. The survey had missed them because the BFM does not file them as didactic. The simples text is the most herbal of the candidates, so adding it later is worth the cleaning effort.
 - **Italian from the repository only.** `ricette_cucina` and `alberti_pittura` from the Wikisource corpus replace the Gutenberg and OCR texts the survey suggested. Four works.
 - **German MHG kept as a separate comparator.** It uses M1's panel, so all M1 languages are present. The survey merged the two German corpora.
 - **Spelling conventions differ by source.** The *Viandier* keeps its print's spelling (u for v, no apostrophes), while the BFM texts are modern editions. Diplomatic and edited spellings are not comparable letter for letter.

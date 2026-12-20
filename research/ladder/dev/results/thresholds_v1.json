@@ -1,0 +1,69 @@
+{
+ "author": "Flo's Lobster",
+ "languages": {
+  "arabic": {
+   "genuine": -7.029668,
+   "genuine_stream_accuracy": 0.978313,
+   "margin_bits": 2.631351,
+   "shuffle": -9.661019,
+   "tau": -8.345344
+  },
+  "french": {
+   "genuine": -6.794029,
+   "genuine_stream_accuracy": 0.979455,
+   "margin_bits": 3.103893,
+   "shuffle": -9.897922,
+   "tau": -8.345975
+  },
+  "german_enhg": {
+   "genuine": -6.676215,
+   "genuine_stream_accuracy": 0.954749,
+   "margin_bits": 3.333926,
+   "shuffle": -10.010141,
+   "tau": -8.343178
+  },
+  "german_mhg": {
+   "genuine": -7.057947,
+   "genuine_stream_accuracy": 0.93197,
+   "margin_bits": 2.709451,
+   "shuffle": -9.767398,
+   "tau": -8.412672
+  },
+  "hebrew": {
+   "genuine": -6.426576,
+   "genuine_stream_accuracy": 0.988543,
+   "margin_bits": 2.352193,
+   "shuffle": -8.778769,
+   "tau": -7.602673
+  },
+  "italian": {
+   "genuine": -6.523844,
+   "genuine_stream_accuracy": 0.9802,
+   "margin_bits": 3.145942,
+   "shuffle": -9.669786,
+   "tau": -8.096815
+  },
+  "latin": {
+   "genuine": -5.909434,
+   "genuine_stream_accuracy": 0.989508,
+   "margin_bits": 3.336613,
+   "shuffle": -9.246047,
+   "tau": -7.577741
+  },
+  "latin_reduced": {
+   "genuine": -6.740696,
+   "genuine_stream_accuracy": 0.959391,
+   "margin_bits": 0.672776,
+   "shuffle": -7.413472,
+   "tau": -7.077084
+  },
+  "occitan": {
+   "genuine": -6.056915,
+   "genuine_stream_accuracy": 0.99539,
+   "margin_bits": 3.450846,
+   "shuffle": -9.507761,
+   "tau": -7.782338
+  }
+ },
+ "rule": "midpoint of genuine R3 and shuffled decoy, dev namespace, B size, rep 0"
+}

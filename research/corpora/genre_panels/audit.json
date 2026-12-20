@@ -73,6 +73,20 @@
      "letters": 65085,
      "sha256": "f88f8a029aff94dc7730134cde097d85bf5e208e8333a02ad4a9e8a1fcc32fcf",
      "words": 13656
+    },
+    {
+     "group": "phares_astrologues",
+     "id": "phares",
+     "letters": 550847,
+     "sha256": "ddc9fc583484e8f6195db71179d94928e359604fddcf0cdd4b68ce9420f3390b",
+     "words": 115514
+    },
+    {
+     "group": "lancaster_seyntz_medicines",
+     "id": "hlanc",
+     "letters": 320496,
+     "sha256": "095f784a8d62f0fcd1f6cb13be6eee4ed5996650180aac18c5302a8c4e1068f0",
+     "words": 77989
     }
    ]
   },

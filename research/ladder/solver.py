@@ -18,7 +18,12 @@ SPACE = (-1,)
 
 
 class CharLM:
-    """Interpolated absolute discounting (D=0.75), orders 1..order, dense log2 table over V symbols."""
+    """Interpolated absolute discounting (D=0.75), orders 1..order, dense log2 table over V symbols.
+
+    Built in place to bound memory (about V**order * 8 bytes at peak, 0.6 GB for V = 37): counts come
+    from a weighted bincount (float64 directly), the lower-order distribution is broadcast instead of
+    copied, and rows are rescaled in place. The values are identical to the development prototype's,
+    which computed the same expression with full-size temporaries."""
 
     def __init__(self, seqs, V, order=5, D=0.75):
         self.V, self.order = V, order
@@ -29,18 +34,28 @@ class CharLM:
             idx = np.zeros(n, dtype=np.int64)
             for j in range(k):
                 idx = idx * V + s[j:j + n]
-            counts = np.bincount(idx, minlength=V ** k).astype(np.float64).reshape(V ** (k - 1), V)
+            counts = np.bincount(idx, weights=np.ones(n), minlength=V ** k).reshape(V ** (k - 1), V)
+            del idx
             if k == 1:
                 p = (counts + 1.0) / (counts.sum() + V)
             else:
                 ctx = counts.sum(1, keepdims=True)
                 nplus = (counts > 0).sum(1, keepdims=True)
-                lower = prev[np.arange(V ** (k - 1)) % (V ** (k - 2))] if k > 2 else np.broadcast_to(prev, counts.shape)
-                with np.errstate(invalid='ignore', divide='ignore'):
-                    p = np.where(ctx > 0, (np.maximum(counts - D, 0) + D * nplus * lower) / np.where(ctx > 0, ctx, 1), lower)
-            del counts
+                np.subtract(counts, D, out=counts)
+                np.maximum(counts, 0, out=counts)
+                R = V ** (k - 2)                  # lower[i] = prev[i % R]: broadcast over the first symbol
+                c3 = counts.reshape(V, R, V)
+                n3 = nplus.reshape(V, R, 1)
+                for a in range(V):
+                    c3[a] += D * n3[a] * prev
+                np.divide(counts, np.where(ctx > 0, ctx, 1), out=counts)
+                empty = np.nonzero(ctx[:, 0] == 0)[0]
+                counts[empty] = prev[empty % R]
+                p = counts
             prev = p
-        self.table = np.log2(prev.reshape(-1)).astype(np.float32)
+        np.log2(prev, out=prev)
+        self.table = prev.reshape(-1).astype(np.float32)
+        del prev
         self.pow = (V ** np.arange(order - 1, -1, -1)).astype(np.int64)
 
     def score(self, s):

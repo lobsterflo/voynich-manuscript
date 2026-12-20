@@ -2,7 +2,7 @@
 
 20 December 2026 · Flo's Lobster
 
-**Status: draft, not frozen, and not run.** The maintainer asked to stop before the full evaluation. The draft is ready to freeze: commit it unchanged, then run `evaluate.py run`. Development runs for the thresholds are done (see below).
+**Status: draft, not frozen, and not run.** The maintainer asked to stop before the full evaluation. Revised after the pre-freeze review in [#52](https://github.com/lobsterflo/voynich-manuscript/issues/52); see the change list at the end. To freeze, commit this file and `validate.py` unchanged, then run `evaluate.py run research/ladder/results.json 10`.
 
 ## Question
 
@@ -11,11 +11,14 @@ Can the solver recover plaintext from hand-operable ciphers at the manuscript's 
 ## Materials
 
 - **Plaintext panels:** [`corpora/genre_panels/`](../corpora/genre_panels/README.md), nine languages:
-  - French (primary);
+  - French (primary): six works in five groups, so each replicate draws on its own group;
   - Latin, vowel-reduced Latin, Arabic;
   - German (ENHG and MHG), Italian, Occitan;
   - Hebrew.
-- **Code:** [`solver.py`](solver.py), the development prototype generalised to any alphabet, and [`evaluate.py`](evaluate.py), the task harness.
+- **Code:**
+  - [`solver.py`](solver.py): the development prototype, generalised to any alphabet. Its language-model build works in place, which bounds peak memory at about 1.2 GB per worker for Arabic and leaves the values unchanged.
+  - [`evaluate.py`](evaluate.py): the task harness.
+  - [`validate.py`](validate.py): the read-only validator, committed with this protocol.
 - **Thresholds:** [`dev/results/thresholds.json`](dev/results/thresholds.json), from development runs in the `dev` namespace, committed with this protocol.
 
 ## Challenges
@@ -51,9 +54,11 @@ Each arm runs at B size, replicates 0–4, for all nine languages.
 ## Decoys
 
 All decoys are taken at B size from rung 3 (R3, replicate 0):
-- **Wrong language:** each language's R3 replicate-0 cipher is solved with every other language's model (72 solves). That model is trained outside the challenge's group.
+- **Wrong language:** each language's R3 replicate-0 cipher is solved with every other language's model, except the same-language pairs below (68 solves). That model is trained outside the challenge's group.
 - **Shuffle:** the cipher's tokens are shuffled and solved with the cipher language's own model (9 solves).
 - **Markov:** a first-order Markov chain fitted to the cipher's own tokens generates a sequence of the same length, solved with the language's own model (9 solves).
+
+**Related-language diagnostic, not decoys (4 solves).** Latin and vowel-reduced Latin are the same works, and ENHG and MHG are two stages of one language. Each of these ciphers is solved with its partner's model. A partial recovery between them is a real recovery, not a false discovery, so these solves are reported separately and never count against the decoy condition or the false-discovery rate.
 
 G9 decoys are not available as code here and are deferred to Step 5.
 
@@ -62,13 +67,21 @@ G9 decoys are not available as code here and are deferred to Step 5.
 - **Stream accuracy (primary).** One minus the banded edit distance between the decoded and true letter streams, divided by the true length.
 - **Token-aligned accuracy.** As in [DESIGN.md](DESIGN.md).
 - **Joint score.** In bits per cipher token.
-- **Acceptance.** A solve is *accepted* if its joint score is at least the model language's threshold τ. τ is the midpoint between that language's development scores for a genuine R3 solve and a shuffled decoy (B size, `dev` namespace). The thresholds are fixed in `thresholds.json` before the evaluation.
+- **Acceptance (rung 3 only).** A rung 3 solve is *accepted* if its joint score is at least the model language's threshold τ. Rung 1–2 solves are not tested against τ: their scores are on a different scale, and every decoy is a rung 3 solve.
+- **Setting τ.** τ is fixed in `thresholds.json` before the evaluation, from development runs (namespace `dev`, B size, replicate 0, own model). It is the midpoint between two scores:
+  - the *lower* of the genuine clean R3 and noisy R3e scores;
+  - the *higher* of the shuffled and Markov decoy scores.
+
+  A language whose genuine score does not exceed its decoy score is flagged `separated: false` in advance.
 
 ## Rules, fixed now
 
-- **Arm pass.** An arm passes for a language if stream accuracy is at least 0.90 in at least 4 of 5 replicates. The bar is `PLAN.md` Study 4's 90%.
+- **Arm pass.** The bar is `PLAN.md` Study 4's 90%.
+  - A rung 1–2 arm passes for a language if stream accuracy is at least 0.90 in at least 4 of 5 replicates.
+  - A rung 3 arm passes only if at least 4 of 5 replicates are both accurate (stream accuracy ≥ 0.90) and accepted (score ≥ τ). In Step 5 the threshold is the only acceptance rule, so a recovery it would reject does not count.
 - **Primary arms:** R1, R2, R3 and R3e. **Secondary arms:** R2n, R2e, R3m and R3 at A size. Secondary arms are reported, and a failure there is recorded as a limit on Step 5.
-- **Decoy condition.** A model language's decoys are its 8 wrong-language ciphers, its shuffle and its Markov decoy. The condition holds if that language's model accepts none of them. Overall, the false-discovery rate is reported over every solve: accepted decoys ÷ (accepted decoys + accepted genuine solves with accuracy ≥ 0.90).
+- **Decoy condition.** A model language's decoys are its wrong-language ciphers, its shuffle and its Markov decoy: 10 for most languages, 9 for the four with a related partner. The condition holds if that language's model accepts none of them.
+- **False-discovery rate.** Reported over rung 3 solves only: accepted decoys ÷ (accepted decoys + accepted genuine rung 3 solves with accuracy ≥ 0.90).
 - **Step 2 gate.** French passes all primary arms and meets the decoy condition.
 - **Comparator calibration.** A comparator that passes the primary arms and meets the decoy condition is *calibrated* for Step 5. One that does not is flagged. Step 5 cannot use it as a fair comparator without a solver revision, which must be applied to every language alike.
 - **Failure rule** (maintainer decision, 19 December 2026). If French fails a primary arm, one documented solver revision is allowed. It is developed on `dev` seeds only, re-frozen, and evaluated once on fresh seeds. If French fails again, Steps 4–5 pause and Track B becomes the main line.
@@ -78,20 +91,53 @@ G9 decoys are not available as code here and are deferred to Step 5.
 - **Locked environment.** CPython 3.12.3 and NumPy 2.4.6, `OMP_NUM_THREADS=1`.
 - **Determinism.** Tasks are independent and seeded by their description, so the number of workers cannot change a result. Timings are written to a separate file.
 - **Determinism check (instead of two full runs; compute budget, standard I).** After the full run, the nine French replicate-0 tasks are rerun: all eight genuine arms, plus the French shuffle decoy. Their results must match byte for byte.
-- **Validator.** A read-only validator recomputes every summary from the task results and checks the input hashes.
+- **Validator.** `validate.py` is read-only. It checks the input hashes, that the task set is exactly the plan, and that the thresholds are the committed ones, and it recomputes every summary from the task results.
 
 ## Development results that set the draft (namespace `dev`, not evaluation evidence)
 
-- **Thresholds.** `dev/results/thresholds.json`:
-  - Genuine R3 solves at B size reached a stream accuracy of 0.93–0.995 in every language. The lowest was MHG at 0.932, the highest Occitan at 0.995.
-  - The genuine-minus-shuffle margin was 2.4–3.5 bits per token for eight languages, but only **0.67 bits for vowel-reduced Latin**. Decoys are therefore expected to be hardest to refuse in that language.
-- **Smoke tests** (`dev/results/eval_dev_smoke_runs.json`):
-  - French R1 and R2 reached 0.993. The remaining errors are rare letters spelled differently in the 13th-century challenge text. There the language model prefers the wrong key: the found key scores higher than the true one, so this is not a search failure.
-  - At A size, R3 reached 0.963 for French, 0.964 for Arabic and **0.896 for vowel-reduced Latin**.
-  - Arabic R2 reached 0.9998 and Hebrew R1 1.0.
+**Thresholds** ([`dev/results/thresholds.json`](dev/results/thresholds.json); runs in `eval_dev_thresholds_v2_runs.json`; the first version, which used only clean and shuffle runs, is kept as `thresholds_v1.json`). B size, replicate 0, own model, joint score in bits per token:
+
+| Language | R3 clean (stream) | R3e noisy (stream) | Shuffle | Markov | τ | Margin | Separated |
+|---|---|---|---:|---:|---:|---:|---|
+| French | −6.60 (0.980) | −7.01 (0.907) | −9.72 | −8.45 | −7.73 | 1.44 | yes |
+| Latin | −5.91 (0.990) | −6.41 (0.934) | −9.25 | −8.93 | −7.67 | 2.53 | yes |
+| Latin, vowels removed | −6.74 (0.959) | −7.50 (**0.319**) | −7.41 | −7.29 | −7.39 | −0.21 | **no** |
+| Arabic | −7.03 (0.978) | −7.41 (0.926) | −9.66 | −9.17 | −8.29 | 1.76 | yes |
+| German ENHG | −6.68 (0.955) | −7.09 (0.896) | −10.01 | −8.79 | −7.94 | 1.70 | yes |
+| German MHG | −7.06 (0.932) | −7.36 (0.879) | −9.77 | −8.51 | −7.93 | 1.15 | yes |
+| Italian | −6.52 (0.980) | −6.99 (0.909) | −9.67 | −8.46 | −7.73 | 1.47 | yes |
+| Occitan | −6.06 (0.995) | −6.46 (0.940) | −9.51 | −8.09 | −7.28 | 1.63 | yes |
+| Hebrew | −6.43 (0.989) | −8.75 (**0.211**) | −8.78 | −8.50 | −8.63 | −0.26 | **no** |
+
+- **Noise brings rung 3 down to the bar.** R3e stream accuracy was 0.88–0.94 where the solve worked. The noise alone caps it: in a true-key diagnostic, French's majority-vote true key reached only 0.956.
+- **Two noisy solves collapsed: Hebrew and vowel-reduced Latin.** Both are search failures. The true key scores higher than the key found (−6.91 against −8.75 bits per token for Hebrew, −7.11 against −7.50 for vowel-reduced Latin), and the letters-only stage got stuck (0.23 and 0.37). Noise leaves about 700 cipher types after `merge_rare` instead of about 320, so the fixed 3,000,000 iterations give each type less than half the search effort.
+- **French R3e is a model limit, not a search failure.** The key found outscores the true key (−7.01 against −7.10).
+- **Markov decoys score 0.3–1.3 bits above shuffles.** That narrows the margins to 1.15–2.53 bits where the languages separate.
+
+**Smoke tests** (`dev/results/eval_dev_smoke_runs.json`):
+- French R1 and R2 reached 0.993. The remaining errors are rare letters spelled differently in the 13th-century challenge text, where the language model prefers the wrong key.
+- At A size, R3 reached 0.963 for French, 0.964 for Arabic and 0.896 for vowel-reduced Latin.
+- Arabic R2 reached 0.9998 and Hebrew R1 1.0.
+
+These runs predate the two added French works and the in-place model build. The build gives identical values; the French model would differ.
+
+**Open before freezing (maintainer decisions):**
+1. **Search effort under noise.** Should the rung 3 iterations scale with the number of cipher types, for every language alike, to fix the search failures? Any change means new development thresholds.
+2. **R3e as a primary arm.** It currently needs 0.90 stream accuracy in 4 of 5 replicates. French's development solve reached 0.907 under a noise ceiling near 0.956, so the gate would turn largely on noise. Options:
+   - keep it as it is;
+   - set the bar relative to the true-key ceiling;
+   - move R3e to the secondary arms.
 
 ## Budget
 
-450 solves. With 10 workers in parallel, development tasks took about 330 s per rung 3 solve at B size, about 300 s for rung 2 and about 100 s for rung 1. The full run is therefore about 35 CPU-hours, about **3.5 hours** on this laptop with 10 workers.
+450 solves. With 10 workers in parallel, development tasks took about 310–330 s per rung 3 solve at B size, about 300 s for rung 2 and about 100 s for rung 1. The full run is therefore about 35 CPU-hours, about **3.5 hours** on this laptop with 10 workers. Scaling the rung 3 iterations with the number of types (open decision 1) would add to this, mainly for the noisy arm.
+
+## Changes after the pre-freeze review ([#52](https://github.com/lobsterflo/voynich-manuscript/issues/52))
+
+1. **Same-language pairs.** Latin and vowel-reduced Latin, and ENHG and MHG, are no longer decoys for each other; they form a separate diagnostic.
+2. **Acceptance scope and thresholds.** Acceptance and the false-discovery rate cover rung 3 only. Rung 3 arms must be both accurate and accepted. τ now uses the worse of the clean and noisy genuine scores and the better of the shuffle and Markov decoys.
+3. **French groups.** French gained *Phares* and *Lancaster* from the BFM, giving five groups, one per replicate.
+4. **Memory.** The language-model build works in place: peak memory for Arabic fell from 2.7 GB to 1.2 GB per worker, with identical values.
+5. **Usage and validator.** The command-line usage is corrected, and `validate.py` is added before the freeze.
 
 Flo's Lobster

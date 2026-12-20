@@ -6,8 +6,10 @@ A task is one solve. Its seed is a hash of its description, so every task is rep
 own and the order or parallelism of execution cannot change any result. Timings are written to a
 separate log and never enter the results.
 
-  .venv/bin/python -I -B research/ladder/evaluate.py dev  <lang> <rung> <arm> <size> <rep>   # one development task
-  .venv/bin/python -I -B research/ladder/evaluate.py run  <namespace> <out.json> [--workers N] [--only K]
+  .venv/bin/python -I -B research/ladder/evaluate.py dev   <lang> <rung> <arm> <size> <rep> [kind] [model_lang]
+  .venv/bin/python -I -B research/ladder/evaluate.py tasks <tasks.json> <out.json> <workers>   # any task list
+  .venv/bin/python -I -B research/ladder/evaluate.py run   <results.json> <workers>            # the frozen evaluation
+  .venv/bin/python -I -B research/ladder/evaluate.py recheck <results.json> <workers>          # determinism subset
 """
 import hashlib
 import importlib.util
@@ -165,6 +167,11 @@ ARM_NAMES = {(1, 'clean'): 'R1', (2, 'clean'): 'R2', (2, 'nospace'): 'R2n', (2, 
 PRIMARY = ['R1', 'R2', 'R3', 'R3e']
 SECONDARY = ['R2n', 'R2e', 'R3m', 'R3_A']
 REPS = 5
+# Same-language pairs: a partial recovery between them is a real recovery, not a false discovery,
+# so they are run as a separate related-language diagnostic and never count as decoys (#52).
+RELATED = {('latin', 'latin_reduced'), ('latin_reduced', 'latin'), ('german_enhg', 'german_mhg'),
+           ('german_mhg', 'german_enhg')}
+DECOY_KINDS = ('wrong_language', 'shuffle', 'markov')
 
 
 def plan(ns='eval'):
@@ -178,7 +185,8 @@ def plan(ns='eval'):
             T.append(dict(ns=ns, kind='genuine', lang=lang, model_lang=lang, rung=3, arm='clean', size='A', rep=rep))
         for ml in LANGS:
             if ml != lang:
-                T.append(dict(ns=ns, kind='wrong_language', lang=lang, model_lang=ml, rung=3, arm='clean', size='B', rep=0))
+                kind = 'related_language' if (lang, ml) in RELATED else 'wrong_language'
+                T.append(dict(ns=ns, kind=kind, lang=lang, model_lang=ml, rung=3, arm='clean', size='B', rep=0))
         for kind in ('shuffle', 'markov'):
             T.append(dict(ns=ns, kind=kind, lang=lang, model_lang=lang, rung=3, arm='clean', size='B', rep=0))
     return T
@@ -194,29 +202,42 @@ def arm_of(r):
 
 
 def summarise(results, tau, bar=0.90, need=4):
-    """Arm passes, decoy acceptance, false-discovery rate and the Step 2 gate, from task results."""
+    """Arm passes, decoy acceptance, false-discovery rate and the Step 2 gate, from task results.
+    Acceptance (joint score >= the model language's tau) is defined for rung 3 only: tau is a
+    rung 3 threshold, and every decoy is a rung 3 solve. A rung 3 arm passes only if at least `need`
+    replicates are both accurate (stream >= bar) and accepted; rungs 1-2 pass on accuracy (#52)."""
     arms = {}
     for r in results.values():
         if r['kind'] != 'genuine':
             continue
         a = arms.setdefault(r['lang'], {}).setdefault(arm_of(r), dict(stream=[], accepted=[]))
         a['stream'].append(r['stream_accuracy'])
-        a['accepted'].append(r['joint_bits_per_token'] >= tau[r['model_lang']])
+        a['accepted'].append(r['joint_bits_per_token'] >= tau[r['model_lang']] if r['rung'] == 3 else None)
     for lang, d in arms.items():
         for name, a in d.items():
             a['replicates'] = len(a['stream'])
             a['at_bar'] = sum(x >= bar for x in a['stream'])
-            a['passes'] = a['at_bar'] >= need
+            if name.startswith('R3'):
+                a['accepted_count'] = sum(bool(x) for x in a['accepted'])
+                a['at_bar_and_accepted'] = sum(x >= bar and bool(y) for x, y in zip(a['stream'], a['accepted']))
+                a['passes'] = a['at_bar_and_accepted'] >= need
+            else:
+                a['passes'] = a['at_bar'] >= need
             a['min'], a['median'] = min(a['stream']), float(np.median(a['stream']))
     decoys = {ml: dict(solves=0, accepted=0, accepted_tasks=[]) for ml in LANGS}
+    related = {}
     for tid, r in results.items():
-        if r['kind'] == 'genuine':
+        if r['kind'] == 'related_language':
+            related[tid] = dict(lang=r['lang'], model_lang=r['model_lang'], joint_bits_per_token=r['joint_bits_per_token'],
+                                accepted=r['joint_bits_per_token'] >= tau[r['model_lang']])
+            continue
+        if r['kind'] not in DECOY_KINDS:
             continue
         d = decoys[r['model_lang']]
         d['solves'] += 1
         if r['joint_bits_per_token'] >= tau[r['model_lang']]:
             d['accepted'] += 1; d['accepted_tasks'].append(tid)
-    true_acc = sum(1 for r in results.values() if r['kind'] == 'genuine'
+    true_acc = sum(1 for r in results.values() if r['kind'] == 'genuine' and r['rung'] == 3
                    and r['joint_bits_per_token'] >= tau[r['model_lang']] and r['stream_accuracy'] >= bar)
     false_acc = sum(d['accepted'] for d in decoys.values())
     per_lang = {}
@@ -225,7 +246,8 @@ def summarise(results, tau, bar=0.90, need=4):
         per_lang[lang] = dict(primary_arms_pass=prim, decoy_condition=decoys[lang]['accepted'] == 0,
                               secondary_failures=[n for n in SECONDARY if not arms[lang][n]['passes']],
                               calibrated=prim and decoys[lang]['accepted'] == 0)
-    return dict(arms=arms, decoys=decoys, accepted_true=true_acc, accepted_false=false_acc,
+    return dict(arms=arms, decoys=decoys, related_language=related, accepted_true_rung3=true_acc,
+                accepted_false=false_acc,
                 false_discovery_rate=false_acc / (false_acc + true_acc) if (false_acc + true_acc) else None,
                 languages=per_lang, step2_gate=per_lang['french']['calibrated'])
 
