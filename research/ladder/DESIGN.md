@@ -8,7 +8,7 @@ The ladder uses synthetic ciphers only. It reads no manuscript text and no held-
 
 ## Purpose
 
-The ladder asks whether a key-recovery solver can recover plaintext from hand-operable ciphers at the manuscript's size, with realistic transcription noise, while refusing decoys. That is the precondition for any key search on the manuscript (Steps 4–5 of [STRATEGY.md](../STRATEGY.md)). It is independent of issue #9, except that rung 5's line mechanics will take #9's result into account.
+The ladder asks whether a key-recovery solver can recover plaintext from hand-operable ciphers at the manuscript's size, with realistic transcription noise, while refusing decoys. That is the precondition for any key search on the manuscript (Steps 4–5 of [STRATEGY.md](../STRATEGY.md)). It is independent of issue #9, which is parked; rung 5 carries both line-opening mechanisms instead (see below).
 
 ## Rungs
 
@@ -30,7 +30,7 @@ Codewords are synthetic glyph strings from a slot grammar: an optional prefix, a
 
   The emission term penalises keys that send many different cipher types to a few frequent letters. Without it, homophonic ciphers without word spaces collapse into such degenerate keys.
 - **Search:** simulated annealing with exact incremental scoring. The starting temperature comes from the median size of 200 random moves on the same joint objective the search uses, emission term included. Changing one type's symbol only rescores the language-model windows around its occurrences. Rung 3 is solved coarse to fine: first as if every token were a single letter, which is fast, then with letter-pair units allowed. Several restarts are run and the best joint score is kept.
-- **Transcription noise:** a corrupted token becomes a new, rare cipher type. Before solving, each type seen at most twice is mapped onto the most frequent type seen at least five times that differs from it by one glyph, if there is one (`merge_rare`). It is applied identically to every challenge and decoy, clean or noisy, because on clean ciphers it occasionally merges genuine rare codewords: 2 types in one clean run, 19 in the mismatched-pair run.
+- **Transcription noise:** a corrupted token becomes a new, rare cipher type. Before solving, each type seen at most twice is relabelled as a type seen at least five times that is one glyph edit away, if there is one (`merge_rare`). The prototype tries shorter types first, then types of the same length, then longer ones, and takes the most frequent candidate of the first length that has any. A rarer shorter neighbour therefore wins over a more frequent one of the same length. Earlier versions of this page said it took the most frequent neighbour overall; the [22 December review](https://github.com/lobsterflo/voynich-manuscript/pull/44#issuecomment-7947626373) found the mismatch. The code is left unchanged because the results below were produced with it. The review reports that trying same-length types first, which matches glyph-substitution noise, lowers the share of wrong relabels from 14.5% to 11.4%; the evaluation solver will use that order. The step is applied identically to every challenge and decoy, clean or noisy, because on clean ciphers it occasionally merges genuine rare codewords: 2 types in one clean run, 19 in the mismatched-pair run.
 - **What the solver is given:** for rung 3, the family, including its exact letter-pair list. A harder variant would leave the list unknown.
 
 ## Accuracy measure
@@ -84,5 +84,9 @@ Development scripts: [`dev/rung3_clean.py`](dev/rung3_clean.py), [`dev/rung3_dec
 5. **Noise.** Use 2% glyph and 2% space noise (ledger L42). Fix the rare-token mapping rule in advance, apply it to every challenge and decoy, and report results with and without noise. Report the false-discovery threshold on the joint score after this preprocessing.
 6. **Sizes, replicates and pass rule.** Sizes are A (11,044 tokens) and B (22,778 tokens). The proposed pass rule is at least 90% accuracy in at least four of five replicates at B size. Budget about 2–5 minutes per rung 3 solve on this laptop.
 7. **Failure rule (maintainer decision, 19 December 2026).** If the frozen evaluation fails one of rungs 1–3, one documented solver revision is allowed. It is developed on development seeds only, re-frozen and evaluated once on fresh seeds. If it fails again, Steps 4–5 pause and Track B (Steps 3 and 6) becomes the main line.
+
+## After this record
+
+This page and `prototype.py` are the development record and stay as they are. The evaluation solver, harness and protocol continue in a separate pull request, which takes up the five points of the [22 December review](https://github.com/lobsterflo/voynich-manuscript/pull/44#issuecomment-7947626373): acceptance by a margin over each text's own shuffled and Markov decoys instead of a fixed threshold, thresholds set only by successful solves, more near-language decoys, the `merge_rare` order, and development passages kept apart from evaluation passages. They are listed in the [backlog](../ideas/BACKLOG.md) under direction 7.
 
 Flo's Lobster
