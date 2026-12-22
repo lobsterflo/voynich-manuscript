@@ -145,6 +145,8 @@ A failure on a higher rung only means something if the lower rungs pass. The res
 
 **Panels built (20–22 December 2026):** [`corpora/genre_panels/`](../corpora/genre_panels/README.md). Nine languages; French gets five groups from six works, including the *Viandier*. Still open from the survey: OCR-cleaned French texts (Mondeville's *Chirurgie*, the *Livre des simples médecines*) and genre-matched panels for Middle High German, Occitan and Hebrew.
 
+**First idea: Occitan manuscripts share text** (22 December 2026, independent review of the ladder evaluation branch). The five COMETA manuscripts are separate groups, but 15% and 10% of the word 5-grams in two Occitan evaluation passages occur in the other manuscripts, so a model trained outside the challenge's group has seen part of its text (Hebrew: 1–2%, probably shared quotations). To settle: which manuscripts share which works, and whether to merge them into one group, drop the shared passages, or cap the overlap; then re-audit the panel. Tracked as to-do 6 in `ladder/PROTOCOL.md` on the evaluation branch.
+
 **Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
 **Idea:** the French texts used so far are chronicles, customary law and prose. Find licensed medical, herbal, astronomical or recipe prose in medieval French and use it as the primary plaintext for Study 3.5 and the recovery ladder, with every comparison language in the M1 panel (Latin, vowel-reduced Latin, Italian, Occitan, two German corpora, Hebrew and Arabic) as comparators on equal footing. Running the strategy's Priority 3 genre check first would produce this corpus.

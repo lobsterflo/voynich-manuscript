@@ -95,9 +95,15 @@ class MergeRare(unittest.TestCase):
 
 
 class Ciphers(unittest.TestCase):
-    """make_cipher: clean ciphers are exactly invertible; noise rates are as PROTOCOL.md states."""
+    """make_cipher: clean ciphers are exactly invertible; noise rates are as PROTOCOL.md states.
+    Rate tests use about 400,000 letters and a tolerance of four standard errors, which is below a
+    20% error in any rate (the review of 2a376a7 showed the first tolerances let 1.3x rates pass)."""
     W = words(30000, 1)
     A = sorted(set(''.join(W)))
+    BIG = words(400000, 2)
+
+    def close(self, observed, p, n):
+        self.assertAlmostEqual(observed, p, delta=4 * math.sqrt(p * (1 - p) / n))
 
     def test_rung1_bijection(self):
         tk, tr = S.make_cipher(1, self.W, 5, self.A)
@@ -118,9 +124,9 @@ class Ciphers(unittest.TestCase):
         self.assertEqual(''.join(tr), ''.join(self.W))
 
     def test_rung2_noise_rates(self):
-        eps, freq = 0.02, Counter(''.join(self.W))
-        clean, _ = S.make_cipher(2, self.W, 9, self.A, freq=freq)
-        noisy, _ = S.make_cipher(2, self.W, 9, self.A, freq=freq, eps=eps)
+        eps, freq = 0.02, Counter(''.join(self.BIG))
+        clean, _ = S.make_cipher(2, self.BIG, 9, self.A, freq=freq)
+        noisy, _ = S.make_cipher(2, self.BIG, 9, self.A, freq=freq, eps=eps)
 
         def letters_and_gaps(seq):
             lt, gaps, g = [], [], 0
@@ -135,12 +141,11 @@ class Ciphers(unittest.TestCase):
         lc, gc = letters_and_gaps(clean)
         ln, gn = letters_and_gaps(noisy)
         self.assertEqual(len(lc), len(ln))           # letters are never dropped or inserted
-        sub = sum(a != b for a, b in zip(lc, ln)) / len(lc)
-        drop = sum(1 for a, b in zip(gc, gn) if a == 1 and b == 0) / sum(gc)
-        spur = sum(1 for a, b in zip(gc, gn) if a == 0 and b == 1) / gc.count(0)
-        self.assertAlmostEqual(sub, eps, delta=0.005)
-        self.assertAlmostEqual(drop, eps, delta=0.008)
-        self.assertAlmostEqual(spur, eps / 5, delta=0.002)
+        n_sym = len(set(lc))
+        spaced, unspaced = sum(gc), gc.count(0)
+        self.close(sum(a != b for a, b in zip(lc, ln)) / len(lc), eps * (1 - 1 / n_sym), len(lc))
+        self.close(sum(1 for a, b in zip(gc, gn) if a == 1 and b == 0) / spaced, eps * (1 - eps / 5), spaced)
+        self.close(sum(1 for a, b in zip(gc, gn) if a == 0 and b == 1) / unspaced, eps / 5, unspaced)
 
     def test_rung3_clean_inverts(self):
         units = S.bigram_units(self.W, 30)
@@ -150,18 +155,22 @@ class Ciphers(unittest.TestCase):
             self.assertEqual(dec.setdefault(a, b), b)
             self.assertTrue(3 <= len(a) <= 6)
         self.assertEqual(''.join(tr), ''.join(self.W))
-        per_unit = Counter(dec.values())
-        self.assertLessEqual(max(per_unit.values()), 6)
+        self.assertLessEqual(max(Counter(dec.values()).values()), 6)
 
-    def test_rung3_merge_split_rates(self):
-        eps, units = 0.02, S.bigram_units(self.W, 30)
-        clean, _ = S.make_cipher(3, self.W, 11, self.A, units=units)
-        noisy, tr = S.make_cipher(3, self.W, 11, self.A, units=units, eps=eps)
+    def test_rung3_noise_rates(self):
+        eps, units = 0.02, S.bigram_units(self.BIG, 30)
+        clean, _ = S.make_cipher(3, self.BIG, 11, self.A, units=units)
+        noisy, tr = S.make_cipher(3, self.BIG, 11, self.A, units=units, eps=eps)
+        self.assertEqual(''.join(tr), ''.join(self.BIG))
+        gc = [g for x in clean for g in x]
+        gn = [g for x in noisy for g in x]
+        self.assertEqual(len(gc), len(gn))           # merging and splitting keep the glyph stream
+        self.close(sum(a != b for a, b in zip(gc, gn)) / len(gc), eps * (1 - 1 / 20), len(gc))
         splits = tr.count('')
         merges = len(clean) - (len(noisy) - splits)
-        self.assertAlmostEqual(splits / len(clean), eps / 2, delta=0.003)
-        self.assertAlmostEqual(merges / len(clean), eps / 2, delta=0.003)
-        self.assertEqual(''.join(tr), ''.join(self.W))
+        steps = len(clean) - merges
+        self.close(splits / steps, eps / 2, steps)
+        self.close(merges / steps, eps / 2, steps)
 
 
 class Measures(unittest.TestCase):
@@ -184,34 +193,55 @@ class Passages(unittest.TestCase):
     def test_disjoint(self):
         self.assertGreater(E.check_passages(), 0)
 
-    def test_lengths_and_groups(self):
-        for lang in E.LANGS:
-            gs = E.groups(lang)
-            for rep in range(E.REPS):
-                for size, need in E.SIZES.items():
-                    g, s, e = E.passage(lang, size, rep, 'eval')
-                    self.assertEqual(g, gs[rep % len(gs)])
-                    cum = E.cum_letters(lang, g)
-                    self.assertGreaterEqual(cum[e] - cum[s], need)
-                    self.assertLess(cum[e - 1] - cum[s], need)   # no word beyond the one that reaches the size
+    def test_lengths_and_ranges(self):
+        for lang, ns, rep, size, g, s, e in E.all_passages():
+            dev, slots = E.layout(lang)[g]
+            lo, hi = dev if ns == 'dev' else slots[rep // len(E.groups(lang))]
+            cum = E.cum_letters(lang, g)
+            self.assertTrue(lo <= s < e <= hi)
+            self.assertGreaterEqual(cum[e] - cum[s], E.SIZES[size])
+            self.assertLess(cum[e - 1] - cum[s], E.SIZES[size])   # no word beyond the one that reaches the size
+            if ns == 'eval':
+                self.assertEqual(g, E.groups(lang)[rep % len(E.groups(lang))])
 
-    def test_small_group_is_evaluation_only(self):
-        dev, slots = E.layout('italian')['ricette_cucina']
-        self.assertIsNone(dev)
-        self.assertNotIn('ricette_cucina', E.dev_groups('italian'))
+    def test_development_block_counts(self):
+        for lang in E.LANGS:
+            self.assertEqual(len(E.dev_groups(lang)), 3 if lang == 'italian' else 5, lang)
+        self.assertIsNone(E.layout('italian')['ricette_cucina'][0])
 
     def test_no_reused_development_text(self):
         with self.assertRaises(ValueError):
             E.passage('italian', 'B', len(E.dev_groups('italian')), 'dev')
 
+    def test_derived_language_aligned(self):
+        for g in E.groups('latin'):
+            src = E.source_index('latin_reduced', g)
+            base, red = E.stream_of('latin', g), E.stream_of('latin_reduced', g)
+            self.assertTrue(all(''.join(c for c in base[i] if c not in 'aeiouy') == red[k] for k, i in enumerate(src[:2000])))
+
+    def test_overlap_rules(self):
+        g = 'albucasis_surgery'
+        ov = lambda a, b: bool(E.overlapping([a, b]))
+        self.assertTrue(ov(('french', 'dev', 0, 'B', g, 0, 10), ('french', 'eval', 1, 'B', g, 9, 20)))
+        self.assertFalse(ov(('french', 'dev', 0, 'B', g, 0, 10), ('french', 'eval', 1, 'B', g, 10, 20)))
+        self.assertFalse(ov(('french', 'eval', 0, 'A', g, 0, 10), ('french', 'eval', 0, 'B', g, 5, 20)))
+        self.assertTrue(ov(('french', 'eval', 0, 'B', g, 0, 10), ('french', 'eval', 4, 'B', g, 5, 20)))
+        self.assertFalse(ov(('latin', 'eval', 0, 'B', g, 0, 10), ('latin_reduced', 'eval', 0, 'B', g, 0, 10)))
+        self.assertFalse(ov(('latin', 'dev', 0, 'B', g, 0, 10), ('french', 'eval', 1, 'B', g, 0, 10)))  # other family
+        # a derived language's development text against its source's evaluation text, in source words
+        src = E.source_index('latin_reduced', g)
+        self.assertTrue(ov(('latin_reduced', 'dev', 0, 'B', g, 0, 100), ('latin', 'eval', 1, 'B', g, int(src[99]), int(src[99]) + 50)))
+        self.assertFalse(ov(('latin_reduced', 'dev', 0, 'B', g, 0, 100), ('latin', 'eval', 1, 'B', g, int(src[99]) + 1, int(src[99]) + 50)))
+
     def test_planted_overlap_is_caught(self):
-        real = E.passage
+        real = E.all_passages
         try:
-            E.passage = lambda lang, size, rep, ns: ('g', 0, 10)
-            with self.assertRaises(AssertionError):
+            E.all_passages = lambda: [('french', 'dev', 0, 'B', 'albucasis_surgery', 0, 10),
+                                      ('french', 'eval', 0, 'B', 'albucasis_surgery', 9, 30)]
+            with self.assertRaises(E.FailClosed):
                 E.check_passages()
         finally:
-            E.passage = real
+            E.all_passages = real
 
 
 class TrainingText(unittest.TestCase):
@@ -225,31 +255,39 @@ class TrainingText(unittest.TestCase):
 
 
 class Thresholds(unittest.TestCase):
-    """Calibration fails closed."""
+    """Calibration and the threshold loader fail closed."""
+    CODE = 'c0de'
 
-    def runs(self, clean=(-6.0, 0.98), noise=(-6.5, 0.93), shuffle=-9.0, markov=-8.5):
-        base = dict(lang='french', model_lang='french', rung=3, size='B', rep=0)
-        return {'c': dict(base, kind='genuine', arm='clean', joint_bits_per_token=clean[0], stream_accuracy=clean[1]),
-                'n': dict(base, kind='genuine', arm='noise', joint_bits_per_token=noise[0], stream_accuracy=noise[1]),
-                's': dict(base, kind='shuffle', arm='clean', joint_bits_per_token=shuffle),
-                'm': dict(base, kind='markov', arm='clean', joint_bits_per_token=markov)}
+    def runs(self, lang='french', clean=(-6.0, 0.98), noise=(-6.5, 0.93), shuffle=-9.0, markov=-8.5, ns='dev', code=CODE):
+        base = dict(ns=ns, lang=lang, model_lang=lang, rung=3, size='B', rep=0, code=code)
+        return {f'{lang}/c': dict(base, kind='genuine', arm='clean', joint_bits_per_token=clean[0], stream_accuracy=clean[1]),
+                f'{lang}/n': dict(base, kind='genuine', arm='noise', joint_bits_per_token=noise[0], stream_accuracy=noise[1]),
+                f'{lang}/s': dict(base, kind='shuffle', arm='clean', joint_bits_per_token=shuffle),
+                f'{lang}/m': dict(base, kind='markov', arm='clean', joint_bits_per_token=markov)}
+
+    def calib(self, runs, langs=('french',)):
+        return T.thresholds(runs, list(langs), self.CODE, E.BAR)
+
+    def refused(self, runs, langs=('french',)):
+        with self.assertRaises(T.CalibrationError):
+            self.calib(runs, langs)
 
     def test_good_calibration(self):
-        tau = T.thresholds(self.runs())['french']['tau']
-        self.assertAlmostEqual(tau, (-6.5 + -8.5) / 2)
+        self.assertAlmostEqual(self.calib(self.runs())['french']['tau'], (-6.5 + -8.5) / 2)
 
-    def test_failed_solve_refused(self):
-        with self.assertRaises(T.CalibrationError):
-            T.thresholds(self.runs(noise=(-7.0, 0.21)))
-
-    def test_overlap_refused(self):
-        with self.assertRaises(T.CalibrationError):
-            T.thresholds(self.runs(noise=(-8.7, 0.95)))
-
-    def test_missing_run_refused(self):
-        r = self.runs(); del r['m']
-        with self.assertRaises(T.CalibrationError):
-            T.thresholds(r)
+    def test_refusals(self):
+        self.refused(self.runs(noise=(-7.0, 0.21)))                  # collapsed calibrating solve
+        self.refused(self.runs(noise=(-8.7, 0.95)))                  # genuine below a decoy
+        self.refused(self.runs(noise=(-6.5, float('nan'))))          # NaN accuracy
+        self.refused(self.runs(markov=float('nan')))                 # NaN decoy score
+        self.refused(self.runs(code='other'))                        # runs made with other code
+        self.refused(self.runs(), langs=('french', 'latin'))         # a language without runs
+        r = self.runs(); del r['french/m']
+        self.refused(r)                                              # a missing run
+        r = self.runs(); r.update({k + '/eval': v for k, v in self.runs(ns='eval').items()})
+        self.refused(r)                                              # evaluation runs in the file
+        r = self.runs(noise=(-7.0, 0.30)); r['french/n2'] = dict(r['french/n'], stream_accuracy=0.93)
+        self.refused(r)                                              # a duplicate run cannot mask a failure
 
     def test_nothing_written_on_failure(self):
         with tempfile.TemporaryDirectory() as d:
@@ -259,11 +297,34 @@ class Thresholds(unittest.TestCase):
                 T.main(src, dst)
             self.assertFalse(dst.exists())
 
-    def test_loader_refuses_committed_v2(self):
-        """The v2 development thresholds were set by failed solves; the run must refuse them."""
-        with self.assertRaises(AssertionError):
-            E.load_thresholds(HERE / 'dev/results/thresholds.json')
+    def valid_doc(self):
+        rec = dict(genuine_clean=-6.0, genuine_noise=-6.5, genuine_clean_stream=0.98, genuine_noise_stream=0.93,
+                   shuffle=-9.0, markov=-8.5, tau=-7.5, margin_bits=2.0)
+        return dict(code=E.code_fingerprint(), bar=E.BAR, languages={lang: dict(rec) for lang in E.LANGS})
+
+    def load(self, doc):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / 'thr.json'
+            p.write_text(json.dumps(doc))
+            return E.load_thresholds(p)
+
+    def test_loader_accepts_valid(self):
+        self.assertEqual(set(self.load(self.valid_doc()).values()), {-7.5})
+
+    def test_loader_refusals(self):
+        def bad(change):
+            doc = self.valid_doc(); change(doc)
+            with self.assertRaises(E.FailClosed):
+                self.load(doc)
+        bad(lambda d: d.update(code=None))                                                       # no or other fingerprint
+        bad(lambda d: d['languages'].pop('hebrew'))                                              # missing language
+        bad(lambda d: d.update(bar=0.2) or d['languages']['french'].update(genuine_noise_stream=0.21))  # the file's bar is ignored
+        bad(lambda d: d['languages']['french'].update(genuine_noise=-9.5, separated=True, tau=-8.0))    # stored flag not trusted
+        bad(lambda d: d['languages']['french'].update(markov=float('nan')))
+        bad(lambda d: d['languages']['french'].update(tau=-7.0))                                 # not the midpoint
 
 
 if __name__ == '__main__':
+    if sys.flags.optimize:
+        raise SystemExit('run without -O')
     unittest.main(verbosity=1)

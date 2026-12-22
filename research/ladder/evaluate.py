@@ -32,6 +32,21 @@ HERE = Path(__file__).resolve().parent
 LANGS = ['french', 'latin', 'latin_reduced', 'arabic', 'german_enhg', 'german_mhg', 'italian', 'occitan', 'hebrew']
 SIZES = {'A': 11044, 'B': 22778}   # plaintext letters per challenge (Currier A and B token counts, ledger)
 NOISE = 0.02
+BAR = 0.90       # PLAN.md Study 4's accuracy bar; also the bar a calibrating solve must reach
+REPS = 5
+# A derived panel is a transformed copy of another language's text: vowel-reduced Latin is Latin with
+# a, e, i, o, u, y removed (vowel-only words dropped). The two share passages' underlying text, so
+# development and evaluation are kept apart across both (review of 2a376a7).
+LINKED = {'latin_reduced': 'latin'}
+
+
+class FailClosed(Exception):
+    """A precondition of the evaluation failed. Raised explicitly, so `python -O` cannot skip it."""
+
+
+def require(cond, msg):
+    if not cond:
+        raise FailClosed(msg)
 
 
 def _load(name, rel):
@@ -86,6 +101,30 @@ def _cut(cum, start, need):
     return e if e < len(cum) else None
 
 
+def family(lang):
+    return LINKED.get(lang, lang)
+
+
+def members(lang):
+    return [x for x in LANGS if family(x) == family(lang)]
+
+
+@functools.lru_cache(maxsize=None)
+def source_index(lang, g):
+    """For each word of the group's stream, its index in the stream of the language it derives from
+    (identity for a language that derives from none). Checked against the panel, failing closed."""
+    n = len(stream_of(lang, g))
+    if lang not in LINKED:
+        return np.arange(n)
+    base = stream_of(LINKED[lang], g)
+    removed = sys.modules['genre_panels'].REDUCED
+    red = [''.join(c for c in w if c not in removed) for w in base]
+    idx = np.array([i for i, r in enumerate(red) if r])
+    require(len(idx) == n and all(red[i] == x for i, x in zip(idx, stream_of(lang, g))),
+            f'{lang}/{g}: derived panel does not align with {LINKED[lang]}')
+    return idx
+
+
 def eval_uses(lang):
     """{group: number of evaluation replicates drawn from it}; replicate r uses group r mod G."""
     gs = groups(lang)
@@ -99,26 +138,34 @@ def eval_uses(lang):
 def layout(lang):
     """{group: (dev block or None, [evaluation slots])}, as word-index ranges (start, end).
 
-    Development and evaluation never share text (22 December review of #44, point 5). A group whose
-    word stream holds at least one B-size passage for development plus one per evaluation replicate
-    drawn from it reserves its first B-size passage as the development block. A smaller group has no
-    development block and serves evaluation only. The rest of the group is cut into equal slots, one
-    per evaluation replicate, so replicates that share a group share no text either."""
+    Development and evaluation never share text (22 December review of #44, point 5). The development
+    block is the group's opening text, long enough to give every language of the family (a language
+    and those derived from it) one B-size passage. A group reserves it only if, for every member, the
+    rest still holds one B-size passage per evaluation replicate drawn from the group; otherwise the
+    group serves evaluation only. The rest is cut into equal slots, one per evaluation replicate, so
+    replicates that share a group share no text either."""
+    need, fam = SIZES['B'], members(lang)
     out = {}
-    need = SIZES['B']
     for g, uses in eval_uses(lang).items():
-        cum = cum_letters(lang, g)
-        n = len(cum) - 1
-        dev = (0, _cut(cum, 0, need)) if cum[-1] >= need * (1 + uses) else None
+        dev_src = None                                   # end of the development block, in source words
+        ends = [_cut(cum_letters(m, g), 0, need) for m in fam]
+        if all(e is not None for e in ends):
+            D = max(int(source_index(m, g)[e - 1]) + 1 for m, e in zip(fam, ends))
+            if all(cum_letters(m, g)[-1] - cum_letters(m, g)[int(np.searchsorted(source_index(m, g), D))]
+                   >= need * uses for m in fam):
+                dev_src = D
+        cum, n = cum_letters(lang, g), len(stream_of(lang, g))
+        dev = (0, int(np.searchsorted(source_index(lang, g), dev_src))) if dev_src is not None else None
         lo = dev[1] if dev else 0
-        share = int(cum[-1] - cum[lo]) // uses
         slots, s = [], lo
-        for k in range(uses):
-            e = n if k == uses - 1 else _cut(cum, s, share)
-            slots.append((s, e))
-            s = e
+        if uses:
+            share = int(cum[-1] - cum[lo]) // uses
+            for k in range(uses):
+                e = n if k == uses - 1 else _cut(cum, s, share)
+                slots.append((s, e))
+                s = e
         for a, b in slots:
-            assert cum[b] - cum[a] >= need, ('slot smaller than a B-size passage', lang, g)
+            require(cum[b] - cum[a] >= need, f'{lang}/{g}: an evaluation slot is smaller than a B-size passage')
         out[g] = (dev, tuple(slots))
     return out
 
@@ -147,10 +194,10 @@ def passage(lang, size, rep, ns):
         raise ValueError(f'unknown namespace {ns!r}')
     cum = cum_letters(lang, g)
     last = int(np.searchsorted(cum, cum[hi] - need, side='right')) - 1   # last start that fits before hi
-    assert last >= lo, ('range smaller than the passage', lang, g, size)
+    require(last >= lo, f'{lang}/{g}: range smaller than an {size}-size passage')
     s = Random(seed_of(ns, 'span', lang, size, rep)).randrange(lo, last + 1)
     e = _cut(cum, s, need)
-    assert e is not None and e <= hi
+    require(e is not None and e <= hi, f'{lang}/{g}: passage runs past its range')
     return g, s, e
 
 
@@ -160,23 +207,43 @@ def challenge(lang, size, rep, ns):
     return g, list(stream_of(lang, g)[s:e])
 
 
-def check_passages():
-    """Fail closed: development and evaluation passages share no text, and evaluation replicates
-    drawn from one group share no text. The A- and B-size passages of one replicate may overlap.
-    Returns the number of passages checked."""
-    spans = {}
+def all_passages():
+    """[(lang, ns, rep, size, group, start, end)] for every development and evaluation passage."""
+    out = []
     for lang in LANGS:
         for ns, reps in (('eval', range(REPS)), ('dev', range(len(dev_groups(lang))))):
             for rep in reps:
                 for size in SIZES:
-                    g, s, e = passage(lang, size, rep, ns)
-                    spans.setdefault((lang, g), []).append((ns, rep, size, s, e))
-    for (lang, g), L in spans.items():
+                    out.append((lang, ns, rep, size) + passage(lang, size, rep, ns))
+    return out
+
+
+def overlapping(spans):
+    """Pairs of passages that must not share text but do. Spans are compared in source words, so a
+    derived language's passages are checked against its source language's. Must be disjoint:
+    development against evaluation (any languages of a family), and two replicates of one language in
+    one namespace. Allowed: the A- and B-size passages of one replicate, and evaluation passages of
+    different languages of a family."""
+    keyed = {}
+    for lang, ns, rep, size, g, s, e in spans:
+        src = source_index(lang, g)
+        keyed.setdefault((family(lang), g), []).append((lang, ns, rep, size, int(src[s]), int(src[e - 1]) + 1))
+    bad = []
+    for (fam, g), L in keyed.items():
         for i, a in enumerate(L):
             for b in L[i + 1:]:
-                if a[:2] != b[:2]:
-                    assert a[4] <= b[3] or b[4] <= a[3], f'passages share text: {lang} {g} {a} {b}'
-    return sum(len(L) for L in spans.values())
+                must = a[1] != b[1] or (a[0] == b[0] and a[2] != b[2])
+                if must and not (a[5] <= b[4] or b[5] <= a[4]):
+                    bad.append((fam, g, a, b))
+    return bad
+
+
+def check_passages():
+    """Fail closed if any two passages that must be disjoint share text. Returns the number checked."""
+    spans = all_passages()
+    bad = overlapping(spans)
+    require(not bad, f'passages share text: {bad[:3]}')
+    return len(spans)
 
 
 def model(lang, exclude_group):
@@ -242,7 +309,8 @@ def run_task(task):
     spaces = not (task['rung'] in (1, 2) and task['arm'] == 'nospace')
     dec, score, info = S.solve(m, task['rung'], toks, seed, spaces=spaces)
     n_tokens = len(toks)
-    res = dict(task, challenge_group=g, tokens=n_tokens, joint_bits_per_token=round(score / n_tokens, 6), **info)
+    res = dict(task, challenge_group=g, tokens=n_tokens, joint_bits_per_token=round(score / n_tokens, 6),
+               code=code_fingerprint(), **info)
     if truth is not None:
         res['token_accuracy'] = round(S.token_accuracy(dec, truth), 6)
         res['stream_accuracy'] = round(S.stream_accuracy(dec, truth), 6)
@@ -258,7 +326,6 @@ ARM_NAMES = {(1, 'clean'): 'R1', (2, 'clean'): 'R2', (2, 'nospace'): 'R2n', (2, 
              (3, 'clean'): 'R3', (3, 'mismatch'): 'R3m', (3, 'noise'): 'R3e'}
 PRIMARY = ['R1', 'R2', 'R3', 'R3e']
 SECONDARY = ['R2n', 'R2e', 'R3m', 'R3_A']
-REPS = 5
 # Same-language pairs: a partial recovery between them is a real recovery, not a false discovery,
 # so they are run as a separate related-language diagnostic and never count as decoys (#52).
 RELATED = {('latin', 'latin_reduced'), ('latin_reduced', 'latin'), ('german_enhg', 'german_mhg'),
@@ -344,16 +411,51 @@ def summarise(results, tau, bar=0.90, need=4):
                 languages=per_lang, step2_gate=per_lang['french']['calibrated'])
 
 
+CODE_FUNCTIONS = ('seed_of', 'groups', 'alphabet', 'stream_of', 'cum_letters', '_cut', 'family', 'members',
+                  'source_index', 'eval_uses', 'layout', 'dev_groups', 'passage', 'challenge', 'model',
+                  'cipher_units', 'make', 'shuffle_decoy', 'markov_decoy', 'run_task')
+
+
+@functools.lru_cache(maxsize=None)
+def code_fingerprint():
+    """SHA-256 of everything that determines a solve: solver.py, the panels' loader and audit, and the
+    source of the functions and constants here that build challenges and run tasks. Every result
+    carries it, and thresholds are valid only for the code that produced their calibrating runs."""
+    import inspect
+    h = hashlib.sha256()
+    for rel in ('research/ladder/solver.py', 'research/corpora/genre_panels/panels.py',
+                'research/corpora/genre_panels/audit.json'):
+        h.update((ROOT / rel).read_bytes())
+    for name in CODE_FUNCTIONS:
+        h.update(inspect.getsource(inspect.unwrap(globals()[name])).encode())
+    h.update(repr((LANGS, SIZES, NOISE, REPS, LINKED, ARMS)).encode())
+    return h.hexdigest()
+
+
+def check_threshold_record(lang, v, bar=BAR):
+    """Fail closed on one language's threshold record, recomputing from its raw scores instead of
+    trusting stored flags."""
+    keys = ('genuine_clean', 'genuine_noise', 'shuffle', 'markov', 'tau', 'genuine_clean_stream', 'genuine_noise_stream')
+    require(all(isinstance(v.get(k), (int, float)) and math.isfinite(v[k]) for k in keys),
+            f'{lang}: missing or non-finite threshold input')
+    require(min(v['genuine_clean_stream'], v['genuine_noise_stream']) >= bar,
+            f'{lang}: threshold calibrated on a solve below the {bar} bar')
+    g = min(v['genuine_clean'], v['genuine_noise'])
+    x = max(v['shuffle'], v['markov'])
+    require(g > x, f'{lang}: genuine score {g} does not exceed decoy score {x}')
+    require(v['tau'] == round((g + x) / 2, 6), f'{lang}: tau is not the midpoint of its scores')
+
+
 def load_thresholds(path=None):
-    """{language: tau} from thresholds.json. Fails closed: every language must be present, separated,
-    calibrated by solves at the bar, and its threshold must lie above both its development decoys."""
+    """{language: tau} from thresholds.json. Fails closed: the file must carry the current code
+    fingerprint and cover every language, and each record must pass check_threshold_record(). The bar
+    is this module's, never the file's."""
     doc = json.loads(Path(path or HERE / 'dev/results/thresholds.json').read_text())
-    L = doc['languages']
-    assert sorted(L) == sorted(LANGS), 'thresholds missing for some languages'
+    require(doc.get('code') == code_fingerprint(), 'thresholds were calibrated with other code; rerun the development solves')
+    L = doc.get('languages', {})
+    require(sorted(L) == sorted(LANGS), 'thresholds missing for some languages')
     for lang, v in L.items():
-        assert v['separated'] and v['tau'] > max(v['shuffle'], v['markov']), f'{lang}: threshold not above its decoys'
-        assert min(v['genuine_clean_stream'], v['genuine_noise_stream']) >= doc.get('bar', 0.90), \
-            f'{lang}: threshold calibrated on a failed solve'
+        check_threshold_record(lang, v)
     return {k: v['tau'] for k, v in L.items()}
 
 
@@ -379,7 +481,8 @@ def run_many(tasks, workers):
 
 
 if __name__ == '__main__':
-    assert platform.python_version() == '3.12.3' and np.__version__ == '2.4.6', 'locked environment required'
+    if platform.python_version() != '3.12.3' or np.__version__ != '2.4.6' or sys.flags.optimize:
+        raise SystemExit('locked environment required, without -O')
     if sys.argv[1] == 'tasks':
         tasks = json.loads(Path(sys.argv[2]).read_text())
         workers = int(sys.argv[4]) if len(sys.argv) > 4 else 4

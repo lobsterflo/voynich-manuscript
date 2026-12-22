@@ -30,8 +30,10 @@ def main(path):
     tau = E.load_thresholds()          # fails closed on unsafe thresholds
     assert doc['thresholds'] == tau, 'thresholds differ from thresholds.json'
     E.check_passages()                 # development and evaluation passages share no text
+    code = E.code_fingerprint()
     for tid, r in doc['tasks'].items():
         assert E.task_id(r) == tid
+        assert r['code'] == code, f'{tid}: made with other code'
         if r['kind'] == 'genuine':
             assert 0 <= r['token_accuracy'] <= 1 and r['stream_accuracy'] <= 1
         else:
@@ -43,6 +45,6 @@ def main(path):
 
 
 if __name__ == '__main__':
-    if sys.version_info[:3] != (3, 12, 3):
-        raise SystemExit('Locked interpreter required')
+    if sys.version_info[:3] != (3, 12, 3) or sys.flags.optimize:
+        raise SystemExit('Locked interpreter required, without -O')
     main(sys.argv[1] if len(sys.argv) > 1 else HERE / 'results.json')

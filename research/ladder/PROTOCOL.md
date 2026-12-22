@@ -26,7 +26,7 @@ Can the solver recover plaintext from hand-operable ciphers at the manuscript's 
 
 - **Size.** A challenge is a contiguous span of one panel group with at least *S* plaintext letters: *S* = 22,778 (B size), or 11,044 (A size). Rung 3 therefore has fewer cipher tokens than *S*, which is conservative against the manuscript, where every token encodes at least one unit.
 - **Replicates.** Evaluation replicate *r* (0–4) draws its span from the language's (*r* mod *G*)-th group, at an offset seeded by the task.
-- **Development text is kept apart.** A group large enough to hold one B-size passage for development plus one per evaluation replicate drawn from it reserves its first B-size passage as a development block. Development replicate *r* uses the *r*-th such block, so there are as many development replicates as blocks. The rest of the group is cut into equal slots, one per evaluation replicate drawn from the group, so replicates sharing a group (Italian *Cennini*, replicates 0 and 4) share no text. Every group qualifies except Italian *Ricette di cucina* (1.7 B-size passages), which serves evaluation only; Italian has three development blocks, every other language five. `check_passages()` asserts that no two passages of different replicates or namespaces overlap; the run and the validator call it.
+- **Development text is kept apart.** A group large enough to hold one B-size passage for development plus one per evaluation replicate drawn from it reserves its opening text as a development block. Vowel-reduced Latin is Latin with the vowels removed, so the two share one block, measured in Latin words and long enough to give each a B-size passage. Development replicate *r* uses the *r*-th such block, so there are as many development replicates as blocks. The rest of the group is cut into equal slots, one per evaluation replicate drawn from the group, so replicates sharing a group (Italian *Cennini*, replicates 0 and 4) share no text. Every group qualifies except Italian *Ricette di cucina* (1.7 B-size passages), which serves evaluation only; Italian has three development blocks, every other language five. `check_passages()` fails closed if a development passage shares text with an evaluation passage (across vowel-reduced Latin and Latin too) or two replicates of one language share text; the run and the validator call it.
 - **Training text.** The solver's language model and priors are trained on every panel work outside the challenge's group. Groups are shared across translations, so no model ever sees a translation of its challenge.
 - **Seeds.** Every seed is a SHA-256 hash of the task's description, in namespace `eval`.
 
@@ -74,7 +74,7 @@ G9 decoys are not available as code here and are deferred to Step 5.
   - the *lower* of the genuine clean R3 and noisy R3e scores;
   - the *higher* of the shuffled and Markov decoy scores.
 
-  **Fails closed.** No threshold is written if, for any language, a calibrating solve falls below 0.90 stream accuracy or the genuine score does not exceed the decoy score. `evaluate.py run` and `validate.py` refuse thresholds that fail these checks. (This threshold rule is to be replaced; see *To do before freezing*.)
+  **Fails closed.** No thresholds are written if any language lacks a calibrating run, a calibrating solve falls below 0.90 stream accuracy, a score is not finite, a genuine score does not exceed its decoy score, or the runs file holds evaluation runs, duplicates or runs made with other code. Every result carries a fingerprint of the code that builds and solves challenges; `thresholds.json` records it, and `evaluate.py run` and `validate.py` refuse thresholds made with other code or failing any check, recomputed from the raw scores. (This threshold rule is to be replaced; see *To do before freezing*.)
 
 ## Rules, fixed now
 
@@ -94,7 +94,7 @@ G9 decoys are not available as code here and are deferred to Step 5.
 - **Determinism.** Tasks are independent and seeded by their description, so the number of workers cannot change a result. Timings are written to a separate file.
 - **Determinism check (instead of two full runs; compute budget, standard I).** After the full run, the nine French replicate-0 tasks are rerun: all eight genuine arms, plus the French shuffle decoy. Their results must match byte for byte.
 - **Validator.** `validate.py` is read-only. It checks the input hashes, that the task set is exactly the plan, that the thresholds are the committed ones and pass the fail-closed checks, and that passages do not overlap, and it recomputes every summary from the task results.
-- **Fixture tests.** `OMP_NUM_THREADS=1 .venv/bin/python -I -B research/ladder/tests.py` checks each documented rule on small inputs (25 tests, a few seconds).
+- **Fixture tests.** `OMP_NUM_THREADS=1 .venv/bin/python -I -B research/ladder/tests.py` checks each documented rule on small inputs (26 tests, a few seconds). The scripts refuse to run under `python -O`, and every fail-closed check raises explicitly rather than by `assert`.
 
 ## Development results that set the draft (namespace `dev`, not evaluation evidence)
 
@@ -133,9 +133,10 @@ These runs predate the two added French works and the in-place model build. The 
 3. **Scale the rung 3 iterations with the number of cipher types, for every language alike** (former open decision 1; the review agrees). This should fix the Hebrew and vowel-reduced Latin search failures.
 4. **More decoys where acceptance is likeliest (review point 3).** Zero acceptances in 10 still allows a false-acceptance rate of about 26%. Add replicates of Italian, Occitan and Latin ciphers solved with the French model, and state the trials and exact 95% bound for every rate criterion.
 5. **R3e stays a primary arm** (former open decision 2; the review agrees, since the manuscript transcription is noisy too). Report accuracy relative to the true-key ceiling alongside the 0.90 bar, and decide the bar after the development rerun.
-6. **Then:** rerun the development solves under the new passages and `merge_rare`, budget the run (margins roughly double the rung 3 solves), have an independent reviewer agent check code and protocol without the author's summary (proposed standard M), and hand the protocol to the maintainer to freeze.
+6. **Panels that leak text into training (found by the review of 2a376a7).** In Occitan, 15% and 10% of the word 5-grams of evaluation replicates 3 and 4 occur in the model's training text: the COMETA manuscripts share text with one another. Hebrew shows 1–2%, probably shared quotations. Group manuscripts that share text, or remove the shared passages, so that no model is trained on its challenge's text. Separately, some works repeat text internally (a 28-word run in MHG `rem_M545` occurs in both a development and an evaluation passage); decide whether such formulaic repeats are acceptable.
+7. **Then:** rerun the development solves under the new passages and `merge_rare`, budget the run (margins roughly double the rung 3 solves), have an independent reviewer agent check code and protocol without the author's summary (proposed standard M), and hand the protocol to the maintainer to freeze.
 
-Done in this revision: review points 4 and 5 (`merge_rare` order, separate passages), the fail-closed half of point 2, and fixture tests.
+Done in this revision: review points 4 and 5 (`merge_rare` order, separate passages), the fail-closed half of point 2, fixture tests, and the fixes from an independent review of that work (see the change list).
 
 ## Budget
 
@@ -154,6 +155,7 @@ Done in this revision: review points 4 and 5 (`merge_rare` order, separate passa
 1. **`merge_rare`** now prefers a same-length candidate, then the most frequent, as documented; the code had tried shorter types first. `prototype.py` keeps the old order as the development record.
 2. **Passages.** Development blocks and evaluation slots are disjoint, and evaluation replicates sharing a group no longer overlap; `check_passages()` enforces it.
 3. **Fail-closed calibration.** `thresholds.py` writes nothing when a calibrating solve failed or the scores are not separated; `evaluate.py run` and `validate.py` refuse such thresholds.
-4. **Fixture tests** (`tests.py`): 25 tests of the documented rules. The `merge_rare` tests fail on the old code, and a planted passage overlap is caught.
+4. **Fixture tests** (`tests.py`) of the documented rules. The `merge_rare` tests fail on the old code, and a planted passage overlap is caught.
+5. **Independent review of these changes** (commit 2a376a7, a reviewer agent given the code but not the author's summary). Its confirmed defects are fixed: the loader took its accuracy bar from the file it checked and trusted a stored `separated` flag; calibration accepted evaluation-namespace and duplicate runs, NaN scores and files missing languages; checks written as `assert` vanished under `-O`; the noise-rate tests let rates 1.3 times too high pass (they now use about 400,000 letters and catch 17–25% errors, and rung 3 glyph substitution is tested); and vowel-reduced Latin's development block covered Latin evaluation text. Thresholds are now tied to a code fingerprint, so a stale file is refused. The Occitan training overlap it found is to-do 6.
 
 Flo's Lobster
