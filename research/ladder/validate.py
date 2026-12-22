@@ -1,7 +1,8 @@
 """Read-only checks of the ladder evaluation's results.json. Flo's Lobster. See PROTOCOL.md.
 
 Checks the input hashes, that the task set is exactly the frozen plan, that the thresholds are the
-committed ones, and that every summary figure recomputes from the task results.
+committed ones and pass their fail-closed checks, that development and evaluation passages share no
+text, and that every summary figure recomputes from the task results.
 
   .venv/bin/python -I -B research/ladder/validate.py [research/ladder/results.json]
 """
@@ -26,8 +27,9 @@ def main(path):
     assert doc['environment']['python'] == '3.12.3' and doc['environment']['numpy'] == '2.4.6'
     plan_ids = sorted(E.task_id(t) for t in E.plan('eval'))
     assert sorted(doc['tasks']) == plan_ids, 'task set differs from the frozen plan'
-    tau = {k: v['tau'] for k, v in json.loads((HERE / 'dev/results/thresholds.json').read_text())['languages'].items()}
+    tau = E.load_thresholds()          # fails closed on unsafe thresholds
     assert doc['thresholds'] == tau, 'thresholds differ from thresholds.json'
+    E.check_passages()                 # development and evaluation passages share no text
     for tid, r in doc['tasks'].items():
         assert E.task_id(r) == tid
         if r['kind'] == 'genuine':
@@ -36,7 +38,7 @@ def main(path):
             assert 'stream_accuracy' not in r
     again = json.loads(json.dumps(E.summarise(doc['tasks'], tau), sort_keys=True))
     assert again == doc['summary'], 'summary does not recompute from the task results'
-    print(f"ladder: hashes, {len(plan_ids)} tasks, thresholds and summary verified; "
+    print(f"ladder: hashes, {len(plan_ids)} tasks, thresholds, passages and summary verified; "
           f"Step 2 gate {'passes' if doc['summary']['step2_gate'] else 'fails'}")
 
 

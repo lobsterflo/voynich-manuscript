@@ -6,8 +6,10 @@ Changes from prototype.py, which stays as the record of the development runs:
 - rung 2 can drop word spaces;
 - the verbose solver's padding unit is the language's most frequent letter, not 'e';
 - solve() bundles the pipelines used in development (rung 3: merge_rare, letters-only annealing,
-  then the verbose solver; rungs 1-2: annealing with the space symbol fixed).
-The objective, search and noise handling are otherwise unchanged.
+  then the verbose solver; rungs 1-2: annealing with the space symbol fixed);
+- merge_rare prefers same-length candidates, as documented (the prototype tried shorter types first;
+  22 December review of #44).
+The objective and search are otherwise unchanged.
 """
 from collections import Counter
 from random import Random
@@ -410,8 +412,13 @@ def stream_accuracy(decoded, truth, band=200):
 
 
 def merge_rare(tokens, rare_max=2, common_min=5):
-    """Relabel each type seen at most rare_max times as the most frequent type seen at least
-    common_min times that is one glyph edit away (prototype.py). SPACE is never touched."""
+    """Relabel each type seen at most rare_max times as a type seen at least common_min times that is
+    one glyph edit away, if there is one. A candidate of the same length (one substituted glyph) is
+    preferred, because glyph noise substitutes and keeps the length; only when there is none is a
+    candidate one glyph shorter or longer used. Within the preferred candidates the most frequent wins,
+    ties broken by the type itself. SPACE is never touched.
+    Returns (tokens, number of relabelled types, number of types before).
+    prototype.py tried shorter types first; it stays unchanged as the development record (#44 review)."""
     cnt = Counter(t for t in tokens if t != SPACE)
     common = sorted((t for t, c in cnt.items() if c >= common_min), key=lambda t: (-cnt[t], t))
     bylen = {}
@@ -421,11 +428,12 @@ def merge_rare(tokens, rare_max=2, common_min=5):
     for t, c in cnt.items():
         if c > rare_max:
             continue
-        for L in (len(t) - 1, len(t), len(t) + 1):
-            hit = next((u for u in bylen.get(L, []) if lev(t, u) == 1), None)
-            if hit is not None:
-                repl[t] = hit
-                break
+        hit = next((u for u in bylen.get(len(t), []) if lev(t, u) == 1), None)
+        if hit is None:
+            near = [u for L in (len(t) - 1, len(t) + 1) for u in bylen.get(L, []) if lev(t, u) == 1]
+            hit = min(near, key=lambda u: (-cnt[u], u)) if near else None
+        if hit is not None:
+            repl[t] = hit
     return [repl.get(t, t) for t in tokens], len(repl), len(cnt)
 
 

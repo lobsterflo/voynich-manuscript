@@ -11,6 +11,7 @@ separate log and never enter the results.
   .venv/bin/python -I -B research/ladder/evaluate.py run   <results.json> <workers>            # the frozen evaluation
   .venv/bin/python -I -B research/ladder/evaluate.py recheck <results.json> <workers>          # determinism subset
 """
+import functools
 import hashlib
 import importlib.util
 import json
@@ -68,23 +69,114 @@ def alphabet(lang):
     return sorted({c for w in panels()[lang] for x in w['words'] for c in x})
 
 
-def challenge(lang, size, rep, ns):
-    """(group, words): a contiguous span of the rep-th group (cycling) with at least SIZES[size] letters."""
+@functools.lru_cache(maxsize=None)
+def stream_of(lang, g):
+    return tuple(x for w in panels()[lang] if w['group'] == g for x in w['words'])
+
+
+@functools.lru_cache(maxsize=None)
+def cum_letters(lang, g):
+    """cum[i] = letters in the group's first i words."""
+    return np.concatenate([[0], np.cumsum([len(x) for x in stream_of(lang, g)])])
+
+
+def _cut(cum, start, need):
+    """Smallest end such that words [start, end) hold at least `need` letters, or None."""
+    e = int(np.searchsorted(cum, cum[start] + need, side='left'))
+    return e if e < len(cum) else None
+
+
+def eval_uses(lang):
+    """{group: number of evaluation replicates drawn from it}; replicate r uses group r mod G."""
     gs = groups(lang)
-    g = gs[rep % len(gs)]
-    stream = [x for w in panels()[lang] if w['group'] == g for x in w['words']]
+    out = {g: 0 for g in gs}
+    for r in range(REPS):
+        out[gs[r % len(gs)]] += 1
+    return out
+
+
+@functools.lru_cache(maxsize=None)
+def layout(lang):
+    """{group: (dev block or None, [evaluation slots])}, as word-index ranges (start, end).
+
+    Development and evaluation never share text (22 December review of #44, point 5). A group whose
+    word stream holds at least one B-size passage for development plus one per evaluation replicate
+    drawn from it reserves its first B-size passage as the development block. A smaller group has no
+    development block and serves evaluation only. The rest of the group is cut into equal slots, one
+    per evaluation replicate, so replicates that share a group share no text either."""
+    out = {}
+    need = SIZES['B']
+    for g, uses in eval_uses(lang).items():
+        cum = cum_letters(lang, g)
+        n = len(cum) - 1
+        dev = (0, _cut(cum, 0, need)) if cum[-1] >= need * (1 + uses) else None
+        lo = dev[1] if dev else 0
+        share = int(cum[-1] - cum[lo]) // uses
+        slots, s = [], lo
+        for k in range(uses):
+            e = n if k == uses - 1 else _cut(cum, s, share)
+            slots.append((s, e))
+            s = e
+        for a, b in slots:
+            assert cum[b] - cum[a] >= need, ('slot smaller than a B-size passage', lang, g)
+        out[g] = (dev, tuple(slots))
+    return out
+
+
+def dev_groups(lang):
+    return [g for g, (dev, _) in layout(lang).items() if dev is not None]
+
+
+def passage(lang, size, rep, ns):
+    """(group, start, end): word-index range of the challenge passage, at least SIZES[size] letters.
+    Evaluation replicate r uses its slot of group r mod G; development replicate r uses the
+    development block of the r-th group that has one, and must not exceed their number."""
+    lay = layout(lang)
     need = SIZES[size]
-    lens = np.cumsum([len(x) for x in stream])
-    assert lens[-1] >= need, (lang, g)
-    last_start = int(np.searchsorted(lens, lens[-1] - need, side='right'))
-    rng = Random(seed_of(ns, 'span', lang, size, rep))
-    s = rng.randrange(0, max(1, last_start))
-    out, n = [], 0
-    for x in stream[s:]:
-        out.append(x); n += len(x)
-        if n >= need:
-            break
-    return g, out
+    if ns == 'eval':
+        gs = groups(lang)
+        g = gs[rep % len(gs)]
+        lo, hi = lay[g][1][rep // len(gs)]
+    elif ns == 'dev':
+        dg = dev_groups(lang)
+        if rep >= len(dg):
+            raise ValueError(f'{lang}: development replicate {rep} has no fresh text ({len(dg)} development blocks)')
+        g = dg[rep]
+        lo, hi = lay[g][0]
+    else:
+        raise ValueError(f'unknown namespace {ns!r}')
+    cum = cum_letters(lang, g)
+    last = int(np.searchsorted(cum, cum[hi] - need, side='right')) - 1   # last start that fits before hi
+    assert last >= lo, ('range smaller than the passage', lang, g, size)
+    s = Random(seed_of(ns, 'span', lang, size, rep)).randrange(lo, last + 1)
+    e = _cut(cum, s, need)
+    assert e is not None and e <= hi
+    return g, s, e
+
+
+def challenge(lang, size, rep, ns):
+    """(group, words): the passage of passage() as a word list."""
+    g, s, e = passage(lang, size, rep, ns)
+    return g, list(stream_of(lang, g)[s:e])
+
+
+def check_passages():
+    """Fail closed: development and evaluation passages share no text, and evaluation replicates
+    drawn from one group share no text. The A- and B-size passages of one replicate may overlap.
+    Returns the number of passages checked."""
+    spans = {}
+    for lang in LANGS:
+        for ns, reps in (('eval', range(REPS)), ('dev', range(len(dev_groups(lang))))):
+            for rep in reps:
+                for size in SIZES:
+                    g, s, e = passage(lang, size, rep, ns)
+                    spans.setdefault((lang, g), []).append((ns, rep, size, s, e))
+    for (lang, g), L in spans.items():
+        for i, a in enumerate(L):
+            for b in L[i + 1:]:
+                if a[:2] != b[:2]:
+                    assert a[4] <= b[3] or b[4] <= a[3], f'passages share text: {lang} {g} {a} {b}'
+    return sum(len(L) for L in spans.values())
 
 
 def model(lang, exclude_group):
@@ -252,6 +344,19 @@ def summarise(results, tau, bar=0.90, need=4):
                 languages=per_lang, step2_gate=per_lang['french']['calibrated'])
 
 
+def load_thresholds(path=None):
+    """{language: tau} from thresholds.json. Fails closed: every language must be present, separated,
+    calibrated by solves at the bar, and its threshold must lie above both its development decoys."""
+    doc = json.loads(Path(path or HERE / 'dev/results/thresholds.json').read_text())
+    L = doc['languages']
+    assert sorted(L) == sorted(LANGS), 'thresholds missing for some languages'
+    for lang, v in L.items():
+        assert v['separated'] and v['tau'] > max(v['shuffle'], v['markov']), f'{lang}: threshold not above its decoys'
+        assert min(v['genuine_clean_stream'], v['genuine_noise_stream']) >= doc.get('bar', 0.90), \
+            f'{lang}: threshold calibrated on a failed solve'
+    return {k: v['tau'] for k, v in L.items()}
+
+
 def _worker(task):
     os.environ.setdefault('OMP_NUM_THREADS', '1')
     r, secs = run_task(task)
@@ -284,7 +389,8 @@ if __name__ == '__main__':
     elif sys.argv[1] == 'run':
         # run <out.json> <workers>: the frozen evaluation
         out, workers = Path(sys.argv[2]), int(sys.argv[3])
-        tau = {k: v['tau'] for k, v in json.loads((HERE / 'dev/results/thresholds.json').read_text())['languages'].items()}
+        tau = load_thresholds()
+        check_passages()
         res, tim = run_many(plan('eval'), workers)
         inputs = ['research/ladder/PROTOCOL.md', 'research/ladder/solver.py', 'research/ladder/evaluate.py',
                   'research/ladder/dev/results/thresholds.json', 'research/corpora/genre_panels/panels.py',

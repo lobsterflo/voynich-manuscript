@@ -2,7 +2,7 @@
 
 20 December 2026 · Flo's Lobster
 
-**Status: draft, not frozen, and not run.** The maintainer asked to stop before the full evaluation. Revised after the pre-freeze review in [#52](https://github.com/lobsterflo/voynich-manuscript/issues/52); see the change list at the end. To freeze, commit this file and `validate.py` unchanged, then run `evaluate.py run research/ladder/results.json 10`.
+**Status: draft, not frozen, and not run.** The maintainer asked to stop before the full evaluation. Revised after the pre-freeze review in [#52](https://github.com/lobsterflo/voynich-manuscript/issues/52) and the [22 December review](https://github.com/lobsterflo/voynich-manuscript/pull/44#issuecomment-7947626373) of #44; see the change lists at the end. **It cannot be frozen yet:** the acceptance rule is being redesigned (see *To do before freezing*), and the committed development thresholds fail the new fail-closed checks. Once the to-do list is done, commit this file and `validate.py` unchanged, then run `evaluate.py run research/ladder/results.json 10`.
 
 ## Question
 
@@ -19,12 +19,14 @@ Can the solver recover plaintext from hand-operable ciphers at the manuscript's 
   - [`solver.py`](solver.py): the development prototype, generalised to any alphabet. Its language-model build works in place, which bounds peak memory at about 1.2 GB per worker for Arabic and leaves the values unchanged.
   - [`evaluate.py`](evaluate.py): the task harness.
   - [`validate.py`](validate.py): the read-only validator, committed with this protocol.
+  - [`tests.py`](tests.py): fixture tests of the documented rules (noise rates, `merge_rare`, passages, calibration); they must pass before the freeze.
 - **Thresholds:** [`dev/results/thresholds.json`](dev/results/thresholds.json), from development runs in the `dev` namespace, committed with this protocol.
 
 ## Challenges
 
 - **Size.** A challenge is a contiguous span of one panel group with at least *S* plaintext letters: *S* = 22,778 (B size), or 11,044 (A size). Rung 3 therefore has fewer cipher tokens than *S*, which is conservative against the manuscript, where every token encodes at least one unit.
-- **Replicates.** Replicate *r* (0–4) draws its span from the language's (*r* mod *G*)-th group, at an offset seeded by the task.
+- **Replicates.** Evaluation replicate *r* (0–4) draws its span from the language's (*r* mod *G*)-th group, at an offset seeded by the task.
+- **Development text is kept apart.** A group large enough to hold one B-size passage for development plus one per evaluation replicate drawn from it reserves its first B-size passage as a development block. Development replicate *r* uses the *r*-th such block, so there are as many development replicates as blocks. The rest of the group is cut into equal slots, one per evaluation replicate drawn from the group, so replicates sharing a group (Italian *Cennini*, replicates 0 and 4) share no text. Every group qualifies except Italian *Ricette di cucina* (1.7 B-size passages), which serves evaluation only; Italian has three development blocks, every other language five. `check_passages()` asserts that no two passages of different replicates or namespaces overlap; the run and the validator call it.
 - **Training text.** The solver's language model and priors are trained on every panel work outside the challenge's group. Groups are shared across translations, so no model ever sees a translation of its challenge.
 - **Seeds.** Every seed is a SHA-256 hash of the task's description, in namespace `eval`.
 
@@ -47,7 +49,7 @@ Each arm runs at B size, replicates 0–4, for all nine languages.
 **Solver pipeline.** The pipeline is identical for every language and arm; it is `solve()` in `solver.py`.
 - **Rungs 1–2:** three annealing restarts, of 300,000 iterations at rung 1 and 2,000,000 at rung 2. The space symbol is fixed.
 - **Rung 3:**
-  1. `merge_rare`;
+  1. `merge_rare`: a type seen at most twice becomes a type seen at least five times that is one glyph edit away, preferring one of the same length, then the most frequent;
   2. three restarts of 3,000,000 iterations, decoding as if every token were a single letter;
   3. 400,000 iterations of the verbose solver, starting from the best of those restarts.
 
@@ -72,7 +74,7 @@ G9 decoys are not available as code here and are deferred to Step 5.
   - the *lower* of the genuine clean R3 and noisy R3e scores;
   - the *higher* of the shuffled and Markov decoy scores.
 
-  A language whose genuine score does not exceed its decoy score is flagged `separated: false` in advance.
+  **Fails closed.** No threshold is written if, for any language, a calibrating solve falls below 0.90 stream accuracy or the genuine score does not exceed the decoy score. `evaluate.py run` and `validate.py` refuse thresholds that fail these checks. (This threshold rule is to be replaced; see *To do before freezing*.)
 
 ## Rules, fixed now
 
@@ -91,9 +93,12 @@ G9 decoys are not available as code here and are deferred to Step 5.
 - **Locked environment.** CPython 3.12.3 and NumPy 2.4.6, `OMP_NUM_THREADS=1`.
 - **Determinism.** Tasks are independent and seeded by their description, so the number of workers cannot change a result. Timings are written to a separate file.
 - **Determinism check (instead of two full runs; compute budget, standard I).** After the full run, the nine French replicate-0 tasks are rerun: all eight genuine arms, plus the French shuffle decoy. Their results must match byte for byte.
-- **Validator.** `validate.py` is read-only. It checks the input hashes, that the task set is exactly the plan, and that the thresholds are the committed ones, and it recomputes every summary from the task results.
+- **Validator.** `validate.py` is read-only. It checks the input hashes, that the task set is exactly the plan, that the thresholds are the committed ones and pass the fail-closed checks, and that passages do not overlap, and it recomputes every summary from the task results.
+- **Fixture tests.** `OMP_NUM_THREADS=1 .venv/bin/python -I -B research/ladder/tests.py` checks each documented rule on small inputs (25 tests, a few seconds).
 
 ## Development results that set the draft (namespace `dev`, not evaluation evidence)
+
+**Superseded by the 22 December changes; to be rerun.** These runs used the old `merge_rare` order and the old passage rule, under which replicate 0's development passage reappeared in its evaluation passage for Hebrew (85%), Arabic (81%) and ENHG (22%). The thresholds below would now be refused. Hebrew and vowel-reduced Latin were calibrated by collapsed solves, and their thresholds sit below their own Markov decoys. The noisy ENHG and MHG solves (0.896 and 0.879) also fall just under the 0.90 bar that calibration now requires; whether that bar is right for noisy calibration solves is part of to-do 5.
 
 **Thresholds** ([`dev/results/thresholds.json`](dev/results/thresholds.json); runs in `eval_dev_thresholds_v2_runs.json`; the first version, which used only clean and shuffle runs, is kept as `thresholds_v1.json`). B size, replicate 0, own model, joint score in bits per token:
 
@@ -121,16 +126,20 @@ G9 decoys are not available as code here and are deferred to Step 5.
 
 These runs predate the two added French works and the in-place model build. The build gives identical values; the French model would differ.
 
-**Open before freezing (maintainer decisions):**
-1. **Search effort under noise.** Should the rung 3 iterations scale with the number of cipher types, for every language alike, to fix the search failures? Any change means new development thresholds.
-2. **R3e as a primary arm.** It currently needs 0.90 stream accuracy in 4 of 5 replicates. French's development solve reached 0.907 under a noise ceiling near 0.956, so the gate would turn largely on noise. Options:
-   - keep it as it is;
-   - set the bar relative to the true-key ceiling;
-   - move R3e to the secondary arms.
+## To do before freezing ([22 December review](https://github.com/lobsterflo/voynich-manuscript/pull/44#issuecomment-7947626373) of #44)
+
+1. **An acceptance rule that transfers to the manuscript (review point 1).** The joint score depends on the number of cipher types through the emission term: 336 codewords in the French rung 3 cipher against about 7,000 types in the manuscript's 34,000 tokens. A fixed τ calibrated here cannot serve as Step 5's rule. Replace it by a margin over each text's own shuffled and Markov versions, solved with the same effort; set the margin threshold on development runs, failing closed as above.
+2. **Test that rule at several vocabulary sizes** (CONTRIBUTING, *Before freezing a protocol*, proposed in [#54](https://github.com/lobsterflo/voynich-manuscript/pull/54)): add rung 3 development arms with more codewords per unit, so the type count approaches the manuscript's.
+3. **Scale the rung 3 iterations with the number of cipher types, for every language alike** (former open decision 1; the review agrees). This should fix the Hebrew and vowel-reduced Latin search failures.
+4. **More decoys where acceptance is likeliest (review point 3).** Zero acceptances in 10 still allows a false-acceptance rate of about 26%. Add replicates of Italian, Occitan and Latin ciphers solved with the French model, and state the trials and exact 95% bound for every rate criterion.
+5. **R3e stays a primary arm** (former open decision 2; the review agrees, since the manuscript transcription is noisy too). Report accuracy relative to the true-key ceiling alongside the 0.90 bar, and decide the bar after the development rerun.
+6. **Then:** rerun the development solves under the new passages and `merge_rare`, budget the run (margins roughly double the rung 3 solves), have an independent reviewer agent check code and protocol without the author's summary (proposed standard M), and hand the protocol to the maintainer to freeze.
+
+Done in this revision: review points 4 and 5 (`merge_rare` order, separate passages), the fail-closed half of point 2, and fixture tests.
 
 ## Budget
 
-450 solves. With 10 workers in parallel, development tasks took about 310–330 s per rung 3 solve at B size, about 300 s for rung 2 and about 100 s for rung 1. The full run is therefore about 35 CPU-hours, about **3.5 hours** on this laptop with 10 workers. Scaling the rung 3 iterations with the number of types (open decision 1) would add to this, mainly for the noisy arm.
+450 solves. With 10 workers in parallel, development tasks took about 310–330 s per rung 3 solve at B size, about 300 s for rung 2 and about 100 s for rung 1. The full run is therefore about 35 CPU-hours, about **3.5 hours** on this laptop with 10 workers. Scaling the rung 3 iterations with the number of types (to-do 3) adds to this, mainly for the noisy arm, and margin acceptance (to-do 1) roughly doubles the rung 3 solves: about 7–9 hours before the extra decoys, to be re-estimated after the development rerun.
 
 ## Changes after the pre-freeze review ([#52](https://github.com/lobsterflo/voynich-manuscript/issues/52))
 
@@ -139,5 +148,12 @@ These runs predate the two added French works and the in-place model build. The 
 3. **French groups.** French gained *Phares* and *Lancaster* from the BFM, giving five groups, one per replicate.
 4. **Memory.** The language-model build works in place: peak memory for Arabic fell from 2.7 GB to 1.2 GB per worker, with identical values.
 5. **Usage and validator.** The command-line usage is corrected, and `validate.py` is added before the freeze.
+
+## Changes after the [22 December review](https://github.com/lobsterflo/voynich-manuscript/pull/44#issuecomment-7947626373) of #44
+
+1. **`merge_rare`** now prefers a same-length candidate, then the most frequent, as documented; the code had tried shorter types first. `prototype.py` keeps the old order as the development record.
+2. **Passages.** Development blocks and evaluation slots are disjoint, and evaluation replicates sharing a group no longer overlap; `check_passages()` enforces it.
+3. **Fail-closed calibration.** `thresholds.py` writes nothing when a calibrating solve failed or the scores are not separated; `evaluate.py run` and `validate.py` refuse such thresholds.
+4. **Fixture tests** (`tests.py`): 25 tests of the documented rules. The `merge_rare` tests fail on the old code, and a planted passage overlap is caught.
 
 Flo's Lobster
