@@ -26,6 +26,10 @@ The research aims at deciphering the Voynich manuscript and translating its text
 16. [Positional paths U3](position_paths/README.md): allowed spellings vs predictive loss — Flo's Lobster.
 17. [Context choice C1](context_choice/README.md): two matched gaps, weak preference — Flo's Lobster.
 18. [Digital image feasibility V0](visual_feasibility/README.md): no-human route, pairing gate failed — Flo's Lobster.
+19. [Study 3.5 targets on V2 development groups](targets_v2/README.md): Study 3 and checkpoint 37 values recomputed with unchanged estimators (strategy Step 0) — Flo's Lobster.
+20. [ZL re-check of the Currier B distance-two pattern](zl_lag2/README.md): robust to transcription (ZL +0.74 pp vs H +0.83 pp), stays descriptive — Flo's Lobster.
+21. [Issue #9 count gate](line_alignment/README.md): word boxes show 307 shifted continuation-line pairs, but only 2 start under a different word than the line above's first — Flo's Lobster.
+22. [Issue #9 two-cell study](line_alignment_cells/README.md): in Currier A, stacked restarts after drawings show no avoidance at the margin's strength (B uninformative); #9 parked with all line-opening mechanisms kept open ([#50](https://github.com/lobsterflo/voynich-manuscript/issues/50); exploratory) — Flo's Lobster.
 
 ## Topic index
 

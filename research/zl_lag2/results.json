@@ -1,0 +1,562 @@
+{
+ "author": "Flo's Lobster",
+ "decision": {
+  "h_lag2_prefix_excess_pp": 0.834734400900883,
+  "park": false,
+  "zl_lag2_prefix_excess_pp": 0.74174262471822,
+  "zl_range": [
+   0.4725510523904815,
+   1.0017764464105332
+  ]
+ },
+ "environment": {
+  "numpy": "2.4.6",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.3"
+ },
+ "loader_check": "H reproduces M1 and M2 published counts",
+ "panels": {
+  "H": {
+   "A": {
+    "groups": 43,
+    "lag2_prefix_range": [
+     -0.1892672108895559,
+     0.6177663259271775
+    ],
+    "lags": [
+     {
+      "observed": {
+       "exact": 75,
+       "n": 7330,
+       "near": 292,
+       "prefix": 316,
+       "suffix": 365
+      },
+      "prefix_excess_pp": 0.5399583542758668,
+      "prefix_oe": 1.143183549124143,
+      "suffix_excess_pp": 0.4889782436992895,
+      "suffix_oe": 1.108890310201471,
+      "within": {
+       "exact": 66.47368421052632,
+       "n": 7330.0,
+       "near": 233.73684210526315,
+       "prefix": 276.42105263157896,
+       "suffix": 329.1578947368421
+      }
+     },
+     {
+      "observed": {
+       "exact": 54,
+       "n": 5751,
+       "near": 185,
+       "prefix": 223,
+       "suffix": 269
+      },
+      "prefix_excess_pp": 0.23702971565585831,
+      "prefix_oe": 1.0651080945198592,
+      "suffix_excess_pp": 0.15374900474974645,
+      "suffix_oe": 1.033987457009913,
+      "within": {
+       "exact": 52.473684210526315,
+       "n": 5751.0,
+       "near": 180.10526315789474,
+       "prefix": 209.3684210526316,
+       "suffix": 260.1578947368421
+      }
+     },
+     {
+      "observed": {
+       "exact": 46,
+       "n": 4372,
+       "near": 121,
+       "prefix": 159,
+       "suffix": 202
+      },
+      "prefix_excess_pp": -0.06139548321856771,
+      "prefix_oe": 0.9833984375,
+      "suffix_excess_pp": 0.06982231424856747,
+      "suffix_oe": 1.0153439153439154,
+      "within": {
+       "exact": 42.1578947368421,
+       "n": 4372.0,
+       "near": 136.1578947368421,
+       "prefix": 161.68421052631578,
+       "suffix": 198.94736842105263
+      }
+     },
+     {
+      "observed": {
+       "exact": 32,
+       "n": 3204,
+       "near": 80,
+       "prefix": 116,
+       "suffix": 121
+      },
+      "prefix_excess_pp": -0.08049149089953354,
+      "prefix_oe": 0.9782512205947625,
+      "suffix_excess_pp": -0.5732965372232082,
+      "suffix_oe": 0.8682024169184289,
+      "within": {
+       "exact": 33.473684210526315,
+       "n": 3204.0,
+       "near": 101.26315789473684,
+       "prefix": 118.57894736842105,
+       "suffix": 139.3684210526316
+      }
+     },
+     {
+      "observed": {
+       "exact": 18,
+       "n": 2261,
+       "near": 62,
+       "prefix": 64,
+       "suffix": 95
+      },
+      "prefix_excess_pp": -0.8752531483507527,
+      "prefix_oe": 0.763819095477387,
+      "suffix_excess_pp": -0.03957261574990094,
+      "suffix_oe": 0.9906695938529089,
+      "within": {
+       "exact": 22.42105263157895,
+       "n": 2261.0,
+       "near": 73.21052631578948,
+       "prefix": 83.78947368421052,
+       "suffix": 95.89473684210526
+      }
+     }
+    ],
+    "m2": {
+     "c2_prefix_pp": -1.3760746487733275,
+     "c2_prefix_ratio": 0.7117479556689137,
+     "local_prefix_sum": [
+      770,
+      812,
+      747,
+      726,
+      763
+     ],
+     "n": 1004,
+     "observed_prefix": [
+      51,
+      35,
+      41,
+      36,
+      34
+     ]
+    },
+    "runs": 1735,
+    "words": 9065
+   },
+   "B": {
+    "groups": 32,
+    "lag2_prefix_range": [
+     0.5408121847034036,
+     1.1085660773718378
+    ],
+    "lags": [
+     {
+      "observed": {
+       "exact": 142,
+       "n": 15435,
+       "near": 477,
+       "prefix": 570,
+       "suffix": 1229
+      },
+      "prefix_excess_pp": 0.05148926738615226,
+      "prefix_oe": 1.0141399007397696,
+      "suffix_excess_pp": 0.5892281724719968,
+      "suffix_oe": 1.0799149054247792,
+      "within": {
+       "exact": 141.52631578947367,
+       "n": 15435.0,
+       "near": 456.2105263157895,
+       "prefix": 562.0526315789474,
+       "suffix": 1138.0526315789473
+      }
+     },
+     {
+      "observed": {
+       "exact": 159,
+       "n": 13367,
+       "near": 474,
+       "prefix": 608,
+       "suffix": 1089
+      },
+      "prefix_excess_pp": 0.834734400900883,
+      "prefix_oe": 1.2247667514843088,
+      "suffix_excess_pp": 0.846940422800849,
+      "suffix_oe": 1.116019417475728,
+      "within": {
+       "exact": 129.10526315789474,
+       "n": 13367.0,
+       "near": 404.7894736842105,
+       "prefix": 496.42105263157896,
+       "suffix": 975.7894736842105
+      }
+     },
+     {
+      "observed": {
+       "exact": 126,
+       "n": 11349,
+       "near": 343,
+       "prefix": 420,
+       "suffix": 844
+      },
+      "prefix_excess_pp": 0.006492572960288826,
+      "prefix_oe": 1.0017574692442883,
+      "suffix_excess_pp": 0.12475015187983154,
+      "suffix_oe": 1.0170609500856218,
+      "within": {
+       "exact": 109.47368421052632,
+       "n": 11349.0,
+       "near": 342.05263157894734,
+       "prefix": 419.2631578947368,
+       "suffix": 829.8421052631579
+      }
+     },
+     {
+      "observed": {
+       "exact": 105,
+       "n": 9425,
+       "near": 288,
+       "prefix": 369,
+       "suffix": 677
+      },
+      "prefix_excess_pp": 0.256317185536786,
+      "prefix_oe": 1.070054945054945,
+      "suffix_excess_pp": 0.048024570710595675,
+      "suffix_oe": 1.006730844486186,
+      "within": {
+       "exact": 88.36842105263158,
+       "n": 9425.0,
+       "near": 277.7894736842105,
+       "prefix": 344.8421052631579,
+       "suffix": 672.4736842105264
+      }
+     },
+     {
+      "observed": {
+       "exact": 51,
+       "n": 7637,
+       "near": 231,
+       "prefix": 270,
+       "suffix": 522
+      },
+      "prefix_excess_pp": -0.14265728482526202,
+      "prefix_oe": 0.9612141652613828,
+      "suffix_excess_pp": -0.0813215440066712,
+      "suffix_oe": 0.988242327620566,
+      "within": {
+       "exact": 70.21052631578948,
+       "n": 7637.0,
+       "near": 237.73684210526315,
+       "prefix": 280.89473684210526,
+       "suffix": 528.2105263157895
+      }
+     }
+    ],
+    "m2": {
+     "c2_prefix_pp": 0.5990681162635897,
+     "c2_prefix_ratio": 1.1503658787459867,
+     "local_prefix_sum": [
+      3602,
+      3619,
+      3693,
+      3711,
+      3707
+     ],
+     "n": 4507,
+     "observed_prefix": [
+      168,
+      207,
+      195,
+      204,
+      187
+     ]
+    },
+    "runs": 2109,
+    "words": 17544
+   }
+  },
+  "ZL": {
+   "A": {
+    "groups": 43,
+    "lag2_prefix_range": [
+     -0.20405950256799513,
+     0.44335728481883513
+    ],
+    "lags": [
+     {
+      "observed": {
+       "exact": 69,
+       "n": 7477,
+       "near": 303,
+       "prefix": 319,
+       "suffix": 354
+      },
+      "prefix_excess_pp": 0.6384491387623803,
+      "prefix_oe": 1.1759798214978658,
+      "suffix_excess_pp": 0.33224696085539546,
+      "suffix_oe": 1.0754716981132075,
+      "within": {
+       "exact": 68.47368421052632,
+       "n": 7477.0,
+       "near": 242.05263157894737,
+       "prefix": 271.2631578947368,
+       "suffix": 329.1578947368421
+      }
+     },
+     {
+      "observed": {
+       "exact": 57,
+       "n": 5920,
+       "near": 184,
+       "prefix": 228,
+       "suffix": 264
+      },
+      "prefix_excess_pp": 0.14135846372688496,
+      "prefix_oe": 1.038102084831057,
+      "suffix_excess_pp": 0.13780227596017078,
+      "suffix_oe": 1.0318864431186998,
+      "within": {
+       "exact": 56.8421052631579,
+       "n": 5920.0,
+       "near": 193.78947368421052,
+       "prefix": 219.6315789473684,
+       "suffix": 255.8421052631579
+      }
+     },
+     {
+      "observed": {
+       "exact": 51,
+       "n": 4554,
+       "near": 141,
+       "prefix": 157,
+       "suffix": 211
+      },
+      "prefix_excess_pp": -0.18607123870281794,
+      "prefix_oe": 0.9487913486005088,
+      "suffix_excess_pp": 0.3548066477128263,
+      "suffix_oe": 1.082928146947596,
+      "within": {
+       "exact": 44.05263157894737,
+       "n": 4554.0,
+       "near": 150.68421052631578,
+       "prefix": 165.47368421052633,
+       "suffix": 194.8421052631579
+      }
+     },
+     {
+      "observed": {
+       "exact": 41,
+       "n": 3389,
+       "near": 94,
+       "prefix": 108,
+       "suffix": 130
+      },
+      "prefix_excess_pp": -0.22673976176794908,
+      "prefix_oe": 0.9335759781619654,
+      "suffix_excess_pp": -0.4923048252084916,
+      "suffix_oe": 0.8862576246860424,
+      "within": {
+       "exact": 35.94736842105263,
+       "n": 3389.0,
+       "near": 108.89473684210526,
+       "prefix": 115.6842105263158,
+       "suffix": 146.68421052631578
+      }
+     },
+     {
+      "observed": {
+       "exact": 24,
+       "n": 2450,
+       "near": 81,
+       "prefix": 77,
+       "suffix": 82
+      },
+      "prefix_excess_pp": -0.4532760472610098,
+      "prefix_oe": 0.8739545997610514,
+      "suffix_excess_pp": -0.7175080558539206,
+      "suffix_oe": 0.8234672304439746,
+      "within": {
+       "exact": 26.57894736842105,
+       "n": 2450.0,
+       "near": 78.73684210526316,
+       "prefix": 88.10526315789474,
+       "suffix": 99.57894736842105
+      }
+     }
+    ],
+    "m2": {
+     "c2_prefix_pp": -1.3594624860022393,
+     "c2_prefix_ratio": 0.6811679251750551,
+     "local_prefix_sum": [
+      841,
+      839,
+      857,
+      898,
+      866
+     ],
+     "n": 1175,
+     "observed_prefix": [
+      51,
+      34,
+      50,
+      41,
+      40
+     ]
+    },
+    "runs": 1732,
+    "words": 9209
+   },
+   "B": {
+    "groups": 32,
+    "lag2_prefix_range": [
+     0.4725510523904815,
+     1.0017764464105332
+    ],
+    "lags": [
+     {
+      "observed": {
+       "exact": 138,
+       "n": 15523,
+       "near": 504,
+       "prefix": 575,
+       "suffix": 1224
+      },
+      "prefix_excess_pp": 0.08544197574397268,
+      "prefix_oe": 1.023610980980043,
+      "suffix_excess_pp": 0.7076087435621846,
+      "suffix_oe": 1.0985875572771506,
+      "within": {
+       "exact": 144.68421052631578,
+       "n": 15523.0,
+       "near": 467.2105263157895,
+       "prefix": 561.7368421052631,
+       "suffix": 1114.157894736842
+      }
+     },
+     {
+      "observed": {
+       "exact": 167,
+       "n": 13425,
+       "near": 472,
+       "prefix": 597,
+       "suffix": 1064
+      },
+      "prefix_excess_pp": 0.74174262471822,
+      "prefix_oe": 1.2001904560363983,
+      "suffix_excess_pp": 0.8154464373223564,
+      "suffix_oe": 1.1146890163211294,
+      "within": {
+       "exact": 127.89473684210526,
+       "n": 13425.0,
+       "near": 401.7894736842105,
+       "prefix": 497.42105263157896,
+       "suffix": 954.5263157894736
+      }
+     },
+     {
+      "observed": {
+       "exact": 120,
+       "n": 11388,
+       "near": 370,
+       "prefix": 440,
+       "suffix": 825
+      },
+      "prefix_excess_pp": 0.1885641395374631,
+      "prefix_oe": 1.051307847082495,
+      "suffix_excess_pp": 0.12108775627160626,
+      "suffix_oe": 1.0169986375137872,
+      "within": {
+       "exact": 104.05263157894737,
+       "n": 11388.0,
+       "near": 347.8421052631579,
+       "prefix": 418.5263157894737,
+       "suffix": 811.2105263157895
+      }
+     },
+     {
+      "observed": {
+       "exact": 100,
+       "n": 9450,
+       "near": 291,
+       "prefix": 370,
+       "suffix": 653
+      },
+      "prefix_excess_pp": 0.2238930659983289,
+      "prefix_oe": 1.0606517803258901,
+      "suffix_excess_pp": 0.10136452241715387,
+      "suffix_oe": 1.0148875255623722,
+      "within": {
+       "exact": 85.36842105263158,
+       "n": 9450.0,
+       "near": 296.0,
+       "prefix": 348.8421052631579,
+       "suffix": 643.421052631579
+      }
+     },
+     {
+      "observed": {
+       "exact": 58,
+       "n": 7668,
+       "near": 234,
+       "prefix": 262,
+       "suffix": 487
+      },
+      "prefix_excess_pp": -0.26631524037009596,
+      "prefix_oe": 0.9276928811032426,
+      "suffix_excess_pp": -0.347994399143399,
+      "suffix_oe": 0.9480532786885245,
+      "within": {
+       "exact": 68.94736842105263,
+       "n": 7668.0,
+       "near": 230.8421052631579,
+       "prefix": 282.42105263157896,
+       "suffix": 513.6842105263158
+      }
+     }
+    ],
+    "m2": {
+     "c2_prefix_pp": 0.6807692750353906,
+     "c2_prefix_ratio": 1.170134615417459,
+     "local_prefix_sum": [
+      3629,
+      3670,
+      3754,
+      3629,
+      3729
+     ],
+     "n": 4573,
+     "observed_prefix": [
+      171,
+      215,
+      199,
+      203,
+      185
+     ]
+    },
+    "runs": 2147,
+    "words": 17670
+   }
+  }
+ },
+ "protocol": "research/zl_lag2/PROTOCOL.md",
+ "sha256": {
+  "research/matched_lags/results.json": "205e4d184b9bb3d96aa70171740d530ff3efdfaaf94fb60440ca50592aa9b649",
+  "research/matched_lags/score.py": "9617fea56ac611497c0776633a0fb370314c527df9c97e4ba4a888555dbcd202",
+  "research/metadata_audit/faces.csv": "8538b4bbc02e0538834c331551bb84bd955c26ad629298f992c23c83ff3f8f32",
+  "research/multilingual/results.json": "1d6c137741b080d67de0b50535d028c48d01e381060cbed9a9188c40ec2bb877",
+  "research/multilingual/run.py": "eeb9cdb24f1eecbd40963d4079f5d3ad4908c8dcca1b279b507fb859563ea93a",
+  "research/program/seal.py": "b5112ea012a026dabdb33f047c9f07e8082cd5e0ae8a1734ae007be9186c3514",
+  "research/program/v2.py": "0431bdd5126a2a588adcc41d96db4611eaeb8c200f8335811e394c6486fdb337",
+  "research/results/H_records.jsonl": "2cd55f23e99127cd00bd73aa522ba1a35d51f93f0b2496d38590f13939432080",
+  "research/transliteration/run.py": "64323cc4b647f415ca632eba20eeb3992a4ac77f460b639772e613d66d7ee8d2",
+  "research/zl_lag2/PROTOCOL.md": "f75fea6bd984f18a06b08ce329c3386a2b1181a459fd1c4ecf55e106fd1a6f61",
+  "research/zl_lag2/run.py": "3a689f4e4f2e73c1106a3cc6842516fc330f6184cf1f4c280d9b2a6499ce91b9"
+ },
+ "v2_sha256": "c792a796455c18c33f74de8dc703b595ecc264f2f90cb2a7d59748310c4b9508",
+ "zl_prose_records": 4130,
+ "zl_records_without_folio_group": 11,
+ "zl_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+}
