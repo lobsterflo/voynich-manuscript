@@ -1,0 +1,237 @@
+{
+ "author": "Flo's Lobster",
+ "control_passed": true,
+ "environment": {
+  "numpy": "2.4.6",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.3"
+ },
+ "model_reading": "lines under nothing unscored (gate failed); restarts show no avoidance: disfavours the all-block visual rule and the combined rule; line-start sequence vs margin-only visual unresolved",
+ "protocol": "research/line_alignment_cells/PROTOCOL.md",
+ "reading_table": [
+  {
+   "reading": "favours the all-block visual rule",
+   "restarts": "avoidance",
+   "under_nothing": "none"
+  },
+  {
+   "reading": "favours the line-start sequence rule",
+   "restarts": "none",
+   "under_nothing": "avoidance"
+  },
+  {
+   "reading": "consistent with the margin-only visual rule",
+   "restarts": "none",
+   "under_nothing": "none"
+  },
+  {
+   "reading": "looser or combined rule; unresolved",
+   "restarts": "avoidance",
+   "under_nothing": "avoidance"
+  }
+ ],
+ "results": {
+  "control": {
+   "combined_log_lr": 30.152038018312208,
+   "combined_lr": 12441241761475.695,
+   "pooled": {
+    "R": 0.5882595117460021,
+    "expected": 249.88971204850054,
+    "observed": 147
+   },
+   "reading": "avoidance",
+   "strata": {
+    "A": {
+     "R": 0.45045660620296923,
+     "ci95": [
+      0.33542422139975553,
+      0.5824585302428756
+     ],
+     "expected": 106.5585437953859,
+     "log_lr": 23.484665125974487,
+     "log_lr_raw": 23.484665125974487,
+     "observed": 48,
+     "pairs": 748
+    },
+    "B": {
+     "R": 0.6907081077101923,
+     "ci95": [
+      0.545706435905378,
+      0.8417225596799948
+     ],
+     "expected": 143.33116825311464,
+     "log_lr": 6.66737289233772,
+     "log_lr_raw": 7.491834762475678,
+     "observed": 99,
+     "pairs": 843
+    }
+   },
+   "zl_sensitivity": {
+    "combined_log_lr": 31.29173157206127,
+    "reading": "avoidance",
+    "strata": {
+     "A": {
+      "R": 0.4409866970849066,
+      "ci95": [
+       0.32873763985768,
+       0.5663050818347535
+      ],
+      "expected": 106.57917871602082,
+      "log_lr": 24.370538177946525,
+      "log_lr_raw": 24.370538177946525,
+      "observed": 47,
+      "pairs": 738
+     },
+     "B": {
+      "R": 0.6844115281383366,
+      "ci95": [
+       0.5441359296193038,
+       0.8347988890495537
+      ],
+      "expected": 141.72759518509145,
+      "log_lr": 6.921193394114746,
+      "log_lr_raw": 7.777041738198827,
+      "observed": 97,
+      "pairs": 827
+     }
+    }
+   }
+  },
+  "restart": {
+   "combined_log_lr": -7.822734440779832,
+   "combined_lr": 0.0004005249722242588,
+   "pooled": {
+    "R": 0.9852836313208422,
+    "expected": 33.49289377289377,
+    "observed": 33
+   },
+   "reading": "none",
+   "strata": {
+    "A": {
+     "R": 0.9754180363012721,
+     "ci95": [
+      0.7754376367614881,
+      1.1822804615685507
+     ],
+     "expected": 25.630036630036628,
+     "log_lr": -7.317313761043753,
+     "log_lr_raw": -7.317313761043753,
+     "observed": 25,
+     "pairs": 118
+    },
+    "B": {
+     "R": 1.0174418604651163,
+     "ci95": [
+      0.34482758620689663,
+      1.9811320754716981
+     ],
+     "expected": 7.862857142857143,
+     "log_lr": -0.5054206797360787,
+     "log_lr_raw": -0.5679190708640874,
+     "observed": 8,
+     "pairs": 46
+    }
+   },
+   "zl_sensitivity": {
+    "combined_log_lr": -6.901124783263079,
+    "reading": "none",
+    "strata": {
+     "A": {
+      "R": 0.9578947368421052,
+      "ci95": [
+       0.7416937017563486,
+       1.1749951765386841
+      ],
+      "expected": 24.01098901098901,
+      "log_lr": -6.449559741005297,
+      "log_lr_raw": -6.449559741005297,
+      "observed": 23,
+      "pairs": 113
+     },
+     "B": {
+      "R": 1.031720602371035,
+      "ci95": [
+       0.0,
+       2.0224719101123596
+      ],
+      "expected": 6.784782608695652,
+      "log_lr": -0.4515650422577819,
+      "log_lr_raw": -0.5074038509220805,
+      "observed": 7,
+      "pairs": 42
+     }
+    }
+   }
+  },
+  "restart_secondary": {
+   "band": {
+    "A": {
+     "R": 0.3284144678803433,
+     "ci95": [
+      0.0,
+      0.6920005914534971
+     ],
+     "expected": 6.0898656898656895,
+     "observed": 2,
+     "pairs": 25
+    },
+    "B": {
+     "R": 1.1738401341531581,
+     "ci95": [
+      0.3768844221105528,
+      2.1818181818181817
+     ],
+     "expected": 3.4076190476190478,
+     "observed": 4,
+     "pairs": 19
+    }
+   },
+   "unstacked": {
+    "A": {
+     "R": 0.9054976643909449,
+     "ci95": [
+      0.1747088186356073,
+      1.9672131147540985
+     ],
+     "expected": 4.417460317460318,
+     "observed": 4,
+     "pairs": 20
+    },
+    "B": {
+     "R": 1.7142857142857142,
+     "ci95": [
+      0.0,
+      2.142857142857143
+     ],
+     "expected": 1.1666666666666667,
+     "observed": 2,
+     "pairs": 7
+    }
+   }
+  }
+ },
+ "scored_cells": [
+  "restart",
+  "control"
+ ],
+ "sha256": {
+  "research/line_alignment/count.py": "acacef394bdb851043f885fdae9c385019961089f35e7f3d02f5a7c35a890bf5",
+  "research/line_alignment/sources/voynichese_data.zip": "402d99ca8191ae53a4f25912ee0af0a7e6b6d9a3714b2beaf86404a27d5b7ad5",
+  "research/line_alignment_cells/PROTOCOL.md": "9e280fd62b952c7fd0a33ec6a1bb8813859fe501699bd51366ba385cfe41322b",
+  "research/line_alignment_cells/geometry.json": "fdd40be051de032586115d2f19f589fc0b5acccdc5ef329cfc95265c6d5ecb5c",
+  "research/line_alignment_cells/geometry.py": "44d0935b5163f599a0fd9dab01c843662335a069055827130ae911edf9bfc4c7",
+  "research/line_alignment_cells/score.py": "c8e7dc53e5eba865707ddc2d380e014c004b0cc4e38ceac5c037e8af7a4df192",
+  "research/line_openings/results.json": "1c60d385f2d6385515991e2d957740892ffc447940314f4c1a8cfcd0fccec260",
+  "research/line_openings/run.py": "6a2bdc739252559751f594f95e6673c2093f7d72fd87cb72ecd19085361e43ea",
+  "research/metadata_audit/faces.csv": "8538b4bbc02e0538834c331551bb84bd955c26ad629298f992c23c83ff3f8f32",
+  "research/program/v2.py": "0431bdd5126a2a588adcc41d96db4611eaeb8c200f8335811e394c6486fdb337",
+  "research/results/H_records.jsonl": "2cd55f23e99127cd00bd73aa522ba1a35d51f93f0b2496d38590f13939432080",
+  "research/transliteration/run.py": "64323cc4b647f415ca632eba20eeb3992a4ac77f460b639772e613d66d7ee8d2"
+ },
+ "stage": "scoring",
+ "unscored_cells": [
+  "under"
+ ],
+ "v2_sha256": "c792a796455c18c33f74de8dc703b595ecc264f2f90cb2a7d59748310c4b9508",
+ "zl_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+}

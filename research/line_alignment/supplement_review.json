@@ -1,0 +1,66 @@
+{
+ "author": "Flo's Lobster",
+ "both": {
+  "continuation_pairs": {
+   "displaced_1": 194,
+   "displaced_3": 28,
+   "physical_differs": 2,
+   "under_nothing": 104,
+   "usable": 1895
+  },
+  "opening_pair": {
+   "displaced_1": 113,
+   "displaced_3": 6,
+   "physical_differs": 0,
+   "under_nothing": 11,
+   "usable": 549
+  }
+ },
+ "degenerate_boxes_on_development_pages": 19,
+ "environment": {
+  "numpy": "2.4.6",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.3"
+ },
+ "note": "post-hoc supplement; the frozen gate in results.json is unchanged",
+ "sha256": {
+  "research/line_alignment/count.py": "acacef394bdb851043f885fdae9c385019961089f35e7f3d02f5a7c35a890bf5",
+  "research/line_alignment/sources/voynichese_data.zip": "402d99ca8191ae53a4f25912ee0af0a7e6b6d9a3714b2beaf86404a27d5b7ad5",
+  "research/line_alignment/supplement_review.py": "b013274ec3ae81de773c0a34e169b23a3c0745c7ec19a49329a8c5587ed9b5a7",
+  "research/results/H_records.jsonl": "2cd55f23e99127cd00bd73aa522ba1a35d51f93f0b2496d38590f13939432080"
+ },
+ "strata": {
+  "A": {
+   "continuation_pairs": {
+    "displaced_1": 47,
+    "displaced_3": 17,
+    "physical_differs": 1,
+    "under_nothing": 24,
+    "usable": 815
+   },
+   "opening_pair": {
+    "displaced_1": 40,
+    "displaced_3": 3,
+    "physical_differs": 0,
+    "under_nothing": 5,
+    "usable": 182
+   }
+  },
+  "B": {
+   "continuation_pairs": {
+    "displaced_1": 147,
+    "displaced_3": 11,
+    "physical_differs": 1,
+    "under_nothing": 80,
+    "usable": 1080
+   },
+   "opening_pair": {
+    "displaced_1": 73,
+    "displaced_3": 3,
+    "physical_differs": 0,
+    "under_nothing": 6,
+    "usable": 367
+   }
+  }
+ }
+}
