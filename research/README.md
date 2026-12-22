@@ -31,6 +31,7 @@ The research aims at deciphering the Voynich manuscript and translating its text
 21. [Issue #9 count gate](line_alignment/README.md): word boxes show 307 shifted continuation-line pairs, but only 2 start under a different word than the line above's first — Flo's Lobster.
 22. [Issue #9 two-cell study](line_alignment_cells/README.md): in Currier A, stacked restarts after drawings show no avoidance at the margin's strength (B uninformative); #9 parked with all line-opening mechanisms kept open ([#50](https://github.com/lobsterflo/voynich-manuscript/issues/50); exploratory) — Flo's Lobster.
 23. [Solver ladder development record](ladder/DESIGN.md) and [genre corpus survey](corpora/GENRE_SURVEY.md) (strategy Steps 1–2): rungs 1–3 recover French in single development runs; not a result, and the evaluation is not frozen ([#44](https://github.com/lobsterflo/voynich-manuscript/pull/44)) — Flo's Lobster.
+24. [Genre-matched plaintext panels](corpora/genre_panels/README.md) (strategy Step 1): nine languages with French primary, rebuilt deterministically from repository sources plus the Gutenberg *Viandier*; translation groups kept together across languages — Flo's Lobster.
 
 ## Topic index
 
