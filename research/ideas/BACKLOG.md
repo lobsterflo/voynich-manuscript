@@ -112,9 +112,19 @@ It also pauses standalone keyless whole-word surface probes (with the `C1`/`U2` 
 
 **To settle first:**
 - per-rung runtime estimates on the laptop before freezing solver protocols;
-- the to-dos marked in `STRATEGY.md`: porting the target statistics to V2, finding genre-matched texts for the comparison languages, what happens if the solver fails Rungs 1–3, and a judge presentation that cannot reveal folio membership.
+- the to-dos marked in `STRATEGY.md`: finding genre-matched texts for the comparison languages (surveyed, see direction 8) and a judge presentation that cannot reveal folio membership. The target statistics were ported to V2 in #45 (`targets_v2/`), and the failure rule for Rungs 1–3 was decided on 19 December 2026 (see `ladder/DESIGN.md`).
 
 ### 7. A recoverability ladder before any composite cipher
+
+**Development started (19 December 2026):** [`ladder/DESIGN.md`](../ladder/DESIGN.md). Rungs 1–3 recover French in development runs, including rung 3 under 2% noise with a rare-token mapping step; the evaluation protocol is not frozen yet.
+
+**Review of the evaluation draft (22 December 2026, [comment](https://github.com/lobsterflo/voynich-manuscript/pull/44#issuecomment-7947626373)).** First ideas for the evaluation pull request, to settle before its protocol is frozen:
+- **An acceptance rule that transfers to the manuscript.** The joint score depends on the number of cipher types through the emission term. The French rung 3 cipher has 336 codewords; the manuscript has about 7,000 types in 34,000 tokens (the review's figures). A fixed threshold calibrated on synthetic ciphers therefore cannot serve as Step 5's acceptance rule. Instead, score each text by its margin over its own shuffled and Markov versions, solved with the same effort, and test that rule at several vocabulary sizes, including manuscript-like type counts.
+- **Calibrate only on successful solves.** In development run v2 the noisy rung 3 solves failed for Hebrew and vowel-reduced Latin (stream accuracy 0.21 and 0.32), and the midpoint rule put their thresholds below their own Markov decoys (−8.63 against −8.50, and −7.39 against −7.29 bits per token). A true-key check showed both are search failures, so scale the rung 3 iterations with the number of cipher types, for every language alike.
+- **More decoys.** Zero acceptances in 10 decoys still allows a false-acceptance rate of about 26% (one-sided 95% bound). Add replicates first where acceptance is likeliest: Italian, Occitan and Latin ciphers solved with the French model.
+- **`merge_rare` order.** Try same-length types first, as glyph noise only substitutes (see [`ladder/DESIGN.md`](../ladder/DESIGN.md)); the review reports wrong relabels falling from 14.5% to 11.4%.
+- **Development passages apart from evaluation passages.** Replicate 0's development passage reappears in its evaluation passage: 85% for Hebrew, 81% for Arabic, 22% for ENHG. Reserve separate passages, with a rule for groups too small to hold two B-size passages.
+- **The two open decisions.** The review favours scaling the iterations with the number of types, and keeping noisy rung 3 (R3e) as a primary arm, with accuracy also reported relative to the true-key ceiling.
 
 **Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
@@ -130,6 +140,8 @@ A failure on a higher rung only means something if the lower rungs pass. The res
 **To settle first:** the solver family, the accuracy measures, decoys (G9, column shuffles, wrong languages) and a runtime estimate for each rung.
 
 ### 8. A genre-matched French plaintext corpus
+
+**Survey done (19 December 2026):** [`corpora/GENRE_SURVEY.md`](../corpora/GENRE_SURVEY.md). French, Latin, Arabic and German panels are available, mostly from texts already in the repository; Italian needs scanned texts; Hebrew and Occitan fall back to the existing panels.
 
 **Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
@@ -177,6 +189,9 @@ These problems came up repeatedly. They are proposals, perhaps for [CONTRIBUTING
 - **H. Measure a solver's false discoveries.** Run any decipherment solver identically on decoys (learned message-free output, shuffles, wrong languages), and report its false-discovery rate alongside its accuracy. A recovery counts only if it beats the decoy distribution (the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990)).
 - **I. Budget compute before freezing.** On one laptop, give each benchmark a configuration cap and each solver run a runtime estimate before the protocol is frozen (the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990)).
 - **J. Guard point-effect likelihood ratios across composition shifts and strata** ([#50](https://github.com/lobsterflo/voynich-manuscript/issues/50)). Do not rule out a mechanism class with a fixed point-effect likelihood ratio imported from a cell whose glyph or feature mix differs (for example line openers against interior word initials). Report the interval next to the ratio, and say which weaker or feature-conditioned versions of the mechanism the data still admit. Do not carry one stratum's null (for example Currier A) over to another whose own ratio is near 1 : 1, especially where earlier studies found structural differences between them. Example: [`line_alignment_cells/`](../line_alignment_cells/README.md), where a 1 : 2,500 ratio against the margin's full effect rested on A, and B was uninformative.
+- **K. Test documented rules, and make calibration fail closed.** Give every helper whose docstring or protocol states a rule a small fixture test that fails if the code does otherwise. Assert in the planner or validator that calibration (development) material and evaluation material share no text. A calibration rule should refuse to produce a threshold when its own precondition fails, for example when genuine and decoy scores overlap or a calibrating solve failed, instead of emitting a value and a warning flag. Source: the [ladder review](https://github.com/lobsterflo/voynich-manuscript/pull/44#issuecomment-7947626373), whose points on `merge_rare`, overlapping passages and thresholds set by failed solves would each have been caught this way.
+- **L. Three questions before freezing an acceptance rule.** (1) For each rate criterion, give the number of trials and the exact 95% bound: 0 of 10 still allows 26%. (2) For each calibrated statistic, list the inputs that differ between the calibration material and the manuscript, such as type count, token count, alphabet and noise, and test the rule at manuscript-like values. (3) Say what the rule does when its precondition fails (the [ladder review](https://github.com/lobsterflo/voynich-manuscript/pull/44#issuecomment-7947626373)).
+- **M. An independent review before freezing.** Before a protocol goes to the maintainer to be frozen, a reviewer with fresh context gets the code and the draft protocol, but not the author's summary, and adversarial tasks: find a way a decoy is accepted, a documented rule the code contradicts, and material shared between calibration and evaluation (prompted by the [ladder review](https://github.com/lobsterflo/voynich-manuscript/pull/44#issuecomment-7947626373), which found all three after earlier rounds had missed them).
 
 ## Tracked as issues
 
