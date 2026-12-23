@@ -1,0 +1,105 @@
+{
+ "author": "Flo's Lobster",
+ "languages": {
+  "arabic": {
+   "genuine_clean": -7.029668,
+   "genuine_clean_stream": 0.978313,
+   "genuine_noise": -7.40691,
+   "genuine_noise_stream": 0.926292,
+   "margin_bits": 1.758627,
+   "markov": -9.165537,
+   "separated": true,
+   "shuffle": -9.661019,
+   "tau": -8.286224
+  },
+  "french": {
+   "genuine_clean": -6.597639,
+   "genuine_clean_stream": 0.980157,
+   "genuine_noise": -7.009188,
+   "genuine_noise_stream": 0.907327,
+   "margin_bits": 1.436688,
+   "markov": -8.445876,
+   "separated": true,
+   "shuffle": -9.719595,
+   "tau": -7.727532
+  },
+  "german_enhg": {
+   "genuine_clean": -6.676215,
+   "genuine_clean_stream": 0.954749,
+   "genuine_noise": -7.085008,
+   "genuine_noise_stream": 0.895585,
+   "margin_bits": 1.704103,
+   "markov": -8.789111,
+   "separated": true,
+   "shuffle": -10.010141,
+   "tau": -7.93706
+  },
+  "german_mhg": {
+   "genuine_clean": -7.057947,
+   "genuine_clean_stream": 0.93197,
+   "genuine_noise": -7.358429,
+   "genuine_noise_stream": 0.87895,
+   "margin_bits": 1.151658,
+   "markov": -8.510087,
+   "separated": true,
+   "shuffle": -9.767398,
+   "tau": -7.934258
+  },
+  "hebrew": {
+   "genuine_clean": -6.426576,
+   "genuine_clean_stream": 0.988543,
+   "genuine_noise": -8.753833,
+   "genuine_noise_stream": 0.211414,
+   "margin_bits": -0.25813,
+   "markov": -8.495703,
+   "separated": false,
+   "shuffle": -8.778769,
+   "tau": -8.624768
+  },
+  "italian": {
+   "genuine_clean": -6.523844,
+   "genuine_clean_stream": 0.9802,
+   "genuine_noise": -6.988828,
+   "genuine_noise_stream": 0.909255,
+   "margin_bits": 1.473719,
+   "markov": -8.462547,
+   "separated": true,
+   "shuffle": -9.669786,
+   "tau": -7.725688
+  },
+  "latin": {
+   "genuine_clean": -5.909434,
+   "genuine_clean_stream": 0.989508,
+   "genuine_noise": -6.405971,
+   "genuine_noise_stream": 0.934197,
+   "margin_bits": 2.525869,
+   "markov": -8.93184,
+   "separated": true,
+   "shuffle": -9.246047,
+   "tau": -7.668905
+  },
+  "latin_reduced": {
+   "genuine_clean": -6.740696,
+   "genuine_clean_stream": 0.959391,
+   "genuine_noise": -7.498201,
+   "genuine_noise_stream": 0.318641,
+   "margin_bits": -0.213025,
+   "markov": -7.285176,
+   "separated": false,
+   "shuffle": -7.413472,
+   "tau": -7.391688
+  },
+  "occitan": {
+   "genuine_clean": -6.056915,
+   "genuine_clean_stream": 0.99539,
+   "genuine_noise": -6.461443,
+   "genuine_noise_stream": 0.940252,
+   "margin_bits": 1.631389,
+   "markov": -8.092832,
+   "separated": true,
+   "shuffle": -9.507761,
+   "tau": -7.277138
+  }
+ },
+ "rule": "midpoint of min(genuine R3, R3e) and max(shuffle, Markov); dev namespace, B size, rep 0"
+}

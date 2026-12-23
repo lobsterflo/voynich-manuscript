@@ -1,0 +1,22 @@
+{
+ "dev/genuine/arabic/arabic/2/clean/B/0": 311.7,
+ "dev/genuine/arabic/arabic/3/clean/B/0": 342.9,
+ "dev/genuine/french/french/3/clean/B/0": 326.8,
+ "dev/genuine/german_enhg/german_enhg/3/clean/B/0": 338.5,
+ "dev/genuine/german_mhg/german_mhg/3/clean/B/0": 323.7,
+ "dev/genuine/hebrew/hebrew/1/clean/B/0": 97.8,
+ "dev/genuine/hebrew/hebrew/3/clean/B/0": 321.8,
+ "dev/genuine/italian/italian/3/clean/B/0": 328.0,
+ "dev/genuine/latin/latin/3/clean/B/0": 338.9,
+ "dev/genuine/latin_reduced/latin_reduced/3/clean/B/0": 336.3,
+ "dev/genuine/occitan/occitan/3/clean/B/0": 322.2,
+ "dev/shuffle/arabic/arabic/3/clean/B/0": 332.9,
+ "dev/shuffle/french/french/3/clean/B/0": 316.3,
+ "dev/shuffle/german_enhg/german_enhg/3/clean/B/0": 330.4,
+ "dev/shuffle/german_mhg/german_mhg/3/clean/B/0": 317.6,
+ "dev/shuffle/hebrew/hebrew/3/clean/B/0": 316.5,
+ "dev/shuffle/italian/italian/3/clean/B/0": 319.4,
+ "dev/shuffle/latin/latin/3/clean/B/0": 302.6,
+ "dev/shuffle/latin_reduced/latin_reduced/3/clean/B/0": 327.8,
+ "dev/shuffle/occitan/occitan/3/clean/B/0": 314.4
+}

@@ -126,6 +126,13 @@ It also pauses standalone keyless whole-word surface probes (with the `C1`/`U2` 
 - **Development passages apart from evaluation passages.** Replicate 0's development passage reappears in its evaluation passage: 85% for Hebrew, 81% for Arabic, 22% for ENHG. Reserve separate passages, with a rule for groups too small to hold two B-size passages.
 - **The two open decisions.** The review favours scaling the iterations with the number of types, and keeping noisy rung 3 (R3e) as a primary arm, with accuracy also reported relative to the true-key ceiling.
 
+**Review of the evaluation draft at 337a055 (23 December 2026, [comment](https://github.com/lobsterflo/voynich-manuscript/pull/55#issuecomment-7990985108)).** First ideas, to settle before the development rerun (to-dos 1, 2 and 4 in `ladder/PROTOCOL.md` on the evaluation branch):
+- **`merge_rare` at manuscript-like vocabularies.** It helps at 6 codewords per unit but moves 6.6% of French rung 3 tokens to a wrong unit at 40 per unit, and 11.5–14.4% at 120–180 per unit with skewed use (the review's indicative figures, Python 3.13). Either let the solver weigh noise against a real rare type instead of merging first, or show merging is safe at each vocabulary size. To settle: which, and how to test it without tuning on the evaluation passages.
+- **A codeword generator that looks like the manuscript.** More codewords with equal use give the type count but not the share of types seen once (37% against the manuscript's 67–70%, the review's figure). Use skewed codeword choice and match both statistics, computed on the V2 development folios only; consider a codeword space larger than the current 11,664.
+- **A margin threshold set by near-language decoys.** Related languages also beat their own shuffled and Markov versions (margins over Markov with the French model: French 1.81, Occitan 0.74, Italian 0.24 bits, single runs). Calibrate the margin over Markov from development runs of Occitan, Italian and Latin ciphers solved with the French model, with replicates, and on every development block rather than replicate 0.
+
+Points 4 and 5 of that review (calibration that fails closed per language, and fresh passages for the one allowed solver revision) are done on the evaluation branch.
+
 **Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
 **Idea:** test the key-recovery solver on synthetic ciphers of increasing difficulty, at the manuscript's stratum sizes (about 11k and 23k tokens) and with 2% transcription noise:
@@ -144,6 +151,8 @@ A failure on a higher rung only means something if the lower rungs pass. The res
 **Survey done (19 December 2026):** [`corpora/GENRE_SURVEY.md`](../corpora/GENRE_SURVEY.md). French, Latin, Arabic and German panels are available, mostly from texts already in the repository; Italian needs scanned texts; Hebrew and Occitan fall back to the existing panels.
 
 **Panels built (20–22 December 2026):** [`corpora/genre_panels/`](../corpora/genre_panels/README.md). Nine languages; French gets five groups from six works, including the *Viandier*. Still open from the survey: OCR-cleaned French texts (Mondeville's *Chirurgie*, the *Livre des simples médecines*) and genre-matched panels for Middle High German, Occitan and Hebrew.
+
+**First idea: Occitan manuscripts share text** (22 December 2026, independent review of the ladder evaluation branch). The five COMETA manuscripts are separate groups, but 15% and 10% of the word 5-grams in two Occitan evaluation passages occur in the other manuscripts, so a model trained outside the challenge's group has seen part of its text (Hebrew: 1–2%, probably shared quotations). To settle: which manuscripts share which works, and whether to merge them into one group, drop the shared passages, or cap the overlap; then re-audit the panel. Tracked as to-do 6 in `ladder/PROTOCOL.md` on the evaluation branch.
 
 **Source:** the [#31 strategy review](https://github.com/lobsterflo/voynich-manuscript/pull/31#issuecomment-7872943990).
 
