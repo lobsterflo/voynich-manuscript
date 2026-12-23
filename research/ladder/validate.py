@@ -1,8 +1,9 @@
 """Read-only checks of the ladder evaluation's results.json. Flo's Lobster. See PROTOCOL.md.
 
 Checks the input hashes, that the task set is exactly the frozen plan, that the thresholds are the
-committed ones and pass their fail-closed checks, that development and evaluation passages share no
-text, and that every summary figure recomputes from the task results.
+committed ones and pass their fail-closed checks (per language; French must be calibrated), that
+development, evaluation and fresh passages share no text, and that every summary figure recomputes
+from the task results.
 
   .venv/bin/python -I -B research/ladder/validate.py [research/ladder/results.json]
 """
@@ -29,7 +30,7 @@ def main(path):
     assert sorted(doc['tasks']) == plan_ids, 'task set differs from the frozen plan'
     tau = E.load_thresholds()          # fails closed on unsafe thresholds
     assert doc['thresholds'] == tau, 'thresholds differ from thresholds.json'
-    E.check_passages()                 # development and evaluation passages share no text
+    E.check_passages()                 # development, evaluation and fresh passages share no text
     code = E.code_fingerprint()
     for tid, r in doc['tasks'].items():
         assert E.task_id(r) == tid

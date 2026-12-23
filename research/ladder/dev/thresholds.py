@@ -6,17 +6,22 @@ using the language's own model,
   decoy   = the higher joint score of its shuffled and Markov decoys;
   tau     = (genuine + decoy) / 2.
 
-Fails closed (22 December review of #44, point 2, and the review of 2a376a7). Nothing is written if
-- the runs file holds any run outside the `dev` namespace, a duplicate run, or a run made with code
-  other than the current code fingerprint;
-- any language lacks one of its four calibrating runs;
-- any calibrating genuine solve is below evaluate.BAR, or any score is not finite;
-- any language's genuine score does not exceed its decoy score.
-The written file carries the code fingerprint; evaluate.load_thresholds() refuses it once the code
-that builds or solves challenges changes. Development only: the evaluation uses other passages.
+Fails closed (22 December review of #44, point 2, and the reviews of 2a376a7 and 337a055).
+- A language gets no threshold, and is recorded as uncalibrated with its reasons, if it lacks one of
+  its four calibrating runs, a calibrating genuine solve is below evaluate.BAR, a score is not
+  finite, or its genuine score does not exceed its decoy score. Its results are then reported
+  without acceptance; the other languages keep their thresholds (review of 337a055, point 4).
+- Nothing is written if the primary language (French) is uncalibrated, or if the runs file holds any
+  run outside the `dev` namespace, a duplicate run, or a run made with code other than the current
+  code fingerprint: those make the whole file unsafe.
+The written file carries the code fingerprint and the path and SHA-256 of its runs file.
+evaluate.load_thresholds() refuses it once the code that builds or solves challenges changes, and
+recomputes it from the runs file, so a hand-edited threshold or uncalibrated entry is refused too
+(independent review of the per-language change). Development only: the evaluation uses other passages.
 
   .venv/bin/python -I -B research/ladder/dev/thresholds.py <dev_runs.json> <thresholds.json>
 """
+import hashlib
 import importlib.util
 import json
 import math
@@ -24,6 +29,8 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+RULE = 'midpoint of min(genuine R3, R3e) and max(shuffle, Markov); dev namespace, B size, rep 0; fails closed per language'
 
 
 def _evaluate():
@@ -39,10 +46,13 @@ class CalibrationError(Exception):
     pass
 
 
-def thresholds(runs, langs, code, bar):
-    """{language: threshold record} from development runs; raises CalibrationError instead of
-    returning a threshold that a failed precondition makes unsafe."""
+def thresholds(runs, langs, code, bar, primary='french'):
+    """({language: threshold record}, {language: record of an uncalibrated language}) from development
+    runs. A language whose own preconditions fail is returned as uncalibrated, never with a threshold.
+    Raises CalibrationError if the runs file itself is unsafe or the primary language is uncalibrated."""
     E = _evaluate()
+    if primary not in langs:
+        raise CalibrationError(f'primary language {primary} not among the languages calibrated')
     problems = []
     other_ns = sorted({r.get('ns') for r in runs.values()} - {'dev'})
     if other_ns:
@@ -59,16 +69,18 @@ def thresholds(runs, langs, code, bar):
         if key in raw.setdefault(r['lang'], {}):
             problems.append(f'{r["lang"]}: duplicate {key} run')
         raw[r['lang']][key] = dict(joint=r['joint_bits_per_token'], stream=r.get('stream_accuracy'))
-    langs_out = {}
+    if problems:                       # the file is unsafe as a whole
+        raise CalibrationError('; '.join(problems))
+    calibrated, uncalibrated = {}, {}
     for lang in langs:
         d = raw.get(lang, {})
         missing = [k for k in ('genuine_clean', 'genuine_noise', 'shuffle', 'markov') if k not in d]
         if missing:
-            problems.append(f'{lang}: no {", ".join(missing)} run')
+            uncalibrated[lang] = dict(missing=missing, reasons=[f'{lang}: no {", ".join(missing)} run'])
             continue
         vals = [d[k]['joint'] for k in d] + [d['genuine_clean']['stream'], d['genuine_noise']['stream']]
         if not all(isinstance(x, (int, float)) and math.isfinite(x) for x in vals):
-            problems.append(f'{lang}: missing or non-finite score')
+            uncalibrated[lang] = dict(reasons=[f'{lang}: missing or non-finite score'])
             continue
         g = min(d['genuine_clean']['joint'], d['genuine_noise']['joint'])
         x = max(d['shuffle']['joint'], d['markov']['joint'])
@@ -79,23 +91,40 @@ def thresholds(runs, langs, code, bar):
         try:
             E.check_threshold_record(lang, rec, bar)
         except E.FailClosed as e:
-            problems.append(str(e))
-        langs_out[lang] = rec
-    if problems:
-        raise CalibrationError('; '.join(problems))
-    return langs_out
+            rec.pop('tau')
+            uncalibrated[lang] = dict(rec, reasons=[str(e)])
+            continue
+        calibrated[lang] = rec
+    if primary in uncalibrated:
+        raise CalibrationError(f'primary language uncalibrated: {"; ".join(uncalibrated[primary]["reasons"])}')
+    return calibrated, uncalibrated
+
+
+def runs_path(doc_runs):
+    """A runs path as recorded in thresholds.json: relative to the repository root when inside it."""
+    p = Path(doc_runs)
+    return p if p.is_absolute() else ROOT / p
+
+
+def document(src):
+    """The thresholds document for the runs file `src`; raises CalibrationError if it is unsafe."""
+    E = _evaluate()
+    src = Path(src).resolve()
+    raw = src.read_bytes()
+    langs, uncal = thresholds(json.loads(raw), E.LANGS, E.code_fingerprint(), E.BAR, E.PRIMARY_LANG)
+    rel = str(src.relative_to(ROOT)) if src.is_relative_to(ROOT) else str(src)
+    return dict(author="Flo's Lobster", bar=E.BAR, code=E.code_fingerprint(), rule=RULE, runs=rel,
+                runs_sha256=hashlib.sha256(raw).hexdigest(), languages=langs, uncalibrated=uncal)
 
 
 def main(src, dst):
-    E = _evaluate()
     try:
-        langs = thresholds(json.loads(Path(src).read_text()), E.LANGS, E.code_fingerprint(), E.BAR)
+        doc = document(src)
     except CalibrationError as e:
         raise SystemExit(f'no thresholds written: {e}')
-    Path(dst).write_text(json.dumps(dict(author="Flo's Lobster", bar=E.BAR, code=E.code_fingerprint(),
-                                         rule='midpoint of min(genuine R3, R3e) and max(shuffle, Markov); dev namespace, '
-                                              'B size, rep 0; fails closed',
-                                         languages=langs), sort_keys=True, indent=1) + '\n')
+    Path(dst).write_text(json.dumps(doc, sort_keys=True, indent=1) + '\n')
+    for v in doc['uncalibrated'].values():
+        print(f'uncalibrated: {"; ".join(v["reasons"])}', file=sys.stderr)
 
 
 if __name__ == '__main__':
